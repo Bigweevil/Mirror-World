@@ -1,0 +1,7 @@
+owner = DOL
+controller = DOL
+add_core = DOL
+#add_core = GER
+trade_goods = coal
+life_rating = 38
+

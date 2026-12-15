@@ -1,0 +1,11 @@
+owner = DTP
+controller = DTP
+add_core = DTP
+add_core = DCH
+#add_core = SZC
+#add_core = TPG
+#add_core = YNN
+add_core = DTB
+trade_goods = timber
+life_rating = 32
+

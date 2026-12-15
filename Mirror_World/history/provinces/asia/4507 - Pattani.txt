@@ -1,0 +1,7 @@
+owner = DJH
+controller = DJH
+add_core = DIA
+add_core = DJH
+trade_goods = tropical_wood
+life_rating = 35
+

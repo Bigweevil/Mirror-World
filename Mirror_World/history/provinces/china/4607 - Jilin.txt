@@ -1,0 +1,8 @@
+owner = DMC
+controller = DMC
+add_core = DMC
+trade_goods = iron
+life_rating = 32
+
+
+

@@ -1,0 +1,13 @@
+owner = DPC
+controller = DPC
+add_core = DPC
+add_core = DPR
+#add_core = PLC
+trade_goods = grain
+life_rating = 38
+fort = 1
+1861.1.1 = { 
+	railroad = 3
+	fort = 2
+}
+

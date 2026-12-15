@@ -1,0 +1,8 @@
+owner = DAF
+controller = DAF
+add_core = CHI
+add_core = XIN
+add_core = DAF
+trade_goods = silk
+life_rating = 30
+

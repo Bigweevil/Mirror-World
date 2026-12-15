@@ -1,0 +1,6082 @@
+country_event = {
+	id = 1500000066
+	title = "You are the host nation now"
+	desc = "Host nation status has been transferred to you"
+	picture = "greatpowers"
+	is_triggered_only = yes
+	
+	immediate = {
+		DCT = {
+			country_event = 999990123
+		}
+		FROM = {
+			clr_country_flag = host_nation
+		}
+	}
+
+	option = {
+		name = "Okay"
+	}
+}
+
+country_event = {
+	id = 1500000067
+	title = "Host swap"
+	desc = "Host's bout to swap yo ur nation"
+	picture = "greatpowers"
+	is_triggered_only = yes
+	
+	immediate = {
+		FROM = { country_event = 1500000069 }
+		random_country = {
+			limit = {
+				has_global_flag = host_flag_tagmove
+			}
+			DCT = { country_event = 1000004123 }
+		}
+		random_country = {
+			limit = {
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			DCT = { country_event = 1000005123 }
+		}
+	}
+	
+	
+	option = {
+		name = "k"
+	}
+}
+
+country_event = {
+	id = 1500000068
+	title = "Nation swap"
+	desc = "You're swapping to $FROMCOUNTRY$"
+	picture = "greatpowers"
+	is_triggered_only = yes
+	
+	immediate = {
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCB
+			}
+			THIS = { change_tag_no_core_switch = DCB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCT
+			}
+			THIS = { change_tag_no_core_switch = DCT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEG
+			}
+			THIS = { change_tag_no_core_switch = DEG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRU
+			}
+			THIS = { change_tag_no_core_switch = DRU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFR
+			}
+			THIS = { change_tag_no_core_switch = DFR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPR
+			}
+			THIS = { change_tag_no_core_switch = DPR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGE
+			}
+			THIS = { change_tag_no_core_switch = DGE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAU
+			}
+			THIS = { change_tag_no_core_switch = DAU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUS
+			}
+			THIS = { change_tag_no_core_switch = DUS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJP
+			}
+			THIS = { change_tag_no_core_switch = DJP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIT
+			}
+			THIS = { change_tag_no_core_switch = DIT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKU
+			}
+			THIS = { change_tag_no_core_switch = DKU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDE
+			}
+			THIS = { change_tag_no_core_switch = DDE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFI
+			}
+			THIS = { change_tag_no_core_switch = DFI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNO
+			}
+			THIS = { change_tag_no_core_switch = DNO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSC
+			}
+			THIS = { change_tag_no_core_switch = DSC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSW
+			}
+			THIS = { change_tag_no_core_switch = DSW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBE
+			}
+			THIS = { change_tag_no_core_switch = DBE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCA
+			}
+			THIS = { change_tag_no_core_switch = DCA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFL
+			}
+			THIS = { change_tag_no_core_switch = DFL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIR
+			}
+			THIS = { change_tag_no_core_switch = DIR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNE
+			}
+			THIS = { change_tag_no_core_switch = DNE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPO
+			}
+			THIS = { change_tag_no_core_switch = DPO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSO
+			}
+			THIS = { change_tag_no_core_switch = DSO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSP
+			}
+			THIS = { change_tag_no_core_switch = DSP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWL
+			}
+			THIS = { change_tag_no_core_switch = DWL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAN
+			}
+			THIS = { change_tag_no_core_switch = DAN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBA
+			}
+			THIS = { change_tag_no_core_switch = DBA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBV
+			}
+			THIS = { change_tag_no_core_switch = DBV }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBR
+			}
+			THIS = { change_tag_no_core_switch = DBR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRE
+			}
+			THIS = { change_tag_no_core_switch = DRE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCO
+			}
+			THIS = { change_tag_no_core_switch = DCO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDZ
+			}
+			THIS = { change_tag_no_core_switch = DDZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFM
+			}
+			THIS = { change_tag_no_core_switch = DFM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHA
+			}
+			THIS = { change_tag_no_core_switch = DHA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHN
+			}
+			THIS = { change_tag_no_core_switch = DHN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHE
+			}
+			THIS = { change_tag_no_core_switch = DHE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHK
+			}
+			THIS = { change_tag_no_core_switch = DHK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHO
+			}
+			THIS = { change_tag_no_core_switch = DHO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLI
+			}
+			THIS = { change_tag_no_core_switch = DLI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLU
+			}
+			THIS = { change_tag_no_core_switch = DLU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLX
+			}
+			THIS = { change_tag_no_core_switch = DLX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DME
+			}
+			THIS = { change_tag_no_core_switch = DME }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMI
+			}
+			THIS = { change_tag_no_core_switch = DMI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNA
+			}
+			THIS = { change_tag_no_core_switch = DNA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNF
+			}
+			THIS = { change_tag_no_core_switch = DNF }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOL
+			}
+			THIS = { change_tag_no_core_switch = DOL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSA
+			}
+			THIS = { change_tag_no_core_switch = DSA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSH
+			}
+			THIS = { change_tag_no_core_switch = DSH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSG
+			}
+			THIS = { change_tag_no_core_switch = DSG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWE
+			}
+			THIS = { change_tag_no_core_switch = DWE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWU
+			}
+			THIS = { change_tag_no_core_switch = DWU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLO
+			}
+			THIS = { change_tag_no_core_switch = DLO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLC
+			}
+			THIS = { change_tag_no_core_switch = DLC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMO
+			}
+			THIS = { change_tag_no_core_switch = DMO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPA
+			}
+			THIS = { change_tag_no_core_switch = DPA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAR
+			}
+			THIS = { change_tag_no_core_switch = DAR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSR
+			}
+			THIS = { change_tag_no_core_switch = DSR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSI
+			}
+			THIS = { change_tag_no_core_switch = DSI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTR
+			}
+			THIS = { change_tag_no_core_switch = DTR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTU
+			}
+			THIS = { change_tag_no_core_switch = DTU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DVE
+			}
+			THIS = { change_tag_no_core_switch = DVE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBO
+			}
+			THIS = { change_tag_no_core_switch = DBO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKR
+			}
+			THIS = { change_tag_no_core_switch = DKR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCR
+			}
+			THIS = { change_tag_no_core_switch = DCR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DET
+			}
+			THIS = { change_tag_no_core_switch = DET }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHU
+			}
+			THIS = { change_tag_no_core_switch = DHU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLT
+			}
+			THIS = { change_tag_no_core_switch = DLT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLA
+			}
+			THIS = { change_tag_no_core_switch = DLA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPL
+			}
+			THIS = { change_tag_no_core_switch = DPL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSL
+			}
+			THIS = { change_tag_no_core_switch = DSL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWI
+			}
+			THIS = { change_tag_no_core_switch = DWI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRT
+			}
+			THIS = { change_tag_no_core_switch = DRT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSE
+			}
+			THIS = { change_tag_no_core_switch = DSE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUK
+			}
+			THIS = { change_tag_no_core_switch = DUK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCZ
+			}
+			THIS = { change_tag_no_core_switch = DCZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAL
+			}
+			THIS = { change_tag_no_core_switch = DAL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBS
+			}
+			THIS = { change_tag_no_core_switch = DBS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBU
+			}
+			THIS = { change_tag_no_core_switch = DBU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCE
+			}
+			THIS = { change_tag_no_core_switch = DCE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRO
+			}
+			THIS = { change_tag_no_core_switch = DRO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCY
+			}
+			THIS = { change_tag_no_core_switch = DCY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGR
+			}
+			THIS = { change_tag_no_core_switch = DGR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIO
+			}
+			THIS = { change_tag_no_core_switch = DIO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DML
+			}
+			THIS = { change_tag_no_core_switch = DML }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMN
+			}
+			THIS = { change_tag_no_core_switch = DMN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRM
+			}
+			THIS = { change_tag_no_core_switch = DRM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DER
+			}
+			THIS = { change_tag_no_core_switch = DER }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOA
+			}
+			THIS = { change_tag_no_core_switch = DOA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUR
+			}
+			THIS = { change_tag_no_core_switch = DUR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWA
+			}
+			THIS = { change_tag_no_core_switch = DWA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYU
+			}
+			THIS = { change_tag_no_core_switch = DYU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAD
+			}
+			THIS = { change_tag_no_core_switch = DAD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCN
+			}
+			THIS = { change_tag_no_core_switch = DCN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEY
+			}
+			THIS = { change_tag_no_core_switch = DEY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEH
+			}
+			THIS = { change_tag_no_core_switch = DEH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMA
+			}
+			THIS = { change_tag_no_core_switch = DMA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLB
+			}
+			THIS = { change_tag_no_core_switch = DLB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMR
+			}
+			THIS = { change_tag_no_core_switch = DMR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNL
+			}
+			THIS = { change_tag_no_core_switch = DNL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOR
+			}
+			THIS = { change_tag_no_core_switch = DOR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSF
+			}
+			THIS = { change_tag_no_core_switch = DSF }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSK
+			}
+			THIS = { change_tag_no_core_switch = DSK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRH
+			}
+			THIS = { change_tag_no_core_switch = DRH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTI
+			}
+			THIS = { change_tag_no_core_switch = DTI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTN
+			}
+			THIS = { change_tag_no_core_switch = DTN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUN
+			}
+			THIS = { change_tag_no_core_switch = DUN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DZA
+			}
+			THIS = { change_tag_no_core_switch = DZA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DZU
+			}
+			THIS = { change_tag_no_core_switch = DZU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAB
+			}
+			THIS = { change_tag_no_core_switch = DAB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAF
+			}
+			THIS = { change_tag_no_core_switch = DAF }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAM
+			}
+			THIS = { change_tag_no_core_switch = DAM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAZ
+			}
+			THIS = { change_tag_no_core_switch = DAZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBK
+			}
+			THIS = { change_tag_no_core_switch = DBK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGO
+			}
+			THIS = { change_tag_no_core_switch = DGO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHD
+			}
+			THIS = { change_tag_no_core_switch = DHD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIQ
+			}
+			THIS = { change_tag_no_core_switch = DIQ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKH
+			}
+			THIS = { change_tag_no_core_switch = DKH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKO
+			}
+			THIS = { change_tag_no_core_switch = DKO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMU
+			}
+			THIS = { change_tag_no_core_switch = DMU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNJ
+			}
+			THIS = { change_tag_no_core_switch = DNJ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAA
+			}
+			THIS = { change_tag_no_core_switch = DAA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPE
+			}
+			THIS = { change_tag_no_core_switch = DPE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYE
+			}
+			THIS = { change_tag_no_core_switch = DYE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DND
+			}
+			THIS = { change_tag_no_core_switch = DND }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAW
+			}
+			THIS = { change_tag_no_core_switch = DAW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAS
+			}
+			THIS = { change_tag_no_core_switch = DAS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEA
+			}
+			THIS = { change_tag_no_core_switch = DEA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBH
+			}
+			THIS = { change_tag_no_core_switch = DBH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBI
+			}
+			THIS = { change_tag_no_core_switch = DBI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBN
+			}
+			THIS = { change_tag_no_core_switch = DBN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGW
+			}
+			THIS = { change_tag_no_core_switch = DGW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHY
+			}
+			THIS = { change_tag_no_core_switch = DHY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIN
+			}
+			THIS = { change_tag_no_core_switch = DIN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJI
+			}
+			THIS = { change_tag_no_core_switch = DJI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJS
+			}
+			THIS = { change_tag_no_core_switch = DJS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJO
+			}
+			THIS = { change_tag_no_core_switch = DJO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKA
+			}
+			THIS = { change_tag_no_core_switch = DKA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKS
+			}
+			THIS = { change_tag_no_core_switch = DKS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKT
+			}
+			THIS = { change_tag_no_core_switch = DKT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLD
+			}
+			THIS = { change_tag_no_core_switch = DLD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMK
+			}
+			THIS = { change_tag_no_core_switch = DMK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMW
+			}
+			THIS = { change_tag_no_core_switch = DMW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMY
+			}
+			THIS = { change_tag_no_core_switch = DMY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAG
+			}
+			THIS = { change_tag_no_core_switch = DAG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNP
+			}
+			THIS = { change_tag_no_core_switch = DNP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOI
+			}
+			THIS = { change_tag_no_core_switch = DOI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = PAN
+			}
+			THIS = { change_tag_no_core_switch = PAN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHI
+			}
+			THIS = { change_tag_no_core_switch = DHI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIK
+			}
+			THIS = { change_tag_no_core_switch = DIK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSN
+			}
+			THIS = { change_tag_no_core_switch = DSN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTA
+			}
+			THIS = { change_tag_no_core_switch = DTA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAJ
+			}
+			THIS = { change_tag_no_core_switch = DAJ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBL
+			}
+			THIS = { change_tag_no_core_switch = DBL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUH
+			}
+			THIS = { change_tag_no_core_switch = DUH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRA
+			}
+			THIS = { change_tag_no_core_switch = DRA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBB
+			}
+			THIS = { change_tag_no_core_switch = DBB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCM
+			}
+			THIS = { change_tag_no_core_switch = DCM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCH
+			}
+			THIS = { change_tag_no_core_switch = DCH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDA
+			}
+			THIS = { change_tag_no_core_switch = DDA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJV
+			}
+			THIS = { change_tag_no_core_switch = DJV }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKB
+			}
+			THIS = { change_tag_no_core_switch = DKB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUB
+			}
+			THIS = { change_tag_no_core_switch = DUB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJH
+			}
+			THIS = { change_tag_no_core_switch = DJH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIA
+			}
+			THIS = { change_tag_no_core_switch = DIA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTB
+			}
+			THIS = { change_tag_no_core_switch = DTB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMG
+			}
+			THIS = { change_tag_no_core_switch = DMG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWB
+			}
+			THIS = { change_tag_no_core_switch = DWB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = PHI
+			}
+			THIS = { change_tag_no_core_switch = PHI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMC
+			}
+			THIS = { change_tag_no_core_switch = DMC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGX
+			}
+			THIS = { change_tag_no_core_switch = DGX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSX
+			}
+			THIS = { change_tag_no_core_switch = DSX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYN
+			}
+			THIS = { change_tag_no_core_switch = DYN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DXB
+			}
+			THIS = { change_tag_no_core_switch = DXB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DXI
+			}
+			THIS = { change_tag_no_core_switch = DXI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCL
+			}
+			THIS = { change_tag_no_core_switch = DCL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNB
+			}
+			THIS = { change_tag_no_core_switch = DNB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHB
+			}
+			THIS = { change_tag_no_core_switch = DHB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOB
+			}
+			THIS = { change_tag_no_core_switch = DOB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCS
+			}
+			THIS = { change_tag_no_core_switch = DCS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSB
+			}
+			THIS = { change_tag_no_core_switch = DSB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCU
+			}
+			THIS = { change_tag_no_core_switch = DCU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDS
+			}
+			THIS = { change_tag_no_core_switch = DDS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDO
+			}
+			THIS = { change_tag_no_core_switch = DDO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEL
+			}
+			THIS = { change_tag_no_core_switch = DEL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGU
+			}
+			THIS = { change_tag_no_core_switch = DGU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIB
+			}
+			THIS = { change_tag_no_core_switch = DIB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHW
+			}
+			THIS = { change_tag_no_core_switch = DHW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMB
+			}
+			THIS = { change_tag_no_core_switch = DMB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMX
+			}
+			THIS = { change_tag_no_core_switch = DMX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMT
+			}
+			THIS = { change_tag_no_core_switch = DMT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DON
+			}
+			THIS = { change_tag_no_core_switch = DON }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNN
+			}
+			THIS = { change_tag_no_core_switch = DNN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNW
+			}
+			THIS = { change_tag_no_core_switch = DNW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNI
+			}
+			THIS = { change_tag_no_core_switch = DNI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPM
+			}
+			THIS = { change_tag_no_core_switch = DPM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DQU
+			}
+			THIS = { change_tag_no_core_switch = DQU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTE
+			}
+			THIS = { change_tag_no_core_switch = DTE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUC
+			}
+			THIS = { change_tag_no_core_switch = DUC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRG
+			}
+			THIS = { change_tag_no_core_switch = DRG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBC
+			}
+			THIS = { change_tag_no_core_switch = DBC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBZ
+			}
+			THIS = { change_tag_no_core_switch = DBZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHL
+			}
+			THIS = { change_tag_no_core_switch = DHL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLM
+			}
+			THIS = { change_tag_no_core_switch = DLM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEC
+			}
+			THIS = { change_tag_no_core_switch = DEC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPU
+			}
+			THIS = { change_tag_no_core_switch = DPU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPG
+			}
+			THIS = { change_tag_no_core_switch = DPG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUU
+			}
+			THIS = { change_tag_no_core_switch = DUU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DVN
+			}
+			THIS = { change_tag_no_core_switch = DVN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = SAC
+			}
+			THIS = { change_tag_no_core_switch = SAC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DST
+			}
+			THIS = { change_tag_no_core_switch = DST }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNZ
+			}
+			THIS = { change_tag_no_core_switch = DNZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIS
+			}
+			THIS = { change_tag_no_core_switch = DIS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBY
+			}
+			THIS = { change_tag_no_core_switch = DBY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIC
+			}
+			THIS = { change_tag_no_core_switch = DIC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAC
+			}
+			THIS = { change_tag_no_core_switch = DAC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTP
+			}
+			THIS = { change_tag_no_core_switch = DTP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRB
+			}
+			THIS = { change_tag_no_core_switch = DRB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUD
+			}
+			THIS = { change_tag_no_core_switch = DUD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYA
+			}
+			THIS = { change_tag_no_core_switch = DYA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPC
+			}
+			THIS = { change_tag_no_core_switch = DPC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGC
+			}
+			THIS = { change_tag_no_core_switch = DGC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJN
+			}
+			THIS = { change_tag_no_core_switch = DJN }
+		}
+	}
+	
+	
+	option = {
+		name = "k"
+	}
+}
+
+country_event = {
+	id = 1500000069
+	title = "Host swap"
+	desc = "You're swapping to $FROMCOUNTRY$"
+	picture = "greatpowers"
+	is_triggered_only = yes
+	
+	immediate = {
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCT
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCT
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCT
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEG
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DEG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEG
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DEG
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DFR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DFR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJP
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJP
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJP
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIT
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIT
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIT
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DDE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DDE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DFI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DFI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSW
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSW
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSW
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DFL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DFL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSP
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSP
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSP
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DWL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DWL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBV
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBV }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBV
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBV
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDZ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DDZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDZ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DDZ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFM
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DFM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DFM
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DFM
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHK
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHK
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHK
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLX
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLX
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLX
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DME
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DME }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DME
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DME
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNF
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNF }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNF
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNF
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DOL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DOL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSG
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSG
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSG
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DWE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DWE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DWU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DWU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DVE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DVE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DVE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DVE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DET
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DET }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DET
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DET
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLT
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLT
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLT
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DWI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DWI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRT
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRT
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRT
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUK
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUK
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUK
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCZ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCZ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCZ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCY
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCY
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCY
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DML
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DML }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DML
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DML
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRM
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRM
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRM
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DER
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DER }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DER
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DER
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DOA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DOA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DWA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DWA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DYU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DYU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAD
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAD
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAD
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEY
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DEY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEY
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DEY
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DEH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DEH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOR
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DOR }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOR
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DOR
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSF
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSF }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSF
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSF
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSK
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSK
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSK
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DZA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DZA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DZA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DZA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DZU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DZU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DZU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DZU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAF
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAF }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAF
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAF
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAM
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAM
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAM
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAZ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAZ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAZ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBK
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBK
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBK
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHD
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHD
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHD
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIQ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIQ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIQ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIQ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNJ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNJ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNJ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNJ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DYE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DYE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DND
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DND }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DND
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DND
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAW
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAW
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAW
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DEA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DEA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGW
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGW
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGW
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHY
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHY
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHY
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKT
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKT
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKT
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLD
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLD
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLD
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMK
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMK
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMK
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMW
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMW
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMW
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMY
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMY
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMY
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAG
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAG
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAG
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNP
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNP
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNP
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DOI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DOI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = PAN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = PAN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = PAN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = PAN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIK
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIK }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIK
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIK
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAJ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAJ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAJ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAJ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCM
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCM
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCM
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DDA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DDA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJV
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJV }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJV
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJV
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DKB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DKB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DKB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJH
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJH }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJH
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJH
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMG
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMG
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMG
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DWB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DWB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DWB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = PHI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = PHI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = PHI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = PHI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGX
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGX
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGX
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSX
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSX
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSX
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DYN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DYN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DXB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DXB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DXB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DXB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DXI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DXI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DXI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DXI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DOB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DOB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DOB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DSB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DSB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DSB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DCU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DCU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DCU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DDS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DDS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDO
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DDO }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DDO
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DDO
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DEL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DEL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHW
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHW
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHW
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMX
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMX }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMX
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMX
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMT
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DMT }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DMT
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DMT
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DON
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DON }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DON
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DON
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNW
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNW }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNW
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNW
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNI
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNI }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNI
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNI
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPM
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPM
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPM
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DQU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DQU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DQU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DQU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTE
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTE }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTE
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTE
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRG
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRG
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRG
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBZ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBZ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBZ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHL
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DHL }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DHL
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DHL
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLM
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DLM }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DLM
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DLM
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DEC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DEC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DEC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPG
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPG }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPG
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPG
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUU
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUU }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUU
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUU
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DVN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DVN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DVN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DVN
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = SAC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = SAC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = SAC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = SAC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DST
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DST }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DST
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DST
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNZ
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DNZ }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DNZ
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DNZ
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIS
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIS }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIS
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIS
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBY
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DBY }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DBY
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DBY
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DIC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DIC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DIC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DAC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DAC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DAC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTP
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DTP }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DTP
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DTP
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRB
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DRB }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DRB
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DRB
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUD
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DUD }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DUD
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DUD
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYA
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DYA }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DYA
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DYA
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DPC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DPC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DPC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGC
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DGC }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DGC
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DGC
+			}
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJN
+				NOT = { has_global_flag = host_flag_tagmove }
+			}
+			THIS = { change_tag_no_core_switch = DJN }
+		}
+		random_country = {
+			limit = {
+				tag = FROM
+				tag = DJN
+				has_global_flag = host_flag_tagmove
+			}
+			FROM = { set_country_flag = host_nation }
+			THIS = {
+				clr_country_flag = host_nation
+				change_tag_no_core_switch = DJN
+			}
+		}
+	}
+	
+	
+	option = {
+		name = "k"
+	}
+}

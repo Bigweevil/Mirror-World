@@ -1,0 +1,8 @@
+owner = DUR
+controller = DUR
+add_core = DEY
+
+trade_goods = fruit
+life_rating = 35
+colonial = 2
+

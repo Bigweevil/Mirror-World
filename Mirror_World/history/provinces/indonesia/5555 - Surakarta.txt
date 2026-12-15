@@ -1,0 +1,8 @@
+owner = DJV
+controller = DJV
+add_core = DJV
+#add_core = INO
+trade_goods = fruit
+life_rating = 35
+
+

@@ -1,0 +1,7 @@
+owner = DMC
+controller = DMC
+add_core = DCH
+add_core = DMC
+trade_goods = timber
+life_rating = 32
+

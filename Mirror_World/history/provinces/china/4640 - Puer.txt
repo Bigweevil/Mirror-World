@@ -1,0 +1,8 @@
+owner = DDA
+controller = DDA
+add_core = DCH
+add_core = DDA
+#add_core = YNN
+trade_goods = tea
+life_rating = 32
+

@@ -1,0 +1,57 @@
+political_decisions = {
+	centralize_plc = {
+		picture = poland_lithuania
+		potential = {
+			tag = DPC
+			NOT = {has_country_flag = centralize_plc}
+		}
+		allow = {
+			state_n_government = 1			
+		}
+		effect = {
+			set_country_flag = centralize_plc
+			DPR = { annex_to = THIS}
+			DLT = { annex_to = THIS}
+			DUK = { annex_to = THIS}
+			DYA = { annex_to = THIS}
+		}
+	}
+
+	integrate_ruthenians = {
+		picture = crimea
+		potential = {
+			tag = DPC 
+			NOT = {has_country_flag = integrate_ruthenians}
+		}
+		allow = {
+			nationalism_n_imperialism = 1
+			year = 1855
+			DYA = {all_core = {owned_by = THIS}}
+			DUK = {all_core = {owned_by = THIS}}
+		}
+		effect = {
+			set_country_flag = integrate_ruthenians
+			add_accepted_culture = alternate_ukrainian  
+		}
+	}
+
+	baltic_protectors = {
+		picture = baltics
+		potential = {
+			tag = DPC 
+			NOT = {has_country_flag = baltic_protectors}
+		}
+		allow = {
+			nationalism_n_imperialism = 1
+			DLA = {all_core = {owned_by = THIS}}
+			DET = {all_core = {owned_by = THIS}}
+		}
+		effect = {
+			set_country_flag = baltic_protectors
+			DLA = {all_core = {add_core = THIS}}
+			DET = {all_core = {add_core = THIS}}
+			add_accepted_culture = alternate_latvian
+			add_accepted_culture = alternate_estonian
+		}
+	}
+}

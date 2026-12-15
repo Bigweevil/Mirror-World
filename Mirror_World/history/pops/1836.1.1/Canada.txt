@@ -1,0 +1,6864 @@
+#Yukon Region - 12000
+#uncolonized in 1836
+#Whitehorse (4000/1000 POPS)
+6 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Dawson (4000/1000 POPS)
+7 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Ross River (4000/1000 POPS)
+8 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Northwest Territories & Keewatin Regions - 28000
+#uncolonized in 1836
+#Fort Simpson (2400/600 POPS)
+9 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 30
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 520
+    }
+}
+#Inuvik (4000/1000 POPS)
+10 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Echo Bay (4000/1000 POPS)
+11 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Reliance (Red Deer) (2000/500 POPS)
+12 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 450
+    }
+}
+#Fort Resolution (2000/500 POPS)
+2596 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 450
+    }
+}
+#Fort Liard (1600/400 POPS)
+2598 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 360
+    }
+}
+#Arviat (3200/800 POPS)
+43 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 30
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1355
+    }
+}
+#Baker Lake (2000/500 POPS)
+44 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 450
+    }
+}
+#Baffin Island (4000/1000 POPS)
+45 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Whale Cove (Peace River) (2800/700 POPS)
+2595 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#British Columbia Region : 64000
+#uncolonized in 1836
+#Vancouver (12000/3000 POPS)
+13 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2700
+    }
+}
+#Vancouver Island (8000/2000 POPS)
+14 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Prince Rupert (8000/2000 POPS)
+15 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Glenora (4000/1000 POPS)
+16 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Atlin (4000/1000 POPS)
+17 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Fort St John (2400/600 POPS)
+18 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 30
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 520
+    }
+}
+#Prince George (8000/2000 POPS)
+19 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Kelowna (8000/2000 POPS)
+20 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Vernon (8000/2000 POPS)
+21 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Fort Nelson (Kamloops) (8000/2000 POPS)
+2629 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Alberta Region: 64000
+#uncolonized in 1836
+#Edmonton (16000/4000 POPS)
+22 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Athabaska Landing (4800/1200 POPS)
+23 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 60
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1080
+    }
+}
+#Jasper (4000/1000 POPS)
+24 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Banff (4000/1000 POPS)
+25 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Calgary (8000/2000 POPS)
+26 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Denwood (8000/2000 POPS)
+27 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Fort MacLeod (8000/2000 POPS)
+28 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Medicine Hat (8000/2000 POPS)
+29 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Fort Vermillion (3200/800 POPS)
+2597 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 40
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 715
+    }
+}
+#Saskatchewan Region : 44000
+#uncolonized in 1836
+#Regina (12000/3000 POPS)
+30 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+}
+#Stanley (4000/1000 POPS)
+31 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Prince Albert (8000/2000 POPS)
+32 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Asquith (8000/2000 POPS)
+33 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Saskatoon (8000/2000 POPS)
+34 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Maple Creek (4000/1000 POPS)
+35 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Manitoba Region : 52000
+#uncolonized in 1836
+#Winnipeg (12000/3000 POPS)
+36 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 915
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1910
+    }
+
+    bureaucrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+}
+#Churchill (4000/1000 POPS)
+37 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Indian Lakes (4000/1000 POPS)
+38 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Norway House (8000/2000 POPS)
+39 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+}
+#Dauphin (8000/2000 POPS)
+40 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+}
+#Brandon (8000/2000 POPS)
+41 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+}
+#Pembina (8000/2000 POPS)
+42 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+}
+#Ontario Region : 448000
+#uncolonized in 1836
+#Fort Severn (2800/700 POPS)
+47 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 35
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 630
+    }
+}
+#Fort Albany (6400/1600 POPS)
+48 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 80
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1440
+    }
+}
+#Dryden (12000/3000 POPS)
+49 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 910
+    }
+}
+#Thunder Bay (8000/2000 POPS)
+50 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Sault Ste Marie (8000/2000 POPS)
+51 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Sudbury (8000/2000 POPS)
+52 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+}
+#Barrie (4000/1000 POPS)
+53 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+}
+#Pickle Lake (1200/3000 POPS)
+2594 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 265
+    }
+}
+#Attawapiskat (5600/1600 POPS)
+2628 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 80
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1445
+    }
+}
+#ruled by Britain in 1836
+#Toronto (172000/43000 POPS)
+46 = {
+    bureaucrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2500
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 39000
+    }
+}
+#Windsor (36000/9000 POPS)
+54 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 500
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    labourers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 8350
+    }
+}
+#Hamilton (68000/17000 POPS)
+55 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1100
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15700
+    }
+}
+#Kingston (72000/18000 POPS)
+56 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1750
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 175
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 13925
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 1700
+    }
+}
+#Ottawa (44000/11000 POPS)
+57 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 300
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 6550
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 200
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 3700
+    }
+}
+#Quebec Region : 676000
+#uncolonized in 1836
+#Nitchequon (2800/700 POPS)
+59 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 35
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 630
+    }
+}
+#Erik Cove (2400/600 POPS)
+2592 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 360
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 3
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 180
+    }
+}
+#Port Harrison (2400/600 POPS)
+2626 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 3
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 180
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 360
+    }
+}
+#Fort Chimo (2400/600 POPS)
+2627 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 360
+    }
+
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 3
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 180
+    }
+}
+#Fort Rupert (2400/600 POPS)
+60 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 30
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 520
+    }
+}
+#Fort George (1600/400 POPS)
+2593 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 360
+    }
+}
+#ruled by Britain in 1836
+#58 - Montreal (248000/62000 POPS)
+58 = {
+    bureaucrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 200
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 125
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5000
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 13425
+    }
+
+    bureaucrats = {
+        culture = french_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 500
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 6000
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 400
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 36000
+    }
+}
+#Chicoutimi (11200/2800 POPS)
+61 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 20
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 40
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 715
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 1825
+    }
+}
+#Sept-Iles (8000/2000 POPS)
+62 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 915
+    }
+}
+#Temiscaming (16000/4000 POPS)
+63 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 15
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 900
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 2750
+    }
+}
+#Trois-Rivieres (68000/17000 POPS)
+64 = {
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 175
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 1100
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    labourers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 15675
+    }
+}
+#Quebec City (188000/47000 POPS)
+65 = {
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 500
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 5000
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 500
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 41000
+    }
+}
+#Sherbrooke (68000/17000 POPS)
+66 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 400
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 4450
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 700
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 10900
+    }
+}
+#Riviere du Loup (56000/14000 POPS)
+67 = {
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    labourers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 12950
+    }
+}
+#New Brunswick Region : 148000
+#Ruled by Britain 1836
+#Fredericton (84000/21000 POPS)
+68 = {
+    bureaucrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 275
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 12750
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 350
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 6400
+    }
+}
+#Bathurst (64000/16000 POPS)
+69 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 600
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 150
+    }
+
+    labourers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 11175
+    }
+
+    clergymen = {
+        culture = french_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = french_canadian
+        religion = placeholder
+        size = 200
+    }
+
+    soldiers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 3725
+    }
+}
+#Prince Edward Island Region : 32000
+#Ruled by Britain 1836
+#Prince Edward Island (32000/8000 POPS)
+70 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1500
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 6350
+    }
+}
+#Canada - Nova Scotia Region : 147000
+#Ruled by Britain 1836
+#Halifax (83000/20750 POPS)
+71 = {
+    bureaucrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 4000
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 14600
+    }
+
+    labourers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 1100
+    }
+
+    labourers = {
+        culture = afro_american
+        religion = placeholder
+        size = 750
+    }
+}
+#Truro (44000/11000 POPS)
+72 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 125
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 9075
+    }
+
+    labourers = {
+        culture = french_canadian
+        religion = placeholder
+        size = 1100
+    }
+}
+#Cape Breton Island (20000/5000 POPS)
+73 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 4650
+    }
+}
+#Newfoundland Region - 84000
+#Ruled by Britain in 1836
+#Saint John's (52000/13000 POPS)
+74 = {
+    bureaucrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2000
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2825
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 2000
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 6900
+    }
+}
+#Millertown (24000/6000 POPS)
+75 = {
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 250
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 4625
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 800
+    }
+}
+#Hopedale (2000/500 POPS)
+76 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 10
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 5
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 450
+    }
+}
+#Cartwright (6000/1500 POPS)
+2625 = {
+    aristocrats = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 75
+    }
+
+    soldiers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = anglo_canadian
+        religion = placeholder
+        size = 1350
+    }
+}
+#St Pierre & Miquelon (2000)
+#Ruled by France 1836
+#Saint Pierre (2000/500 POPS)
+77 = {
+    bureaucrats = {
+        culture = french
+        religion = placeholder
+        size = 5
+    }
+
+    clergymen = {
+        culture = french
+        religion = placeholder
+        size = 4
+    }
+
+    artisans = {
+        culture = french
+        religion = placeholder
+        size = 45
+    }
+
+    labourers = {
+        culture = french
+        religion = placeholder
+        size = 450
+    }
+}
+
+
+# two earths copies
+3303 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3304 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3305 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3306 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 30
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 520
+    }
+}
+
+3307 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3308 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3309 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 5
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 5
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 450
+    }
+}
+
+5153 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 5
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 450
+    }
+}
+
+5155 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 5
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 20
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 5
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 360
+    }
+}
+
+3340 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 27
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 68
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 38
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1233
+    }
+}
+
+3341 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 409
+    }
+}
+
+3342 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+}
+
+5152 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 100
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 1750
+    }
+}
+
+3310 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 375
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 750
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 13500
+    }
+}
+
+3311 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 8750
+    }
+}
+
+3312 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 8750
+    }
+}
+
+3313 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 50
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 300
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 4500
+    }
+}
+
+3314 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3315 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 30
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 520
+    }
+}
+
+3316 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 8750
+    }
+}
+
+3317 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 8750
+    }
+}
+
+3318 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 8750
+    }
+}
+
+5167 = {
+    aristocrats = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 125
+    }
+
+    clergymen = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 250
+    }
+
+    artisans = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    soldiers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 500
+    }
+
+    farmers = {
+        culture = qingqiuan
+        religion = mahayana
+        size = 8750
+    }
+}
+
+3319 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 100
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 1750
+    }
+}
+
+3320 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 20
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 60
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 1080
+    }
+}
+
+3321 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3322 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3323 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3324 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3325 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3326 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 100
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 1750
+    }
+}
+
+5154 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 20
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 40
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 715
+    }
+}
+
+3327 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 100
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 1750
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+}
+
+3328 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3329 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3330 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3331 = {
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3332 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3333 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 915
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 1910
+    }
+
+    bureaucrats = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 1100
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = protestant
+        size = 100
+    }
+}
+
+3334 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+}
+
+3335 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+}
+
+3336 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+}
+
+3337 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+}
+
+3338 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+}
+
+3339 = {
+    aristocrats = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 10
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 900
+    }
+
+    clergymen = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 25
+    }
+
+    artisans = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 50
+    }
+
+    soldiers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 15
+    }
+
+    farmers = {
+        culture = alternate_native_american_minor
+        religion = catholic
+        size = 910
+    }
+}
+
+3344 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 13
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 31
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 573
+    }
+}
+
+3345 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 31
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 72
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 38
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1310
+    }
+}
+
+3346 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1592
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 828
+    }
+}
+
+3347 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1592
+    }
+}
+
+3348 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+}
+
+3349 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1592
+    }
+}
+
+3350 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+}
+
+5151 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 13
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 241
+    }
+}
+
+5166 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 31
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 72
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1314
+    }
+}
+
+3343 = {
+    bureaucrats = {
+        culture = vinlander
+        religion = protestant
+        size = 227
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 227
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 2275
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 2260
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 126490
+    }
+}
+
+3351 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 455
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 202
+    }
+
+    labourers = {
+        culture = vinlander
+        religion = protestant
+        size = 7598
+    }
+}
+
+3352 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 91
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 1001
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 410
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 14287
+    }
+}
+
+3353 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 136
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 1592
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 357
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 12671
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 227
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1547
+    }
+}
+
+3354 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 273
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 202
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 5960
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 182
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 98
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 3367
+    }
+}
+
+3356 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 13
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 31
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 573
+    }
+}
+
+5149 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 327
+    }
+
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 1
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 2
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 163
+    }
+}
+
+5164 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 1
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 2
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 163
+    }
+
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 327
+    }
+}
+
+5165 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 327
+    }
+
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 1
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 2
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 163
+    }
+}
+
+3357 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 13
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 27
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 473
+    }
+}
+
+5150 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 327
+    }
+}
+
+3355 = {
+    bureaucrats = {
+        culture = vinlander
+        religion = protestant
+        size = 182
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 113
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 4550
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 2512
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 103216
+    }
+
+    bureaucrats = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 455
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 5460
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 821
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 32760
+    }
+}
+
+3358 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 13
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 36
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 650
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1660
+    }
+}
+
+3359 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 18
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 832
+    }
+}
+
+3360 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 29
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 819
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 68
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 136
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 2502
+    }
+}
+
+3361 = {
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 159
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 1001
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 306
+    }
+
+    labourers = {
+        culture = vinlander
+        religion = catholic
+        size = 14264
+    }
+}
+
+3362 = {
+    craftsmen = {
+        culture = vinlander
+        religion = catholic
+        size = 44590
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 455
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 4550
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 1026
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 128310
+    }
+}
+
+3363 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 364
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 202
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 4049
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 227
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 637
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 306
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 9919
+    }
+}
+
+3364 = {
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 136
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 682
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 306
+    }
+
+    labourers = {
+        culture = vinlander
+        religion = catholic
+        size = 11784
+    }
+}
+
+3365 = {
+    bureaucrats = {
+        culture = vinlander
+        religion = protestant
+        size = 68
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 250
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 682
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 306
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 11602
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 136
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 318
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 202
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 5824
+    }
+}
+
+3366 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 68
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 546
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 306
+    }
+
+    labourers = {
+        culture = vinlander
+        religion = protestant
+        size = 10169
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 182
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 3389
+    }
+}
+
+3367 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 1365
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 202
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 5778
+    }
+}
+
+3368 = {
+    bureaucrats = {
+        culture = vinlander
+        religion = protestant
+        size = 91
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 91
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 3640
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 410
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 13286
+    }
+
+    labourers = {
+        culture = vinlander
+        religion = catholic
+        size = 1001
+    }
+
+    labourers = {
+        culture = alternate_afro_american
+        religion = protestant
+        size = 682
+    }
+}
+
+3369 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 682
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 255
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 8258
+    }
+
+    labourers = {
+        culture = vinlander
+        religion = catholic
+        size = 1001
+    }
+}
+
+3370 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 227
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 98
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 4231
+    }
+}
+
+3371 = {
+    bureaucrats = {
+        culture = vinlander
+        religion = protestant
+        size = 45
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 68
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 1820
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 98
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 2570
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 1820
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 6279
+    }
+}
+
+3372 = {
+    clergymen = {
+        culture = vinlander
+        religion = protestant
+        size = 68
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = protestant
+        size = 227
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = protestant
+        size = 98
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = protestant
+        size = 4208
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 91
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 728
+    }
+}
+
+3373 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 4
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 9
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 6
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 409
+    }
+}
+
+5163 = {
+    aristocrats = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    clergymen = {
+        culture = vinlander
+        religion = catholic
+        size = 22
+    }
+
+    artisans = {
+        culture = vinlander
+        religion = catholic
+        size = 68
+    }
+
+    soldiers = {
+        culture = vinlander
+        religion = catholic
+        size = 48
+    }
+
+    farmers = {
+        culture = vinlander
+        religion = catholic
+        size = 1228
+    }
+}
+
+3374 = {
+    bureaucrats = {
+        culture = scandinavian
+        religion = catholic
+        size = 5
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = catholic
+        size = 10
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = catholic
+        size = 45
+    }
+
+    labourers = {
+        culture = scandinavian
+        religion = catholic
+        size = 450
+    }
+}

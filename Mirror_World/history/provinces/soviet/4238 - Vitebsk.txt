@@ -1,0 +1,7 @@
+owner = DYA
+controller = DYA
+add_core = DYA
+add_core = DPC
+trade_goods = grain
+life_rating = 35
+

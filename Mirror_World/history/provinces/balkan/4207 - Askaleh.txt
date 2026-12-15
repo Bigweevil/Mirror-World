@@ -1,0 +1,14 @@
+owner = DUR
+controller = DUR
+add_core = DUR
+add_core = DSY
+trade_goods = iron
+life_rating = 35
+1861.1.1 = {
+	controller = DUR 
+	owner = DUR
+	colonial = 0
+}
+
+
+

@@ -1,0 +1,10 @@
+owner = DPC
+controller = DPC
+add_core = DPC
+add_core = DUK
+#add_core = RUT
+#add_core = PLC
+#add_core = PLC
+trade_goods = coal
+life_rating = 37
+

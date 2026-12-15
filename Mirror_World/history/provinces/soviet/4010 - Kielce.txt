@@ -1,0 +1,12 @@
+owner = DPC
+controller = DPC
+add_core = DPC
+
+#add_core = PLC
+
+#add_core = CPL
+trade_goods = wool
+
+life_rating = 37
+1861.1.1 = { railroad = 3 }
+

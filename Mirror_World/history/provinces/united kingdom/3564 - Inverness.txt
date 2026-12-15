@@ -1,0 +1,19 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+add_core = DSO
+trade_goods = sulphur
+life_rating = 35
+naval_base = 2
+state_building = {
+	level = 1
+	building = fertilizer_factory
+	upgrade = yes
+}
+state_building = {
+	level = 1
+	building = artillery_factory
+	upgrade = yes
+}
+1861.1.1 = { railroad = 1 }
+

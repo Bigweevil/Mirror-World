@@ -1,0 +1,12 @@
+owner = DYE
+controller = DYE
+add_core = DYE
+trade_goods = cattle
+life_rating = 35
+1861.1.1 = {
+	owner = DEG
+	controller = DEG
+	colonial = 2
+	naval_base = 1
+}
+

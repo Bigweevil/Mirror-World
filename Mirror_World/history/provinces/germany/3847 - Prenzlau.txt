@@ -1,0 +1,8 @@
+owner = DBO
+controller = DBO
+add_core = DBO
+add_core = BRN
+#add_core = GER
+trade_goods = cattle
+life_rating = 38
+

@@ -1,0 +1,6 @@
+owner = DAA
+controller = DAA
+add_core = DAA
+trade_goods = opium
+life_rating = 35
+

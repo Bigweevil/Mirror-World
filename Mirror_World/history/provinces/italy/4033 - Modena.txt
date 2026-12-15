@@ -1,0 +1,19 @@
+owner = DMO
+controller = DMO
+add_core = DMO
+#add_core = ITA
+
+trade_goods = coal
+life_rating = 38
+#state_building = {
+#	level = 1
+#	building = canned_food_factory
+#	upgrade = yes
+#}
+1861.1.1 = {
+	controller = DIT
+	owner = DIT
+	#add_core = ITA
+}
+1861.1.1 = { railroad = 3 }
+

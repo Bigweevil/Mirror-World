@@ -1,0 +1,9 @@
+
+#add_core = DES
+trade_goods = coal
+life_rating = 35
+1861.1.1 = {
+owner = DUS
+controller = DUS
+add_core = DUS
+}

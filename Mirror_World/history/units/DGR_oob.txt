@@ -1,0 +1,103 @@
+leader = {
+	name = "Demetrios Kalergis"
+	picture = gre_gen_kalergis
+	type = land
+	date="1836.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+leader = {
+	name = "Ioannis Kolokotronis"
+	picture = gre_gen_kolokotronis
+	type = land
+	date="1833.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+
+leader = {
+	name = "Antonios Kriezis"
+	picture = gre_adm_kriezis
+	type = sea
+	date="1836.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+army = {
+	name = "Stratós Thessalías"
+	location = 4127
+	regiment = {
+		name= "1. Taxiarchia Pezikou"
+		type = hussar
+		home = 4127
+	}
+
+	regiment = {
+		name= "2. Taxiarchia Pezikou"
+		type = infantry
+		home = 4129
+	}
+
+	regiment = {
+		name= "3. Taxiarchia Pezikou"
+		type = infantry
+		home = 4128
+	}
+
+	regiment = {
+		name= "4. Taxiarchia Pezikou"
+		type = infantry
+		home = 4131
+	}
+
+	regiment = {
+		name= "5. Taxiarchia Pezikou"
+		type = infantry
+		home = 4130
+	}
+
+	regiment = {
+		name= "6. Taxiarchia Pezikou"
+		type = artillery
+		home = 4134
+	}
+	
+	regiment = {
+		name= "6. Taxiarchia Pezikou"
+		type = artillery
+		home = 4127
+	}
+	
+	regiment = {
+		name= "6. Taxiarchia Pezikou"
+		type = artillery
+		home = 4132
+	}
+	
+	regiment = {
+		name= "6. Taxiarchia Pezikou"
+		type = artillery
+		home = 4133
+	}
+	
+	regiment = {
+		name= "6. Taxiarchia Pezikou"
+		type = artillery
+		home = 4135
+	}
+}
+
+navy = {
+	name = "Hellenic Navy"
+	location = 4127
+
+	ship = {
+		name= "Leda"
+		type = clipper_transport
+	}
+
+}
+

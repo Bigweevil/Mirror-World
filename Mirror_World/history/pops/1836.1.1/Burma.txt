@@ -1,0 +1,44 @@
+#Pegu Region (1336000)
+#Under rule of Burma 1836
+#Rangoon (344000/86000 POPS)
+
+#Bassein (124000/31000 POPS)
+
+#Pegu (560000/140000 POPS)
+
+#Toungoo (308000/77000 POPS)
+
+#Kyaukse Region (1072000)
+#Under rule of Burma in 1836
+#Mandalay (240000/70000 POPS)
+
+#Kyaukse (472000/118000 POPS)
+
+#Magwe (120000/30000 POPS)
+
+#Prome (240000/60000 POPS)
+
+#Shan Region (680000)
+#Under Burma rule 1836
+#Taunggye (416000/104000 POPS)
+
+#Lashio (264000/66000 POPS)
+
+#Kachin Region (868000)
+#Under rule of Burma 1836
+#Haka (288000/72000 POPS)
+
+#Putao (216000/54000 POPS)
+
+#Myitkyina (364000/91000 POPS)
+
+#Tenasserim Region - 604000
+#Under rule of Britain 1836
+#Moulmein (272000/68000 POPS)
+
+#Mergui (332000/83000 POPS)
+
+#Arakan Region : 176000
+#Under rule of Britain 1836
+#Sittwe (176000/44000 POPS)
+

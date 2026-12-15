@@ -1,0 +1,407 @@
+#Semireche Region (292000) #see turkichstan.txt for balance of region 
+#under the "rule" of Kokand in 1836  
+#Bishkek (236000/59000 POPS) #now part of Kirghizstan   
+1189 = {
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 800
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 425
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 2000
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 7000
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 33775
+	}
+
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 100
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 75
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 300
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 75
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 6450
+	}
+
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 125
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 75
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 350
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 75
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 7375
+	}
+}
+#Naryn (56000/14000 POPS) #now part of Kirghizstan    
+1190 = {
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 98
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 1088
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 2746
+	}
+
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 98
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 248
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 4528
+	}
+
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 98
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 198
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 4552
+	}
+}
+#Mawarannahr Region (112000) #see turkichstan.txt, turkicistan.txt, turkicistan.txt for balance of region 
+#under the rule of Kokand in 1836  
+#Osh (112000/28000 POPS) #Now part of Kirghizstan   
+1203 = {
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 175
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 75
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 450
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 100
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 8200
+	}
+
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 375
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 175
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 900
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 4000
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 13550
+	}
+
+}
+
+
+# two earths copies
+4433 = {
+    aristocrats = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 823
+    }
+
+    clergymen = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 437
+    }
+
+    artisans = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 2059
+    }
+
+    soldiers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 3276
+    }
+
+    farmers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 34774
+    }
+
+    aristocrats = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 102
+    }
+
+    clergymen = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 77
+    }
+
+    artisans = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 308
+    }
+
+    soldiers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 35
+    }
+
+    farmers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 6640
+    }
+
+    aristocrats = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 128
+    }
+
+    clergymen = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 77
+    }
+
+    artisans = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 360
+    }
+
+    soldiers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 35
+    }
+
+    farmers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 7593
+    }
+}
+
+4446 = {
+    aristocrats = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 180
+    }
+
+    clergymen = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 77
+    }
+
+    artisans = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 463
+    }
+
+    soldiers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 46
+    }
+
+    farmers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 8442
+    }
+
+    aristocrats = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 386
+    }
+
+    clergymen = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 180
+    }
+
+    artisans = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 926
+    }
+
+    soldiers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 1872
+    }
+
+    farmers = {
+        culture = alternate_turkic
+        religion = sunni
+        size = 13951
+    }
+}

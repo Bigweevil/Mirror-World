@@ -1,0 +1,46 @@
+#Relations
+
+DUR = {
+	value = -100
+}
+
+DNJ = {
+	value = -200
+}
+
+DEY = {
+	value = -200
+}
+
+army = {
+	name = "Bedouins"
+	location = 4401
+	regiment = {
+		name= "1.Beni Atiya"
+		type = irregular
+		home = 4401
+	}
+
+	regiment = {
+		name= "2.Beni Atiya"
+		type = irregular
+		home = 4400
+	}
+}
+
+army = {
+	name = "Bedouins"
+	location = 4399
+	regiment = {
+		name= "1.Harb"
+		type = irregular
+		home = 4399
+	}
+
+	regiment = {
+		name= "2.Harb"
+		type = irregular
+		home = 4403
+	}
+}
+

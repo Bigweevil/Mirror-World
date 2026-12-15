@@ -1,0 +1,8 @@
+owner = DMC
+controller = DMC
+add_core = DMC
+add_core = DCH
+#add_core = SXI
+trade_goods = tea
+life_rating = 32
+

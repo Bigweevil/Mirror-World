@@ -1,0 +1,217 @@
+THU = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DBR = {
+	value = 25		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DHN = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DRE = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DHK = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DBV = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DAU = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+TIR = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DHE = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DPC = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DHU = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+army = {
+	name = "First Army of Bohemia"
+	location = 3921
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3857
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3848
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3847
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3856
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3852
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3853
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3849
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3923
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3981
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3855
+	}
+}
+army = {
+	name = "Second Army of Bohemia"
+	location = 3846
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3846
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3846
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3846
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3850
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3976
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3977
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3977
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3977
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3977
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3979
+	}
+}
+army = {
+	name = "Third Army of Bohemia"
+	location = 3977
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3921
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3921
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3927
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3922
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3925
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3921
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3921
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3921
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3921
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3924
+	}
+}

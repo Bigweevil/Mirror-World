@@ -1,0 +1,9 @@
+owner = DLM
+controller = DLM
+add_core = DLM
+add_core = LST
+trade_goods = iron
+life_rating = 35
+
+
+

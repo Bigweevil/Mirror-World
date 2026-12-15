@@ -1,0 +1,108 @@
+army = {
+	name = "First Army of Muscovy"
+	location = 4301
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 4301
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 4301
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 4301
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 4304
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 4304
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 4303
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 4307
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 4302
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 4306
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 4294
+	}
+}
+army = {
+	name = "First Army of Muscovy"
+	location = 4305
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 4305
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 4305
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 4318
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 4318
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 4314
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 4303
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 4330
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 4312
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 4312
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 4270
+	}
+}

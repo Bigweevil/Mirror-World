@@ -1,0 +1,6 @@
+owner = DKA
+controller = DKA
+add_core = DKA
+trade_goods = wool
+life_rating = 35
+

@@ -1,0 +1,10 @@
+owner = DAZ
+controller = DAZ
+add_core = DAZ
+add_core = DAM
+add_core = DAZ
+trade_goods = iron
+life_rating = 35
+
+
+

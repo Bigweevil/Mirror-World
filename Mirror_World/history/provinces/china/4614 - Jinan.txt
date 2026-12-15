@@ -1,0 +1,7 @@
+owner = DMC
+controller = DMC
+add_core = DMC
+add_core = DCH
+trade_goods = cotton
+life_rating = 32
+

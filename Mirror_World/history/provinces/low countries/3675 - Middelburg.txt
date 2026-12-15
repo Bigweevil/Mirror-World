@@ -1,0 +1,7 @@
+owner = BRG
+controller = BRG
+add_core = BRG
+add_core = DNE
+trade_goods = fish
+life_rating = 37
+naval_base = 2

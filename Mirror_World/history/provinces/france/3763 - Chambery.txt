@@ -1,0 +1,15 @@
+owner = DSR
+controller = DSR
+add_core = DSR
+add_core = OCC
+#add_core = ITA
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	remove_core = DIT
+	remove_core = DSR
+	owner = DFR
+	controller = DFR
+	add_core = DFR
+}
+

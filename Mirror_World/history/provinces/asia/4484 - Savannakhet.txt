@@ -1,0 +1,6 @@
+owner = DDA
+controller = DDA
+add_core = DDA
+trade_goods = grain
+life_rating = 35
+

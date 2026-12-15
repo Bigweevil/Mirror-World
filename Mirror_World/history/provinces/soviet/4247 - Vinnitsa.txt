@@ -1,0 +1,7 @@
+owner = DPC
+controller = DPC
+add_core = DPC
+add_core = DUK
+trade_goods = cattle
+life_rating = 37
+

@@ -1,0 +1,167 @@
+country_event = {
+	id = 1500000060
+	title = "Legal Issues"
+	desc = "There's been some unfortunate allegations in Greece..."
+	picture = "ValleyoftheKings"
+	
+	trigger = {
+		has_country_modifier = mycenaean_excavations
+		NOT = {
+			owns = 4133
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 200
+	}
+	
+	option = {
+		name = "A little money may help?"
+		treasury = -20000
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0.1
+				NOT = { money = 20000 }
+			}
+		}
+	}
+	
+	option = {
+		name = "Bring them home"
+		relation = {
+			who = DGR
+			value = -20
+		}
+		clr_global_flag = mycenaean_excavation_rights
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = 1500000061
+	title = "Legal Issues"
+	desc = "There's been some unfortunate allegations in Crete..."
+	picture = "ValleyoftheKings"
+	
+	trigger = {
+		has_country_modifier = minoan_excavations
+		NOT = {
+			owns = 4140
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 200
+	}
+	
+	option = {
+		name = "A little money may help?"
+		treasury = -20000
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0.1
+				NOT = { money = 20000 }
+			}
+		}
+	}
+	
+	option = {
+		name = "Bring them home"
+		relation = {
+			who = DCE
+			value = -20
+		}
+		clr_global_flag = minoan_excavation_rights
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = 1500000062
+	title = "Homo Neanderthalensis discovered!"
+	desc = "EVTDESC1905101_NEWS_LONG"
+	news = yes
+	news_title = "EVTNAME1905101_NEWS_TITLE"
+	news_desc_long = "EVTDESC1905101_NEWS_LONG"
+	news_desc_medium = "EVTDESC1905101_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC1905101_NEWS_SHORT"
+	picture = "ValleyoftheKings"
+	
+	trigger = {
+		NOT = {
+			has_global_flag = neanderthal
+		}
+		is_greater_power = yes
+		OR = {
+			owns = 4133
+			4133 = {
+				owner = {
+					in_sphere = THIS
+				}
+			}
+		}
+		cheap_steel = 1
+	}
+	
+	major = yes
+	
+	mean_time_to_happen = {
+		months = 120
+	}
+	
+	option = {
+		name = "Marvellous!"
+		set_global_flag = neanderthal
+		years_of_research = 0.5
+	}
+	
+}
+
+country_event = {
+	id = 1500000063
+	title = "Australopithecus africanus discovered!"
+	desc = "EVTDESC1905301_NEWS_LONG"
+	news = yes
+	news_title = "EVTNAME1905301_NEWS_TITLE"
+	news_desc_long = "EVTDESC1905301_NEWS_LONG"
+	news_desc_medium = "EVTDESC1905301_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC1905301_NEWS_SHORT"
+	picture = "ValleyoftheKings"
+	
+	trigger = {
+
+		NOT = {
+			has_global_flag = africanus
+		}
+		is_greater_power = yes
+		OR = {
+			owns = 4990
+			4990 = {
+				owner = {
+					in_sphere = THIS
+				}
+			}
+		}
+		anti__rationalism = 1
+		year = 1920
+	}
+	
+	major = yes
+	
+	mean_time_to_happen = {
+		months = 120
+	}
+	
+	option = {
+		name = "Marvellous!"
+		set_global_flag = africanus
+		years_of_research = 0.5
+	}
+	
+}

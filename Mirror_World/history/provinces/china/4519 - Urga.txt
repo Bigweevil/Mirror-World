@@ -1,0 +1,7 @@
+owner = DMG
+controller = DMG
+add_core = DMG
+add_core = CHG
+trade_goods = cattle
+life_rating = 35
+

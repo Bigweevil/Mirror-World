@@ -1,0 +1,10 @@
+owner = DLT
+controller = DLT
+add_core = DLT
+add_core = DPC
+#add_core = PLC
+#add_core = PLC
+trade_goods = iron
+life_rating = 37
+1861.1.1 = { railroad = 2 }
+

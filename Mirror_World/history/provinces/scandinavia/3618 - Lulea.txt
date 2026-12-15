@@ -1,0 +1,9 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+#add_core = SCA
+trade_goods = iron
+life_rating = 38
+
+
+

@@ -1,0 +1,6 @@
+owner = DCM
+controller = DCM
+add_core = DCM
+trade_goods = tea
+life_rating =35
+

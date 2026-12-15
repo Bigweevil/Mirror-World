@@ -1,0 +1,260 @@
+political_decisions = {
+	form_danubia = {
+		picture = frankfurt_parliament
+		potential = {
+			primary_culture = alternate_south_german
+			NOT = {
+				exists = DSG
+				exists = DGE
+			}
+		}	
+		allow = {
+			NOT = { war = yes }
+			DBV = {
+				all_core = {
+					owner = {
+						OR = {
+							tag = THIS
+							in_sphere = THIS
+							vassal_of = THIS
+						}
+					}
+				}
+			}
+			DAU = {
+				all_core = {
+					owner = {
+						OR = {
+							tag = THIS
+							in_sphere = THIS
+							vassal_of = THIS
+						}
+					}
+				}
+			}
+			DWU = {
+				all_core = {
+					owner = {
+						OR = {
+							tag = THIS
+							in_sphere = THIS
+							vassal_of = THIS
+						}
+					}
+				}
+			}
+			DWI = {
+				all_core = {
+					owner = {
+						OR = {
+							tag = THIS
+							in_sphere = THIS
+							vassal_of = THIS
+						}
+					}
+				}
+			}
+			TIR = {
+				all_core = {
+					owner = {
+						OR = {
+							tag = THIS
+							in_sphere = THIS
+							vassal_of = THIS
+						}
+					}
+				}
+			}
+		}
+		
+		effect = {
+		    change_tag = DSG
+			primary_culture = alternate_south_german
+			add_accepted_culture = alternate_north_german
+			add_accepted_culture = rheinish 
+			prestige = 10
+			any_country = {
+				limit = {
+					primary_culture = alternate_south_german
+			          OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			any_country = {
+				limit = {
+					primary_culture = rheinish
+			          OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			#Austria
+			DAU = {
+				all_core = {
+					add_core = DSG
+				}
+			}
+			#Bavaria
+			DBV = {
+				all_core = {
+					add_core = DSG
+				}
+			}
+			#Wurtemberg
+			DWU = {
+				all_core = {
+					add_core = DSG
+				}
+			}
+			#Baden
+			DBA = {
+				all_core = {
+					add_core = DSG
+				}
+			}
+			#Swiss
+			DWI = {
+				all_core = {
+					add_core = DSG
+				}
+			}
+			TIR = {
+				all_core = {
+					add_core = DSG
+				}
+			}
+			change_tag = DSG
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	unite_germany_SGF = {
+		picture = Germania
+		potential = {
+			tag = DSG
+		}
+		allow = {
+			tag = DSG
+			is_greater_power = yes
+			prestige = 45
+			war = no
+			DSG = { all_core = { owned_by = THIS } }
+			BEG = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			FRI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DHE = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DFM = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DNA = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DHK = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			MNR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DLI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DOL = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DRE = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DHN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DBR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			THU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			BRN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DSA = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			POM = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DAU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DBV = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			TIR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DWU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DBA = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DWI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+		}	
+		effect = {
+			prestige = 20
+			change_tag = DGE
+			add_accepted_culture = pomeranian
+			any_country = {
+				limit = {
+					NOT = {
+						is_greater_power = yes
+						tag = CAE
+						tag = HLR
+					}
+					is_culture_group = germanic
+					OR = {
+						in_sphere = THIS
+						overlord = {
+							tag = THIS
+						}
+					}
+				}
+				annex_to = THIS
+			}
+			DAU = { all_core = { add_core = DGE remove_core = DAU } }
+			DBV = { all_core = { add_core = DGE remove_core = DBV } }
+			TIR = { all_core = { add_core = DGE remove_core = TIR } }
+			DWU = { all_core = { add_core = DGE remove_core = DWU } }
+			DBA = { all_core = { add_core = DGE remove_core = DBA } }
+			DWI = { all_core = { add_core = DGE remove_core = DWI } }
+			BEG = { all_core = { add_core = DGE remove_core = BEG } }
+			FRI = { all_core = { add_core = DGE remove_core = FRI } }
+			DHE = { all_core = { add_core = DGE remove_core = DHE } }
+			DFM = { all_core = { add_core = DGE remove_core = DFM } }
+			DNA = { all_core = { add_core = DGE remove_core = DNA } }
+			DHK = { all_core = { add_core = DGE remove_core = DHK } }
+			MNR = { all_core = { add_core = DGE remove_core = MNR } }
+			DLI = { all_core = { add_core = DGE remove_core = DLI } }
+			DOL = { all_core = { add_core = DGE remove_core = DOL } }
+			DRE = { all_core = { add_core = DGE remove_core = DRE } }
+			DHN = { all_core = { add_core = DGE remove_core = DHN } }
+			DBR = { all_core = { add_core = DGE remove_core = DBR } }
+			THU = { all_core = { add_core = DGE remove_core = THU } }
+			BRN = { all_core = { add_core = DGE remove_core = BRN } }
+			DSA = { all_core = { add_core = DGE remove_core = DSA } }
+			DSG = { all_core = { add_core = DGE remove_core = DSG } }
+			POM = { all_core = { add_core = DGE } }
+			RHI = { all_core = { add_core = DGE } }
+			DPR = { all_core = { add_core = DGE } }
+			DHO = { all_core = { add_core = DGE } }
+			FRA_412 = { add_core = DGE }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+		the_ruhr_boom_DOD = {
+		potential = {
+			OR = {
+				tag = DGE
+				tag = HLR
+				}
+			owns = 3875
+			owns = 5125
+			owns = 3872
+			NOT = {
+				has_global_flag = ruhr_boom_has_happened
+			}
+		}
+		
+		allow = {
+			market_structure = 1
+			organized_factories = 1
+			early_railroad = 1
+		}
+		
+		effect = {
+			add_country_modifier = {
+				name = ruhr_boom
+				duration = 3650
+			}
+			set_global_flag = ruhr_boom_has_happened
+		}
+	}
+}

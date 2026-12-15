@@ -1,0 +1,6 @@
+owner = DPE
+controller = DPE
+add_core = DPE
+trade_goods = timber
+life_rating = 35
+

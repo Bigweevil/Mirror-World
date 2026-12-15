@@ -1,0 +1,8 @@
+owner = DLT
+controller = DLT
+add_core = DLT
+add_core = DPC
+#add_core = PLC
+trade_goods = grain
+life_rating = 37
+

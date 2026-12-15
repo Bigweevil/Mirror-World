@@ -1,0 +1,7 @@
+owner = DIQ
+controller = DIQ
+add_core = DIQ
+add_core = DPE
+trade_goods = wool
+life_rating = 35
+

@@ -1,0 +1,30 @@
+alliance=
+	{
+		first="DCH"
+		second="DKB"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	
+}
+
+alliance=
+	{
+		first="BRG"
+		second="DSC"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="DAU"
+		second="TIR"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}
+
+	alliance = 	{
+		first="DMC"
+		second="DKB"
+		start_date="1833.1.1"
+	}

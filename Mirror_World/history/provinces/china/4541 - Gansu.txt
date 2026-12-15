@@ -1,0 +1,8 @@
+owner = DTB
+controller = DTB
+add_core = DCH
+add_core = DTB
+#add_core = XBI
+trade_goods = cotton
+life_rating = 32
+

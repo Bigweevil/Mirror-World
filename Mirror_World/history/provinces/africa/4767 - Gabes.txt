@@ -1,0 +1,10 @@
+owner = DUN
+controller = DUN
+add_core = DUN
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	owner = DUR
+	controller = DUR
+	colonial = 2
+}

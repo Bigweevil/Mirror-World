@@ -1,0 +1,9 @@
+# 5524 - Kokshetau 2: made in ModEditor from #1184 Kokshetau (without buildings)
+owner = SIB
+controller = SIB
+add_core = SIB
+trade_goods = iron
+life_rating = 35
+
+
+

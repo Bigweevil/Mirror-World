@@ -1,0 +1,6 @@
+owner = DAF
+controller = DAF
+add_core = DAF
+trade_goods = timber
+life_rating = 35
+

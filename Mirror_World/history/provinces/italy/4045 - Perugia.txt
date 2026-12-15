@@ -1,0 +1,12 @@
+owner = DPA
+controller = DPA
+add_core = DPA
+#add_core = ITA
+
+trade_goods = fruit
+life_rating = 35
+1861.1.1 = {
+	controller = DIT
+	owner = DIT
+	#add_core = ITA
+}

@@ -1,0 +1,12 @@
+owner = DUA
+controller = DUA
+add_core = DBL
+trade_goods = tropical_wood
+life_rating = 35
+
+1861.1.1 = {
+	owner = DNE
+	controller = DNE
+}
+
+colonial = 2

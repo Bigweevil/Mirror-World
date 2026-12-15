@@ -1,0 +1,8 @@
+owner = DBV
+controller = DBV
+add_core = DBV
+#add_core = GER
+trade_goods = grain
+life_rating = 38
+1861.1.1 = { railroad = 3 }
+

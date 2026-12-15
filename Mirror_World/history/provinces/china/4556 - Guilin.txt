@@ -1,0 +1,9 @@
+add_core = DCH
+#add_core = GXI
+add_core = DTP
+trade_goods = cotton
+life_rating = 32
+
+owner = DTP
+controller = DTP
+

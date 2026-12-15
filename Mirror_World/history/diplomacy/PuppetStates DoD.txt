@@ -1,0 +1,41 @@
+substate = {
+	first = DPC
+	second = DPR
+	start_date = 1836.1.1
+	end_date = 1937.1.1
+}
+
+substate = {
+	first = DPC
+	second = DLT
+	start_date = 1836.1.1
+	end_date = 1937.1.1
+}
+
+substate = {
+	first = DPC
+	second = DYA
+	start_date = 1836.1.1
+	end_date = 1937.1.1
+}
+
+substate = {
+	first = DPC
+	second = DUK
+	start_date = 1836.1.1
+	end_date = 1937.1.1
+}
+
+vassal = {
+	first = DMC
+	second = DKB
+	start_date = 1835.1.1
+	end_date = 1895.5.17 #Treaty of Shimonoseki
+}
+
+vassal = {
+	first = ARN
+	second = NAV
+	start_date = 1773.1.1
+	end_date = 1864.10.30
+}

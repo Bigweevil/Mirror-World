@@ -1,0 +1,6 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+trade_goods = timber
+life_rating = 38
+naval_base = 1

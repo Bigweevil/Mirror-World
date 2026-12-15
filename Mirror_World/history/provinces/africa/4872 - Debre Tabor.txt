@@ -1,0 +1,6 @@
+owner = DEH
+controller = DEH
+add_core = DEH
+trade_goods = wool
+life_rating = 35
+

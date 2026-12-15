@@ -1,0 +1,12 @@
+# 5518 - Gilgit 2: made in ModEditor from #1225 Gilgit (without buildings)
+owner = DAF
+controller = DAF
+add_core = DAF
+trade_goods = tea
+life_rating = 35
+#add_core = KAS
+1861.1.1 = {
+	owner = KAS
+	controller = KAS
+}
+

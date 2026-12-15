@@ -1,0 +1,68 @@
+#Guatemala Region (7200)
+#Ruled by Britain 1836
+#Belize (7200/1800 POPS)
+2190 = {
+	artisans = {
+		culture = british
+		religion = placeholder
+		size = 25
+	}
+
+	clergymen = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 15
+	}
+
+	artisans = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 100
+	}
+
+	soldiers = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 10
+	}
+
+	farmers = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 1650
+	}
+
+}
+
+# two earths copies
+5068 = {
+    artisans = {
+        culture = alternate_british
+        religion = protestant
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_central_american
+        religion = protestant
+        size = 18
+    }
+
+    artisans = {
+        culture = alternate_central_american
+        religion = protestant
+        size = 125
+    }
+
+    soldiers = {
+        culture = alternate_central_american
+        religion = protestant
+        size = 10
+    }
+
+    farmers = {
+        culture = alternate_central_american
+        religion = protestant
+        size = 2062
+    }
+}

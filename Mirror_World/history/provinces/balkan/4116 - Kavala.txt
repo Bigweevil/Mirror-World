@@ -1,0 +1,8 @@
+owner = DUR
+controller = DUR
+add_core = MAC
+add_core = DBU
+add_core = DUR
+trade_goods = tobacco
+life_rating = 36
+

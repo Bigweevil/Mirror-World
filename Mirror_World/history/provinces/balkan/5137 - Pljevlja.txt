@@ -1,0 +1,8 @@
+owner = DMN
+controller = DMN
+add_core = DMN
+trade_goods = iron
+life_rating = 35
+
+
+

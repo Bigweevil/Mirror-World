@@ -1,0 +1,10 @@
+owner = DEH
+controller = DEH
+add_core = DEH
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	owner = DEH
+	controller = DEH
+}
+

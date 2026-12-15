@@ -1,0 +1,8 @@
+owner = DTP
+controller = DTP
+add_core = DCH
+#add_core = YNN
+add_core = DTP
+trade_goods = silk
+life_rating = 32
+

@@ -1,0 +1,15 @@
+owner = DJP
+controller = DJP
+add_core = DJP
+trade_goods = grain
+life_rating = 35
+fort = 1
+naval_base = 1
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = canned_food_factory
+		upgrade = yes
+	}
+}
+

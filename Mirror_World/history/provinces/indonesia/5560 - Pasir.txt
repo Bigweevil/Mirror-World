@@ -1,0 +1,8 @@
+owner = DKL
+controller = DKL
+add_core = DKL
+#add_core = INO
+trade_goods = sulphur
+life_rating = 35
+
+

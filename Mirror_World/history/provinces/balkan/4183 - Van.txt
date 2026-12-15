@@ -1,0 +1,12 @@
+owner = DUR
+controller = DUR
+add_core = DUR
+add_core = DAM
+trade_goods = iron
+life_rating = 35
+
+revolt = {
+	type = nationalist_rebels
+	controller = yes
+}
+

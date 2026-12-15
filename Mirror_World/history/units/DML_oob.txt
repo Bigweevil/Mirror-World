@@ -1,0 +1,64 @@
+army = {
+	name = "Armata Principatul Moldovei"
+	location = 3968
+	regiment = {
+		name= "1. Infanterie Moldovei"
+		type = hussar
+		home = 3965
+	}
+
+	regiment = {
+		name= "2. Infanterie Moldovei"
+		type = infantry
+		home = 3967
+	}
+
+	regiment = {
+		name= "3. Infanterie Moldovei"
+		type = infantry
+		home = 3968
+	}
+	
+	regiment = {
+		name= "4. Infanterie Moldovei"
+		type = infantry
+		home = 3965
+	}
+	
+	regiment = {
+		name= "5. Infanterie Moldovei"
+		type = infantry
+		home = 3965
+	}
+	
+	regiment = {
+		name= "6. Infanterie Moldovei"
+		type = artillery
+		home = 3965
+	}
+	
+	regiment = {
+		name= "7. Infanterie Moldovei"
+		type = artillery
+		home = 3966
+	}
+	
+	regiment = {
+		name= "8. Infanterie Moldovei"
+		type = artillery
+		home = 3967
+	}
+	
+	regiment = {
+		name= "9. Infanterie Moldovei"
+		type = artillery
+		home = 3967
+	}
+	
+	regiment = {
+		name= "10. Infanterie Moldovei"
+		type = artillery
+		home = 3968
+	}
+}
+

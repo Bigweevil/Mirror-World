@@ -1,0 +1,8 @@
+owner = DBO
+controller = DBO
+add_core = DBO
+add_core = DSA
+#add_core = GER
+trade_goods = coal
+life_rating = 38
+

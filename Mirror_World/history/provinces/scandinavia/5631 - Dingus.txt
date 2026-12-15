@@ -1,0 +1,8 @@
+# 5631 - Dingus: made in ModEditor from #3246 Jan Mayen (without buildings)
+owner = GHO
+controller = GHO
+add_core = GHO
+trade_goods = fish
+life_rating = 35
+#add_core = SCA
+

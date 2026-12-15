@@ -1,0 +1,8 @@
+owner = DUA
+controller = DUA
+add_core = DUA
+add_core = BRT
+add_core = DFR
+trade_goods = fish
+life_rating = 33
+

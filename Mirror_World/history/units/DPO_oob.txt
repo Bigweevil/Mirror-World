@@ -1,0 +1,221 @@
+DCH = {
+	value = 125		#relation
+}
+
+DAA = {
+	value = 100		#relation
+}
+
+DZU = {
+	value = 100		#relation
+}
+
+DEB = {
+	value = 100		#relation
+}
+
+DTN = {
+	value = 100		#relation
+}
+
+DAD = {
+	value = 100		#relation
+}
+
+#Leaders
+leader = {
+	name = "José Travassos Valdez"
+	picture = por_gen_bonfim
+	date = 1832.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Joao Carlos de Saldanha"
+	picture = por_gen_saldanha
+	date = 1835.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "António José Severim de Noronha"
+	picture = por_gen_terceira
+	date = 1823.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Francisco Xavier da Silva Pereira"
+	picture = por_gen_antas
+	date = 1834.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+	
+}
+leader = {
+	name = "Luís do Rego Barreto"
+	date = 1817.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+
+army = {
+	name = "Exército Português"
+	location = 3818
+	regiment = {
+		name= "1. Brigada de Infantaria"
+		type = hussar
+		home = 3818
+	}
+
+	regiment = {
+		name= "2. Brigada de Infantaria"
+		type = infantry
+		home = 3821
+	}
+
+	regiment = {
+		name= "3. Brigada de Infantaria"
+		type = infantry
+		home = 3815
+	}
+
+	regiment = {
+		name= "4. Brigada de Infantaria"
+		type = infantry
+		home = 3817
+	}
+
+	regiment = {
+		name= "5. Brigada de Infantaria"
+		type = infantry
+		home = 3819
+	}
+	
+	regiment = {
+		name= "6. Brigada de Infantaria"
+		type = artillery
+		home = 3818
+	}
+
+	regiment = {
+		name= "1. Brigada de Caballaria"
+		type = artillery
+		home = 3816
+	}
+
+	regiment = {
+		name = "1. Divisão Colonial"
+		type = artillery
+		home = 3822
+	}
+	
+
+	
+
+}
+
+navy = {
+	name = "Portugese Royal Navy"
+	location = 3821
+	ship = {
+		name= "Rainha de Portugal "
+		type = manowar
+	}
+
+	ship = {
+		name= "Dom João VI "
+		type = manowar
+	}
+
+	ship = {
+		name= "Nossa Senhora da Conceição"
+		type = manowar
+	}
+
+	ship = {
+		name= "São Sebastião"
+		type = manowar
+	}
+
+	ship = {
+		name= "Amazônia"
+		type = manowar
+	}
+
+	ship = {
+		name= "Princesa Carlota"
+		type = manowar
+	}
+
+	ship = {
+		name= "Teresa"
+		type = manowar
+	}
+
+	ship = {
+		name= "Príncipe do Brasil"
+		type = manowar
+	}
+
+	ship = {
+		name= "1o Navios de Transporte4"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2o Navios de Transporte4"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3o Navios de Transporte4"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "1o Navios de Transporte1"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2o Navios de Transporte1"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3o Navios de Transporte1"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "3o Navios de Transporte2"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "2o Navios de Transporte12"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3o Navios de Transporte12"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "3o Navios de Transporte22"
+		type = clipper_transport
+	}
+
+}
+

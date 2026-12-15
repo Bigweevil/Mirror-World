@@ -1,0 +1,8 @@
+owner = DHU
+controller = DHU
+add_core = DHU
+add_core = DWA
+add_core = DRO
+trade_goods = grain
+life_rating = 36
+

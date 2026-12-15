@@ -1,0 +1,6 @@
+owner = DHU
+controller = DHU
+add_core = DHU
+trade_goods = fruit
+life_rating = 35
+

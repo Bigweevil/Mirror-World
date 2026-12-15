@@ -1,0 +1,6 @@
+owner = DKB
+controller = DKB
+add_core = DKB
+trade_goods = coal
+life_rating = 35
+

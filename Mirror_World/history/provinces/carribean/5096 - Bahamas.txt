@@ -1,0 +1,5 @@
+owner = DVE
+controller = DVE
+trade_goods = cotton
+life_rating = 35
+colonial = 2

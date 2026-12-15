@@ -1,0 +1,8 @@
+# 5522 - Qaratal 2: made in ModEditor from #1188 Qaratal (without buildings)
+trade_goods = fish
+life_rating = 25
+1861.1.1 = {
+	owner = RUS
+	controller = RUS
+	colonial = 2
+}

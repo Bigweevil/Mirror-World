@@ -1,0 +1,98 @@
+#La Paz Region (784000)
+#Ruled by Bolivia 1836
+#La Paz (392000/98000 POPS)
+
+#Cochabamba (352000/88000 POPS)
+
+#Oruro (40000/10000 POPS)
+
+#Chuquisaca Region (288000)
+#Ruled by Bolivia 1836
+#Chuquisaca (116000/29000 POPS)
+
+#Potosi (120000/30000 POPS)
+
+#Tarija (52000/13000 POPS)
+
+#Santa Cruz Region (48000)
+#Ruled by Bolivia 1836
+#Santa Cruz (16000/4000 POPS)
+2316 = {
+    aristocrats = {
+        culture = south_andean
+        religion = placeholder
+        size = 98
+    }
+
+    bureaucrats = {
+        culture = south_andean
+        religion = placeholder
+        size = 4
+    }
+
+    officers = {
+        culture = south_andean
+        religion = placeholder
+        size = 9
+    }
+
+    clergymen = {
+        culture = south_andean
+        religion = placeholder
+        size = 73
+    }
+
+    artisans = {
+        culture = south_andean
+        religion = placeholder
+        size = 49
+    }
+
+    soldiers = {
+        culture = south_andean
+        religion = placeholder
+        size = 24
+    }
+
+    farmers = {
+        culture = south_andean
+        religion = placeholder
+        size = 724
+    }
+
+    clergymen = {
+        culture = platinean
+        religion = placeholder
+        size = 42
+    }
+
+    artisans = {
+        culture = platinean
+        religion = placeholder
+        size = 255
+    }
+
+    soldiers = {
+        culture = platinean
+        religion = placeholder
+        size = 85
+    }
+
+    farmers = {
+        culture = platinean
+        religion = placeholder
+        size = 4717
+    }
+}
+#San Ignacio (20000/5000 POPS)
+
+#Robore (12000/3000 POPS)
+
+#Beni Region (116000) #see Brazil.txt for balance of region
+#Ruled by Bolivia 1836
+#Santa Ana (76000/19000 POPS)
+
+#Riberalta (12000/3000 POPS)
+
+#Cobija (28000/7000 POPS)
+

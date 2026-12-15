@@ -1,0 +1,7 @@
+owner = DEY
+controller = DEY
+add_core = DEY
+
+trade_goods = fruit
+life_rating = 35
+

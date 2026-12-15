@@ -1,0 +1,427 @@
+country_event = {
+	id = 1500000047
+	title = "EVTNAME21520"
+	desc = "EVTDESC21520"
+	news = yes
+	news_desc_long = "EVTDESC21520_NEWS_LONG"
+	news_desc_medium = "EVTDESC21520_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC21520_NEWS_SHORT"
+	picture = "earthquake"
+	
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		year = 1906
+		owns = 3381
+	}
+	
+	mean_time_to_happen = {
+		months = 4
+	}
+	
+	option = {
+		name = "EVTOPTA21520"
+		3381 = {
+			any_pop = {
+				#reduce_pop = 0.90
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 1500000048
+	title = "EVTNAME21530"
+	desc = "EVTDESC21530"
+	#news = yes
+	#news_desc_long = "EVTDESC21530_NEWS_LONG"
+	#news_desc_medium = "EVTDESC21530_NEWS_MEDIUM"
+	#news_desc_short = "EVTDESC21530_NEWS_SHORT"
+	picture = "starving"
+	
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		year = 1851
+		owns = 4562
+	}
+	
+	mean_time_to_happen = {
+		months = 4
+	}
+	
+	option = {
+		name = "EVTOPTA21530"
+		4562 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4588 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4594 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4561 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4568 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4564 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4563 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4626 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4624 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4623 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		DXB = {
+			4612 = {
+				any_pop = {
+					#reduce_pop = 0.90
+					militancy = 3
+					consciousness = 3
+				}
+			}
+			4965 = {
+				any_pop = {
+					#reduce_pop = 0.90
+					militancy = 3
+					consciousness = 3
+				}
+			}
+			4611 = {
+				any_pop = {
+					#reduce_pop = 0.90
+					militancy = 3
+					consciousness = 3
+				}
+			}
+		}
+		DMG = {
+			4604 = {
+				any_pop = {
+					#reduce_pop = 0.90
+					militancy = 3
+					consciousness = 3
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 1500000049
+	title = "EVTNAME21540"
+	desc = "EVTDESC21540"
+	#news = yes
+	#news_desc_long = "EVTDESC21540_NEWS_LONG"
+	#news_desc_medium = "EVTDESC21540_NEWS_MEDIUM"
+	#news_desc_short = "EVTDESC21540_NEWS_SHORT"
+	picture = "starving"
+	
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		year = 1887
+		owns = 4561
+	}
+	
+	mean_time_to_happen = {
+		months = 4
+	}
+	
+	option = {
+		name = "EVTOPTA21540"
+		4621 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4618 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4614 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4619 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+
+		4615 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4651 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4561 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4568 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4564 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4563 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4626 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4624 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4623 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 1500000050
+	title = "EVTNAME21550"
+	desc = "EVTDESC21550"
+	#news = yes
+	#news_desc_long = "EVTDESC21550_NEWS_LONG"
+	#news_desc_medium = "EVTDESC21550_NEWS_MEDIUM"
+	#news_desc_short = "EVTDESC21550_NEWS_SHORT"
+	picture = "starving"
+	
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		year = 1931
+		owns = 4561
+	}
+	
+	mean_time_to_happen = {
+		months = 4
+	}
+	
+	option = {
+		name = "EVTOPTA21540"
+		4621 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4618 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4614 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+
+		4619 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+
+		4615 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4651 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4561 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4568 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4564 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4563 = {
+			any_pop = {
+				#reduce_pop = 0.90
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4626 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4624 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4623 = {
+			any_pop = {
+				#reduce_pop = 0.95
+				militancy = 3
+				consciousness = 3
+			}
+		}
+		4612 = {
+			any_pop = {
+				#reduce_pop = 0.98
+				militancy = 1
+				consciousness = 1
+			}
+		}
+		4965 = {
+			any_pop = {
+				#reduce_pop = 0.98
+				militancy = 1
+				consciousness = 1
+			}
+		}
+		4611 = {
+			any_pop = {
+				#reduce_pop = 0.98
+				militancy = 1
+				consciousness = 1
+			}
+		}
+		4604 = {
+			any_pop = {
+				#reduce_pop = 0.98
+				militancy = 1
+				consciousness = 1
+			}
+		}
+	}
+}

@@ -1,0 +1,32 @@
+NET = {
+	value = 50
+}
+
+POR = {
+	value = 35
+}
+
+BEN = {
+	value = 30
+}
+
+SOK = {
+	value = -30
+}
+
+SPA = {
+	value = 30
+}
+
+FRA = {
+	value = 40
+}
+
+ENG = {
+	value = 55
+}
+
+
+
+
+

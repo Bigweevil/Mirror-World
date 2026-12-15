@@ -1,0 +1,184 @@
+political_decisions = {
+	total_war_cb_DOD = {
+		picture = "development_bio_weapons"
+		alert = yes
+		potential = {
+			has_country_flag = showing_host_decisions
+			has_country_flag = host_nation
+			tag = DCT
+			ai = no
+			NOT = { has_global_flag = total_war_cbs_enabled }
+			has_global_flag = total_war_cb_safety_off
+		}
+		allow = { 
+			tag = DCT
+			ai = no
+		}
+		effect = {
+			set_global_flag = total_war_cbs_enabled
+		}
+	}
+
+	total_war_cb_safety_DOD = {
+		picture = "development_bio_weapons"
+		alert = yes
+		potential = {
+			has_country_flag = showing_host_decisions
+			has_country_flag = host_nation
+			tag = DCT
+			ai = no
+			NOT = { has_global_flag = total_war_cb_safety_off }
+			NOT = { has_global_flag = total_war_cbs_enabled }
+		}
+		allow = { 
+			tag = DCT
+			ai = no
+		}
+		effect = {
+			set_global_flag = total_war_cb_safety_off
+		}
+	}
+
+	become_host_nation_DOD = {
+		picture = host
+		alert = no
+		potential = {
+			NOT = { has_global_flag = host_nation_picked }
+			tag = DCT
+			ai = no
+		}
+	
+		allow = {
+			tag = DCT
+		}
+		
+		effect = {
+			set_global_flag = host_nation_picked
+			set_country_flag = host_nation
+			DCT = {
+				country_event = 999990123
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	show_meme_decisions = {
+		picture = troll
+		potential = {
+			NOT = { has_country_flag = showing_meme_decisions }
+			has_country_flag = host_nation
+		}
+	
+		allow = {
+			
+		}
+		
+		effect = {
+			set_country_flag = showing_meme_decisions
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	hide_meme_decisions = {
+		picture = troll
+		potential = {
+			has_country_flag = showing_meme_decisions
+			has_country_flag = host_nation
+		}
+	
+		allow = {
+			
+		}
+		
+		effect = {
+			clr_country_flag = showing_meme_decisions
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	meme_decision_alaska = {
+		picture = strikesouth
+		potential = {
+			has_country_flag = showing_meme_decisions
+			has_country_flag = host_nation
+			NOT = { has_global_flag = meme_amerikkka }
+		}
+	
+		allow = {
+			
+		}
+		
+		effect = {
+				set_global_flag = meme_amerikkka
+			}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	meme_decision_japan = {
+		picture = troll
+		potential = {
+			has_country_flag = showing_meme_decisions
+			has_country_flag = host_nation
+			NOT = { has_global_flag = killed_japan }
+		}
+	
+		allow = {
+			
+		}
+		
+		effect = {
+				set_global_flag = killed_japan
+			}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	meme_decision_turania = {
+		picture = turania
+		potential = {
+			has_country_flag = showing_meme_decisions
+			has_country_flag = host_nation
+			NOT = { has_global_flag = killed_turania }
+		}
+	
+		allow = {
+			
+		}
+		
+		effect = {
+				set_global_flag = killed_turania
+			}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	meme_decision_elb_scandi = {
+		picture = germania
+		potential = {
+			has_country_flag = showing_meme_decisions
+			has_country_flag = host_nation
+			NOT = { has_global_flag = meme_elb_scandi }
+		}
+	
+		allow = {
+			
+		}
+		
+		effect = {
+				set_global_flag = meme_elb_scandi
+			}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

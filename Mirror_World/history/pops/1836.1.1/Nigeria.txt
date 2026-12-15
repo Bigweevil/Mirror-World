@@ -1,0 +1,81 @@
+#Yorubaland Region (1824000)
+#ruled by Oyo in 1836
+#Lagos (336000/84000 POPS)
+
+#Abeokuta (784000/196000 POPS)
+
+#Ibadan (1160000/290000 POPS)
+
+#Ife (872000/218000 POPS)
+
+#Ilorin (248000/62000 POPS) niger_congo_a includes Nupe
+
+#Edo Region (1676000)
+#ruled by Benin in 1836
+#Benin (1144000/286000 POPS)
+
+#Lokoja (332000/83000 POPS)
+
+#Warri (1232000/308000 POPS) niger_congo_a includes Ijaw
+
+#ruled by Benin in 1836
+#Akure (312000/78000 POPS) niger_congo_a includes Nupe
+
+#Oil Rivers Region (1580000)
+#uncolonized in 1836/ruled by Calabar and the Ibo States
+#Bonny (224000/56000 POPS) niger_congo_a includes Ijaw
+
+#Awka (1264000/316000 POPS)
+
+#Calabar (840000/210000 POPS)
+
+#Aruchukwu (832000/208000 POPS)
+
+#Kwararafa Region (548000)
+#uncolonized in 1836
+#Makurdi (372000/93000 POPS)
+
+#Tukari (176000/44000 POPS)
+
+#Borgu Region (56000) #see Benin.txt for balance of region  
+#ruled by Sokoto in 1836
+#Bussa (56000/14000 POPS) #now part of Nigeria  
+
+#Nupe-Jos Region (600000)
+#under rule of Sokoto in 1836
+#Zaria (216000/54000 POPS) #niger_congo_a includes Gwari
+
+#Bida (68000/17000 POPS) #niger_congo_a includes Gwari
+
+#Abuja (64000/16000 POPS) #niger_congo_a includes Gwari and Chamba
+
+#Bauchi (152000/38000 POPS) #niger_congo_a includes Chamba
+
+#Jos (52000/13000 POPS) #niger_congo_a includes Chamba
+
+#Gombe (48000/12000 POPS)
+
+#Hausaland Region (3056000)
+#under rule of Sokoto in 1836
+#Kano (852000/213000 POPS)
+
+#Kebbi (252000/63000 POPS)
+
+#Katsina (656000/164000 POPS)
+
+#Sokoto (888000/220000 POPS)
+
+#Hadejia (416000/104000 POPS)
+
+#Adamawa Region (140000) #see Cameroun.txt for balance of region   
+#under rule of Sokoto in 1836
+#Yola (140000/35000 POPS)
+
+#Borno Region (2544000)
+#under rule of Kanem-Borno in 1836
+#Kuka (960000/240000 POPS)
+
+#Nguru (768000/192000 POPS)
+
+#Dikoa (816000/204000 POPS)
+

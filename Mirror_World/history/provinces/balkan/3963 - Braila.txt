@@ -1,0 +1,14 @@
+owner = DWA
+controller = DWA
+add_core = DWA
+add_core = DUR
+#add_core = ROM
+
+trade_goods = coal
+life_rating = 35
+1861.1.1 = {
+	controller = DRM
+	owner = DRM
+	remove_core = DWA
+}
+

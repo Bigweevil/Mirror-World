@@ -1,0 +1,87 @@
+#Relations
+
+DSR = { 
+	value = 125
+}
+
+leader = {
+	name = "Charles Jules Guiguer"
+	type = land
+	date="1805.1.1"
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Wilhelm von Kalbermatten"
+	picture = pap_gen_kalbermatten
+	date = 1815.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Guillaume Henri Dufour"
+	date = 1831.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+
+army = {
+	name = "Landwehr I"
+	location = 3900
+	regiment = {
+		name= "1. Brigade"
+		type = hussar
+		home = 3900
+	}
+	regiment = {
+		name= "2. Brigade"
+		type = infantry
+		home = 3901
+	}
+	regiment = {
+		name= "3. Brigade"
+		type = infantry
+		home = 3902
+	}
+	regiment = {
+		name= "4. Brigade"
+		type = infantry
+		home = 3903
+	}
+
+	regiment = {
+		name= "5. Brigade"
+		type = infantry
+		home = 3904
+	}
+	regiment = {
+		name= "6. Brigade"
+		type = artillery
+		home = 5131
+	}
+	regiment = {
+		name= "7. Brigade"
+		type = artillery
+		home = 3906
+	}
+	regiment = {
+		name= "8. Brigade"
+		type = artillery
+		home = 3907
+	}
+	regiment = {
+		name= "9. Brigade"
+		type = artillery
+		home = 3900
+	}
+	regiment = {
+		name= "10. Brigade"
+		type = artillery
+		home = 3901
+	}
+}

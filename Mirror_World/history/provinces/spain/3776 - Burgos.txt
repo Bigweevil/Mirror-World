@@ -1,0 +1,9 @@
+owner = DSP
+controller = DSP
+add_core = DSP
+trade_goods = iron
+life_rating = 35
+1861.1.1 = { railroad = 2 }
+
+
+

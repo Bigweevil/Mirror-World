@@ -1,0 +1,446 @@
+province_event = {
+	id = 1500000004
+	title = "EVTNAME13040"
+	desc = "EVTDESC13040"
+
+	trigger = {
+		is_coastal = yes
+		owner = {
+			#has_country_modifier = uncivilized_isolationism
+			NOT = { has_country_modifier = foreign_trading_post }
+			civilized = no
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 250
+		modifier = {
+			factor = 0.8
+			NOT = {
+				poor_strata_life_needs = 0.8
+			}
+		}
+		modifier = {
+			factor = 0.8
+			NOT = {
+				middle_strata_everyday_needs = 0.8
+			}
+		}
+		modifier = {
+			factor = 1.5
+			poor_strata_life_needs = 0.9
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 10
+			}
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 15
+			}
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 20
+			}
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 25
+			}
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 30
+			}
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 35
+			}
+		}
+		modifier = {
+			factor = 1.5
+			owner = {
+				total_num_of_ports = 40
+			}
+		}
+		modifier = {
+			factor = 0.01
+			owner = { 
+				tag = DCH
+			}
+		}
+		modifier = {
+			factor = 0.01
+			OR = { 
+				province_id = 4546 #Canton
+				province_id = 4549 #Hong Kong
+			}
+		}
+	}
+
+	option = {
+		name = "EVTOPTA13040"
+		owner = {
+			add_country_modifier = {
+				name = foreign_trading_post
+				duration = 3650
+			}
+		}
+		any_pop = {
+			consciousness = 1
+		}
+	}
+	#option = {
+	#	name = "EVTOPTB13040"
+	#	any_pop = {
+	#		consciousness = 3
+	#		militancy = 3
+	#	}
+	#}
+}
+
+province_event = {
+	id = 1500000005
+	title = "EVTNAME13050"
+	desc = "EVTDESC13050"
+
+	trigger = {
+		owner = {
+			has_country_modifier = foreign_trading_post
+		}
+		NOT = {
+			has_province_modifier = local_opium_habit
+			owner = {
+				has_country_modifier = trade_restrictions
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 120
+		modifier = {
+			factor = 0.1
+			OR = { 
+				province_id = 4546 #Canton
+				province_id = 4549 #Hong Kong
+			}
+		}
+	}
+
+	#option = {
+	#	name = "EVTOPTA13050"
+	#	add_province_modifier = {
+	#		name = "local_opium_habit"
+	#		duration = -1
+	#	}
+	#}
+
+	option = {
+		name = "EVTOPTB13050"
+		owner = {
+			add_country_modifier = {
+				name = "trade_restrictions"
+				duration = -1
+			}
+		}
+	}
+
+	#option = {
+	#	name = "EVTOPTC13050"
+	#	owner = {
+	#		remove_country_modifier = foreign_trading_post
+	#	}
+	#	random_country = {
+	#		limit = {
+	#			civilized = yes
+	#			is_greater_power = yes
+	#		}
+	#		relation = {
+	#			who = THIS
+	#			value = -40
+	#		}
+	#	}
+	#}
+}
+
+province_event = {
+	id = 1500000006
+	title = "EVTNAME13240"
+	desc = "EVTDESC13240"
+	trigger = {
+		is_coastal = yes
+		owner = {
+			has_country_modifier = trade_restrictions
+			is_greater_power = no
+			civilized = no
+		}
+		NOT = {
+			has_province_modifier = local_opium_habit
+		}
+		NOT = { tag = DCH }
+
+	}
+
+	mean_time_to_happen = {
+		months = 900
+	}
+
+	option = {
+		name = "EVTOPTA13240"
+		random_country = {
+			limit = {
+				is_greater_power = yes
+			}
+			relation = {
+				who = THIS
+				value = -5
+			}
+			country_event = { id=13250 days=0 }
+		}
+	}
+
+	#option = {
+	#	name = "EVTOPTB13240"
+	#	add_province_modifier = {
+	#		name = local_opium_habit
+	#		duration = -1
+	#	}
+	#}
+}
+
+country_event = {
+	id = 1500000007
+	title = "EVTNAME13355"
+	desc = "EVTDESC13355"
+	news = yes
+	news_desc_long = "EVTDESC13355_NEWS_LONG"
+	news_desc_medium = "EVTDESC13355_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC13355_NEWS_SHORT"
+	major = yes
+	picture = "cityfire"
+
+	is_triggered_only = yes
+
+#	option = {
+#		name = "EVTOPTA13355"
+#		prestige = -25
+#		war_exhaustion = 5
+#	}
+	
+	option = {
+		name = "The Chinese deserved it"
+		FROM = {
+			badboy = -1
+		}
+		DCH = {
+			war_exhaustion = 2
+		}
+		ai_chance = {
+			factor = 70
+			modifier = {
+				factor = 200
+				OR = {
+					tag = DJP
+					tag = DRU
+					tag = DEG
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "EVTOPTA13355"
+		FROM = {
+			badboy = 1
+		}
+		ai_chance = {
+			factor = 30
+			modifier = {
+				factor = 200
+				OR = {
+					tag = DCH
+					tag = DBZ
+					alliance_with = DCH
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 1500000008
+	title = "EVTNAME13357"
+	desc = "EVTDESC13357"
+
+	picture = "Rebellion"
+
+	trigger = {
+		year = 1885
+#		ENG = {
+#			NOT = {
+#				has_country_flag = empress_of_india
+#			}
+#		}
+		NOT = { has_country_flag = has_lapsed }
+		vassal_of = DEG
+#		NOT = {
+#			prestige = 15
+#		}
+		OR = {
+			primary_culture = alternate_indo_aryan
+			primary_culture = alternate_dravidian
+#			primary_culture = assamese
+#			primary_culture = bengali
+#			primary_culture = bihari
+#			primary_culture = manipuri
+#			primary_culture = nepali
+#			primary_culture = oriya
+#			primary_culture = sinhala
+#			primary_culture = avadhi
+#			primary_culture = kanauji
+#			primary_culture = panjabi
+#			primary_culture = kashmiri
+#			primary_culture = gujarati
+#			primary_culture = marathi
+#			primary_culture = sindi
+#			primary_culture = rajput
+#			primary_culture = kannada
+#			primary_culture = malayalam
+#			primary_culture = tamil
+#			primary_culture = telegu
+		}
+	}
+
+#	mean_time_to_happen = {
+#		months = 500
+#		modifier = {
+#			factor = 0.9
+#			average_militancy = 4
+#		}
+#		modifier = {
+#			factor = 0.9
+#			average_militancy = 5
+#		}
+#		modifier = {
+#			factor = 0.9
+#			NOT = {
+#				prestige = 10
+#			}
+#		}
+#		modifier = {
+#			factor = 0.9
+#			NOT = {
+#				prestige = 5
+#			}
+#		}
+#		modifier = {
+#			factor = 0.1
+#			NOT = {
+#				government = absolute_monarchy
+#			}
+#		}
+#	}
+
+	option = {
+		name = "EVTOPTA13357"
+		set_country_flag = has_lapsed
+		any_pop = {
+			militancy = 4
+			consciousness = 1
+		}
+		DEG = {
+			country_event = { id=1500000009 days=0 }
+		}
+	}
+}
+
+country_event = {
+	id = 1500000009
+	title = "EVTNAME13358"
+	desc = "EVTDESC13358"
+	news = yes
+	news_desc_long = "EVTDESC13358_NEWS_LONG"
+	news_desc_medium = "EVTDESC13358_NEWS_MEDIUM"
+	news_desc_short = "EVTDESC13358_NEWS_SHORT"
+
+	picture = "Rebellion"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVTOPTA13358"
+		prestige = 4
+		inherit = FROM
+		any_owned = {
+			limit = {
+				is_core = DND
+			}
+			any_pop = {
+				militancy = 3
+				consciousness = 1
+			}
+		}
+		set_global_flag = doctrine_of_lapse_has_been_used
+	}
+
+	option = {
+		name = "EVTOPTB13358"
+		prestige = -2
+	}
+}
+
+country_event = {
+	title = "westernize_nation_title"
+	desc = "westernize_nation_desc"
+	news = yes
+	news_desc_long = "westernize_nation_desc_NEWS_LONG"
+	news_desc_medium = "westernize_nation_desc_NEWS_MEDIUM"
+	news_desc_short = "westernize_nation_desc_NEWS_SHORT"
+	picture = "Prosper"
+
+	id = 1500000010
+
+	is_triggered_only = yes
+	
+	trigger = {
+		NOT = { tag = DCH }
+		NOT = { tag = DGX }
+		NOT = { tag = DMC }
+		NOT = { tag = DXI }
+		NOT = { tag = DYN }
+		NOT = { tag = DXB }
+		NOT = { tag = DMG }
+		}
+
+	option = {				
+		name = "EVTOPTA90910"
+
+		prestige = 10
+			remove_country_modifier = educational_reform
+			remove_country_modifier = military_reform
+			remove_country_modifier = western_influences
+			remove_country_modifier = uncivilized_isolationism
+			remove_country_modifier = trade_restrictions
+			remove_country_modifier = sayings_of_the_dutch
+			remove_country_modifier = extraterritoriality_granted
+			remove_country_modifier = meiji_restoration_boost
+			any_owned = {
+				remove_province_modifier = western_presence
+				remove_province_modifier = foreign_smugglers
+				remove_province_modifier = foreign_trading_post
+				remove_province_modifier = local_opium_habit
+				remove_province_modifier = european_military_mission
+				remove_province_modifier = legation_quarter
+				remove_province_modifier = kettler_denkmal
+			}
+	}
+}

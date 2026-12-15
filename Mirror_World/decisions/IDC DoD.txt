@@ -1,0 +1,69 @@
+political_decisions = {
+	indochina_federation ={
+		picture = sign_treaty_of_london
+		potential = {
+			is_culture_group = southeast_asian
+			NOT = {has_country_flag = indochina_federation}
+		}
+		allow = {
+			DCM = {				
+				all_core = {
+						OR = {
+							owned_by = THIS
+							owner = {
+								OR = {
+								in_sphere = THIS
+								vassal_of = THIS
+								}
+							}
+						}
+					} 
+				}
+			DDA = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = {
+						    OR = {
+							in_sphere = THIS
+							vassal_of = THIS
+							}
+						}
+					}
+				}
+			}
+			DIA = {				
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = {
+						    OR = {
+							in_sphere = THIS
+							vassal_of = THIS
+							}
+						}
+					}
+				} 
+			}
+		}
+		effect = {
+			set_country_flag = indochina_federation
+			add_accepted_culture = alternate_thai
+			add_accepted_culture = alternate_vietnamese
+			add_accepted_culture = alternate_khmer
+			add_accepted_culture = alternate_burmese
+			change_tag = IDC
+			any_country = {
+				limit = {
+					is_culture_group = southeast_asian
+					vassal_of = THIS
+				}
+				country_event = { id=11101 days=0 }
+			}
+			DDA = {all_core = { add_core = IDC remove_core = DDA}}
+			DCM = {all_core = { add_core = IDC remove_core = DCM}}
+			DIA = {all_core = { add_core = IDC remove_core = DIA}}
+			DBB = {all_core = { add_core = IDC}}
+		}
+	}
+}

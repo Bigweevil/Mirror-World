@@ -1,0 +1,6 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+trade_goods = grain
+life_rating = 38
+

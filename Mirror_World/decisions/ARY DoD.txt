@@ -1,0 +1,26 @@
+political_decisions = {
+	form_aryanam = {
+		picture = aryanam_form
+		potential = {
+			OR = {
+				tag = DAF
+				tag = DPE
+				tag = DIQ
+			} 
+		}
+		allow = {
+			state_n_government = 1
+			DPE = {all_core = {owned_by = THIS}}
+			DAF = {all_core = {owned_by = THIS}}
+			AFS = {all_core = {owned_by = THIS}}
+		}
+		effect = {
+			add_accepted_culture = alternate_kurdish	
+			add_accepted_culture = alternate_azerbaijani
+			DPE = {all_core = {add_core = ARY}}
+			DAF = {all_core = {add_core = ARY remove_core = DAF}}
+			AFS = {all_core = {add_core = ARY remove_core = AFS}}
+			change_tag = ARY
+		}
+	}
+}

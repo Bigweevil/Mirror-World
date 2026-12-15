@@ -1,0 +1,7 @@
+owner = DUN
+controller = DUN
+add_core = DUN
+trade_goods = fruit
+life_rating = 35
+
+

@@ -1,0 +1,8 @@
+owner = MAC
+controller = MAC
+add_core = MAC
+add_core = DBU
+add_core = DUR
+trade_goods = timber
+life_rating = 36
+

@@ -1,0 +1,106 @@
+#Trinidad & Tobago Region (69000/14750 POPS)
+#ruled by Britain 1836
+#Trinidad (44000/11000 POPS)
+
+#Tobago (15000/3750 POPS)
+2238 = {
+	aristocrats = {
+		culture = british
+		religion = placeholder
+		size = 10
+	}
+
+	clergymen = {
+		culture = british
+		religion = placeholder
+		size = 5
+	}
+
+	artisans = {
+		culture = british
+		religion = placeholder
+		size = 25
+	}
+
+	farmers = {
+		culture = british
+		religion = placeholder
+		size = 60
+	}
+
+	clergymen = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 150
+	}
+
+	soldiers = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 50
+	}
+
+	farmers = {
+		culture = afro_caribbean
+		religion = placeholder
+		size = 3400
+	}
+
+}
+
+# two earths copies
+5114 = {
+    aristocrats = {
+        culture = burgundian
+        religion = protestant
+        size = 10
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = protestant
+        size = 5
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = protestant
+        size = 25
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = protestant
+        size = 60
+    }
+
+    clergymen = {
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 50
+    }
+
+    artisans = {
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 150
+    }
+
+    soldiers = {
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 50
+    }
+
+    farmers = {
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 3400
+    }
+}

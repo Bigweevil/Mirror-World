@@ -1,0 +1,13 @@
+owner = DLM
+controller = DLM
+add_core = DLM
+add_core = LST
+trade_goods = sulphur
+life_rating = 35
+1861.1.1 = {
+	controller = DSB
+	owner = DSB
+	add_core = DSB
+	add_core = DUS
+}
+

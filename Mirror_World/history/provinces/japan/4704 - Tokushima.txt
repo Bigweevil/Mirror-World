@@ -1,0 +1,6 @@
+owner = DJP
+controller = DJP
+add_core = DJP
+trade_goods = tobacco
+life_rating = 35
+

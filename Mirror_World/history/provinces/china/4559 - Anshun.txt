@@ -1,0 +1,8 @@
+owner = DTP
+controller = DTP
+add_core = DTP
+#add_core = YNN
+add_core = DTP
+trade_goods = tea
+life_rating = 32
+

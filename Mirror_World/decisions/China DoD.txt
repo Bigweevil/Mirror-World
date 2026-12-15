@@ -1,0 +1,64 @@
+political_decisions = {
+	form_china_claimant = { 
+     	 picture = form_china
+  		potential = {
+			OR = {
+				tag = DMC	
+				tag = DTP
+				tag = TNG
+				tag = MIG
+			}
+  			NOT = {
+				exists = DCH
+  			}
+  		}
+  		
+  		allow = { 
+        	civilized = yes
+  			NOT = { war = yes }
+  			DCH = {
+				all_core = {
+					OR = {
+  						owned_by = THIS
+  						owner = {
+  							in_sphere = THIS
+  						}
+						province_id = 4551
+						province_id = 4590
+						province_id = 4617
+						province_id = 4534
+						province_id = 4620
+						province_id = 4643
+						province_id = 4549
+						province_id = 2674
+  					}
+				}
+			}
+  		}
+  		effect = {
+  			prestige = 30
+  			change_tag = DCH  
+  			primary_culture = alternate_beifaren
+  			add_accepted_culture = alternate_manchu			
+			any_country = {
+				limit = {
+					OR = {
+						is_culture_group = chinese
+						primary_culture = alternate_mongol
+						primary_culture = alternate_manchu
+ 						primary_culture = alternate_tibetan
+					}
+					in_sphere = THIS
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			capital = 5098
+		}
+  		ai_will_do = {
+  			factor = 1
+  		}
+	}
+}

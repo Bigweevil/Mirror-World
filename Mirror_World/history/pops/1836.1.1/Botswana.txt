@@ -1,0 +1,506 @@
+#Bechuanaland Region (76000) #see South Africa.txt for balance of region 
+#uncolonized in 1836/dominated by the Tswana in 1836
+#Gaborone (28000/7000 POPS) 
+2074 = {
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 125
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 75
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 350
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 75
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 6375
+	}
+}
+#Nokaneng (12000/3000 POPS) 
+2076 = {
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 15
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 25
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 10
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 900
+	}
+
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 25
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 100
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 25
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 1800
+	}
+}
+#Tshabong (12000/3000 POPS) 
+2077 = {
+	aristocrats = {
+		culture = khoisan
+		religion = placeholder
+		size = 25
+	}
+
+	clergymen = {
+		culture = khoisan
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = khoisan
+		religion = placeholder
+		size = 100
+	}
+
+	soldiers = {
+		culture = khoisan
+		religion = placeholder
+		size = 25
+	}
+
+	farmers = {
+		culture = khoisan
+		religion = placeholder
+		size = 1800
+	}
+
+	aristocrats = {
+		culture = khoisan
+		religion = placeholder
+		size = 15
+	}
+
+	clergymen = {
+		culture = khoisan
+		religion = placeholder
+		size = 25
+	}
+
+	artisans = {
+		culture = khoisan
+		religion = placeholder
+		size = 50
+	}
+
+	soldiers = {
+		culture = khoisan
+		religion = placeholder
+		size = 10
+	}
+
+	farmers = {
+		culture = khoisan
+		religion = placeholder
+		size = 900
+	}
+}
+#Mochidi (16000/4000 POPS) 
+2574 = {
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 200
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 3650
+	}
+}
+#uncolonized in 1836/dominated by the Ndebele in 1836
+#Serowe (8000/2000 POPS) 
+2075 = {
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 15
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 15
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 20
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 900
+	}
+
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 15
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 25
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 10
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 900
+	}
+
+}
+
+
+# two earths copies
+4977 = {
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 181
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 108
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 511
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 108
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 59332
+    }
+}
+
+4979 = {
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 19
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 14
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 1316
+    }
+
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 146
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 2634
+    }
+}
+
+4980 = {
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 146
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 52634
+    }
+
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 19
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 14
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 1316
+    }
+}
+
+5136 = {
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 292
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 55342
+    }
+}
+
+4978 = {
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 19
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 19
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 28
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 1316
+    }
+
+    aristocrats = {
+        culture = alternate_boer
+        religion = protestant
+        size = 19
+    }
+
+    clergymen = {
+        culture = alternate_boer
+        religion = protestant
+        size = 34
+    }
+
+    artisans = {
+        culture = alternate_boer
+        religion = protestant
+        size = 72
+    }
+
+    soldiers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 14
+    }
+
+    farmers = {
+        culture = alternate_boer
+        religion = protestant
+        size = 1316
+    }
+}

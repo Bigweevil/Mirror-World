@@ -1,0 +1,8 @@
+owner = DCR
+controller = DCR
+add_core = DCR
+trade_goods = iron
+life_rating = 37
+
+
+

@@ -1,0 +1,270 @@
+#Damaraland Region (192000)  
+#uncolonized in 1836/dominated by the Herero in 1836
+#Windhoek (72000/18000 POPS)
+
+#Swakopmund (52000/13000 POPS)
+
+#Tsumeb (24000/6000 POPS)
+
+#Otjinene (44000/11000 POPS)
+2082 = {
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 100
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 300
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 75
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 5475
+	}
+
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 75
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 250
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 4575
+	}
+}
+#Kafue Region (16000) #see Zambia.txt for balance of region
+#uncolonized in 1836/dominated by the Lozi in 1836
+#Linyati (16000/4000 POPS)
+2081 = {
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 75
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 150
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 25
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 2700
+	}
+
+	aristocrats = {
+		culture = bantu
+		religion = placeholder
+		size = 15
+	}
+
+	clergymen = {
+		culture = bantu
+		religion = placeholder
+		size = 25
+	}
+
+	artisans = {
+		culture = bantu
+		religion = placeholder
+		size = 50
+	}
+
+	soldiers = {
+		culture = bantu
+		religion = placeholder
+		size = 10
+	}
+
+	farmers = {
+		culture = bantu
+		religion = placeholder
+		size = 900
+	}
+}
+#Namaqualand Region (64000) #see South Africa.txt for balance of region
+#uncolonized in 1836/dominated by the Nama in 1836
+#Walvis Bay (4000/1000 POPS)
+
+#Angra Pequena (28000/7000 POPS)
+
+#Nugouses (12000/3000 POPS)
+
+#Karasburg (20000/5000 POPS)
+
+
+
+# two earths copies
+4982 = {
+	aristocrats = {
+		culture = alternate_boer
+		religion = animist
+		size = 100
+	}
+
+	clergymen = {
+		culture = alternate_boer
+		religion = animist
+		size = 50
+	}
+
+	artisans = {
+		culture = alternate_boer
+		religion = animist
+		size = 300
+	}
+
+	soldiers = {
+		culture = alternate_boer
+		religion = animist
+		size = 75
+	}
+
+	farmers = {
+		culture = alternate_boer
+		religion = animist
+		size = 5475
+	}
+
+	aristocrats = {
+		culture = alternate_boer
+		religion = animist
+		size = 75
+	}
+
+	clergymen = {
+		culture = alternate_boer
+		religion = animist
+		size = 50
+	}
+
+	artisans = {
+		culture = alternate_boer
+		religion = animist
+		size = 250
+	}
+
+	soldiers = {
+		culture = alternate_boer
+		religion = animist
+		size = 50
+	}
+
+	farmers = {
+		culture = alternate_boer
+		religion = animist
+		size = 4575
+	}
+}
+
+4981 = {
+	aristocrats = {
+		culture = alternate_boer
+		religion = animist
+		size = 50
+	}
+
+	clergymen = {
+		culture = alternate_boer
+		religion = animist
+		size = 75
+	}
+
+	artisans = {
+		culture = alternate_boer
+		religion = animist
+		size = 150
+	}
+
+	soldiers = {
+		culture = alternate_boer
+		religion = animist
+		size = 25
+	}
+
+	farmers = {
+		culture = alternate_boer
+		religion = animist
+		size = 2700
+	}
+
+	aristocrats = {
+		culture = alternate_boer
+		religion = animist
+		size = 15
+	}
+
+	clergymen = {
+		culture = alternate_boer
+		religion = animist
+		size = 25
+	}
+
+	artisans = {
+		culture = alternate_boer
+		religion = animist
+		size = 50
+	}
+
+	soldiers = {
+		culture = alternate_boer
+		religion = animist
+		size = 10
+	}
+
+	farmers = {
+		culture = alternate_boer
+		religion = animist
+		size = 900
+	}
+}

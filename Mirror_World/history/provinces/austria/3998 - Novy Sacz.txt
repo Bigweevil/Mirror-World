@@ -1,0 +1,9 @@
+owner = DPC
+controller = DPC
+add_core = DPC
+#add_core = RUT
+##add_core = RUT
+#add_core = PLC
+trade_goods = iron
+life_rating = 37
+

@@ -1,0 +1,6 @@
+owner = DRO
+controller = DRO
+add_core = DRO
+trade_goods = fish
+life_rating = 35
+

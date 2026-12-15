@@ -1,0 +1,84 @@
+leader = {
+	name = "Sahla Sellase"
+	type = land
+	date = 1820.1.1
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Lij Kasa"
+	type = land
+	date = 1836.1.1
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+army = {
+	name = "Army of the Emperor of Ethiopia"
+	location = 4873
+	regiment = {
+		name= "1st 'Galla' Division"
+		type = irregular
+		home = 4871
+	}
+
+	regiment = {
+		name= "2nd 'Galla' Division"
+		type = irregular
+		home = 4872
+	}
+
+	regiment = {
+		name= "3rd 'Galla' Division"
+		type = irregular
+		home = 4873
+	}
+
+}
+
+army = {
+	name = "Army of the Ras of Tigre"
+	location = 4874
+	regiment = {
+		name= "1st 'Wolla' Division"
+		type = irregular
+		home = 4875
+	}
+
+	regiment = {
+		name= "2nd 'Wolla' Division"
+		type = irregular
+		home = 4876
+	}
+
+	regiment = {
+		name= "3rd 'Wolla' Division"
+		type = irregular
+		home = 4874
+	}
+
+}
+
+army = {
+	name = "Army of the Ras of Shoa"
+	location = 4880
+	regiment = {
+		name= "1st 'Shoa' Division"
+		type = irregular
+		home = 4878
+	}
+
+	regiment = {
+		name= "2nd 'Shoa' Division"
+		type = irregular
+		home = 4878
+	}
+
+	regiment = {
+		name= "3rd 'Shoa' Division"
+		type = irregular
+		home = 4879
+	}
+
+}
+

@@ -1,0 +1,142 @@
+political_decisions = {
+	form_yugoslavia_DOD = {
+		potential = {
+			NOT = {	DYU = { exists = yes }	}
+			OR = {
+				primary_culture = alternate_croat
+				primary_culture = alternate_serb
+				primary_culture = alternate_bulgarian
+				primary_culture = alternate_slovene
+				primary_culture = alternate_bosniak
+				primary_culture = alternate_albanian
+				tag = DVE
+				}
+			NOT = { has_country_flag = macedon_greece }
+		}
+
+		allow = {
+			NOT = { war = yes }
+			NOT = { is_vassal = yes }
+			4065 = { owned_by = THIS }
+			4077 = { owned_by = THIS }
+			5141 = { owned_by = THIS }
+			4088 = { owned_by = THIS }
+			4074 = { owned_by = THIS }
+		}
+		effect = {
+			prestige = 20
+			change_tag = DYU
+			DER = { all_core = { add_core = DYU } }
+			DBS = { all_core = { add_core = DYU } }
+			DMN = { all_core = { add_core = DYU } }
+			DRO = { all_core = { add_core = DYU } }
+			DOA = { all_core = { add_core = DYU } }
+			THIS = { all_core = { add_core = DYU } }
+			DYU = { all_core = { remove_core = DBS } }
+			DYU = { all_core = { remove_core = DMN } }
+			DYU = { all_core = { remove_core = DRO } }
+			DYU = { all_core = { remove_core = DER } }
+			DYU = { all_core = { remove_core = DOA } }
+			add_accepted_culture = alternate_croat
+			add_accepted_culture = alternate_serb
+			add_accepted_culture = alternate_slovene
+			add_accepted_culture = alternate_bosniak
+			remove_accepted_culture = alternate_north_italian
+			any_country = {
+				limit = {
+					NOT = {
+						is_greater_power = yes
+					}
+					is_culture_group = THIS
+					in_sphere = THIS
+				}
+				country_event = 11101
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	claim_albania = {
+		picture = embrace_minority
+		potential = {
+			tag = DYU
+			NOT = { has_country_flag = yugalbania }
+		}
+
+		allow = {
+			NOT = { war = yes }
+			NOT = {	DAL = { exists = yes }	}
+			DAL = {
+				all_core = {
+						owned_by = THIS
+				}
+			}
+			DYU = {
+				all_core = {
+						owned_by = THIS
+				}
+			}
+		}
+		effect = {
+			prestige = 5
+			set_country_flag = yugalbania
+			add_accepted_culture = alternate_albanian
+			DAL = {
+				all_core = {
+					add_core = DYU
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	claim_bulgaria = {
+		picture = embrace_minority
+		potential = {
+			tag = DYU
+			NOT = { has_country_flag = yugbulgaria }
+		}
+
+		allow = {
+			NOT = { war = yes }
+			NOT = {	DBU = { exists = yes }	}
+			DBU = {
+				all_core = {
+						owned_by = THIS
+				}
+			}
+			MAC = {
+				all_core = {
+						owned_by = THIS
+				}
+			}
+			DYU = {
+				all_core = {
+						owned_by = THIS
+				}
+			}
+		}
+		effect = {
+			prestige = 5
+			set_country_flag = yugbulgaria
+			add_accepted_culture = alternate_bulgarian
+			DBU = {
+				all_core = {
+					add_core = DYU
+				}
+			}
+			MAC = {
+				all_core = {
+					add_core = DYU
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

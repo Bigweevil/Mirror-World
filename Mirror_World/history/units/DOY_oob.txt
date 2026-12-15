@@ -1,0 +1,32 @@
+DNE = {
+	value = 50
+}
+
+DPO = {
+	value = 35
+}
+
+DEB = {
+	value = 30
+}
+
+DSK = {
+	value = -30
+}
+
+DSP = {
+	value = 30
+}
+
+DFR = {
+	value = 40
+}
+
+DEG = {
+	value = 55
+}
+
+
+
+
+

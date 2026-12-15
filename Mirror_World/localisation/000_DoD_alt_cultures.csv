@@ -1,0 +1,155 @@
+alternate_north_german;Alternate North German;;;;;;;;;;;;;x
+alternate_south_german;Alternate South German;;;;;;;;;;;;;x
+alternate_ashkenazi;Alternate Ashkenazi;;;;;;;;;;;;;x
+alternate_dutch;Alternate Dutch;;;;;;;;;;;;;x
+alternate_flemish;Alternate Flemish;;;;;;;;;;;;;x
+alternate_wallonian;Alternate Wallonian;;;;;;;;;;;;;x
+alternate_swiss;Alternate Swiss;;;;;;;;;;;;;x
+alternate_swedish;Alternate Swedish;;;;;;;;;;;;;x
+alternate_danish;Alternate Danish;;;;;;;;;;;;;x
+alternate_norwegian;Alternate Norwegian;;;;;;;;;;;;;x
+alternate_icelandic;Alternate Icelandic;;;;;;;;;;;;;x
+alternate_finnish;Alternate Finnish;;;;;;;;;;;;;x
+alternate_sami;Alternate Sami;;;;;;;;;;;;;x
+alternate_british;Alternate British;;;;;;;;;;;;;x
+alternate_irish;Alternate Irish;;;;;;;;;;;;;x
+alternate_north_italian;Alternate North Italian;;;;;;;;;;;;;x
+alternate_south_italian;Alternate South Italian;;;;;;;;;;;;;x
+alternate_maltese;Alternate Maltese;;;;;;;;;;;;;x
+alternate_basque;Alternate Basque;;;;;;;;;;;;;x
+alternate_spanish;Alternate Spanish;;;;;;;;;;;;;x
+alternate_catalan;Alternate Catalan;;;;;;;;;;;;;x
+alternate_portuguese;Alternate Portuguese;;;;;;;;;;;;;x
+alternate_french;Alternate French;;;;;;;;;;;;;x
+alternate_croat;Alternate Croatian;;;;;;;;;;;;;x
+alternate_serb;Alternate Serbian;;;;;;;;;;;;;x
+alternate_bulgarian;Alternate Bulgarian;;;;;;;;;;;;;x
+alternate_albanian;Alternate Albanian;;;;;;;;;;;;;x
+alternate_slovene;Alternate Slovene;;;;;;;;;;;;;x
+alternate_bosniak;Alternate Bosniak;;;;;;;;;;;;;x
+alternate_romanian;Alternate Romanian;;;;;;;;;;;;;x
+alternate_hungarian;Alternate Hungarian;;;;;;;;;;;;;x
+alternate_polish;Alternate Polish;;;;;;;;;;;;;x
+alternate_lithuanian;Alternate Lithuanian;;;;;;;;;;;;;x
+alternate_czech;Alternate Czech;;;;;;;;;;;;;x
+alternate_slovak;Alternate Slovak;;;;;;;;;;;;;x
+alternate_russian;Alternate Russian;;;;;;;;;;;;;x
+alternate_byelorussian;Alternate Byelorussian;;;;;;;;;;;;;x
+alternate_ukrainian;Alternate Ukrainian;;;;;;;;;;;;;x
+alternate_ugrian;Alternate Ugrian;;;;;;;;;;;;;x
+alternate_latvian;Alternate Latvian;;;;;;;;;;;;;x
+alternate_estonian;Alternate Estonian;;;;;;;;;;;;;x
+alternate_greek;Alternate Greek;;;;;;;;;;;;;x
+alternate_georgian;Alternate Georgian;;;;;;;;;;;;;x
+alternate_armenian;Alternate Armenian;;;;;;;;;;;;;x
+alternate_sephardic;Alternate Sephardim;;;;;;;;;;;;;x
+alternate_turkish;Alternate Turkish;;;;;;;;;;;;;x
+alternate_azerbaijani;Alternate Azerbaijani;;;;;;;;;;;;;x
+alternate_north_caucasian;Alternate Caucasian Minor;;;;;;;;;;;;;x
+alternate_afro_asiatic;Alternate Afro-Asiatic;;;;;;;;;;;;;x
+alternate_maghrebi;Alternate Maghrebi;;;;;;;;;;;;;x
+alternate_misri;Alternate Misri;;;;;;;;;;;;;x
+alternate_mashriqi;Alternate Mashriqi;;;;;;;;;;;;;x
+alternate_bedouin;Alternate Bedouin;;;;;;;;;;;;;x
+alternate_berber;Alternate Berber;;;;;;;;;;;;;x
+alternate_aryan;Alternate Aryan;;;;;;;;;;;;;x
+alternate_kurdish;Alternate Kurdish;;;;;;;;;;;;;x
+alternate_tatar;Alternate Tatar;;;;;;;;;;;;;x
+alternate_turkic;Alternate Turkic;;;;;;;;;;;;;x
+alternate_mongol;Alternate Mongol;;;;;;;;;;;;;x
+alternate_siberian;Alternate Siberian Minor;;;;;;;;;;;;;x
+alternate_yakut;Alternate Yakut;;;;;;;;;;;;;x
+alternate_tibetan;Alternate Tibetan;;;;;;;;;;;;;x
+alternate_nepali;Alternate Nepali;;;;;;;;;;;;;x
+alternate_indo_aryan;Alternate Indo-Aryan;;;;;;;;;;;;;x
+alternate_dravidian;Alternate Dravidian;;;;;;;;;;;;;x
+alternate_vietnamese;Alternate Vietnamese;;;;;;;;;;;;;x
+alternate_khmer;Alternate Khmer;;;;;;;;;;;;;x
+alternate_malay;Alternate Malay;;;;;;;;;;;;;x
+alternate_filipino;Alternate Filipino;;;;;;;;;;;;;x
+alternate_javan;Alternate Javan;;;;;;;;;;;;;x
+alternate_moluccan;Alternate Moluccan;;;;;;;;;;;;;x
+alternate_thai;Alternate Thai;;;;;;;;;;;;;x
+alternate_lao;Alternate Lao;;;;;;;;;;;;;x
+alternate_shan;Alternate Shan;;;;;;;;;;;;;x
+alternate_burmese;Alternate Burmese;;;;;;;;;;;;;x
+alternate_asian_minor;Alternate Asian Minor;;;;;;;;;;;;;x
+alternate_kachin;Alternate Kachin;;;;;;;;;;;;;x
+alternate_karen;Alternate Karen;;;;;;;;;;;;;x
+alternate_japanese;Alternate Japanese;;;;;;;;;;;;;x
+alternate_manchu;Alternate Manchu;;;;;;;;;;;;;x
+alternate_beifaren;Alternate North Han;;;;;;;;;;;;;x
+alternate_nanfaren;Alternate South Han;;;;;;;;;;;;;x
+alternate_korean;Alternate Korean;;;;;;;;;;;;;x
+alternate_ainu;Alternate Ainu;;;;;;;;;;;;;x
+alternate_min;Alternate Min;;;;;;;;;;;;;x
+alternate_polynesian;Alternate Polynesian;;;;;;;;;;;;;x
+alternate_hawaiian;Alternate Hawaiian;;;;;;;;;;;;;x
+alternate_maori;Alternate Maori;;;;;;;;;;;;;x
+alternate_aborigine;Alternate Aborigine;;;;;;;;;;;;;x
+alternate_melanesian;Alternate Melanesian;;;;;;;;;;;;;x
+alternate_micronesian;Alternate Micronesian;;;;;;;;;;;;;x
+alternate_mayan;Alternate Mayan;;;;;;;;;;;;;x
+alternate_dakota;Alternate Dakota;;;;;;;;;;;;;x
+alternate_cherokee;Alternate Cherokee;;;;;;;;;;;;;x
+alternate_pueblo;Alternate Pueblo;;;;;;;;;;;;;x
+alternate_inuit;Alternate Inuit;;;;;;;;;;;;;x
+alternate_native_american_minor;Alternate Native American Minor;;;;;;;;;;;;;x
+alternate_yankee;Alternate Yankee;;;;;;;;;;;;;x
+alternate_dixie;Alternate Dixie;;;;;;;;;;;;;x
+alternate_texan;Alternate Texan;;;;;;;;;;;;;x
+alternate_boer;Alternate Boer;;;;;;;;;;;;;x
+alternate_australian;Alternate Australian;;;;;;;;;;;;;x
+alternate_anglo_canadian;Alternate Anglo Canadian;;;;;;;;;;;;;x
+alternate_french_canadian;Alternate French Canadian;;;;;;;;;;;;;x
+alternate_mexican;Alternate Mexican;;;;;;;;;;;;;x
+alternate_central_american;Alternate Central American;;;;;;;;;;;;;x
+alternate_caribeno;Alternate Caribeno;;;;;;;;;;;;;x
+alternate_north_andean;Alternate North Andean;;;;;;;;;;;;;x
+alternate_south_andean;Alternate South Andean;;;;;;;;;;;;;x
+alternate_platinean;Alternate Platinean;;;;;;;;;;;;;x
+alternate_brazilian;Alternate Brazilian;;;;;;;;;;;;;x
+alternate_afro_american;Alternate Afro American;;;;;;;;;;;;;x
+alternate_afro_caribbean;Alternate Afro Caribbean;;;;;;;;;;;;;x
+alternate_afro_caribeno;Alternate Afro Latino;;;;;;;;;;;;;x
+alternate_afro_brazilian;Alternate Afro Brazilian;;;;;;;;;;;;;x
+alternate_afro_antillean;Alternate Afro Antillean;;;;;;;;;;;;;x
+alternate_niger_congo_a;Alternate Niger-Congo A;;;;;;;;;;;;;x
+alternate_nilo_saharan;Alternate Nilo-Saharan;;;;;;;;;;;;;x
+alternate_bantu;Alternate Bantu;;;;;;;;;;;;;x
+alternate_khoisan;Alternate Khoisan;;;;;;;;;;;;;x
+alternate_malagasy;Alternate Malagasy;;;;;;;;;;;;;x
+alternate_polar_bears;Alternate Polar Bears;;;;;;;;;;;;;x
+alternate_african_diaspora_cultures;Alternate African Diaspora Cultures;;;;;;;;;;;;;x
+alternate_american_cultures;Alternate American Cultures;;;;;;;;;;;;;x
+alternate_arab;Alternate Arab;;;;;;;;;;;;;x
+alternate_baltic;Alternate Baltic;;;;;;;;;;;;;x
+alternate_bears;Alternate Bears;;;;;;;;;;;;;x
+alternate_beneluxian;Alternate Low Countries;;;;;;;;;;;;;x
+alternate_british;Alternate British;;;;;;;;;;;;;x
+alternate_central_african;Alternate Central African;;;;;;;;;;;;;x
+alternate_central_asian;Alternate Central Asian;;;;;;;;;;;;;x
+alternate_czecho_slovak_culture_group;Alternate Czecho-Slovak;;;;;;;;;;;;;x
+alternate_east_asian;Alternate East Asian;;;;;;;;;;;;;x
+alternate_east_slavic;Alternate East Slavic;;;;;;;;;;;;;x
+alternate_french;Alternate French;;;;;;;;;;;;;x
+alternate_germanic;Alternate Germanic;;;;;;;;;;;;;x
+alternate_hungarian_culture_group;Alternate Hungarian;;;;;;;;;;;;;x
+alternate_iberian;Alternate Iberian;;;;;;;;;;;;;x
+alternate_iranian_turanian;Alternate Iranian Turanian;;;;;;;;;;;;;x
+alternate_italian;Alternate Italian;;;;;;;;;;;;;x
+alternate_latin_american_cultures;Alternate Latin American Cultures;;;;;;;;;;;;;x
+alternate_levantine;Alternate Greco-Caucasian;;;;;;;;;;;;;x
+alternate_native_american;Alternate Native American;;;;;;;;;;;;;x
+alternate_neo_european_cultures;Alternate Neo European Cultures;;;;;;;;;;;;;x
+alternate_oceanic;Alternate Pacific Islander;;;;;;;;;;;;;x
+alternate_pan_romanian;Alternate Romanian;;;;;;;;;;;;;x
+alternate_pan_swiss;Alternate Swiss;;;;;;;;;;;;;x
+alternate_polish_culture_group;Alternate Western Slavic;;;;;;;;;;;;;x
+alternate_scandinavian;Alternate Scandinavian;;;;;;;;;;;;;x
+alternate_south_asian;Alternate South Asian;;;;;;;;;;;;;x
+alternate_south_slavic;Alternate South Slavic;;;;;;;;;;;;;x
+alternate_southeast_asian;Alternate Southeast Asian;;;;;;;;;;;;;x
+alternate_southern_african;Alternate Southern African;;;;;;;;;;;;;x
+alternate_turko_semitic;Alternate Turkic;;;;;;;;;;;;;x
+alternate_west_african;Alternate West African;;;;;;;;;;;;;x

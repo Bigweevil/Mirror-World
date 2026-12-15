@@ -1,0 +1,11 @@
+owner = DSP
+controller = DSP
+add_core = DZA
+colonial = 1
+trade_goods = fish
+life_rating = 35
+1861.1.1 = {
+	owner = DZA
+	controller = DZA
+}
+

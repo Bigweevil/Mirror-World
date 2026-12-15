@@ -1,0 +1,9 @@
+# 5528 - Nyda 2: made in ModEditor from #2613 Nyda (without buildings)
+add_core = RUS
+trade_goods = timber
+life_rating = 15
+1861.1.1 = {
+	owner = RUS
+	controller = RUS
+	colonial = 2
+}

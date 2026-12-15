@@ -1,0 +1,8 @@
+add_core = DCB
+trade_goods = fish
+life_rating = 15
+
+1836.1.2 = {
+	remove_core = DCB
+	add_core = DNB
+}

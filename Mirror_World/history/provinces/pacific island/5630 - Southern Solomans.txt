@@ -1,0 +1,4 @@
+# 5630 - Southern Solomans: made in ModEditor from #5598 x (without buildings)
+trade_goods = fruit
+life_rating = 15
+

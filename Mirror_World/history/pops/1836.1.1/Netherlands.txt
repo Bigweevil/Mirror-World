@@ -1,0 +1,1523 @@
+#Holland & Zeeland Region - 1353000
+#Amsterdam (464000/116000 POPS)
+375 = {
+    clergymen = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 150
+    }
+
+    clerks = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 150
+    }
+
+    craftsmen = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 1350
+    }
+
+    artisans = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 8850
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 750
+    }
+
+    officers = {
+        culture = dutch
+        religion = placeholder
+        size = 75
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = placeholder
+        size = 12000
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 825
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 15000
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 15000
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 15000
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 13650
+    }
+
+    clerks = {
+        culture = dutch
+        religion = placeholder
+        size = 150
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = placeholder
+        size = 5850
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 88800
+    }
+
+    craftsmen = {
+        culture = flemish
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = flemish
+        religion = placeholder
+        size = 4350
+    }
+}
+#Rotterdam (567000/141750 POPS)
+376 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 1125
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 937
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 15000
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 10050
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = placeholder
+        size = 70000
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1875
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 117187
+    }
+
+    craftsmen = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 300
+    }
+
+    artisans = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 1950
+    }
+
+    artisans = {
+        culture = flemish
+        religion = placeholder
+        size = 1650
+    }
+}
+#Utrecht (152000/38000 POPS)
+377 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 332
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 15000
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 1500
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = placeholder
+        size = 1500
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 36787
+    }
+}
+#Middelburg (170000/42500 POPS)
+378 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 300
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 2550
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 55950
+    }
+
+    artisans = {
+        culture = flemish
+        religion = placeholder
+        size = 225
+    }
+
+    farmers = {
+        culture = flemish
+        religion = placeholder
+        size = 1650
+    }
+}
+#Limburg-Gelderland Region - 979400
+#Eindhoven (230000/57500 POPS)
+379 = {
+    artisans = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 375
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 600
+    }
+
+    officers = {
+        culture = dutch
+        religion = placeholder
+        size = 75
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = placeholder
+        size = 750
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 3225
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 163250
+    }
+
+    clergymen = {
+        culture = flemish
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = flemish
+        religion = placeholder
+        size = 225
+    }
+
+    farmers = {
+        culture = flemish
+        religion = placeholder
+        size = 4500
+    }
+}
+#Breda (173200/43300 POPS)
+380 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 300
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 5625
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    labourers = {
+        culture = dutch
+        religion = placeholder
+        size = 52075
+    }
+}
+#Maastricht (164200/41050 POPS)
+381 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 300
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 6000
+    }
+
+    clerks = {
+        culture = dutch
+        religion = placeholder
+        size = 300
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = placeholder
+        size = 6000
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 45525
+    }
+
+    farmers = {
+        culture = flemish
+        religion = placeholder
+        size = 1650
+    }
+}
+#Arnhem (412000/103000 POPS)
+382 = {
+    artisans = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 375
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 575
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = placeholder
+        size = 550
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 2250
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = placeholder
+        size = 2250
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 825
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 30525
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = placeholder
+        size = 40
+    }
+
+    craftsmen = {
+        culture = north_german
+        religion = placeholder
+        size = 190
+    }
+
+    farmers = {
+        culture = north_german
+        religion = placeholder
+        size = 2400
+    }
+}
+3257 = {
+    artisans = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 375
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 575
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = placeholder
+        size = 550
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 2250
+    }
+
+    craftsmen = {
+        culture = dutch
+        religion = placeholder
+        size = 2250
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 825
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 30525
+    }
+
+    clergymen = {
+        culture = north_german
+        religion = placeholder
+        size = 40
+    }
+
+    craftsmen = {
+        culture = north_german
+        religion = placeholder
+        size = 190
+    }
+
+    farmers = {
+        culture = north_german
+        religion = placeholder
+        size = 2400
+    }
+}
+#Friesland-Groningen Region : 713800
+#Groningen (186600/46650 POPS)
+383 = {
+    artisans = {
+        culture = ashkenazi
+        religion = placeholder
+        size = 375
+    }
+
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    officers = {
+        culture = dutch
+        religion = placeholder
+        size = 225
+    }
+
+    bureaucrats = {
+        culture = dutch
+        religion = placeholder
+        size = 6000
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 300
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 10500
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 6000
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 53175
+    }
+
+    labourers = {
+        culture = north_german
+        religion = placeholder
+        size = 1650
+    }
+}
+#Zwolle (238000/59500 POPS)
+384 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 375
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 225
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 2925
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 825
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 32100
+    }
+
+    artisans = {
+        culture = north_german
+        religion = placeholder
+        size = 75
+    }
+
+    farmers = {
+        culture = north_german
+        religion = placeholder
+        size = 675
+    }
+}
+3256 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 375
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 225
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 2925
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 825
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 32100
+    }
+
+    artisans = {
+        culture = north_german
+        religion = placeholder
+        size = 75
+    }
+
+    farmers = {
+        culture = north_german
+        religion = placeholder
+        size = 675
+    }
+}
+#Leeuwarden (209200/52300 POPS)
+385 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 412
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 9000
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 67087
+    }
+}
+#Assen (80000/20000 POPS)
+386 = {
+    aristocrats = {
+        culture = dutch
+        religion = placeholder
+        size = 225
+    }
+
+    clergymen = {
+        culture = dutch
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    soldiers = {
+        culture = dutch
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = dutch
+        religion = placeholder
+        size = 25125
+    }
+
+    farmers = {
+        culture = north_german
+        religion = placeholder
+        size = 1650
+    }
+}
+
+
+# two earths copies
+3672 = {
+    clergymen = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 165
+    }
+
+    clerks = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 165
+    }
+
+    craftsmen = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 1485
+    }
+
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 9735
+    }
+
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 865
+    }
+
+    officers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 83
+    }
+
+    bureaucrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 13871
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 952
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 17338
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 17338
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 17338
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 15778
+    }
+
+    clerks = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 171
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 6760
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 102650
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 171
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 5026
+    }
+}
+
+3673 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1298
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1081
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 17338
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 11616
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 80918
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 2062
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 135465
+    }
+
+    craftsmen = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 330
+    }
+
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 2145
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 1906
+    }
+}
+
+3674 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 381
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 17338
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1732
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1732
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 42523
+    }
+}
+
+3675 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 345
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 2947
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 64676
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 258
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 1906
+    }
+}
+
+3676 = {
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 412
+    }
+
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 691
+    }
+
+    officers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 83
+    }
+
+    bureaucrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 865
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 3725
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 188714
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 83
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 258
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 5199
+    }
+}
+
+3677 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 345
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 6500
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    labourers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 60196
+    }
+}
+
+3678 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 345
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 6934
+    }
+
+    clerks = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 345
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 6934
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 52624
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = catholic
+        size = 1906
+    }
+}
+
+3679 = {
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 412
+    }
+
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 662
+    }
+
+    bureaucrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 635
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 432
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 2598
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 2598
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 907
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 35285
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = protestant
+        size = 44
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = protestant
+        size = 209
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 2640
+    }
+}
+
+5484 = {
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 412
+    }
+
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 662
+    }
+
+    bureaucrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 635
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 432
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 2598
+    }
+
+    craftsmen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 2598
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 907
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 35285
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = protestant
+        size = 44
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = protestant
+        size = 209
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 2640
+    }
+}
+
+3680 = {
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = jewish
+        size = 412
+    }
+
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    officers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 258
+    }
+
+    bureaucrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 6934
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 345
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 12136
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 6600
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 61467
+    }
+
+    labourers = {
+        culture = rheinish
+        religion = protestant
+        size = 1815
+    }
+}
+
+3681 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 432
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 258
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 3379
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 907
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 37106
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = protestant
+        size = 82
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 742
+    }
+}
+
+5483 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 432
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 258
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 3379
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 907
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 37106
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = protestant
+        size = 82
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 742
+    }
+}
+
+3682 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 518
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 474
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 10401
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 77549
+    }
+}
+
+3683 = {
+    aristocrats = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 258
+    }
+
+    clergymen = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 171
+    }
+
+    artisans = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1906
+    }
+
+    soldiers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 1815
+    }
+
+    farmers = {
+        culture = alternate_dutch
+        religion = protestant
+        size = 29042
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 1815
+    }
+}

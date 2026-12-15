@@ -1,0 +1,1153 @@
+#Schweiz Region (1388000)
+#Zurich (560000/140000 POPS)
+603 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 450
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 1300
+	}
+
+	capitalists = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 400
+	}
+
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 9800
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 3300
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 73650
+	}
+
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 250
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 500
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 200
+	}
+
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 5000
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 1900
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 41150
+	}
+}
+#Basel (272000/68000 POPS)
+604 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 150
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 275
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 135
+	}
+
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 3500
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 2250
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 30690
+	}
+
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 150
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 250
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 130
+	}
+
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 1500
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 1900
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 24800
+	}
+}
+#Bern (352000/88000 POPS)
+605 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 450
+	}
+
+	officers = {
+		culture = swiss
+		religion = placeholder
+		size = 350
+	}
+
+	bureaucrats = {
+		culture = swiss
+		religion = placeholder
+		size = 800
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 625
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 275
+	}
+
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 7000
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 3500
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 74300
+	}
+}
+#Lucerne (204000/51000 POPS)
+606 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 175
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 450
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 2500
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+	
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 2900
+	}
+	
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 42725
+	}
+
+}
+#Vaud & Valais Region (444000)
+#Geneva (316000/79000 POPS)
+607 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 200
+	}
+
+	bureaucrats = {
+		culture = swiss
+		religion = placeholder
+		size = 120
+	}
+
+	officers = {
+		culture = swiss
+		religion = placeholder
+		size = 60
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 300
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 3000
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+	
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 2500
+	}
+	
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 35720
+	}
+
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 300
+	}
+
+	bureaucrats = {
+		culture = swiss
+		religion = placeholder
+		size = 80
+	}
+
+	officers = {
+		culture = swiss
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 350
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 3000
+	}
+
+	clerks = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+	
+	craftsmen = {
+		culture = swiss
+		religion = placeholder
+		size = 1500
+	}
+	
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 29630
+	}
+}
+#Neuchatel (56000/14000 POPS)
+608 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 125
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 3000
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 150
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 10625
+	}
+}
+#Sitten (72000/18000) POPS
+609 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 150
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 175
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 15675
+	}
+
+}
+#Ticino & Grisons Region (188000)
+#Lugano (108000/27000 POPS)
+2568 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 250
+	}
+
+	bureaucrats = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+
+	officers = {
+		culture = swiss
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 275
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 1250
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 24075
+	}
+}
+#Chur (80000/20000 POPS)
+611 = {
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 100
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 275
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 650
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 11275
+	}
+
+	aristocrats = {
+		culture = swiss
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = swiss
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = swiss
+		religion = placeholder
+		size = 350
+	}
+
+	soldiers = {
+		culture = swiss
+		religion = placeholder
+		size = 75
+	}
+
+	farmers = {
+		culture = swiss
+		religion = placeholder
+		size = 6475
+	}
+
+}
+
+# two earths copies
+3900 = {
+    aristocrats = {
+        culture = rheinish
+        religion = protestant
+        size = 534
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = protestant
+        size = 1547
+    }
+
+    capitalists = {
+        culture = rheinish
+        religion = protestant
+        size = 118
+    }
+
+    clerks = {
+        culture = rheinish
+        religion = protestant
+        size = 476
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = protestant
+        size = 11664
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = protestant
+        size = 3927
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = protestant
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 87660
+    }
+
+    aristocrats = {
+        culture = rheinish
+        religion = catholic
+        size = 297
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = catholic
+        size = 594
+    }
+
+    clerks = {
+        culture = rheinish
+        religion = catholic
+        size = 237
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = catholic
+        size = 5950
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = catholic
+        size = 2260
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = catholic
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = catholic
+        size = 48978
+    }
+}
+
+3901 = {
+    aristocrats = {
+        culture = rheinish
+        religion = protestant
+        size = 177
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = protestant
+        size = 326
+    }
+
+    clerks = {
+        culture = rheinish
+        religion = protestant
+        size = 160
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = protestant
+        size = 4165
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = protestant
+        size = 2677
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = protestant
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 36527
+    }
+
+    aristocrats = {
+        culture = rheinish
+        religion = catholic
+        size = 177
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = catholic
+        size = 297
+    }
+
+    clerks = {
+        culture = rheinish
+        religion = catholic
+        size = 153
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = catholic
+        size = 1784
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = catholic
+        size = 2260
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = catholic
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = catholic
+        size = 29518
+    }
+}
+
+3902 = {
+    aristocrats = {
+        culture = rheinish
+        religion = protestant
+        size = 534
+    }
+
+    officers = {
+        culture = rheinish
+        religion = protestant
+        size = 415
+    }
+
+    bureaucrats = {
+        culture = rheinish
+        religion = protestant
+        size = 952
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = protestant
+        size = 742
+    }
+
+    clerks = {
+        culture = rheinish
+        religion = protestant
+        size = 326
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = protestant
+        size = 8331
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = protestant
+        size = 4165
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = protestant
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 88434
+    }
+}
+
+3903 = {
+    aristocrats = {
+        culture = rheinish
+        religion = catholic
+        size = 207
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = catholic
+        size = 534
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = catholic
+        size = 2975
+    }
+
+    clerks = {
+        culture = rheinish
+        religion = protestant
+        size = 118
+    }
+
+    craftsmen = {
+        culture = rheinish
+        religion = catholic
+        size = 3451
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = catholic
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = catholic
+        size = 50851
+    }
+}
+
+3904 = {
+    aristocrats = {
+        culture = burgundian
+        religion = protestant
+        size = 200
+    }
+
+    bureaucrats = {
+        culture = burgundian
+        religion = protestant
+        size = 120
+    }
+
+    officers = {
+        culture = burgundian
+        religion = protestant
+        size = 60
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = protestant
+        size = 300
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = protestant
+        size = 3000
+    }
+
+    clerks = {
+        culture = burgundian
+        religion = protestant
+        size = 100
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = protestant
+        size = 2500
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = protestant
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = protestant
+        size = 35720
+    }
+
+    aristocrats = {
+        culture = burgundian
+        religion = catholic
+        size = 300
+    }
+
+    bureaucrats = {
+        culture = burgundian
+        religion = catholic
+        size = 80
+    }
+
+    officers = {
+        culture = burgundian
+        religion = catholic
+        size = 50
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = catholic
+        size = 350
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = catholic
+        size = 3000
+    }
+
+    clerks = {
+        culture = burgundian
+        religion = catholic
+        size = 100
+    }
+
+    craftsmen = {
+        culture = burgundian
+        religion = catholic
+        size = 1500
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = catholic
+        size = 1100
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = catholic
+        size = 29630
+    }
+}
+
+3905 = {
+    aristocrats = {
+        culture = burgundian
+        religion = protestant
+        size = 100
+    }
+
+    clergymen = {
+        culture = burgundian
+        religion = protestant
+        size = 125
+    }
+
+    artisans = {
+        culture = burgundian
+        religion = protestant
+        size = 3000
+    }
+
+    soldiers = {
+        culture = burgundian
+        religion = protestant
+        size = 150
+    }
+
+    farmers = {
+        culture = burgundian
+        religion = protestant
+        size = 10625
+    }
+}
+
+3906 = {
+    aristocrats = {
+        culture = provencal
+        religion = catholic
+        size = 145
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = catholic
+        size = 170
+    }
+
+    artisans = {
+        culture = provencal
+        religion = catholic
+        size = 1067
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = catholic
+        size = 1067
+    }
+
+    farmers = {
+        culture = provencal
+        religion = catholic
+        size = 15205
+    }
+
+    aristocrats = {
+        culture = provencal
+        religion = catholic
+        size = 5
+    }
+
+    clergymen = {
+        culture = provencal
+        religion = catholic
+        size = 5
+    }
+
+    artisans = {
+        culture = provencal
+        religion = catholic
+        size = 33
+    }
+
+    soldiers = {
+        culture = provencal
+        religion = catholic
+        size = 33
+    }
+
+    farmers = {
+        culture = provencal
+        religion = catholic
+        size = 470
+    }
+}
+
+5131 = {
+    aristocrats = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 250
+    }
+
+    bureaucrats = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 100
+    }
+
+    officers = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 50
+    }
+
+    clergymen = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 275
+    }
+
+    artisans = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 1250
+    }
+
+    soldiers = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 1100
+    }
+
+    farmers = {
+        culture = alternate_north_italian
+        religion = catholic
+        size = 24075
+    }
+}
+
+3907 = {
+    aristocrats = {
+        culture = rheinish
+        religion = catholic
+        size = 118
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = catholic
+        size = 326
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = catholic
+        size = 773
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = catholic
+        size = 1308
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = catholic
+        size = 13419
+    }
+
+    aristocrats = {
+        culture = rheinish
+        religion = protestant
+        size = 58
+    }
+
+    clergymen = {
+        culture = rheinish
+        religion = protestant
+        size = 58
+    }
+
+    artisans = {
+        culture = rheinish
+        religion = protestant
+        size = 415
+    }
+
+    soldiers = {
+        culture = rheinish
+        religion = protestant
+        size = 88
+    }
+
+    farmers = {
+        culture = rheinish
+        religion = protestant
+        size = 7705
+    }
+}

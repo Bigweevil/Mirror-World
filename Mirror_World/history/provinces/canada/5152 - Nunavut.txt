@@ -1,0 +1,11 @@
+
+trade_goods = grain
+life_rating = 25
+
+1836.1.2 = {
+	remove_core = DCB
+	owner = DNB
+	controller = DNB
+	add_core = DNB
+	colonial = 0
+}

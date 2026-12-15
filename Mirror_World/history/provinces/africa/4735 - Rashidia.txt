@@ -1,0 +1,6 @@
+owner = DMR
+controller = DMR
+add_core = DMR
+trade_goods = grain
+life_rating = 35
+

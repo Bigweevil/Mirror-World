@@ -1,0 +1,6 @@
+owner = DHD
+controller = DHD
+add_core = DHD
+trade_goods = grain
+life_rating = 35
+

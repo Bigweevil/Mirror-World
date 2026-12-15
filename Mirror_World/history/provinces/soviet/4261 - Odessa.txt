@@ -1,0 +1,10 @@
+owner = DCR
+controller = DCR
+add_core = DCR
+trade_goods = fish
+life_rating = 39
+naval_base = 1
+1861.1.1 = {
+	naval_base = 2
+}
+

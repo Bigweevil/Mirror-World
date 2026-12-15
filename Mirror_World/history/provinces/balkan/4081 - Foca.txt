@@ -1,0 +1,6 @@
+owner = DRO
+controller = DRO
+add_core = DRO
+trade_goods = coal
+life_rating = 35
+

@@ -1,0 +1,629 @@
+#Tunisia Region (1392000)  
+#under the rule of Tunisia in 1836  
+#Tunis (488000/122000 POPS) 
+1725 = {
+	aristocrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 2350
+	}
+
+	bureaucrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 350
+	}
+
+	officers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 325
+	}
+
+	clergymen = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1200
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 10000
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 10000
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 7500
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 4000
+	}
+
+	farmers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 76425
+	}
+
+	slaves = {
+		culture = afro_asiatic
+		religion = placeholder
+		size = 5000
+	}
+
+	clergymen = {
+		culture = sephardic
+		religion = placeholder
+		size = 75
+	}
+
+	artisans = {
+		culture = sephardic
+		religion = placeholder
+		size = 3725
+	}
+
+	artisans = {
+		culture = maltese
+		religion = placeholder
+		size = 500
+	}
+
+	artisans = {
+		culture = south_italian
+		religion = placeholder
+		size = 500
+	}
+}
+#Bizerte (268000/67000 POPS) 
+1726 = {
+	aristocrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1250
+	}
+
+	clergymen = {
+		culture = maghrebi
+		religion = placeholder
+		size = 675
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 3250
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 58575
+	}
+
+	slaves = {
+		culture = afro_asiatic
+		religion = placeholder
+		size = 2000
+	}
+
+	clergymen = {
+		culture = sephardic
+		religion = placeholder
+		size = 5
+	}
+
+	artisans = {
+		culture = sephardic
+		religion = placeholder
+		size = 245
+	}
+}
+#Gafsa (112000/28000 POPS) 
+1727 = {
+	aristocrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 450
+	}
+
+	clergymen = {
+		culture = maghrebi
+		religion = placeholder
+		size = 275
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1250
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 22025
+	}
+
+	slaves = {
+		culture = afro_asiatic
+		religion = placeholder
+		size = 3000
+	}
+}
+#Kairouan (228000/57000 POPS) 
+1728 = {
+	aristocrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 875
+	}
+
+	clergymen = {
+		culture = maghrebi
+		religion = placeholder
+		size = 400
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 2250
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 40225
+	}
+
+	slaves = {
+		culture = afro_asiatic
+		religion = placeholder
+		size = 12000
+	}
+
+	clergymen = {
+		culture = sephardic
+		religion = placeholder
+		size = 5
+	}
+
+	artisans = {
+		culture = sephardic
+		religion = placeholder
+		size = 245
+	}
+}
+#Tozeur (96000/24000 POPS) 
+1729 = {
+	aristocrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 350
+	}
+
+	clergymen = {
+		culture = maghrebi
+		religion = placeholder
+		size = 200
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 950
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 200
+	}
+
+	farmers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 17300
+	}
+
+	slaves = {
+		culture = afro_asiatic
+		religion = placeholder
+		size = 5000
+	}
+}
+#Gabes (200000/50000 POPS) 
+1730 = {
+	aristocrats = {
+		culture = maghrebi
+		religion = placeholder
+		size = 900
+	}
+
+	clergymen = {
+		culture = maghrebi
+		religion = placeholder
+		size = 400
+	}
+
+	artisans = {
+		culture = maghrebi
+		religion = placeholder
+		size = 2275
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 1100
+	}
+
+	farmers = {
+		culture = maghrebi
+		religion = placeholder
+		size = 40825
+	}
+
+	slaves = {
+		culture = afro_asiatic
+		religion = placeholder
+		size = 4000
+	}
+
+	clergymen = {
+		culture = sephardic
+		religion = placeholder
+		size = 10
+	}
+
+	artisans = {
+		culture = sephardic
+		religion = placeholder
+		size = 490
+	}
+
+}
+
+
+# two earths copies
+4762 = {
+    aristocrats = {
+        culture = alternate_catalan
+        religion = catholic
+        size = 2136
+    }
+
+    bureaucrats = {
+       culture = alternate_catalan
+        religion = catholic
+        size = 317
+    }
+
+    officers = {
+        culture = alternate_catalan
+        religion = catholic
+        size = 295
+    }
+
+    clergymen = {
+        culture = alternate_catalan
+        religion = catholic
+        size = 1091
+    }
+
+    artisans = {
+         culture = alternate_maghrebi
+        religion = sunni
+        size = 9095
+    }
+
+    artisans = {
+        culture = alternate_catalan
+	religion = catholic
+        size = 9095
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 6821
+    }
+
+    soldiers = {
+        culture = alternate_south_italian
+        religion = catholic
+        size = 5457
+    }
+
+    farmers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 69508
+    }
+
+    farmers = {
+        culture = alternate_catalan
+        religion = catholic
+        size = 4547
+    }
+
+    clergymen = {
+        culture = alternate_sephardic
+        religion = jewish
+        size = 67
+    }
+
+    artisans = {
+        culture = alternate_sephardic
+        religion = jewish
+        size = 3387
+    }
+
+    artisans = {
+        culture = alternate_south_italian
+        religion = catholic
+        size = 454
+    }
+
+    artisans = {
+        culture = alternate_south_italian
+        religion = catholic
+        size = 499
+    }
+}
+
+4763 = {
+    aristocrats = {
+        culture = alternate_catalan
+	religion = catholic
+        size = 1136
+    }
+
+    clergymen = {
+        culture = alternate_catalan
+	religion = catholic
+        size = 613
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 2955
+    }
+
+    soldiers = {
+        culture = alternate_catalan
+	religion = catholic
+        size = 1500
+    }
+
+    farmers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 53273
+    }
+
+    farmers = {
+        culture = alternate_catalan
+	religion = catholic
+        size = 1819
+    }
+
+    clergymen = {
+        culture = alternate_sephardic
+        religion = jewish
+        size = 4
+    }
+
+    artisans = {
+        culture = alternate_sephardic
+        religion = jewish
+        size = 222
+    }
+}
+
+4764 = {
+	aristocrats = {
+		culture = alternate_maghrebi
+		religion = sunni
+		size = 450
+	}
+
+	clergymen = {
+		culture = alternate_maghrebi
+		religion = sunni
+		size = 275
+	}
+
+	artisans = {
+		culture = alternate_maghrebi
+		religion = sunni
+		size = 1250
+	}
+
+	soldiers = {
+		culture = alternate_maghrebi
+		religion = sunni
+		size = 1100
+	}
+
+	farmers = {
+		culture = alternate_maghrebi
+		religion = sunni
+		size = 62025
+	}
+
+	slaves = {
+		culture = alternate_afro_asiatic
+		religion = animist
+		size = 3000
+	}
+}
+
+4765 = {
+    aristocrats = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 743
+    }
+
+    clergymen = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 340
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 1912
+    }
+
+    soldiers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 935
+    }
+
+    farmers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 34191
+    }
+
+    slaves = {
+        culture = alternate_maghrebi
+        religion = animist
+        size = 10200
+    }
+
+    clergymen = {
+        culture = alternate_maghrebi
+        religion = jewish
+        size = 4
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = jewish
+        size = 208
+    }
+}
+
+4766 = {
+    aristocrats = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 297
+    }
+
+    clergymen = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 170
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 807
+    }
+
+    soldiers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 170
+    }
+
+    farmers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 14705
+    }
+
+    slaves = {
+        culture = alternate_maghrebi
+        religion = animist
+        size = 4250
+    }
+}
+
+4767 = {
+    aristocrats = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 765
+    }
+
+    clergymen = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 340
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 1933
+    }
+
+    soldiers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 935
+    }
+
+    farmers = {
+        culture = alternate_maghrebi
+        religion = sunni
+        size = 34701
+    }
+
+    slaves = {
+        culture = alternate_maghrebi
+        religion = animist
+        size = 3400
+    }
+
+    clergymen = {
+        culture = alternate_maghrebi
+        religion = jewish
+        size = 8
+    }
+
+    artisans = {
+        culture = alternate_maghrebi
+        religion = jewish
+        size = 416
+    }
+}

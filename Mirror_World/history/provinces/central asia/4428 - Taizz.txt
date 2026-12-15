@@ -1,0 +1,6 @@
+owner = DYE
+controller = DYE
+add_core = DYE
+trade_goods = coffee
+life_rating = 35
+

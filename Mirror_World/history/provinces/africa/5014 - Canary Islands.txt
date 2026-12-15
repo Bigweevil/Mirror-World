@@ -1,0 +1,8 @@
+owner = DSP
+controller = DSP
+add_core = DSP
+trade_goods = fruit
+life_rating = 32
+naval_base = 1
+colonial = 2
+

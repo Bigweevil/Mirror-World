@@ -1,0 +1,25 @@
+#Gold Coast Region (268000) 
+#uncolonized in 1836
+#Accra (132000/33000 POPS) #Danish Tradepost in 1836  
+
+#Cape Coast (48000/12000 POPS) #British Tradepost in 1836 
+
+#Sekondi (88000/22000 POPS) #Dutch Tradepost in 1836  
+
+#Asante Region (680000) 
+#uncolonized in 1836/under the rule of Asante
+#Kumasi (312000/78000 POPS)  
+
+#Kintampo (148000/37000 POPS)  
+
+#Wa (160000/40000 POPS)  
+
+#Tamale (60000/15000 POPS)  
+
+#Togo Region (136000) #see Togo.txt for balance of region
+#uncolonized in 1836
+#Ho (100000/25000 POPS)  
+
+#uncolonized in 1836/under the rule of Asante
+#Yendi (36000/9000 POPS)  
+

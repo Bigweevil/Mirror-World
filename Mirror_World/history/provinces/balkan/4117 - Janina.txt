@@ -1,0 +1,7 @@
+owner = DVE
+controller = DVE
+add_core = DVE
+add_core = DGR
+trade_goods = coal
+life_rating = 36
+

@@ -1,0 +1,5632 @@
+province;red;green;blue;x;x
+1;204;229;152;Sitka;x
+2;204;179;153;Yakutat;x
+3;153;230;153;Kenai;x
+4;192;0;0;Dutch Harbor;x
+5;192;0;128;Unalakleet;x
+6;153;179;153;Whitehorse;x
+7;192;128;128;Dawson;x
+8;179;204;153;Ross River;x
+9;128;64;128;Fort Simpson;x
+10;64;128;128;Inuvik;x
+11;119;210;74;Echo Bay;x
+12;119;128;199;Reliance;x
+13;96;64;192;Vancouver;x
+14;201;169;171;Vancouver Island;x
+15;224;64;192;Prince Rupert;x
+16;224;192;192;Glenora;x
+17;0;64;128;Atlin;x
+18;153;230;204;Fort Saint John;x
+19;192;160;0;Prince George;x
+20;179;217;153;Kelowna;x
+21;179;166;153;Vernon;x
+22;192;160;128;Edmonton;x
+23;192;64;0;Athabaska Landing;x
+24;63;85;151;Jasper;x
+25;128;160;128;Banff;x
+26;0;224;0;Calgary;x
+27;81;141;79;Denwood;x
+28;122;120;79;Fort MacLeod;x
+29;128;224;0;Medicine Hat;x
+30;128;32;64;Regina;x
+31;192;96;0;Stanley;x
+32;192;96;128;Prince Albert;x
+33;128;96;128;Asquith;x
+34;192;224;128;Saskatoon;x
+35;128;224;128;Maple Creek;x
+36;74;142;210;Winnipeg;x
+37;128;32;192;Churchill;x
+38;64;224;0;Indian Lakes;x
+39;192;224;0;Norway House;x
+40;122;143;170;Dauphin;x
+41;0;160;64;Brandon;x
+42;128;160;64;Pembina;x
+43;192;64;128;Arviat;x
+44;70;70;122;Echo Bay;x
+45;0;0;192;Baffin Island;x
+46;48;128;64;Toronto;x
+47;64;96;0;Fort Severn;x
+48;192;160;192;Fort Albany;x
+49;130;123;117;Dryden;x
+50;64;32;192;Thunder Bay;x
+51;48;128;192;Sault Ste Marie;x
+52;176;128;192;Sudbury;x
+53;176;0;64;Barrie;x
+54;0;96;64;Windsor;x
+55;176;128;64;Hamilton;x
+56;116;74;122;Kingston;x
+57;176;0;192;Ottawa;x
+58;208;64;192;Montreal;x
+59;176;210;74;Nitchequon;x
+60;128;224;64;Charles Fort;x
+61;128;224;192;Chicoutimi;x
+62;192;96;64;Sept-Iles;x
+63;48;0;192;Temiscaming;x
+64;240;192;128;Trois Rivieres;x
+65;176;192;192;Quebec City;x
+66;152;117;121;Sherbrooke;x
+67;240;64;192;Rimouski;x
+68;240;192;64;Fredericton;x
+69;112;64;192;Bathurst;x
+70;112;192;64;Prince Edward Island;x
+71;240;64;64;Halifax;x
+72;128;96;192;Truro;x
+73;192;96;192;Cape Breton Island;x
+74;209;215;159;Saint Johns;x
+75;16;160;0;Millertown;x
+76;0;96;192;Hopedale;x
+77;74;146;55;St Pierre & Miquelon;x
+78;0;160;0;Seattle;x
+79;32;192;192;Spokane;x
+80;160;64;192;Walla Walla;x
+81;128;160;0;Portland;x
+82;160;192;192;Baker City;x
+83;224;224;224;Klamath Falls;x
+84;16;128;128;San Francisco;x
+85;16;128;0;Eureka;x
+86;144;128;0;Sacramento;x
+87;144;128;128;Monterey;x
+88;134;75;69;Mariposa;x
+89;208;0;0;Los Angeles;x
+90;80;128;0;San Diego;x
+91;115;85;191;Boise;x
+92;64;32;128;Coeur D'Alene;x
+93;208;0;128;Pocatello;x
+94;109;100;92;Carson City;x
+95;16;192;0;Elko;x
+96;204;24;24;Las Vegas;x
+97;144;64;0;Salt Lake City;x
+98;86;118;81;Loa;x
+99;208;128;128;Moab;x
+100;16;64;128;Phoenix;x
+101;144;192;0;Flagstaff;x
+102;208;128;0;Tucson;x
+103;80;64;128;Santa Fe;x
+104;192;48;128;Albuquerque;x
+105;64;176;128;Las Cruces;x
+106;208;64;0;Denver;x
+107;80;192;0;Grand Junction;x
+108;208;192;0;Alamosa;x
+109;144;64;64;Pueblo;x
+110;16;192;128;Chyenne;x
+111;134;115;72;Cody;x
+112;144;192;128;Casper;x
+113;80;128;128;Bozeman;x
+114;192;32;128;Missoula;x
+115;0;96;128;Great Falls;x
+116;144;64;128;Billings;x
+117;208;0;192;Bismarck;x
+118;0;32;192;Minot;x
+119;80;128;192;Dickinson;x
+120;132;75;214;Sioux Falls;x
+121;208;128;192;Dupree;x
+122;94;120;119;Rapid City;x
+123;16;192;64;Omaha;x
+124;208;128;64;Alliance;x
+125;144;192;64;North Platte;x
+126;144;64;192;Topeka;x
+127;16;64;192;Goodland;x
+128;16;192;192;Wichita;x
+129;144;192;192;Oklahoma City;x
+130;122;112;123;Tahlequah;x
+131;192;48;64;Okmulgee;x
+132;128;48;64;Houston;x
+133;0;176;64;Austin;x
+134;128;176;192;Dallas;x
+135;0;176;192;Lubbock;x
+136;208;128;112;El Paso;x
+137;128;176;64;San Antonio;x
+138;0;48;192;Laredo;x
+139;76;108;123;New Orleans;x
+140;79;163;196;Baton Rouge;x
+141;192;240;128;Lake Charles;x
+142;192;112;128;Shreveport;x
+143;192;240;0;Little Rock;x
+144;64;112;128;Hot Springs;x
+145;64;240;0;Fayetteville;x
+146;208;0;64;St Louis;x
+147;208;64;128;Joplin;x
+148;80;192;128;Malden;x
+149;80;128;64;Jefferson City;x
+150;132;72;126;Kansas City;x
+151;144;128;192;Des Moines;x
+152;16;128;192;Oskaloosa;x
+153;144;0;192;Cedar Rapids;x
+154;74;95;122;Sioux City;x
+155;90;74;121;Minneapolis;x
+156;16;0;192;Granite Falls;x
+157;0;160;192;Moorehead;x
+158;208;192;128;Duluth;x
+159;208;192;64;Milwaukee;x
+160;208;64;64;Eau Claire;x
+161;128;160;192;Green Bay;x
+162;144;0;64;Madison;x
+163;16;128;64;Chicago;x
+164;80;192;64;Rockford;x
+165;128;96;0;Champaign;x
+166;64;160;128;Peoria;x
+167;144;128;64;Springfield;x
+168;0;160;128;Carbondale;x
+169;240;64;128;Indianapolis;x
+170;112;128;64;Evansville;x
+171;153;119;165;South Bend;x
+172;192;32;0;Fort Wayne;x
+173;112;192;0;Detroit;x
+174;148;215;186;Grand Rapids;x
+175;64;224;128;Saginaw;x
+176;240;192;0;Traverse City;x
+177;112;0;64;Marquette;x
+178;0;0;144;Cleveland;x
+179;112;64;0;Columbus;x
+180;208;192;192;Sandusky;x
+181;240;64;0;Dayton;x
+182;176;192;128;Cincinnati;x
+183;108;210;165;Marietta;x
+184;240;0;64;Louisville;x
+185;176;64;128;Lexington;x
+186;43;191;151;Bowling Green;x
+187;192;112;0;Paducah;x
+188;94;107;77;Nashville;x
+189;128;112;128;Memphis;x
+190;0;240;192;Knoxville;x
+191;163;206;188;Chattanooga;x
+192;0;240;128;Jackson;x
+193;128;240;128;Vicksburg;x
+194;64;112;0;Biloxi;x
+195;32;176;0;Montgomery;x
+196;0;240;0;Tuscaloosa;x
+197;128;112;0;Mobile;x
+198;160;48;0;Tallahassee;x
+199;192;240;64;St Augustine;x
+200;64;112;192;Tampa;x
+201;64;112;64;Atlanta;x
+202;192;112;64;Valdosta;x
+203;22;158;45;Bermuda;x
+204;64;240;64;Savannah;x
+205;226;240;64;Charleston;x
+206;0;112;192;Columbia;x
+207;0;112;64;Raleigh;x
+208;165;153;119;Winston-Salem;x
+209;128;112;192;Charlotte;x
+210;0;240;64;WIlmington;x
+211;192;176;192;Richmond;x
+212;240;0;128;Manassas;x
+213;48;64;128;Fredericksburg;x
+214;64;176;192;Norfolk;x
+215;176;192;0;Staunton;x
+216;192;112;192;Roanoke;x
+217;176;64;0;Wheeling;x
+218;48;192;0;Huntington;x
+219;240;128;0;Baltimore;x
+220;112;0;128;Washington;x
+221;112;128;128;Hagerstown;x
+222;112;128;0;Dover;x
+223;176;0;0;Philadelphia;x
+224;48;128;128;Scranton;x
+225;240;128;128;Williamsport;x
+226;192;192;128;Harrisburg;x
+227;108;73;77;Pittsburgh;x
+228;96;109;79;Erie;x
+229;161;75;78;Newark;x
+230;74;74;176;Trenton;x
+231;240;0;0;Atlantic City;x
+232;176;128;128;New York;x
+233;55;126;85;Long Island;x
+234;176;128;0;Albany;x
+235;48;0;128;Binghamton;x
+236;112;192;128;Buffalo;x
+237;48;128;0;Rochester;x
+238;176;0;128;Syracuse;x
+239;237;199;218;Watertown;x
+240;66;212;150;Plattsburgh;x
+241;48;64;192;Hartford;x
+242;147;154;206;Providence;x
+243;165;142;210;Boston;x
+244;210;142;210;New Bedford;x
+245;176;64;192;Pittsfield;x
+246;176;192;64;Burlington;x
+247;48;192;64;Concord;x
+248;176;64;64;Lewiston;x
+249;110;117;123;Bangor;x
+250;240;128;192;Caribou;x
+251;192;128;64;Nuuk;x
+252;128;64;64;Iceland;x
+253;139;119;144;Faroe Islands;x
+254;104;142;121;Belfast;x
+255;160;96;64;Londonderry;x
+256;32;224;64;Armagh;x
+257;160;192;224;Donegal;x
+258;32;224;192;Galway;x
+259;160;96;192;Sligo;x
+260;224;96;64;Cork;x
+261;160;224;192;Limerick;x
+262;150;146;121;Waterford;x
+263;160;224;64;Dublin;x
+264;32;96;192;Kildare;x
+265;96;224;64;Wexford;x
+266;160;224;0;Aberdeen;x
+267;32;224;0;Inverness;x
+268;32;96;128;Dundee;x
+269;160;224;128;Edinburgh;x
+270;160;96;128;Stirling;x
+271;32;224;128;Glasgow;x
+272;54;56;131;Dumfries;x
+273;32;32;192;Cardiff;x
+274;160;160;64;Cardigan;x
+275;32;160;64;Llandrindod;x
+276;160;32;64;Holyhead;x
+277;96;224;0;Liverpool;x
+278;224;224;0;Manchester;x
+279;224;96;0;Carlisle;x
+280;96;96;0;Newcastle On Tyne;x
+281;224;96;128;Hull;x
+282;96;96;128;Leeds;x
+283;134;176;33;Sheffield;x
+284;32;160;192;Birmingham;x
+285;101;97;124;Chester;x
+286;160;33;176;Shrewesbury;x
+287;96;32;192;Coventry;x
+288;224;224;128;Nottingham;x
+289;160;160;192;Leicester;x
+290;96;224;128;Lincoln;x
+291;140;102;123;Cambridge;x
+292;224;32;64;Ipswich;x
+293;96;160;64;Chelmsford;x
+294;96;224;192;Oxford;x
+295;224;160;64;St Albans;x
+296;224;32;192;Bristol;x
+297;96;96;192;Salisbury;x
+298;224;224;64;Bath;x
+299;96;160;192;Plymouth;x
+300;224;224;192;London;x
+301;98;89;147;Canterbury;x
+302;128;0;32;Brighton;x
+303;224;96;192;Southampton;x
+304;19;114;99;Isle of Man;x
+305;192;64;192;Trondheim;x
+306;192;192;192;Bodo;x
+307;97;128;128;Hammerfest;x
+308;64;64;192;Alesund;x
+309;224;128;32;Bergen;x
+310;251;103;124;Christiansand;x
+311;96;1;32;Skien;x
+312;96;128;32;Drammen;x
+313;192;65;224;Christiania;x
+314;32;128;160;Hamar;x
+315;96;0;160;Lillehammer;x
+316;149;161;84;Frederiksstad;x
+317;97;192;97;Gavle;x
+318;224;128;1;Sundsvall;x
+319;65;192;192;Ostersund;x
+320;97;1;128;Umea;x
+321;223;0;128;Lulea;x
+322;96;64;96;Stockholm;x
+323;160;1;160;Falun;x
+324;196;128;165;Uppsala;x
+325;192;192;224;Norrkoping;x
+326;1;1;160;Vasteras;x
+327;248;228;0;Orebro;x
+328;160;128;33;Karlstad;x
+329;65;192;224;Gothenburg;x
+330;160;1;32;Boras;x
+331;33;192;224;Gotland;x
+332;64;64;223;Kalmar;x
+333;65;192;97;Vaxjo;x
+334;192;65;97;Malmo;x
+335;192;192;97;Karlskrona;x
+336;101;124;82;Oulu;x
+337;160;192;0;Kajaani;x
+338;224;128;128;Tornio;x
+339;32;128;1;Viipuri;x
+340;74;100;99;Kotka;x
+341;64;192;64;Mikkeli;x
+342;160;65;128;Kuopio;x
+343;224;192;224;Helsinki;x
+344;97;192;224;Hameenlinna;x
+345;224;65;224;Turku;x
+346;33;65;128;Vaasa;x
+347;121;211;121;Tampere;x
+348;224;65;97;Aland Islands;x
+349;128;160;33;Reval;x
+350;1;160;33;Narva;x
+351;1;33;160;Parnu;x
+352;191;96;96;Dorpat;x
+353;96;64;224;Kuressaare;x
+354;0;160;160;Riga;x
+355;128;33;160;Valmiera;x
+356;191;32;96;Daugavpils;x
+357;1;224;33;Jelgava;x
+358;128;97;33;Ventspils;x
+359;74;142;93;Liepaja;x
+360;65;224;97;Vilnius;x
+361;1;97;160;Kaunas;x
+362;0;224;160;Marijampole;x
+363;168;255;81;Panevezys;x
+364;192;160;160;Siauliai;x
+365;128;96;160;Palanga;x
+366;128;65;224;Aarhus;x
+367;0;191;223;Aalborg;x
+368;148;70;143;Ribe;x
+369;128;65;96;Kiel;x
+370;0;192;96;Flensburg;x
+371;128;192;97;Abenra;x
+372;128;192;224;Copenhagen;x
+373;116;112;139;Odense;x
+374;144;0;224;Bornholm;x
+375;119;119;50;Amsterdam;x
+376;128;192;160;Rotterdam;x
+377;192;64;33;Utrecht;x
+378;1;192;160;Middelburg;x
+379;192;192;160;Eindhoven;x
+380;76;72;148;Breda;x
+381;0;0;223;Maastricht;x
+382;65;192;160;Arnhem;x
+383;192;192;33;Groningen;x
+384;192;65;160;Zwolle;x
+385;65;192;33;Leeuwarden;x
+386;65;65;160;Assen;x
+387;1;128;97;Brussels;x
+388;1;65;160;Bruges;x
+389;128;65;160;Ghent;x
+390;128;0;96;Antwerp;x
+391;128;128;97;Hasselt;x
+392;145;101;116;Namur;x
+393;128;128;160;Tournai;x
+394;176;160;192;Charleroi;x
+395;239;32;64;Liege;x
+396;72;111;106;Spa;x
+397;81;128;160;Luxembourg;x
+398;208;1;160;Arlon;x
+399;160;160;128;Lille;x
+400;224;160;192;Dunkirk;x
+401;16;96;0;Arras;x
+402;16;160;192;Amiens;x
+403;112;64;160;Laon;x
+404;112;192;32;Cambrai;x
+405;239;191;32;Charleville;x
+406;239;0;223;Troyes;x
+407;112;0;96;Chaumont;x
+408;239;64;160;Chalons;x
+409;110;72;145;Strasbourg;x
+410;176;0;224;Colmar;x
+411;176;128;224;Nancy;x
+412;240;192;160;Metz;x
+413;112;191;160;Verdun;x
+414;48;128;224;Epinal;x
+415;144;32;192;Rouen;x
+416;176;96;128;Evreux;x
+417;16;32;192;Alencon;x
+418;144;160;64;Caen;x
+419;183;142;84;Channel Islands;x
+420;208;224;128;Brest;x
+421;85;96;126;St Brieuc;x
+422;144;32;64;Vannes;x
+423;112;96;0;Nantes;x
+424;16;160;64;Rennes;x
+425;144;96;0;Paris;x
+426;144;160;192;Chartres;x
+427;112;128;223;Melun;x
+428;240;128;96;Dijon;x
+429;112;0;224;Auxerre;x
+430;240;128;224;Moulins;x
+431;109;120;150;Macon;x
+432;240;0;96;Besancon;x
+433;112;128;96;Lons;x
+434;80;160;64;Angers;x
+435;48;224;128;Laval;x
+436;176;224;128;Le Mans;x
+437;63;116;175;La Roche;x
+438;16;223;0;Orleans;x
+439;144;224;0;Bourges;x
+440;136;98;119;Blois;x
+441;208;32;64;Tours;x
+442;208;160;64;La Rochelle;x
+443;208;32;192;Poitiers;x
+444;80;32;192;Angouleme;x
+445;48;96;0;Limoges;x
+446;80;160;192;Chateauroux;x
+447;176;96;0;Tulle;x
+448;112;192;96;Clermont-Ferrand;x
+449;240;192;96;Aurillac;x
+450;48;224;0;Cahors;x
+451;176;64;96;Lyon;x
+452;239;64;96;St Etienne;x
+453;112;64;96;Valence;x
+454;48;192;96;Grenoble;x
+455;48;96;128;Toulouse;x
+456;176;224;0;Montauban;x
+457;16;96;64;Foix;x
+458;240;160;128;Bordeaux;x
+459;112;160;128;Mont de Marsan;x
+460;240;32;128;Pau;x
+461;144;96;128;Montpellier;x
+462;16;96;128;Rodez;x
+463;207;159;191;Carcassone;x
+464;16;96;192;Perpignan;x
+465;107;75;164;Annency;x
+466;208;0;224;Chambery;x
+467;49;192;223;Marseilles;x
+468;176;192;224;Avignon;x
+469;176;64;224;Digne;x
+470;48;64;224;Toulon;x
+471;176;192;96;Frejus;x
+472;80;128;224;Nice;x
+473;239;64;32;Corsica;x
+474;208;224;64;La Coruna;x
+475;80;96;192;Oviedo;x
+476;80;224;64;Vigo;x
+477;208;96;192;Leon;x
+478;240;160;0;Santander;x
+479;112;160;0;Burgos;x
+480;80;224;192;Valladolid;x
+481;240;32;0;Soria;x
+482;176;32;0;Salamanca;x
+483;112;32;0;Avila;x
+484;0;144;32;Badajoz;x
+485;80;96;0;Almendralejo;x
+486;48;160;0;Caceres;x
+487;48;32;128;Madrid;x
+488;176;160;128;Siguenza;x
+489;176;160;0;Toledo;x
+490;176;32;128;Cuenca;x
+491;128;16;160;Ciudad Real;x
+492;112;32;128;BIlbao;x
+493;16;224;192;Pamplona;x
+494;158;201;184;Logrono;x
+495;80;96;64;Zaragoza;x
+496;144;96;192;Huesca;x
+497;48;160;128;Teruel;x
+498;224;192;32;Barcelona;x
+499;17;224;65;Gerona;x
+500;144;96;64;Lerida;x
+501;177;233;121;Tarragona;x
+502;96;240;128;Balearic Islands;x
+503;143;223;128;Valencia;x
+504;208;96;64;Castellon;x
+505;223;239;128;Alicante;x
+506;113;21;139;Cartagena;x
+507;98;104;120;Murcia;x
+508;160;48;64;Albacete;x
+509;128;16;32;Seville;x
+510;128;144;32;Cordoba;x
+511;208;96;0;Huelva;x
+512;78;84;100;Cadiz;x
+513;160;176;64;Granada;x
+514;32;48;192;Malaga;x
+515;32;176;64;Almeria;x
+516;0;16;160;Jaen;x
+517;188;110;211;Gibraltar;x
+518;208;160;0;Oporto;x
+519;208;224;192;Vila Real;x
+520;48;32;163;Covilha;x
+521;208;160;128;Lisbon;x
+522;80;160;0;Coimbra;x
+523;208;32;0;Abrantes;x
+524;84;81;100;Setubal;x
+525;235;169;53;Evora;x
+526;160;112;128;Beja;x
+527;32;112;128;Faro;x
+528;88;114;151;Hamburg;x
+529;224;0;160;Lauenburg;x
+530;96;128;159;Lubeck;x
+531;65;128;97;Stade;x
+532;192;128;224;Luneburg;x
+533;104;190;102;Heligoland;x
+534;105;75;145;Hanover;x
+535;191;0;223;Nienburg;x
+536;33;128;224;Brunswick;x
+537;160;1;224;Gottingen;x
+538;77;98;160;Osnabruck;x
+539;192;128;97;Bremen;x
+540;192;1;97;Oldenburg;x
+541;65;1;224;Cloppenburg;x
+542;128;128;224;Lingen;x
+543;120;75;142;Emden;x
+544;224;128;160;Schwerin;x
+545;224;65;160;Neustrelitz;x
+546;25;174;25;Stettin;x
+547;160;65;33;Swinemunde;x
+548;86;116;82;Stralsund;x
+549;131;177;168;Berlin;x
+550;160;64;160;Prenzlau;x
+551;97;192;160;Pritzwalk;x
+552;223;64;32;Cottbus;x
+553;160;128;224;Magdeburg;x
+554;97;128;97;Erfurt;x
+555;138;68;140;Dessau;x
+556;207;93;142;Halle;x
+557;224;192;160;Stendal;x
+558;121;83;104;Dresden;x
+559;175;223;191;Leipzig;x
+560;49;224;192;Chemnitz;x
+561;81;192;33;Weimar;x
+562;208;192;33;Gotha;x
+563;81;65;160;Meiningen;x
+564;17;192;160;Frankfurt;x
+565;144;192;160;Wiesbaden;x
+566;192;128;32;Kassel;x
+567;139;124;103;Giessen;x
+568;208;65;33;Fulda;x
+569;49;128;97;Mannheim;x
+570;144;192;32;Mainz;x
+571;17;192;33;Kaiserlautern;x
+572;208;128;160;Trier;x
+573;144;64;32;Saarbrucken;x
+574;93;122;104;Kreuznach;x
+575;81;128;33;Cologne;x
+576;131;75;102;Aachen;x
+577;128;1;224;Kleves;x
+578;33;1;224;Dusseldorf;x
+579;81;1;160;Koblenz;x
+580;160;128;97;Dortmund;x
+581;1;128;224;Munster;x
+582;33;128;97;Minden;x
+583;65;128;33;Siegen;x
+584;65;1;160;Korbach;x
+585;159;0;96;Detmold;x
+586;176;1;96;Karlsruhe;x
+587;176;128;97;Freiburg;x
+588;174;186;42;Konstanz;x
+589;17;128;96;Stuttgart;x
+590;16;0;96;Heilbronn;x
+591;143;0;96;Tubingen;x
+592;112;74;95;Augsburg;x
+593;219;184;76;Ulm;x
+594;144;128;96;Sigmaringen;x
+595;208;192;160;Nuremburg;x
+596;144;64;160;Aschaffenburg;x
+597;81;192;160;Wurzburg;x
+598;208;65;160;Bayreuth;x
+599;176;1;33;Munich;x
+600;176;128;33;Landshut;x
+601;49;128;33;Ingolstadt;x
+602;49;1;160;Regensburg;x
+603;126;75;134;Zurich;x
+604;144;128;224;Basel;x
+605;80;128;96;Bern;x
+606;208;1;97;Lucern;x
+607;208;128;96;Geneva;x
+608;17;127;224;Neuchatel;x
+609;144;65;224;Sitten;x
+610;166;238;251;Ponape;x
+611;144;192;224;Chur;x
+612;81;192;224;Innsbruck;x
+613;240;97;192;Salzburg;x
+614;208;192;224;Bregenz;x
+615;240;224;192;Lienz;x
+616;176;97;65;Graz;x
+617;17;1;160;Judenburg;x
+618;143;128;32;Klagenfurt;x
+619;49;97;65;Vienna;x
+620;17;128;160;Sankt Polten;x
+621;169;121;59;Krems;x
+622;144;1;160;Linz;x
+623;240;224;1;Sopron;x
+624;48;160;32;Eisenstadt;x
+625;113;224;65;Prague;x
+626;144;128;160;Hradec Kralove;x
+627;113;97;65;Karlsbad;x
+628;29;107;148;Aussig;x
+629;240;97;65;Plzen;x
+630;240;224;65;Budejovice;x
+631;239;96;128;Brno;x
+632;113;224;128;Olomouc;x
+633;81;97;97;Bratislava;x
+634;144;224;224;Trencin;x
+635;208;97;97;Nitra;x
+636;81;48;106;Banska Bystrica;x
+637;81;224;97;Kosice;x
+638;32;192;0;Roznava;x
+639;113;97;128;Zalaegerszeg;x
+640;207;32;32;Pecs;x
+641;81;224;224;Budapest;x
+642;113;95;93;Gyor;x
+643;207;223;223;Szekesfehevar;x
+644;176;33;33;Kaposvar;x
+645;132;97;101;Kecskemet;x
+646;208;97;224;Miskolc;x
+647;81;97;160;Oradea;x
+648;16;159;159;Debrecen;x
+649;144;160;160;Szeged;x
+650;80;96;223;Bekescsaba;x
+651;144;33;160;Szatmar;x
+652;144;224;33;Temesvar;x
+653;17;97;160;Resicabanya;x
+654;208;224;160;Cluj;x
+655;208;97;160;Gyulafehervar;x
+656;208;224;33;Deva;x
+657;81;224;160;Nagyszeben;x
+658;96;144;192;Hawaii;x
+659;48;96;96;Brasso;x
+660;175;96;159;Udvarhely;x
+661;176;97;97;Beszterce;x
+662;49;160;160;Cernauti;x
+663;0;167;244;Suceava;x
+664;176;224;32;Bucharest;x
+665;224;33;33;Tirgu Jiu;x
+666;81;224;33;Craiova;x
+667;224;163;33;Tirgoviste;x
+668;49;224;33;Braila;x
+669;33;100;224;Calarasi;x
+670;176;160;224;Iasi;x
+671;239;32;96;Botosani;x
+672;48;224;160;Bacau;x
+673;244;0;69;Galati;x
+674;176;97;33;Constanta;x
+675;217;224;33;Tulcea;x
+676;113;33;97;Chisinau;x
+677;138;202;155;Balti;x
+678;176;224;160;Izmail;x
+679;160;192;32;Kolberg;x
+680;128;1;160;Koslin;x
+681;96;191;32;Kustrin;x
+682;110;97;127;Breslau;x
+683;192;1;33;Liegnitz;x
+684;175;159;32;Oppeln;x
+685;94;144;145;Kattowitz;x
+686;177;200;76;Line Islands;x
+687;97;65;33;Gorlitz;x
+688;240;224;128;Troppau;x
+689;16;223;223;Tesin;x
+690;128;160;160;Danzig;x
+691;148;80;0;Tuchel;x
+692;1;128;160;Deutsch Krone;x
+693;122;96;97;Elbing;x
+694;65;160;33;Torun;x
+695;65;33;160;Konigsburg;x
+696;191;159;32;Allenstein;x
+697;192;32;160;Gumbinnen;x
+698;64;160;160;Memel;x
+699;33;65;160;Posen;x
+700;192;33;33;Bromberg;x
+701;65;224;160;Gniezno;x
+702;17;160;33;Lvov;x
+703;144;96;96;Krakow;x
+704;17;97;224;Novy Sacz;x
+705;144;224;96;Przemysl;x
+706;65;97;160;Warsaw;x
+707;128;159;96;Suwalki;x
+708;128;33;97;Plock;x
+709;0;159;96;Lomza;x
+710;87;126;228;Skierniewicz;x
+711;64;223;32;Siedlice;x
+712;192;97;160;Lodz;x
+713;96;0;223;Radom;x
+714;17;224;97;Tarnow;x
+715;81;160;224;Lublin;x
+716;208;160;224;Kielce;x
+717;192;224;160;Kalisz;x
+718;1;97;224;Minsk;x
+719;192;97;33;Bialystock;x
+720;208;128;224;Turin;x
+721;144;192;96;Aosta;x
+722;17;64;224;Novara;x
+723;17;192;97;Alessandria;x
+724;144;64;97;Genoa;x
+725;84;114;138;Savona;x
+726;208;64;96;Milan;x
+727;134;122;144;Bergamo;x
+728;80;192;96;Brescia;x
+729;176;1;160;Venice;x
+730;48;128;160;Verona;x
+731;176;128;160;Padua;x
+732;81;65;224;Treviso;x
+733;85;72;102;Udine;x
+734;208;191;96;Trent;x
+735;208;64;224;Bozen;x
+736;144;0;33;Trieste;x
+737;16;128;33;Gorizia;x
+738;112;1;32;Parma;x
+739;239;0;33;Modena;x
+740;240;128;33;Massa;x
+741;112;0;160;Bologna;x
+742;112;128;32;Ferrara;x
+743;240;0;160;Ravenna;x
+744;112;128;160;Florence;x
+745;106;118;98;Leghorn;x
+746;240;128;160;Lucca;x
+747;176;64;32;Siena;x
+748;176;192;32;Grosetto;x
+749;176;192;160;Rome;x
+750;176;64;160;Viterbo;x
+751;48;64;160;Perugia;x
+752;48;192;33;Ancona;x
+753;49;192;160;Aquila;x
+754;176;32;64;Naples;x
+755;64;144;160;Salerno;x
+756;48;32;159;Bari;x
+757;112;64;32;Foggia;x
+758;64;80;223;Brindisi;x
+759;192;16;32;Reggio di Calabria;x
+760;192;80;224;Catanzaro;x
+761;120;84;96;Potenza;x
+762;192;144;160;Palermo;x
+763;128;81;32;Messina;x
+764;0;208;32;Catania;x
+765;128;208;32;Cagliari;x
+766;48;160;64;Sassari;x
+767;49;224;65;Maribor;x
+768;176;224;64;Ljubljana;x
+769;48;96;191;Postojna;x
+770;176;97;192;Pola;x
+771;113;160;65;Zagreb;x
+772;112;223;0;Sisak;x
+773;240;33;192;Karlovac;x
+774;113;160;192;Senj;x
+775;18;77;115;Varadzin;x
+776;81;160;33;Bjelovar;x
+777;16;96;32;Pozega;x
+778;240;160;64;Fiume;x
+779;144;97;33;Osijek;x
+780;208;160;33;Split;x
+781;239;160;192;Zadar;x
+782;17;160;224;Dubrovnik;x
+783;81;160;160;Sarajevo;x
+784;240;97;1;Bihac;x
+785;80;32;159;Banja Luka;x
+786;208;160;160;Tuzla;x
+787;17;33;224;Foca;x
+788;144;33;224;Mostar;x
+789;208;33;160;Livno;x
+790;200;225;201;Kitwe;x
+791;144;33;97;Mitrovica;x
+792;98;105;152;Pancevo;x
+793;128;207;0;Vukovar;x
+794;16;160;96;Belgrade;x
+795;144;97;160;Bor;x
+796;144;160;97;Kragujevac;x
+797;237;186;32;Uzice;x
+798;208;33;224;Nis;x
+799;98;167;48;Leskovac;x
+800;68;110;132;Ulcinj;x
+801;160;0;176;Tahiti;x
+802;208;33;97;Pristina;x
+803;165;211;169;Prizren;x
+804;157;255;175;Novi Pazar;x
+805;112;160;224;Salonika;x
+806;17;224;160;Skopje;x
+807;224;17;139;Bitola;x
+808;240;160;224;Petrich;x
+809;208;97;33;Sofia;x
+810;205;210;55;Vidin;x
+811;181;87;87;Ruse;x
+812;113;160;160;Pleven;x
+813;232;213;156;Shumen;x
+814;240;160;160;Varna;x
+815;240;33;160;Plovdiv;x
+816;110;113;146;Stara Zagora;x
+817;113;33;160;Burgas;x
+818;49;96;33;Silistre;x
+819;144;224;160;Florina;x
+820;1;208;96;Grevena;x
+821;80;96;32;Edessa;x
+822;210;97;158;Polygyros;x
+823;112;32;32;Kavala;x
+824;128;80;224;Janina;x
+825;1;208;224;Arta;x
+826;75;121;202;Corfu;x
+827;64;80;96;Zante;x
+828;112;160;32;Edirne;x
+829;97;129;210;Xanthe;x
+830;240;32;32;Dedeagatch;x
+831;128;208;96;Larisa;x
+832;160;208;160;Volos;x
+833;230;232;104;Trikkala;x
+834;141;127;98;Athens;x
+835;70;95;141;Amfissa;x
+836;191;81;96;Lamia;x
+837;81;135;145;Missolonghi;x
+838;160;16;160;Khalkis;x
+839;96;208;32;Nafplion;x
+840;224;81;32;Corinth;x
+841;192;208;96;Kalamata;x
+842;97;229;126;Patras;x
+843;197;100;82;Chios;x
+844;33;144;160;Myteline;x
+845;96;144;160;Cyclades;x
+846;224;17;160;Dodecanese;x
+847;223;144;32;Chania;x
+848;96;16;160;Iraklion;x
+849;208;160;97;Tirana;x
+850;81;160;97;Shkoder;x
+851;199;113;224;Durres;x
+852;113;192;224;Vlore;x
+853;123;224;113;Gjirokaster;x
+854;1;81;33;Malta;x
+855;191;48;32;Nicosia;x
+856;121;104;94;Limassol;x
+857;64;176;32;Famagusta;x
+858;240;32;130;Kirklareli;x
+859;32;115;240;Gallipoli;x
+860;240;160;32;Istanbul;x
+861;48;160;96;Uskudar;x
+862;176;160;96;Izmit;x
+863;48;32;224;Bursa;x
+864;128;144;0;Balikesir;x
+865;176;32;224;Canakkale;x
+866;164;237;92;Afyon;x
+867;86;8;122;Kutahya;x
+868;48;160;224;Eskishehir;x
+869;32;80;32;Izmir;x
+870;160;144;160;Manisa;x
+871;96;16;32;Denizli;x
+872;224;144;160;Mugla;x
+873;235;152;243;Konya;x
+874;64;16;96;Burdur;x
+875;224;16;32;Antalya;x
+876;64;144;0;Ankara;x
+877;120;88;73;Amasya;x
+878;192;144;0;Kayseri;x
+879;64;16;128;Sivas;x
+880;192;16;0;Kastamonu;x
+881;240;64;224;Bolu;x
+882;0;16;128;Trabzon;x
+883;128;144;128;Sinop;x
+884;0;144;128;Giresun;x
+885;192;144;128;Kars;x
+886;0;144;0;Ardahan;x
+887;128;16;128;Erzurum;x
+888;192;16;128;Erzincan;x
+889;201;207;36;Malatya;x
+890;0;208;0;Van;x
+891;64;144;128;Bitlis;x
+892;195;60;15;Hakkari;x
+893;160;144;224;Diyarbakir;x
+894;33;17;224;Adana;x
+895;160;144;96;Mersin;x
+896;176;224;96;Marash;x
+897;122;22;121;Aleppo;x
+898;204;189;25;Antep;x
+899;102;83;128;Urfa;x
+900;224;17;96;Antioch;x
+901;166;177;76;Dayr al-Zour;x
+902;224;17;224;Damascus;x
+903;128;176;32;Homs;x
+904;224;144;96;Hama;x
+905;97;144;96;Latakia;x
+906;142;248;149;Suwayda;x
+907;0;48;160;Palmyra;x
+908;96;208;224;Amman;x
+909;194;180;131;Jerash;x
+910;224;208;224;Ruwayshid;x
+911;80;163;135;Maan;x
+912;236;202;199;Baalbeck;x
+913;199;236;203;Beirut;x
+914;96;16;224;Askaleh;x
+915;160;80;224;Sidon;x
+916;54;94;143;Acre;x
+917;224;80;96;Jerusalem;x
+918;201;203;192;Nablus;x
+919;96;80;96;Jaffa;x
+920;96;208;96;Gaza;x
+921;224;208;96;Beersheba;x
+922;224;80;224;Aqaba;x
+923;0;176;160;Mosul;x
+924;32;144;224;Arbil;x
+925;146;112;46;Kirkuk;x
+926;32;80;96;Baghdad;x
+927;160;80;96;Samarra;x
+928;224;144;224;Mendeli;x
+929;32;208;96;Karbala;x
+930;29;127;94;Kut;x
+931;96;144;224;Rutbah;x
+932;128;112;96;Basra;x
+933;32;80;224;Nasiriyya;x
+934;160;208;96;Najaf;x
+935;0;240;96;Kuwait;x
+936;64;96;32;Grodno;x
+937;191;223;32;Brest-Litovsk;x
+938;128;224;160;Lida;x
+939;224;97;118;Baranovichi;x
+940;65;97;97;Pinsk;x
+941;128;224;97;Slutsk;x
+942;128;223;223;Mozyr;x
+943;192;223;96;Smolensk;x
+944;1;224;97;Orsha;x
+945;192;160;224;Vitebsk;x
+946;1;97;97;Polotsk;x
+947;128;97;97;Pastavy;x
+948;65;160;224;Mogilev;x
+949;128;97;224;Gomel;x
+950;208;224;97;Uzgorord;x
+951;143;159;32;Stryi;x
+952;176;33;160;Ternopil;x
+953;126;221;158;Stanislavov;x
+954;240;224;33;Vinnitsa;x
+955;113;97;160;Proskorov;x
+956;113;224;160;Rovne;x
+957;224;1;224;Kovel;x
+958;1;224;224;Kiev;x
+959;17;33;160;Korosten;x
+960;240;97;160;Zhitomir;x
+961;114;98;145;Cherkassy;x
+962;224;128;97;Chernigov;x
+963;113;65;224;Poltava;x
+964;49;224;224;Simferopol;x
+965;239;96;32;Cherson;x
+966;112;96;96;Kerch;x
+967;176;223;223;Sevastopol;x
+968;113;97;33;Odessa;x
+969;113;224;33;Pervomaisk;x
+970;176;33;97;Nikolaev;x
+971;240;224;160;Krivoy Rog;x
+972;113;224;97;Ekaterinoslav;x
+973;240;97;97;Melitopol;x
+974;113;224;224;Kramatorsk;x
+975;112;32;223;Yuzovka;x
+976;240;224;97;Mariopol;x
+977;192;224;224;Kursk;x
+978;240;97;224;Kharkov;x
+979;128;81;128;Rostov;x
+980;113;97;224;Luhansk;x
+981;131;84;82;Archangel;x
+982;160;64;0;Petsamo;x
+983;33;192;128;Kandalaksha;x
+984;160;192;128;Kostomushka;x
+985;207;181;75;Mezen;x
+986;160;0;64;Naryn Mar;x
+987;32;128;64;Ust Sysolsk;x
+988;224;64;0;Povyents;x
+989;96;65;128;Vologda;x
+990;223;64;128;Kotlas;x
+991;224;192;128;Uglich;x
+992;64;32;223;Belozersk;x
+993;160;128;0;Vyterga;x
+994;1;160;224;St Petersburg;x
+995;108;110;122;Petrozavorsk;x
+996;128;160;224;Luga;x
+997;143;121;233;Gdov;x
+998;177;238;116;Tver;x
+999;160;160;33;Rzhev;x
+1000;223;191;96;Staritsa;x
+1001;224;32;32;Yaroslavl;x
+1002;4;93;10;Manzhouli;x
+1003;128;32;223;Novgorod;x
+1004;160;0;0;Tikhvin;x
+1005;64;160;96;Borovichi;x
+1006;0;32;224;Pskov;x
+1007;192;160;96;Velikiye Luki;x
+1008;224;160;33;Moscow;x
+1009;141;100;98;Borodino;x
+1010;160;33;32;Kaluga;x
+1011;160;32;160;Tula;x
+1012;33;33;160;Ryazan;x
+1013;97;33;160;Vladimir;x
+1014;32;160;32;Vyazma;x
+1015;192;32;224;Peremyshl;x
+1016;188;4;65;Bryansk;x
+1017;33;160;160;Orel;x
+1018;64;223;223;Belgorod;x
+1019;160;160;160;Voronets;x
+1020;96;160;160;Nizhni Novgorod;x
+1021;97;96;32;Penza;x
+1022;223;32;160;Ivanovo;x
+1023;192;192;64;Kostorma;x
+1024;96;192;128;Galich;x
+1025;97;97;160;Tambov;x
+1026;160;128;64;Perm;x
+1027;160;128;160;Vetluga;x
+1028;160;0;192;Vyatkha;x
+1029;32;128;192;Glasov;x
+1030;223;160;160;Kazan;x
+1031;32;96;32;Sarapol;x
+1032;160;96;32;Chistopol;x
+1033;33;223;33;Simbirsk;x
+1034;191;112;96;Samara;x
+1035;160;224;33;Syzran;x
+1036;1;80;64;Astrakhan;x
+1037;96;223;33;Saratov;x
+1038;65;144;192;Novo Uzensk;x
+1039;224;96;32;Tsaritsyn;x
+1040;128;81;64;Zarevka;x
+1041;128;16;64;Elitsa;x
+1042;160;96;160;Ufa;x
+1043;160;223;160;Busuluk;x
+1044;33;223;160;Orenburg;x
+1045;1;80;128;Migolinskaya;x
+1046;192;81;128;Chirskaya;x
+1047;0;208;128;Azov;x
+1048;128;208;128;Ekaterinodar;x
+1049;64;80;0;Novorossiysk;x
+1050;192;208;1;Stavropol;x
+1051;192;80;1;Adygei;x
+1052;192;16;64;Derbent;x
+1053;192;144;65;Gunib;x
+1054;65;208;128;Vladikavkaz;x
+1055;1;144;65;Grozny;x
+1056;64;80;128;Pyatigorsk;x
+1057;1;208;65;Kizylyar;x
+1058;35;0;220;Ekaterinburg;x
+1059;65;16;192;Chelyabinsk;x
+1060;223;224;160;Orsk;x
+1061;96;223;160;Tyumen;x
+1062;223;96;160;Berezov;x
+1063;173;34;110;Tomsk;x
+1064;35;36;110;Omsk;x
+1065;160;127;191;Surgut;x
+1066;104;1;74;Tobolsk;x
+1067;35;172;111;Kemerevo;x
+1068;126;76;76;Ulala;x
+1069;208;0;32;Yakutsk;x
+1070;224;1;65;Tunginskoye;x
+1071;224;128;65;Lazo;x
+1072;97;160;223;Okhotsk;x
+1073;97;128;192;Gizhiga;x
+1074;160;96;223;Petropavlovsk;x
+1075;104;34;110;Irkutsk;x
+1076;160;160;96;Chunskoye;x
+1077;35;34;255;Krasnoyarsk;x
+1078;105;155;146;Chita;x
+1079;96;160;96;Nerchinsk;x
+1080;160;160;223;Bauntovskiy;x
+1081;160;32;224;Yaksa;x
+1082;96;208;128;HaIshenwai;x
+1083;224;81;128;Boli;x
+1084;96;80;128;Utchan;x
+1085;160;208;0;Ulusamudan;x
+1086;223;160;96;Pogobi;x
+1087;32;16;192;Ootomari;x
+1088;96;17;64;Shumshu;x
+1089;224;160;224;Etorofu;x
+1090;155;198;155;Tblisi;x
+1091;240;224;223;Pasanauri;x
+1092;128;16;0;Kutaisi;x
+1093;192;207;128;Akhaltsikhe;x
+1094;1;17;65;Poti;x
+1095;64;208;1;Sukhumi;x
+1096;128;144;1;Batum;x
+1097;48;32;144;New Caledonia;x
+1098;128;80;0;Erivan;x
+1099;0;80;0;Gyumri;x
+1100;48;223;96;Kapan;x
+1101;49;97;224;Nakhichevan;x
+1102;0;143;191;Baku;x
+1103;191;209;89;Siyazen;x
+1104;128;144;191;Sheki;x
+1105;128;208;65;Ganja;x
+1106;128;144;64;Agdam;x
+1107;0;112;96;Lankaran;x
+1108;96;80;160;Tabriz;x
+1109;160;16;223;Khvoy;x
+1110;128;176;160;Urumia;x
+1111;204;166;63;Mahabad;x
+1112;191;48;223;Ardabil;x
+1113;192;176;224;Rasht;x
+1114;128;112;223;Noshehr;x
+1115;64;239;160;Sari;x
+1116;64;112;160;Gorgan;x
+1117;224;80;160;Kermanshah;x
+1118;128;240;96;Sanandaj;x
+1119;1;112;224;Ilam;x
+1120;94;75;130;Khoramabad;x
+1121;192;240;160;Tehran;x
+1122;192;176;96;Hamadan;x
+1123;65;176;224;Zanjan;x
+1124;64;48;224;Qazvin;x
+1125;65;176;96;Qom;x
+1126;192;112;160;Semnan;x
+1127;128;49;96;Isfahan;x
+1128;192;49;96;Arak;x
+1129;18;78;140;Kashan;x
+1130;192;112;32;Yazd;x
+1131;0;176;223;Ahvaz;x
+1132;128;176;96;Abadan;x
+1133;128;176;224;Dezful;x
+1134;128;48;223;Dehkord;x
+1135;128;240;160;Shiraz;x
+1136;1;48;224;Bushire;x
+1137;1;176;96;Yasuj;x
+1138;1;240;160;Kangan;x
+1139;64;112;32;Sirjan;x
+1140;128;240;32;Kerman;x
+1141;128;112;160;Lengeh;x
+1142;1;112;160;Bandar Abbas;x
+1143;202;204;73;Bam;x
+1144;179;62;34;Zahedan;x
+1145;1;240;32;Jask;x
+1146;65;49;160;Chabahar;x
+1147;192;176;32;Mashhad;x
+1148;192;240;224;Birjand;x
+1149;128;112;32;Sabzevar;x
+1150;1;112;33;Bojnurd;x
+1151;48;144;160;Mecca;x
+1152;187;52;25;Jidda;x
+1153;97;207;160;Medina;x
+1154;119;129;55;Tabuk;x
+1155;176;144;160;Abha;x
+1156;128;49;33;Kaf;x
+1157;176;208;160;Riyadh;x
+1158;0;176;33;Rafha;x
+1159;112;17;96;Halaban;x
+1160;176;17;160;Hail;x
+1161;176;17;96;Sharawrah;x
+1162;80;90;224;Bahrain;x
+1163;112;81;32;Qatif;x
+1164;70;134;38;Hufuf;x
+1165;239;80;32;Doha;x
+1166;112;81;159;Muscat;x
+1167;112;208;32;Abu Dhabi;x
+1168;240;208;33;Dubai;x
+1169;239;208;160;Suhar;x
+1170;193;189;82;Nizwa;x
+1171;239;80;160;Sur;x
+1172;112;208;160;Duqm;x
+1173;48;143;223;Mukalla;x
+1174;86;39;160;Salalah;x
+1175;176;16;223;Ghayda;x
+1176;176;144;224;Bayda;x
+1177;48;16;224;Socotra;x
+1178;229;223;59;Sana;x
+1179;49;65;144;Hodeida;x
+1180;176;143;96;Taizz;x
+1181;70;86;220;Qaraganda;x
+1182;192;144;192;Guryev;x
+1183;192;81;65;Aqtobe;x
+1184;69;223;220;Kokshetau;x
+1185;69;224;73;Yasi;x
+1186;34;155;0;Alma Ata;x
+1187;173;155;1;Semipalatinsk;x
+1188;160;150;149;Qaratal;x
+1189;89;155;157;Bishkek;x
+1190;44;81;151;Naryn;x
+1191;138;224;220;Khiva;x
+1192;65;80;64;Nukus;x
+1193;0;224;220;Kyzylorda;x
+1194;191;16;191;Aqtau;x
+1195;192;208;64;Tashkent;x
+1196;1;17;192;Dashhowuz;x
+1197;208;224;73;Shymkent;x
+1198;138;86;220;Bukhara;x
+1199;208;86;220;Samarkand;x
+1200;32;176;33;Qarshi;x
+1201;34;76;183;Khojand;x
+1202;173;52;37;Kokand;x
+1203;90;44;151;Osh;x
+1204;191;175;160;Ashkabad;x
+1205;128;17;192;Kizil Arvat;x
+1206;192;112;96;Merv;x
+1207;176;144;32;Kulob;x
+1208;66;176;32;Khorug;x
+1209;33;48;160;Kabul;x
+1210;160;48;160;Faizabad;x
+1211;96;176;160;Balkh;x
+1212;64;240;96;Herat;x
+1213;240;64;122;Bamyan;x
+1214;192;239;96;Farrah;x
+1215;64;240;224;Kandahar;x
+1216;64;240;89;Jalalabad;x
+1217;160;176;32;Ghazni;x
+1218;32;176;160;Peshawar;x
+1219;223;48;160;Quetta;x
+1220;64;112;224;Dalbandin;x
+1221;192;112;224;Kalat;x
+1222;64;112;96;Bela;x
+1223;185;67;175;Chitral;x
+1224;33;112;33;Srinagar;x
+1225;67;185;159;Gilgit;x
+1226;33;240;32;Leh;x
+1227;128;240;224;Lahore;x
+1228;224;49;33;Multan;x
+1229;185;67;89;Sialkot;x
+1230;160;176;160;Attock;x
+1231;112;105;64;Bahawalpur;x
+1232;143;84;64;Shahpur;x
+1233;160;112;32;Amritsar;x
+1234;160;240;160;Firuzapur;x
+1235;96;112;32;Simla;x
+1236;224;239;160;Delhi;x
+1237;224;112;32;Panipat;x
+1238;73;51;127;Dehra Dun;x
+1239;176;80;223;Meerut;x
+1240;97;240;160;Agra;x
+1241;97;112;160;Cawnpore;x
+1242;224;112;160;Lucknow;x
+1243;17;112;33;Allahabad;x
+1244;51;127;108;Fyzabad;x
+1245;208;176;160;Benares;x
+1246;160;49;96;Gorakhpur;x
+1247;33;176;96;Patna;x
+1248;80;176;160;Gaya;x
+1249;17;240;32;Kharswari;x
+1250;224;176;160;Bhagalpur;x
+1251;208;176;223;Calcutta;x
+1252;226;233;43;Darjeeling;x
+1253;239;80;96;Bardwan;x
+1254;17;112;96;Dacca;x
+1255;48;176;160;Rajshahi;x
+1256;111;17;112;Jessore;x
+1257;144;112;96;Chittagong;x
+1258;160;48;224;Gauhati;x
+1259;176;49;33;Imphal;x
+1260;96;48;223;Dibrugarh;x
+1261;208;49;160;Cuttack;x
+1262;160;168;224;Keunjahr;x
+1263;80;49;160;Sambalpur;x
+1264;224;240;33;Ajmer;x
+1265;96;49;160;Jaisalmer;x
+1266;224;176;32;Jodhpur;x
+1267;1;240;224;Bikaner;x
+1268;97;240;33;Jaipur;x
+1269;240;81;223;Udaipur;x
+1270;52;106;80;Gwalior;x
+1271;112;208;224;Indore;x
+1272;239;208;223;Bhopal;x
+1273;144;112;33;Chatarpur;x
+1274;208;176;33;Rewa;x
+1275;144;48;32;Jubulpore;x
+1276;16;176;33;Hoshangabad;x
+1277;208;49;32;Nagpur;x
+1278;116;86;71;Amarati;x
+1279;17;112;160;Jagdalpur;x
+1280;144;240;32;Raipur;x
+1281;81;176;33;Bilaspur;x
+1282;102;51;127;Raigarh;x
+1283;208;112;32;Hyderabad;x
+1284;144;176;160;Aurangabad;x
+1285;80;112;32;Nizamabad;x
+1286;80;240;32;Gulbarga;x
+1287;144;240;160;Warangal;x
+1288;112;80;96;Karachi;x
+1289;96;176;33;Sukkur;x
+1290;49;81;96;Umarkot;x
+1291;176;208;96;Ahmedabad;x
+1292;48;208;96;Rajkot;x
+1293;176;80;96;Mandvi;x
+1294;49;81;224;Patan;x
+1295;240;17;96;Baroda;x
+1296;49;208;224;Surat;x
+1297;176;208;224;Bombay;x
+1298;144;176;33;Nasik;x
+1299;144;49;160;Poona;x
+1300;17;176;160;Bijapur;x
+1301;17;49;160;Kolhapur;x
+1302;208;112;160;Belgaum;x
+1303;81;240;160;Goa;x
+1304;16;176;96;Madras;x
+1305;144;112;160;Vizagapatnam;x
+1306;17;240;160;Masulipatnam;x
+1307;207;240;32;Nellore;x
+1308;81;112;160;Kurnool;x
+1309;160;32;80;Tanjore;x
+1310;160;33;208;Madurai;x
+1311;32;160;80;Coimbatore;x
+1312;171;173;177;Pondicherry;x
+1313;144;48;96;Bangalore;x
+1314;42;96;179;Mysore;x
+1315;105;96;73;Chitaldroog;x
+1316;208;240;160;Mangalore;x
+1317;160;160;80;Calicut;x
+1318;33;33;208;Cochin;x
+1319;33;160;208;Trivandrum;x
+1320;176;48;160;Andaman Islands;x
+1321;160;160;208;Colombo;x
+1322;223;32;80;Jaffna;x
+1323;205;208;160;Kandy;x
+1324;96;32;80;Trincomalee;x
+1325;149;170;163;Maldives;x
+1326;33;48;96;Katmandu;x
+1327;96;80;33;Jumla;x
+1328;224;176;224;Tumlong;x
+1329;96;176;223;Thimpu;x
+1330;176;176;160;Rangoon;x
+1331;16;112;224;Bassein;x
+1332;177;51;48;Pegu;x
+1333;207;112;96;Toungoo;x
+1334;61;181;169;Ava;x
+1335;36;151;231;Kyaukse;x
+1336;57;113;57;Magwe;x
+1337;144;112;223;Prome;x
+1338;144;239;223;Taunggyi;x
+1339;144;239;96;Haka;x
+1340;116;116;41;Lashio;x
+1341;207;239;223;Putao;x
+1342;215;166;72;Myitkyina;x
+1343;208;239;96;Moulmein;x
+1344;149;142;153;Mergui;x
+1345;17;240;96;Sittwe;x
+1346;16;175;224;Bangkok;x
+1347;32;223;208;Lopburi;x
+1348;153;161;192;Nakhon Sawan;x
+1349;48;239;32;Sukothai;x
+1350;112;112;32;Nakhon Ratchasima;x
+1351;144;48;223;Prachinburi;x
+1352;33;96;207;Phuket;x
+1353;80;112;224;Ratchaburi;x
+1354;208;112;223;Nakhon Si Thammanet;x
+1355;80;112;96;Chiang Mai;x
+1356;176;176;32;Luangprabang;x
+1357;176;112;32;Vientiane;x
+1358;180;128;151;Udon Thani;x
+1359;92;48;112;Sisaket;x
+1360;49;48;160;Xiangabouli;x
+1361;176;239;32;Savannakhet;x
+1362;176;239;160;Satavan;x
+1363;48;239;160;Pakche;x
+1364;239;239;32;Oudong;x
+1365;239;112;32;Chanthaburi;x
+1366;112;240;33;Battambang;x
+1367;192;1;176;Kampot;x
+1368;112;112;160;Stongtreng;x
+1369;240;229;49;Hanoi;x
+1370;240;176;160;Haiphong;x
+1371;112;176;159;Cao Bang;x
+1372;240;49;160;Son La;x
+1373;159;112;176;Lang Son;x
+1374;48;112;32;Thanh Hoa;x
+1375;176;112;160;Hue;x
+1376;48;112;160;Vinh;x
+1377;239;48;96;Tourane;x
+1378;192;128;176;Pleiku;x
+1379;112;176;96;Quinhon;x
+1380;33;127;104;Saigon;x
+1381;0;192;176;Dongquai;x
+1382;64;128;176;Hatien;x
+1383;71;75;11;Vinhlong;x
+1384;192;1;48;Singapore;x
+1385;118;84;109;Johor Bahru;x
+1386;128;128;176;Malacca;x
+1387;200;76;76;Kuala Lumpur;x
+1388;8;103;59;Penang;x
+1389;128;0;176;Alor Setar;x
+1390;0;128;176;Kuantan;x
+1391;128;192;176;Kota Bahru;x
+1392;160;96;208;Pattani;x
+1393;128;1;112;Brunei;x
+1394;1;65;176;Kuching;x
+1395;128;65;176;Bintulu;x
+1396;118;54;70;Api;x
+1397;128;128;112;Sandakan;x
+1398;110;211;158;Jambi;x
+1399;143;188;244;Palembang;x
+1400;211;166;110;Inderagiri;x
+1401;96;33;208;Siak;x
+1402;145;176;1;Tanjungpinang;x
+1403;98;143;155;Lampung;x
+1404;122;77;200;Palakpinang;x
+1405;160;223;208;Banda Aceh;x
+1406;97;97;80;Medan;x
+1407;223;96;80;Tapaktuan;x
+1408;121;166;110;Padang;x
+1409;96;224;80;Sibolga;x
+1410;233;98;244;Bencoolen;x
+1411;224;160;240;Gunungsitoli;x
+1412;49;144;96;Aden;x
+1413;113;211;146;Batavia;x
+1414;160;223;239;Bogor;x
+1415;161;46;209;Cirebon;x
+1416;209;157;46;Yogyakarta;x
+1417;160;96;112;Semarang;x
+1418;32;96;239;Surabaya;x
+1419;32;223;112;Surakarta;x
+1420;160;96;240;Probolinggo;x
+1421;160;224;112;Madura;x
+1422;143;143;222;Muraleve;x
+1423;233;233;132;Banjarmasin;x
+1424;155;122;77;Pasir;x
+1425;1;128;112;Tarakan;x
+1426;77;211;110;Pontianak;x
+1427;166;122;110;Kota Waringin;x
+1428;166;211;110;Sintang;x
+1429;77;77;155;Samarinda;x
+1430;177;77;88;Makassar;x
+1431;122;77;155;Bone;x
+1432;122;166;155;Mamuju;x
+1433;128;128;240;Menado;x
+1434;122;77;244;Luwuk;x
+1435;192;1;112;Palu;x
+1436;88;166;88;Kendari;x
+1437;144;128;16;Bulon;x
+1438;223;223;240;Bali;x
+1439;144;128;144;Flores;x
+1440;144;0;144;Sumbawa;x
+1441;16;128;144;Sumba;x
+1442;16;0;144;Lombok;x
+1443;105;146;69;Roti;x
+1444;146;145;69;Alor;x
+1445;207;138;152;Kaupeng;x
+1446;127;69;146;Dili;x
+1447;122;122;110;Ternate;x
+1448;255;118;108;Jilolo;x
+1449;211;166;155;Ambon;x
+1450;77;211;155;Ceram;x
+1451;146;69;76;Aru;x
+1452;175;240;1;Biak;x
+1453;211;181;77;Sorong;x
+1454;211;77;244;Merah;x
+1455;176;240;224;Manila;x
+1456;112;112;97;Vigan;x
+1457;49;240;224;Legazpi;x
+1458;176;240;176;Mindoro;x
+1459;95;95;207;Palawan;x
+1460;128;1;240;Iloilo;x
+1461;240;1;226;Tacloban;x
+1462;240;1;74;Zamboanga;x
+1463;1;128;240;Davao;x
+1464;153;208;48;Sulu;x
+1465;243;155;1;Urga;x
+1466;104;18;146;Dalandzadgad;x
+1467;255;255;35;Bayan Tumen;x
+1468;173;18;146;Altai;x
+1469;35;18;146;Kyzyl;x
+1470;112;48;160;Anqing;x
+1471;84;144;81;Chizhou;x
+1472;208;81;1;Fengyang;x
+1473;16;144;128;Huizhou;x
+1474;144;81;128;Luzhou;x
+1475;144;81;87;Ningguo;x
+1476;224;113;97;Sizhou;x
+1477;81;87;144;Taiping;x
+1478;81;81;1;Yingzhou;x
+1479;97;208;1;Mukden;x
+1480;224;81;1;Jinzhou;x
+1481;112;144;1;Port Arthur;x
+1482;176;144;128;Fuzhou;x
+1483;160;240;224;Jianning;x
+1484;240;112;96;Quanzhou;x
+1485;112;112;224;Taibei;x
+1486;224;112;224;Tingzhou;x
+1487;112;240;96;Zhangzhou;x
+1488;224;48;96;Gansu;x
+1489;160;144;128;Gongchang;x
+1490;32;48;224;Lanzhou;x
+1491;143;94;81;Ningxia;x
+1492;144;144;128;Pingliang;x
+1493;176;176;97;Canton;x
+1494;240;112;224;Chaozhou;x
+1495;240;176;97;Gauzhou;x
+1496;176;49;97;Hong Kong;x
+1497;141;106;30;Waizao;x
+1498;176;49;224;Macao;x
+1499;48;176;224;Hainan;x
+1500;49;176;97;Shaozhou;x
+1501;49;49;224;Zhaoqing;x
+1502;240;240;160;Nanning;x
+1503;240;113;160;Guilin;x
+1504;113;49;224;Pingle;x
+1505;144;144;0;Guiyang;x
+1506;224;240;96;Anshun;x
+1507;16;144;0;Zhenyuan;x
+1508;144;208;128;Kaifeng;x
+1509;128;17;144;Guide;x
+1510;144;144;65;Henan;x
+1511;17;17;192;Huaiqing;x
+1512;144;17;89;Chenzhou;x
+1513;108;192;140;Nanyang;x
+1514;17;47;144;Runing;x
+1515;17;144;192;Weihui;x
+1516;144;16;64;Hanyang;x
+1517;80;144;64;Dean;x
+1518;16;16;64;Huangzhou;x
+1519;144;16;192;Anlu;x
+1520;208;16;64;Jingzhou;x
+1521;80;16;192;Shinan;x
+1522;208;208;128;Wuchang;x
+1523;80;144;192;Xiangyang;x
+1524;208;80;128;Changsha;x
+1525;208;144;192;Changde;x
+1526;16;80;64;Baoqing;x
+1527;80;80;128;Hengzhou;x
+1528;24;111;67;Yuezhou;x
+1529;208;16;192;Yongshun;x
+1530;176;176;224;Yongzhou;x
+1531;210;121;155;New Ireland;x
+1532;160;81;1;Guihua Tumed;x
+1533;224;17;1;Jirim Chuulgan;x
+1534;224;144;128;Ulaan Chab Chuulghan;x
+1535;97;144;1;Yeke Juu Chuulghan;x
+1536;33;240;224;Huaian;x
+1537;208;147;17;Changzhou;x
+1538;176;17;1;Shanghai;x
+1539;97;240;97;Suzhou;x
+1540;48;16;0;Taicangzhou;x
+1541;208;208;192;Tongzhou;x
+1542;17;208;128;Xuzhou;x
+1543;81;208;192;Yangzhou;x
+1544;17;165;208;Zhenjiang;x
+1545;96;240;224;Nanchang;x
+1546;96;112;96;Guangxin;x
+1547;16;16;128;Jian;x
+1548;208;208;0;Jianchang;x
+1549;80;208;128;Jiujiang;x
+1550;96;112;224;Ganzhou;x
+1551;80;208;0;Raozhou;x
+1552;33;208;1;Qiqihar;x
+1553;33;81;128;Aigun;x
+1554;160;81;98;Ninguta;x
+1555;160;81;128;Jilin;x
+1556;32;176;224;Makhai;x
+1557;160;176;224;Balekungomi;x
+1558;96;48;96;Kegudo;x
+1559;80;144;128;Xian;x
+1560;69;146;100;Merauke;x
+1561;208;16;128;Yenan;x
+1562;208;16;0;Hanzhong;x
+1563;197;94;116;Jinan;x
+1564;225;151;8;Caozhou;x
+1565;224;17;128;Laizhou;x
+1566;81;81;192;Qingdao;x
+1567;80;208;64;Qingzhou;x
+1568;17;81;128;Taian;x
+1569;186;161;211;Weihaiwei;x
+1570;144;208;1;Wuding;x
+1571;207;80;191;Yizhou;x
+1572;231;90;53;Taiyuan;x
+1573;113;240;160;Fenzhou;x
+1574;208;144;65;Luan;x
+1575;112;48;96;Pingyang;x
+1576;144;144;192;Datong;x
+1577;208;144;0;Chongqing;x
+1578;96;224;213;Chengdu;x
+1579;144;16;128;Baotung;x
+1580;120;120;82;Jiading;x
+1581;80;144;0;Kuizhou;x
+1582;96;176;96;Longan;x
+1583;224;240;224;Shunqing;x
+1584;144;16;0;Tongchuan;x
+1585;115;86;136;Yibin;x
+1586;224;176;96;Yazhou;x
+1587;160;112;96;Lhasa;x
+1588;32;240;96;Chamdo;x
+1589;32;112;224;Shigatse;x
+1590;32;112;96;Lhodrak;x
+1591;160;112;160;Changtang;x
+1592;31;240;159;Ngari;x
+1593;223;48;223;Tawang;x
+1594;160;240;32;Kashgar;x
+1595;160;16;0;Ili;x
+1596;192;208;192;Tulta;x
+1597;160;176;96;Aksu;x
+1598;32;112;160;Khotan;x
+1599;32;144;128;Kumul;x
+1600;96;16;0;Urumqi;x
+1601;144;176;96;Kunming;x
+1602;48;176;32;Dali;x
+1603;16;48;224;Puer;x
+1604;48;144;0;Hangzhou;x
+1605;91;233;198;Huzhou;x
+1606;171;91;233;Jiaxing;x
+1607;176;16;128;Jinhua;x
+1608;176;144;0;Ningbo;x
+1609;48;144;128;Shaoxing;x
+1610;63;128;16;Taizhou;x
+1611;48;16;128;Wenzhou;x
+1612;224;208;1;Beijing;x
+1613;205;205;238;Chengde;x
+1614;144;81;1;Daming;x
+1615;72;1;144;Jizhou;x
+1616;208;144;128;Shuntian;x
+1617;17;81;1;Tianjin;x
+1618;33;81;1;Zhongding;x
+1619;240;16;0;Pyongyang;x
+1620;96;81;1;Chonchon;x
+1621;112;17;1;Hamhung;x
+1622;33;208;128;Chongjin;x
+1623;160;208;128;Kimchaek;x
+1624;48;80;0;Seoul;x
+1625;240;17;128;Kaesong;x
+1626;112;17;128;Haeju;x
+1627;240;144;1;Sariwon;x
+1628;176;80;0;Inchon;x
+1629;112;144;128;Wonsan;x
+1630;112;239;192;Kangnung;x
+1631;240;144;128;Wonju;x
+1632;155;168;181;Pusan;x
+1633;48;80;128;Taegu;x
+1634;49;208;0;Pohang;x
+1635;48;208;128;Kwangju;x
+1636;176;208;0;Taejon;x
+1637;176;208;128;Cheju;x
+1638;113;81;1;Hiroshima;x
+1639;17;81;192;Okayama;x
+1640;240;80;1;Yamaguchi;x
+1641;162;135;176;Matsue;x
+1642;160;144;192;Hakodate;x
+1643;160;17;192;Ishikara;x
+1644;32;144;192;Nemuru;x
+1645;239;144;192;Niigata;x
+1646;48;208;64;Kanazawa;x
+1647;176;208;64;Fukui;x
+1648;136;89;95;Toyama;x
+1649;239;144;64;Edo;x
+1650;71;133;153;Chiba;x
+1651;112;16;192;Yokohama;x
+1652;240;17;192;Urawa;x
+1653;112;144;64;Mito;x
+1654;128;1;17;Bonin;x
+1655;176;208;192;Osaka;x
+1656;97;66;135;Wakayama;x
+1657;112;80;64;Kyoto;x
+1658;48;80;64;Nara;x
+1659;112;208;64;Kobe;x
+1660;112;207;0;Fukuoka;x
+1661;240;208;0;Nagasaki;x
+1662;112;208;128;Kagoshima;x
+1663;239;80;128;Miyazaki;x
+1664;112;80;128;Kumamoto;x
+1665;239;208;64;Kochi;x
+1666;144;208;64;Matsuyama;x
+1667;240;80;64;Tokushima;x
+1668;176;144;192;Sendai;x
+1669;240;16;64;Fukushima;x
+1670;176;17;192;Morioka;x
+1671;49;144;192;Akita;x
+1672;224;208;128;Aomori;x
+1673;112;16;64;Yamagata;x
+1674;112;144;192;Utsunomiya;x
+1675;48;80;192;Nagoya;x
+1676;49;208;192;Shizuoka;x
+1677;176;80;192;Nagano;x
+1678;240;240;97;Okinawa;x
+1679;240;208;128;Amari;x
+1680;96;176;64;Fez;x
+1681;250;226;187;Wazzan;x
+1682;160;240;64;Meknes;x
+1683;96;48;192;Taza;x
+1684;223;48;192;Wujda;x
+1685;223;48;64;Rabat;x
+1686;32;176;192;Tangier;x
+1687;160;176;192;Tetouan;x
+1688;223;176;64;Ajdir;x
+1689;202;159;117;Melilla;x
+1690;223;112;64;Marrakesh;x
+1691;88;148;155;Casablanca;x
+1692;224;112;192;Huribka;x
+1693;96;239;64;Sawira;x
+1694;223;239;64;Agadir;x
+1695;96;48;128;Ifni;x
+1696;158;88;46;Tarfaya;x
+1697;160;239;192;Figuig;x
+1698;176;150;191;Rashidia;x
+1699;96;112;192;Warzazat;x
+1700;32;239;64;Algiers;x
+1701;128;144;223;Bougie;x
+1702;0;144;160;Setif;x
+1703;126;82;147;Medea;x
+1704;223;176;192;Oran;x
+1705;62;104;136;Tlemcen;x
+1706;167;94;120;Mustaghanim;x
+1707;32;112;64;Mascara;x
+1708;128;80;160;Constantine;x
+1709;0;80;160;Bone;x
+1710;1;208;160;Biskra;x
+1711;160;240;128;Ouargla;x
+1712;64;80;160;Tuggurt;x
+1713;32;239;128;Laghwat;x
+1714;160;239;128;Bechar;x
+1715;160;112;64;Naama;x
+1716;96;112;1;Tindouf;x
+1717;176;240;192;Chenachene;x
+1718;144;208;160;In Salah;x
+1719;128;144;96;Ilizi;x
+1720;160;112;192;Timimoun;x
+1721;144;208;32;In Guezzam;x
+1722;49;240;192;Tin Zawatene;x
+1723;208;239;64;Panama Canal;x
+1724;1;17;224;Tamanrasset;x
+1725;128;208;160;Tunis;x
+1726;152;140;8;Bizerte;x
+1727;123;152;66;Gafsa;x
+1728;192;80;32;Kairouan;x
+1729;191;208;33;Tozeur;x
+1730;64;208;33;Gabes;x
+1731;192;80;160;Tripoli;x
+1732;128;16;224;Ghayran;x
+1733;64;207;160;Misratah;x
+1734;192;208;160;Sirt;x
+1735;64;208;224;Benghazi;x
+1736;160;16;32;Darna;x
+1737;32;144;32;Tobruk;x
+1738;160;144;32;Jaghbub;x
+1739;144;208;96;Kufra;x
+1740;230;232;76;Waddan;x
+1741;1;144;224;Murzuk;x
+1742;128;16;96;Sabha;x
+1743;17;208;160;Ghat;x
+1744;233;180;87;Ghadamis;x
+1745;192;144;96;Cairo;x
+1746;32;80;160;Dumyat;x
+1747;208;80;224;Tanta;x
+1748;80;208;224;Mansura;x
+1749;64;144;96;Ziqaziq;x
+1750;80;17;224;Giza;x
+1751;160;208;32;Alexandria;x
+1752;32;207;32;Matruh;x
+1753;160;80;32;Sidi Barrani;x
+1754;224;208;33;Siwa;x
+1755;192;16;96;Suez Canal;x
+1756;70;75;138;Al Arish;x
+1757;96;80;224;Sharm al-Shaykh;x
+1758;176;17;33;Hariga;x
+1759;32;208;160;Bawiti;x
+1760;108;88;144;Mut;x
+1761;208;208;224;Baris;x
+1762;80;208;96;Asyut;x
+1763;80;80;224;Bani Suwayf;x
+1764;17;208;224;Minya;x
+1765;160;80;160;Fayyum;x
+1766;176;80;32;Aswan;x
+1767;208;208;96;Luxor;x
+1768;77;32;144;Idfu;x
+1769;68;112;45;Qina;x
+1770;144;103;32;Qusayr;x
+1771;112;144;32;Marsa Alam;x
+1772;144;143;32;Ras Gharib;x
+1773;160;239;0;Aaiun;x
+1774;126;90;99;Dakhla;x
+1775;112;48;192;Nouakchott;x
+1776;176;112;192;Rosso;x
+1777;176;48;64;Aleg;x
+1778;240;240;65;Maghama;x
+1779;239;48;64;Shingit;x
+1780;112;112;64;Tishit;x
+1781;223;239;192;Walata;x
+1782;72;130;180;Bir Murghayn;x
+1783;188;255;181;Dakar;x
+1784;239;48;192;Saint-Louis;x
+1785;176;112;64;Banjul;x
+1786;31;24;123;Linguere;x
+1787;123;66;24;Diourbel;x
+1788;101;108;100;Kaolack;x
+1789;38;123;24;Podor;x
+1790;239;175;192;Matam;x
+1791;48;112;65;Bakel;x
+1792;48;239;64;Ziguinchor;x
+1793;176;239;64;Velingara;x
+1794;113;105;224;Bamako;x
+1795;9;102;110;Kayes;x
+1796;112;112;191;Nioro;x
+1797;144;17;33;Kita;x
+1798;144;144;160;Bougouni;x
+1799;16;144;32;Sikasso;x
+1800;240;239;191;Segu;x
+1801;239;176;64;Mourdiah;x
+1802;112;175;64;Jenne;x
+1803;240;112;192;Timbuktu;x
+1804;160;131;17;Bandiagara;x
+1805;113;240;65;Gao;x
+1806;240;113;65;Taoudenni;x
+1807;209;240;65;Tessalit;x
+1808;80;81;160;Niamey;x
+1809;17;144;96;Say;x
+1810;207;80;160;Dosso;x
+1811;80;208;159;Maradi;x
+1812;208;208;160;Agades;x
+1813;143;80;223;Arlit;x
+1814;17;81;223;Madama;x
+1815;174;174;217;Zinder;x
+1816;17;16;224;Kufe;x
+1817;208;144;224;Bilma;x
+1818;128;160;208;Massenya;x
+1819;208;144;160;Moundou;x
+1820;80;144;160;Bongor;x
+1821;94;144;107;Abeche;x
+1822;144;81;96;Am Timan;x
+1823;192;160;80;Mongo;x
+1824;208;144;33;Mao;x
+1825;208;17;223;Zouar;x
+1826;80;144;224;Faya;x
+1827;126;6;0;Khartoum;x
+1828;223;222;155;Wad Madani;x
+1829;6;0;126;Kassala;x
+1830;32;106;45;Sennar;x
+1831;106;84;32;Rabak;x
+1832;224;160;144;Fashoda;x
+1833;0;126;0;Suakin;x
+1834;240;144;33;Halaib;x
+1835;208;144;96;Dongola;x
+1836;112;17;160;Hayya;x
+1837;240;17;160;Atbara;x
+1838;160;184;0;Obeid;x
+1839;208;80;96;Nuhud;x
+1840;128;96;208;Kaduqli;x
+1841;17;208;96;Fasher;x
+1842;80;81;96;Junayah;x
+1843;1;224;208;Waw;x
+1844;64;160;80;Bor;x
+1845;128;96;80;Yambio;x
+1846;160;33;17;Lado;x
+1847;92;0;126;Kapoeta;x
+1848;153;112;160;Asmara;x
+1849;112;144;160;Massawa;x
+1850;112;160;114;Akordat;x
+1851;160;126;112;Assab;x
+1852;223;32;144;Gonder;x
+1853;192;64;224;Debre Tabor;x
+1854;224;102;64;Matamma;x
+1855;215;224;64;Debre Markos;x
+1856;240;144;160;Aksum;x
+1857;97;160;144;Antalo;x
+1858;159;160;97;Awsa;x
+1859;65;224;208;Ankober;x
+1860;191;223;207;Awasa;x
+1861;224;64;147;Aselia;x
+1862;132;132;55;Bonga;x
+1863;64;188;224;Asosa;x
+1864;192;96;208;Negele;x
+1865;65;96;208;Harer;x
+1866;175;8;0;Goba;x
+1867;32;97;17;Werder;x
+1868;223;97;17;Mogadishu;x
+1869;33;32;144;Baidoa;x
+1870;191;224;80;Kismayo;x
+1871;96;96;17;Hobye;x
+1872;160;224;144;Busaso;x
+1873;32;224;144;Berbera;x
+1874;198;165;203;Zeyla;x
+1875;64;224;80;Djibuti;x
+1876;176;176;192;Cape Verde;x
+1877;48;176;64;Bissau;x
+1878;90;98;125;Gabu;x
+1879;48;112;192;Boffa;x
+1880;32;0;208;Timbo;x
+1881;108;143;114;Dinguiraye;x
+1882;129;64;160;Kankan;x
+1883;160;64;80;Beyla;x
+1884;96;128;80;Freetown;x
+1885;143;149;140;Falaba;x
+1886;136;62;133;Bo;x
+1887;223;128;80;Monrovia;x
+1888;77;80;32;Harper;x
+1889;85;101;125;Bopolu;x
+1890;161;126;185;Gbarnga;x
+1891;114;135;146;Zwedru;x
+1892;32;191;207;Grand Lahou;x
+1893;160;191;80;Sassandra;x
+1894;160;191;207;Grand Bassam;x
+1895;224;64;80;Bouake;x
+1896;32;64;208;Man;x
+1897;118;99;109;Akoupe;x
+1898;96;192;80;Kong;x
+1899;224;192;80;Bondouku;x
+1900;159;64;208;Odienne;x
+1901;128;33;144;Wagadugu;x
+1902;17;144;160;Wahiguya;x
+1903;144;17;160;Dori;x
+1904;219;138;158;Fada Ngourma;x
+1905;96;64;208;Bobo Dioulasso;x
+1906;229;145;216;Orodaro;x
+1907;128;33;17;Accra;x
+1908;133;4;230;Cape Coast;x
+1909;108;128;100;Sekondi;x
+1910;97;192;208;Kumasi;x
+1911;224;192;208;Kintampo;x
+1912;209;70;113;Wa;x
+1913;194;224;192;Tamale;x
+1914;212;181;255;Lome;x
+1915;119;128;17;Ho;x
+1916;214;215;132;Yendi;x
+1917;64;109;155;Atakpane;x
+1918;141;10;90;Sokode;x
+1919;1;160;17;Cotonou;x
+1920;128;160;17;Abomey;x
+1921;1;33;144;Nikki;x
+1922;200;200;166;Jugu;x
+1923;1;224;17;Lagos;x
+1924;128;96;16;Abeokuta;x
+1925;64;96;16;Ibadan;x
+1926;1;160;144;Ife;x
+1927;128;223;144;Ilorin;x
+1928;235;252;181;Benin;x
+1929;207;17;160;Akure;x
+1930;179;219;230;Lokoja;x
+1931;1;96;144;Warri;x
+1932;1;160;80;Bonny;x
+1933;147;99;74;Awka;x
+1934;128;96;144;Calabar;x
+1935;128;160;144;Aruchukwu;x
+1936;192;224;144;Makurdi;x
+1937;64;96;144;Tukari;x
+1938;192;97;16;Bussa;x
+1939;128;54;146;Zaria;x
+1940;64;223;17;Bida;x
+1941;65;223;144;Abuja;x
+1942;144;144;224;Bauchi;x
+1943;192;96;144;Jos;x
+1944;192;224;17;Gombe;x
+1945;16;144;224;Kano;x
+1946;3;132;169;Kebbi;x
+1947;81;208;32;Katsina;x
+1948;133;133;67;Sokoto;x
+1949;208;17;96;Hadejia;x
+1950;144;17;224;Yola;x
+1951;208;17;32;Kuka;x
+1952;80;144;96;Nguru;x
+1953;207;208;33;Dikoa;x
+1954;192;32;80;Sao Tome;x
+1955;144;32;137;Fernando Po;x
+1956;128;159;80;Douala;x
+1957;52;32;128;Buea;x
+1958;208;196;213;Kribi;x
+1959;1;33;208;Yaounde;x
+1960;91;128;32;Bafoussam;x
+1961;128;32;80;Bamenda;x
+1962;128;33;208;Bertoua;x
+1963;255;212;63;Ngaoundere;x
+1964;86;106;137;Maroua;x
+1965;192;32;16;Bangui;x
+1966;1;160;208;Nola;x
+1967;192;160;208;Bouar;x
+1968;64;160;208;Bossangoa;x
+1969;64;96;81;Zemio;x
+1970;33;167;144;Bangassou;x
+1971;64;33;208;Ndele;x
+1972;192;32;144;Libreville;x
+1973;64;32;144;Bata;x
+1974;141;32;192;Mayumbe;x
+1975;192;160;144;Moanda;x
+1976;64;160;144;Makokou;x
+1977;177;177;99;Nkuna;x
+1978;128;224;240;Madingou;x
+1979;33;128;17;Biloka;x
+1980;130;118;122;Djambala;x
+1981;1;96;17;Impfondo;x
+1982;192;96;112;Kinshasa;x
+1983;129;20;38;Boma;x
+1984;16;126;73;Kananga;x
+1985;162;211;132;Kumbana;x
+1986;144;128;112;Lusambo;x
+1987;120;82;141;Bunkeya;x
+1988;16;94;126;Mussumba;x
+1989;176;33;16;Munza;x
+1990;33;160;48;Nyangwe;x
+1991;160;160;48;Uvira;x
+1992;128;224;208;Basoko;x
+1993;192;96;240;Irebu;x
+1994;65;224;240;Nsheng;x
+1995;192;32;207;Gemena;x
+1996;1;96;208;Kisangani;x
+1997;134;112;113;Mungbane;x
+1998;1;224;80;Baramo;x
+1999;207;160;231;Luanda;x
+2000;64;96;112;Cabinda;x
+2001;240;0;23;Mbanza;x
+2002;240;136;0;Quibala;x
+2003;80;192;48;Benguela;x
+2004;128;96;240;Mocamedes;x
+2005;0;223;240;Huambo;x
+2006;57;105;127;Kuito;x
+2007;192;223;112;Mavinga;x
+2008;0;107;240;Ondjiva;x
+2009;240;215;0;Malanje;x
+2010;113;240;0;Saurimo;x
+2011;191;224;239;Kubanda;x
+2012;160;32;49;Lusaka;x
+2013;164;48;224;Mongu;x
+2014;64;96;240;Kasempa;x
+2015;48;222;224;Monzo;x
+2016;160;224;48;Kazembe;x
+2017;152;152;197;Kasema;x
+2018;210;224;48;Chipata;x
+2019;224;160;16;Entebbe;x
+2020;101;48;160;Mbarara;x
+2021;160;156;48;Masindi;x
+2022;32;96;96;Kitgum;x
+2023;145;48;160;Jinja;x
+2024;160;160;144;Nairobi;x
+2025;53;103;119;Marsabit;x
+2026;32;159;16;Lodwar;x
+2027;14;99;42;Nakuru;x
+2028;224;33;17;Kisumu;x
+2029;33;160;144;Mombasa;x
+2030;160;33;144;Lamu;x
+2031;160;160;17;Wajir;x
+2032;153;109;98;Garissa;x
+2033;158;159;87;Voi;x
+2034;128;223;80;Kigali;x
+2035;80;147;223;Usumbura;x
+2036;96;33;175;Dar Es Salaam;x
+2037;224;217;32;Tanga;x
+2038;96;160;175;Kilwa;x
+2039;160;96;48;Lindi;x
+2040;33;224;48;Songea;x
+2041;58;125;63;Masasi;x
+2042;224;160;176;Iringa;x
+2043;120;87;95;Tabora;x
+2044;97;33;143;Mwanza;x
+2045;224;32;48;Morogoro;x
+2046;32;96;48;Ujiji;x
+2047;223;160;48;Arusha;x
+2048;224;32;176;Zanzibar;x
+2049;48;131;208;Maputo;x
+2050;48;64;208;Chaimate;x
+2051;208;96;16;Inhambane;x
+2052;208;112;48;Massekisse;x
+2053;63;48;208;Sena;x
+2054;165;48;208;Tete;x
+2055;48;208;153;Songo;x
+2056;208;48;131;Zombo;x
+2057;144;224;144;Sofala;x
+2058;116;208;48;Mossurize;x
+2059;48;176;208;Quelimane;x
+2060;159;224;176;Mocambique;x
+2061;17;224;144;Angoche;x
+2062;201;208;0;Shangzhou;x
+2063;32;224;176;Ibo;x
+2064;52;208;48;Nampula;x
+2065;48;208;127;Milange;x
+2066;100;33;176;Zomba;x
+2067;33;96;176;Lilongwe;x
+2068;158;72;163;Harare;x
+2069;207;183;50;Gweru;x
+2070;91;160;17;Mutare;x
+2071;17;91;160;Bulawayo;x
+2072;144;160;17;Hwange;x
+2073;144;33;17;Masvingo;x
+2074;113;192;208;Gaborone;x
+2075;176;65;208;Serowe;x
+2076;240;192;208;Nokaneng;x
+2077;146;80;102;Tsabong;x
+2078;176;192;80;Windhoek;x
+2079;176;64;80;Swakopmund;x
+2080;96;119;103;Tsumeb;x
+2081;96;1;208;Linyati;x
+2082;49;192;208;Otjinene;x
+2083;128;49;208;Walvis Bay;x
+2084;48;192;80;Angra Pequena;x
+2085;176;192;208;Nugouses;x
+2086;240;192;80;Karasburg;x
+2087;130;99;118;Cape Town;x
+2088;239;65;80;Springbok;x
+2089;176;96;80;Worcester;x
+2090;48;96;80;Swettenham;x
+2091;49;224;80;Mossel Bay;x
+2092;176;224;80;Beaufort;x
+2093;112;192;80;Calvinia;x
+2094;239;64;207;Kimberley;x
+2095;65;192;240;Dikathong;x
+2096;49;96;208;Port Elizabeth;x
+2097;176;96;207;Graaf Reinet;x
+2098;176;223;208;Bisho;x
+2099;48;224;207;Mathele;x
+2100;112;96;80;Umtata;x
+2101;204;196;215;Bloemfontein;x
+2102;83;101;223;Winburg;x
+2103;197;177;175;Philippolis;x
+2104;240;96;80;Thaba Bosiu;x
+2105;144;33;144;Pretoria;x
+2106;208;33;144;Johannesburg;x
+2107;208;160;16;Klerksdorp;x
+2108;127;101;8;Mosega;x
+2109;208;32;17;Lydenburg;x
+2110;80;160;17;Thohoyandu;x
+2111;17;160;144;Durban;x
+2112;133;105;95;Ladysmith;x
+2113;65;192;112;Ulundi;x
+2114;144;160;144;Mbabane;x
+2115;80;160;144;Tananarive;x
+2116;16;167;223;Fianarantsoa;x
+2117;201;16;223;Ampanihy;x
+2118;176;182;74;Tolanaro;x
+2119;16;50;223;Toamasina;x
+2120;224;197;48;Antsiranana;x
+2121;223;96;176;Mahajanga;x
+2122;6;156;13;Toliara;x
+2123;96;108;224;Comoros;x
+2124;224;96;223;Mayotte;x
+2125;208;224;144;Mauritius;x
+2126;214;144;224;Bourbon;x
+2127;96;224;176;Seychelles;x
+2128;91;92;34;Diego Garcia;x
+2129;12;78;181;Saint Helena;x
+2130;12;181;86;Ascension;x
+2131;48;32;208;Falkland Islands;x
+2132;181;118;12;Tristan da Cunha;x
+2133;181;16;12;South Georgia;x
+2134;144;160;128;Azores;x
+2135;56;87;25;Madeira;x
+2136;32;239;1;Canary Islands;x
+2137;223;80;192;Hermosillo;x
+2138;32;80;64;Loreto;x
+2139;33;170;157;Rosarito;x
+2140;96;208;192;Nogales;x
+2141;223;208;192;Guaymas;x
+2142;0;48;128;Chihuahua;x
+2143;128;48;128;Paso del Norte;x
+2144;128;176;1;Delicias;x
+2145;96;80;192;Parral;x
+2146;169;134;32;Monterrey;x
+2147;0;176;1;Morelos;x
+2148;76;155;77;Reynosa;x
+2149;128;48;192;Matamoros;x
+2150;80;239;128;Ciudad Victoria;x
+2151;192;48;1;Saltillo;x
+2152;128;176;128;Monclova;x
+2153;64;48;128;Durango;x
+2154;0;176;128;Santa Maria del Oro;x
+2155;192;176;1;Torreon;x
+2156;192;176;128;Mazatlan;x
+2157;0;112;1;Culiacan;x
+2158;155;137;35;Zacatecas;x
+2159;80;48;128;San Luis Potosi;x
+2160;80;176;128;Aguascalientes;x
+2161;80;176;0;Tepic;x
+2162;68;119;144;Veracruz;x
+2163;208;239;128;Tampico;x
+2164;144;48;192;Mintatitlan;x
+2165;16;176;192;Villahermosa;x
+2166;16;112;1;Guadalajara;x
+2167;208;176;128;Guanajuato;x
+2168;144;176;128;Puerto Vallarta;x
+2169;144;112;1;Colima;x
+2170;16;239;1;Morelia;x
+2171;1;239;180;Los Alaniles;x
+2172;90;76;91;Mexico City;x
+2173;208;48;128;Queretaro;x
+2174;144;48;64;Toluca;x
+2175;16;176;128;Tulacingo;x
+2176;16;176;64;Puebla;x
+2177;144;176;192;Oaxaca;x
+2178;144;176;64;Collataro;x
+2179;192;192;112;Acapuilco;x
+2180;223;80;64;Chilpancingo;x
+2181;208;48;64;Tuxtla;x
+2182;16;48;192;Tapachula;x
+2183;80;48;192;Merida;x
+2184;219;133;176;Campeche;x
+2185;64;176;1;Bacalar;x
+2186;222;200;211;Guatemala;x
+2187;208;48;192;Quetzaltenango;x
+2188;80;176;64;Puerto Barrios;x
+2189;80;176;192;Sayaxche;x
+2190;208;176;64;Belize;x
+2191;176;208;199;San Salvador;x
+2192;16;112;64;San Miguel;x
+2193;144;239;64;Comayagua;x
+2194;144;112;64;San Pedro Sula;x
+2195;16;239;64;La Ceiba;x
+2196;144;112;128;Puerto Lempira;x
+2197;144;112;192;Managua;x
+2198;16;239;192;Rivas;x
+2199;16;112;192;León;x
+2200;16;112;128;Bluefields;x
+2201;16;239;128;San Jose;x
+2202;216;131;105;Liberia;x
+2203;239;144;220;Limon;x
+2204;138;138;32;Panama City;x
+2205;128;192;16;David;x
+2206;48;176;128;Penonome;x
+2207;172;90;137;Sainshand;x
+2208;176;176;128;Yaviza;x
+2209;243;242;201;Havana;x
+2210;82;147;151;Jagua;x
+2211;176;49;1;Camaguey;x
+2212;48;176;1;Santiago de Cuba;x
+2213;198;198;99;Port Au Prince;x
+2214;49;112;128;Santo Domingo;x
+2215;176;176;1;Cap Haitien;x
+2216;135;127;144;La Vega;x
+2217;112;112;184;Jamaica;x
+2218;30;118;30;Cayman Islands;x
+2219;114;192;114;Bahamas;x
+2220;122;111;163;Turks And Caicos;x
+2221;129;17;208;Nanjing;x
+2222;176;112;128;Puerto Rico;x
+2223;48;240;128;Saint Thomas;x
+2224;137;51;77;Antigua;x
+2225;51;83;137;Montserrat;x
+2226;96;96;96;Tortola;x
+2227;137;51;122;Saint Kitts;x
+2228;156;82;202;Martinique;x
+2229;68;91;108;Barbados;x
+2230;51;137;91;Guadeloupe;x
+2231;82;153;202;Saint Lucia;x
+2232;112;240;1;Dominica;x
+2233;240;240;1;Grenada;x
+2234;176;48;128;Curacao;x
+2235;96;101;78;Aruba;x
+2236;236;192;97;Saint Martin;x
+2237;112;112;128;Trinidad;x
+2238;212;150;177;Tobago;x
+2239;160;1;17;Georgetown;x
+2240;160;128;17;Paramaribo;x
+2241;128;192;80;Cayenne;x
+2242;192;192;208;Mahdia;x
+2243;108;98;81;Essequibo;x
+2244;92;34;57;Christmas Island;x
+2245;33;1;144;Apetina;x
+2246;159;0;144;Maripasoula;x
+2247;128;0;80;Bogota;x
+2248;0;192;144;Ibaque;x
+2249;216;216;228;Tunja;x
+2250;128;64;144;Manizales;x
+2251;128;192;144;Cucuta;x
+2252;208;112;64;Medellin;x
+2253;0;64;144;Quibdo;x
+2254;112;176;1;Cartagena de Indias;x
+2255;150;90;46;Barranquilla;x
+2256;128;128;80;Cali;x
+2257;0;0;208;Popayan;x
+2258;0;128;80;Buenaventura;x
+2259;128;0;208;Pasto;x
+2260;64;64;144;San Jose del Gauaviare;x
+2261;191;191;144;Obando;x
+2262;135;86;61;Casanare;x
+2263;64;192;17;El Encanto;x
+2264;176;240;128;Caracas;x
+2265;192;64;17;Guanare;x
+2266;128;64;208;Calabozo;x
+2267;1;191;208;Cumana;x
+2268;80;112;65;San Felipe;x
+2269;240;112;1;Guiria;x
+2270;239;48;1;Maracaibo;x
+2271;219;219;60;Valera;x
+2272;240;176;1;Coro;x
+2273;112;48;128;Barquisimento;x
+2274;192;64;208;Barinas;x
+2275;128;192;208;Angostura;x
+2276;112;112;1;Curiapo;x
+2277;96;96;137;El Jobal;x
+2278;192;192;17;San Fernado de Atabapo;x
+2279;126;201;145;Quito;x
+2280;192;128;80;Guayaquil;x
+2281;192;0;80;Esmereldas;x
+2282;64;0;208;Loja;x
+2283;141;107;149;Zamora;x
+2284;233;192;243;Tena;x
+2285;110;202;98;Galapagos;x
+2286;115;124;126;Iquitos;x
+2287;128;64;80;Yurimagues;x
+2288;128;128;208;Yuncos;x
+2289;0;128;208;Puca Urco;x
+2290;110;219;161;Cajamarca;x
+2291;192;0;208;Piura;x
+2292;64;128;208;Trujillo;x
+2293;160;192;176;Huanuco;x
+2294;118;145;117;Moyobamba;x
+2295;96;192;48;Lima;x
+2296;223;0;176;Huancavelica;x
+2297;96;64;176;Ica;x
+2298;32;192;176;Huaraz;x
+2299;223;192;48;Ayacucho;x
+2300;164;115;91;Pucallpa;x
+2301;28;165;97;Puerto Maldonado;x
+2302;223;64;48;Cusco;x
+2303;114;105;139;Puno;x
+2304;223;192;176;Arequipa;x
+2305;32;0;240;Antofagasta;x
+2306;159;205;21;Sorocaba;x
+2307;16;64;208;Iquique;x
+2308;160;0;112;Arica;x
+2309;32;128;112;Calama;x
+2310;225;188;206;La Paz;x
+2311;160;64;48;Cochabamba;x
+2312;160;64;176;Oruro;x
+2313;96;128;240;Chuquisaca;x
+2314;160;128;112;Potosi;x
+2315;223;0;240;Tarija;x
+2316;96;0;240;Santa Cruz;x
+2317;223;128;176;San Ignacio;x
+2318;223;128;112;Robore;x
+2319;160;192;240;Santa Ana;x
+2320;224;0;16;Riberalta;x
+2321;64;64;208;Cobija;x
+2322;208;128;80;Copiapo;x
+2323;208;0;208;La Serena;x
+2324;208;128;208;Santiago;x
+2325;80;128;208;Valparaiso;x
+2326;112;224;144;Vina del Mar;x
+2327;16;192;80;Talca;x
+2328;144;64;208;Valdivia;x
+2329;144;192;208;Temuco;x
+2330;144;64;80;Cauquenes;x
+2331;144;192;80;Chillan;x
+2332;16;192;208;Osorno;x
+2333;48;224;16;Puerto Aisen;x
+2334;176;224;16;Punta Arenas;x
+2335;112;96;144;Porvenir;x
+2336;154;121;220;Easter Island;x
+2337;0;33;176;Fortin Falcon;x
+2338;96;192;240;Puerto Gaurani;x
+2339;205;159;68;Asuncion;x
+2340;205;30;68;Pilar;x
+2341;54;159;68;Encarnacion;x
+2342;205;31;230;San Pedro;x
+2343;54;30;230;Concepcion;x
+2344;164;110;210;Montevideo;x
+2345;230;159;6;Paysandu;x
+2346;6;30;230;Tacumba;x
+2347;68;159;6;Melo;x
+2348;176;192;144;Buenos Aires;x
+2349;49;128;80;Junin;x
+2350;49;192;144;Azul;x
+2351;176;65;144;La Plata;x
+2352;91;98;146;Mar del Plata;x
+2353;176;127;80;Trenque Lanquen;x
+2354;176;65;17;Bahia Blanca;x
+2355;240;1;144;Carmen;x
+2356;156;33;49;Corrientes;x
+2357;177;150;195;Curuzu Cuatia;x
+2358;165;120;126;Santo Tomas;x
+2359;240;64;17;Colon;x
+2360;112;64;16;Parana;x
+2361;176;1;80;Santa Espiritu;x
+2362;112;192;144;Reconquista;x
+2363;49;192;16;Rosario;x
+2364;176;192;17;Resistencia;x
+2365;160;128;240;Villa Angela;x
+2366;44;108;80;Formosa;x
+2367;160;65;112;Xolotas;x
+2368;32;128;240;Salta;x
+2369;32;64;240;Jujuy;x
+2370;223;0;48;Cochinoca;x
+2371;223;128;240;Equia;x
+2372;32;64;112;Rivadavia;x
+2373;208;192;80;Tucuman;x
+2374;208;192;208;Catamarca;x
+2375;239;185;203;Vinchina;x
+2376;80;64;208;Santiago del Estero;x
+2377;176;0;80;Anatuya;x
+2378;208;65;208;Mailin;x
+2379;176;209;106;Cordoba de Argentina;x
+2380;240;128;144;Villa Nueva;x
+2381;112;128;144;Rio Cuarto;x
+2382;32;191;113;Renanco;x
+2383;112;0;144;San Luis;x
+2384;239;128;16;Mercedes;x
+2385;176;0;16;La Rioja;x
+2386;48;128;16;Santa Rita;x
+2387;176;128;16;San Juan;x
+2388;16;0;208;Calingasta;x
+2389;48;0;144;Mendoza;x
+2390;176;0;144;San Rafael;x
+2391;142;146;147;Nequen;x
+2392;176;128;144;Viedma;x
+2393;240;1;16;Telen;x
+2394;16;128;208;Bariloche;x
+2395;112;128;17;Curaco;x
+2396;176;32;80;Rawson;x
+2397;176;96;144;Esquel;x
+2398;140;125;169;Puerto Deseado;x
+2399;239;160;16;Rio Galleagos;x
+2400;239;96;144;Rio Grande;x
+2401;192;64;144;Marabitanas;x
+2402;111;194;208;Manaus;x
+2403;224;1;17;Cachoeira;x
+2404;138;90;98;Tefe;x
+2405;224;128;144;Borba;x
+2406;92;34;80;Cocos Islands;x
+2407;64;192;144;Tabatinga;x
+2408;65;192;81;Oriximina;x
+2409;68;108;99;Saint Vincent;x
+2410;160;65;17;Belem;x
+2411;96;128;144;Santarem;x
+2412;160;128;144;Obidos;x
+2413;53;100;30;Maraba;x
+2414;96;1;144;Amapa;x
+2415;224;1;144;Macapa;x
+2416;198;206;210;Dourados;x
+2417;1;65;208;Vila Bela;x
+2418;191;32;49;Cuiaba;x
+2419;0;118;230;Corumba;x
+2420;157;54;21;Iguatemi;x
+2421;83;118;68;Vila Boa;x
+2422;64;159;48;Aganja;x
+2423;160;65;144;Palmas;x
+2424;33;192;17;Sao Luis;x
+2425;160;192;17;Chapada;x
+2426;160;192;144;Teresina;x
+2427;33;192;144;Oieras;x
+2428;160;1;80;Paraiba;x
+2429;131;92;31;Fortaleza;x
+2430;224;65;17;Crato;x
+2431;96;65;144;Natal;x
+2432;33;128;80;Recife;x
+2433;96;192;17;Cabrobo;x
+2434;160;128;80;Maceio;x
+2435;192;160;112;Aracaju;x
+2436;1;160;176;Salvador de Bahia;x
+2437;1;97;48;Juazeiro;x
+2438;192;160;48;Vila do Barra;x
+2439;159;13;137;Porto Seguro;x
+2440;192;160;176;Vitoria da Conquista;x
+2441;132;153;248;Ouro Preto;x
+2442;0;118;68;Sabara;x
+2443;205;159;6;Januaria;x
+2444;30;12;136;Paracatu;x
+2445;30;205;21;Uberaba;x
+2446;30;54;137;Sao Joao del Rey;x
+2447;31;205;137;Rio de Janeiro;x
+2448;159;205;137;Campos;x
+2449;150;114;142;Vitoria;x
+2450;83;205;137;Sao Paulo;x
+2451;157;54;136;Santos;x
+2452;205;123;21;Campinas;x
+2453;128;59;54;Assis;x
+2454;160;128;48;Fiji;x
+2455;41;141;108;Iguape;x
+2456;141;66;107;Araraquara;x
+2457;0;54;137;Curitiba;x
+2458;83;205;21;Garapuava;x
+2459;237;205;21;Lajes;x
+2460;150;110;176;Castro;x
+2461;165;114;56;Desterro;x
+2462;168;131;135;Sao Miguel;x
+2463;68;199;176;Porto Alegre;x
+2464;205;158;205;Pelotas;x
+2465;118;0;230;Passo Fundo;x
+2466;137;83;181;Santa Maria;x
+2467;230;159;100;Alegrete;x
+2468;207;64;48;Sydney;x
+2469;81;224;208;Newcastle;x
+2470;208;96;208;Port Macquarie;x
+2471;130;27;196;Ophir;x
+2472;80;128;48;Eden;x
+2473;196;27;150;Wagga Wagga;x
+2474;17;96;80;Moree;x
+2475;17;96;207;Broken Hill;x
+2476;27;196;166;Melbourne;x
+2477;144;64;48;Warmambool;x
+2478;27;118;196;Ballarat;x
+2479;17;192;48;Sale;x
+2480;196;126;27;Beechworth;x
+2481;79;27;196;Swan Hill;x
+2482;17;64;48;Tasmania;x
+2483;208;224;208;Brisbane;x
+2484;207;223;80;Gladstone;x
+2485;207;96;80;Clermont;x
+2486;80;96;208;Toowoomba;x
+2487;80;223;80;Townsville;x
+2488;144;192;16;Cooktown;x
+2489;80;128;144;Longreach;x
+2490;16;223;80;Charleville;x
+2491;208;160;208;Adelaide;x
+2492;198;208;160;Port Lincolon;x
+2493;160;186;208;Robe;x
+2494;144;223;80;Port Augusta;x
+2495;144;96;207;Oodnadatta;x
+2496;17;223;207;Tarcoola;x
+2497;208;32;208;Perth;x
+2498;141;159;80;Kojonup;x
+2499;159;141;80;Geraldton;x
+2500;81;33;208;Kalgoorlie;x
+2501;214;140;214;Broome;x
+2502;80;159;80;Dampier;x
+2503;208;160;81;Wiluna;x
+2504;81;160;208;Esperance;x
+2505;207;0;144;Palmerston;x
+2506;80;0;144;Tennant Creek;x
+2507;144;96;80;Alice Springs;x
+2508;64;176;96;Norfolk Island;x
+2509;176;188;148;Auckland;x
+2510;144;0;240;New Plymouth;x
+2511;16;128;240;Napier;x
+2512;16;0;240;Wellington;x
+2513;208;192;48;Dunedin;x
+2514;80;192;176;Hokitika;x
+2515;80;64;176;Christchurch;x
+2516;208;64;176;Nelson;x
+2517;85;113;65;Guam;x
+2518;128;192;113;Palau;x
+2519;65;65;112;Yap;x
+2520;217;140;218;Taveuni;x
+2521;112;240;224;Saipan;x
+2522;128;128;17;Marshall Islands;x
+2523;192;65;240;Nauru;x
+2524;239;208;192;Wake;x
+2525;239;80;192;Marcus;x
+2526;87;200;76;Palmyra;x
+2527;128;192;17;Gilbert Islands;x
+2528;113;144;64;Port Moresby;x
+2529;144;64;144;Kerema;x
+2530;16;64;144;Lae;x
+2531;87;121;177;Madang;x
+2532;192;65;81;Forte Sao Joaquim;x
+2533;49;97;160;Targu Mures;x
+2534;208;64;144;Solomon Islands;x
+2535;80;64;144;New Hebrides;x
+2536;208;192;16;Santa Cruz Islands;x
+2537;16;192;144;New Britain;x
+2538;17;224;33;Novi Sad;x
+2539;80;192;16;Bougainville;x
+2540;32;128;48;Tonga;x
+2541;128;128;144;Ellice Islands;x
+2542;188;76;110;Wallis And Futuna;x
+2543;192;0;16;Apia;x
+2544;245;217;121;Pago Pago;x
+2545;241;219;243;Rarotonga;x
+2546;153;130;147;Tongareva;x
+2547;167;248;161;Tokelau;x
+2548;66;113;20;Niue;x
+2549;65;192;208;Tarauaca;x
+2550;33;64;144;Forte do Principe;x
+2551;1;42;176;Marquesas;x
+2552;179;68;102;Pitcairn;x
+2553;1;129;176;Tuamotus;x
+2554;205;159;230;Posadas;x
+2555;128;32;128;Augusta;x
+2556;128;112;64;Asheville;x
+2557;0;64;223;Esbjerg;x
+2558;112;64;208;De Aar;x
+2559;240;17;33;Suhaj;x
+2560;17;65;160;Darmstadt;x
+2561;208;128;33;Siegburg;x
+2562;154;80;102;Tainan;x
+2563;118;115;79;Safi;x
+2564;177;165;165;Salima;x
+2565;210;202;74;Cebu;x
+2566;217;148;14;Agartala;x
+2567;14;139;204;Gaeta;x
+2568;17;192;224;Lugano;x
+2569;245;246;194;Niksic;x
+2570;196;198;26;Beauvais;x
+2571;144;128;240;Tauranga;x
+2572;214;169;216;Nan;x
+2573;112;176;192;Mboul;x
+2574;171;222;170;Mochudi;x
+2575;170;34;135;Ipoh;x
+2576;1;192;48;Natuna;x
+2577;161;47;130;Pljevlja;x
+2578;0;112;53;Tacna;x
+2579;113;65;77;Truk;x
+2580;233;198;113;Stara Ladoga;x
+2581;160;97;175;Mataka;x
+2582;144;160;224;Kotor;x
+2583;140;98;146;Cetinje;x
+2584;144;97;224;Bielsko;x
+2585;177;3;22;Matan as Sarah;x
+2586;9;6;150;Al-Ahsa;x
+2587;51;9;23;Kola;x
+2588;93;12;151;Onega;x
+2589;135;15;24;Kanin;x
+2590;177;18;152;Chukchi;x
+2591;51;24;153;Sisimiut;x
+2592;93;27;26;Ungava;x
+2593;135;30;154;Fort George;x
+2594;177;33;27;Pickle;x
+2595;9;36;155;Nunavut;x
+2596;93;42;156;Fort Resolution;x
+2597;135;45;29;Fort Vermilion;x
+2598;177;48;157;Fort Liard;x
+2599;51;54;158;Fort Yukon;x
+2600;93;57;31;Altamira;x
+2601;46;66;133;Sandy Desert;x
+2602;88;69;6;Roebourne;x
+2603;130;72;134;Tanami;x
+2604;172;75;77;Normanton;x
+2605;174;45;172;Gibson's Desert;x
+2606;46;81;8;Aktogay;x
+2607;88;84;136;Taklamakan;x
+2608;130;87;9;Khatgal;x
+2609;48;171;193;Araouane;x
+2610;90;174;66;Oral;x
+2611;132;177;194;Turgay;x
+2612;174;180;67;Zhambyl;x
+2613;6;183;195;Novyj Urengoj;x
+2614;48;186;68;Panajevsk;x
+2615;132;192;69;Sidorovsk;x
+2616;174;195;197;Korf;x
+2617;6;198;70;Amgun;x
+2618;48;201;198;Talaya;x
+2619;90;204;71;Indigirka;x
+2620;132;207;199;Kolyma;x
+2621;174;210;72;Srednekolymsk;x
+2622;126;159;4;Majn;x
+2623;233;177;121;Midway Island;x
+2624;42;48;8;Loango;x
+2625;84;51;136;Port Hope Simpson;x
+2626;126;54;9;Port Harrison;x
+2627;64;96;64;Fort Chimo;x
+2628;168;57;137;Attawapiskat;x
+2629;0;60;10;Beatton River;x
+2630;42;63;138;Fairbanks;x
+2631;84;66;11;Yukon;x
+2632;126;69;139;Isortoq;x
+2633;168;72;12;Palana;x
+2634;0;75;140;Khatyrka;x
+2635;42;78;13;Kariba;x
+2636;84;81;141;Aasiaat;x
+2637;126;84;14;Navarin;x
+2638;168;87;142;Sugoj;x
+2639;0;90;15;Susuman;x
+2640;42;93;143;Ugolnoe;x
+2641;84;96;16;Ajan;x
+2642;126;99;144;Tomtor;x
+2643;168;102;17;Honuu;x
+2644;0;105;145;Tommot;x
+2645;42;108;18;Artemovskij;x
+2646;42;153;153;Niznevartovsk;x
+2647;126;114;19;Deputackij;x
+2648;168;117;147;Handyga;x
+2649;0;120;20;Tomtor;x
+2650;42;123;148;Malykaj;x
+2651;84;126;21;Zigansk;x
+2652;126;129;149;Kular;x
+2653;168;132;22;Saskylah;x
+2654;0;135;150;Hatanga;x
+2655;42;138;23;Essej;x
+2656;84;141;151;Vanavara;x
+2657;126;144;24;Svetlogorsk;x
+2658;168;147;152;Kheta;x
+2659;0;150;25;Guba;x
+2660;42;153;3;Anuj;x
+2661;6;0;200;Anjuj;x
+2662;84;156;131;Ambarcik;x
+2663;168;162;32;Manily;x
+2664;0;165;5;Omolon;x
+2665;42;168;133;Cokurdah;x
+2666;84;171;6;Komsomolskiy;x
+2667;126;174;134;Kazace;x
+2668;168;177;7;Adyca;x
+2669;0;180;135;Majja;x
+2670;42;183;8;Tiksi;x
+2671;84;186;136;Lena;x
+2672;126;189;9;Borogoncy;x
+2673;168;192;137;Olenek;x
+2674;0;195;10;Novyj Kajak;x
+2675;42;198;138;Ajhal;x
+2676;84;201;11;Kirensk;x
+2677;126;204;139;Nepa;x
+2678;168;207;12;Bulgan;x
+2679;0;210;140;Khovd;x
+2680;84;33;146;Dudinka;x
+2681;126;36;19;Taz;x
+2682;168;39;147;Nadym;x
+2683;0;42;20;Vasjugan;x
+2684;42;45;148;Aksarka;x
+2685;84;48;21;Njagan;x
+2686;126;51;149;Isim;x
+2687;168;54;22;Amderma;x
+2688;126;75;224;Inta;x
+2689;168;78;97;Vojvoz;x
+2690;0;81;225;Gornopravdinsk;x
+2691;42;84;98;Vorgovo;x
+2692;84;87;226;Kostino;x
+2693;168;93;227;Kotuj;x
+2694;0;96;0;Erbogacen;x
+2695;42;99;128;Lensk;x
+2696;84;102;1;Nerjungri;x
+2697;52;105;128;Tygda;x
+2698;42;3;78;Slavgorod;x
+2699;133;33;4;Izma;x
+2700;10;120;195;Usogorsk;x
+2701;94;15;21;Cunyja;x
+2702;4;78;135;Aralsk;x
+2703;1;200;200;Vänern;x
+2704;2;200;250;Vättern;x
+2705;3;220;250;Gulf of Bothnia;x
+2706;4;250;250;Ålands Hav;x
+2707;5;200;200;Gulf of Finland;x
+2708;6;200;250;Western Baltic Sea;x
+2709;7;220;250;Gulf of Riga;x
+2710;8;250;250;Southern Baltic Sea;x
+2711;9;200;200;Öresund;x
+2712;10;200;250;Kattegat;x
+2713;11;220;250;Peipsi Järv;x
+2714;12;250;250;Ladoga;x
+2715;13;200;200;Onega;x
+2716;14;200;250;White Sea;x
+2717;15;220;250;Lofoten Sea;x
+2718;16;250;250;Northern Norwegian Sea;x
+2719;17;200;200;Southern Norwegian Sea;x
+2720;18;200;250;Skagerrack;x
+2721;19;220;250;Helgoland Bight;x
+2722;20;250;250;Coast of Holland;x
+2723;21;200;200;Dogger Bank;x
+2724;22;200;250;Straits of Dover;x
+2725;23;220;250;The Channel;x
+2726;24;250;250;Lands End;x
+2727;25;200;200;Coast of Britanny;x
+2728;26;200;250;Quiberon Bay;x
+2729;27;220;250;Cote D'Argent;x
+2730;28;250;250;Bay of Biscay;x
+2731;29;200;200;Cantabrian Sea;x
+2732;30;200;250;Tyne;x
+2733;31;220;250;Firth of Forth;x
+2734;32;250;250;The North Sea;x
+2735;33;200;200;Moray Firth;x
+2736;34;200;250;North Channel;x
+2737;35;220;250;Irish Sea;x
+2738;36;250;250;St. George's Channel;x
+2739;37;200;200;Donegal Bay;x
+2740;38;200;250;Dingle Bay;x
+2741;39;220;250;Celtic Sea;x
+2742;40;250;250;Western Approaches;x
+2743;41;200;200;Finisterre Bay;x
+2744;42;200;250;Lusitanian Sea;x
+2745;43;220;250;Gulf of Cadiz;x
+2746;44;250;250;Straits of Gibraltar;x
+2747;45;200;200;Gulf of Almeira;x
+2748;46;200;250;Gulf of Valencia;x
+2749;47;220;250;Gulf of Lion;x
+2750;48;250;250;Cote D'Azur;x
+2751;49;200;200;Ligurian Sea;x
+2752;50;200;250;Gulf of Mallocra;x
+2753;51;220;250;Western Mediterranean;x
+2754;52;250;250;Barbary Coast;x
+2755;53;200;200;Cape Bon;x
+2756;54;200;250;Tyrrenean Sea;x
+2757;55;220;250;Bay of Naples;x
+2758;56;250;250;Gulf of Gabes;x
+2759;57;200;200;Malta Channel;x
+2760;58;200;250;Straits of Messina;x
+2761;59;220;250;Gulf of Venice;x
+2762;60;250;250;Adriatic Sea;x
+2763;61;200;200;Straits of Otranto;x
+2764;62;200;250;Gulf of Taranto;x
+2765;63;220;250;Ionian Sea;x
+2766;64;250;250;Gulf of Sirte;x
+2767;65;200;200;Gulf of Tobruk;x
+2768;66;200;250;Bay of Alexandrian;x
+2769;67;220;250;Palestinian Coast;x
+2770;68;250;250;Gulf of Cyprus;x
+2771;69;200;200;Sea of Crete;x
+2772;70;200;250;Aegean Sea;x
+2773;71;220;250;Sea of Marmara;x
+2774;72;250;250;Gulf of Varna;x
+2775;73;200;200;Gulf of Odessa;x
+2776;74;200;250;Sea of Azov;x
+2777;75;220;250;Eastern Black Sea;x
+2778;76;250;250;Lake Balaton;x
+2779;77;200;200;Caspian Sea;x
+2780;78;200;250;Aral Sea;x
+2781;79;220;250;Gulf of Suez;x
+2782;80;250;250;Red Sea;x
+2783;81;200;200;Straits of Obokk;x
+2784;82;200;250;Bal el Mandeb;x
+2785;83;220;250;Coast of Mascate;x
+2786;84;250;250;Mascate Coast;x
+2787;85;200;200;Straits of Hormuz;x
+2788;86;200;250;Persian Gulf;x
+2789;87;220;250;Gulf of Indus;x
+2790;88;250;250;Gulf of Gujarat;x
+2791;89;200;200;Laquedive Islands;x
+2792;90;200;250;Coast of Malabar;x
+2793;91;220;250;Comorin Cape;x
+2794;92;250;250;Coast of Caramandel;x
+2795;93;200;200;Coast of Orissa;x
+2796;94;200;250;Ganges Delta;x
+2797;95;220;250;Akyab Bay;x
+2798;96;250;250;Irrawady Delta;x
+2799;97;200;200;Andaman Sea;x
+2800;98;200;250;Mergui Archipelago;x
+2801;99;220;250;Straits of Malacca;x
+2802;100;250;250;Nicobar Isles;x
+2803;101;200;200;Coast of Atjeh;x
+2804;102;200;250;Coast of Sumatra;x
+2805;103;220;250;Christmas Island;x
+2806;104;250;250;Coast of Java;x
+2807;105;200;200;Coast of Surabaya;x
+2808;106;200;250;Straits of Lombok;x
+2809;107;220;250;Timor Sea;x
+2810;108;250;250;The Moluccas;x
+2811;109;200;200;Java Sea;x
+2812;110;200;250;Straits of Makassar;x
+2813;111;220;250;Karimata Strait;x
+2814;112;250;250;Straits of Johore;x
+2815;113;200;200;Malayan Sea;x
+2816;114;200;250;Coast of Sarawk;x
+2817;115;220;250;Mekong Delta;x
+2818;116;250;250;Gulf of Siam;x
+2819;117;200;200;Cam Rah Bay;x
+2820;118;200;250;South China Sea;x
+2821;119;220;250;Coast of Brunei;x
+2822;120;250;250;Coast of Annam;x
+2823;121;200;200;Gulf of Tonkin;x
+2824;122;200;250;Guanghou Bay;x
+2825;123;220;250;Taiwan Strait;x
+2826;124;250;250;Yang Tse Delta;x
+2827;125;200;200;Yellow Sea;x
+2828;126;200;250;Korea Bay;x
+2829;127;220;250;South Korean Sea;x
+2830;0;251;251;North Korean Sea;x
+2831;1;201;201;Coast of Olga;x
+2832;2;201;251;Tatar Straits;x
+2833;3;221;251;Amur Delta;x
+2834;4;251;251;Baj of Ayan;x
+2835;5;201;201;Bay of Komenskoie;x
+2836;6;201;251;Coast of Kamchatska;x
+2837;7;221;251;Oktothsk Sea;x
+2838;8;251;251;Coast Sahkalin;x
+2839;9;201;201;Soya Strait;x
+2840;10;201;251;Tsugaru Strait;x
+2841;11;221;251;Sea of Japan;x
+2842;12;251;251;Amakusa Sea;x
+2843;13;201;201;Setto Inland Sea;x
+2844;14;201;251;Tokai Sea;x
+2845;15;221;251;Ryukyu Islands;x
+2846;16;251;251;Luzon Strait;x
+2847;17;201;201;Paracel Islands;x
+2848;18;201;251;Manila Bay;x
+2849;19;221;251;Coast of Luzon;x
+2850;20;251;251;Gulf of Leyte;x
+2851;21;201;201;Sulu Sea;x
+2852;22;201;251;Sea of Celebes;x
+2853;23;221;251;Sea of Ternete;x
+2854;24;251;251;Sea of Banda;x
+2855;25;201;201;Philipine Sea;x
+2856;26;201;251;Palau Islands;x
+2857;27;221;251;Biak Bay;x
+2858;28;251;251;Vilian Strait;x
+2859;29;201;201;Trobrian Islands;x
+2860;30;201;251;Torres Strait;x
+2861;31;221;251;Arafuam Sea;x
+2862;32;251;251;Kolepom Bay;x
+2863;33;201;201;Gulf of Carpentaria;x
+2864;34;201;251;Great Barrier Reef;x
+2865;35;221;251;Capricorn Bay;x
+2866;36;251;251;Cape Howe;x
+2867;37;201;201;Bass Strait;x
+2868;38;201;251;Kangaroo Island;x
+2869;39;221;251;Great Australian Bight;x
+2870;40;251;251;Cape Leuwiin;x
+2871;41;201;201;Shark Bay;x
+2872;42;201;251;Northwest Cape;x
+2873;43;221;251;King Sound;x
+2874;44;251;251;Tasman Sea;x
+2875;45;201;201;Southern Tasman Sea;x
+2876;46;201;251;Cook Strait;x
+2877;47;221;251;Northern Tasman Sea;x
+2878;48;251;251;Cape Farwell;x
+2879;49;201;201;Coast of New Zealand;x
+2880;50;201;251;Cantebury Bight;x
+2881;51;221;251;Sea of Antarctica;x
+2882;52;251;251;New Caledonian Sea;x
+2883;53;201;201;Coral Sea;x
+2884;54;201;251;Gilbert Sea;x
+2885;55;221;251;Solomon Sea;x
+2886;56;251;251;Nauru Island;x
+2887;57;201;201;Melanesia Sea;x
+2888;58;201;251;Micronesia Sea;x
+2889;59;221;251;Yap Islands;x
+2890;60;251;251;Mariana Islands;x
+2891;61;201;201;Tinian Sea;x
+2892;62;201;251;Iwo Jima Sea;x
+2893;63;221;251;Taihei Ocean;x
+2894;64;251;251;The Kuriles;x
+2895;65;201;201;Bay of Uka;x
+2896;66;201;251;Bay of Oljut;x
+2897;67;221;251;Bay of Anadyr;x
+2898;68;251;251;Western Pacific #12;x
+2899;69;201;201;Horn of Africa;x
+2900;70;201;251;Coast of Pepper;x
+2901;71;221;251;Zanzibar Strait;x
+2902;72;251;251;Mozambique Channel;x
+2903;73;201;201;Diego Suarez Bay;x
+2904;74;201;251;Western Arabian Sea;x
+2905;75;221;251;Eastern Arabian Sea;x
+2906;76;251;251;The Seychelles;x
+2907;77;201;201;Coast of Tamatave;x
+2908;78;201;251;The Mascareignes;x
+2909;79;221;251;Gulf of Zambeze;x
+2910;80;251;251;Coast of Natal;x
+2911;81;201;201;Coast of Transkei;x
+2912;82;201;251;Coast of Ciskei;x
+2913;83;221;251;Cape of Good Hope;x
+2914;84;251;251;Coast of Namibia;x
+2915;85;201;201;Coast of Angola;x
+2916;86;201;251;Gulf of Kongo;x
+2917;87;221;251;Coast of Cameroon;x
+2918;88;251;251;Gulf of Nigeria;x
+2919;89;201;201;Ivory Coast;x
+2920;90;201;251;Gold Coast;x
+2921;91;221;251;Coast of Gamvia;x
+2922;92;251;251;Coast of Guinea;x
+2923;93;201;201;Maueretanian Coast;x
+2924;94;201;251;Canarian Sea;x
+2925;95;221;251;Coast of Morocco;x
+2926;96;251;251;Jan Mayen Sea;x
+2927;97;201;201;Spitzberg Sea;x
+2928;98;201;251;Icelandic Sea;x
+2929;99;221;251;Shetland Straits;x
+2930;100;251;251;Coast of Iceland;x
+2931;101;201;201;Northeastern Atlantic;x
+2932;102;201;251;Rockall;x
+2933;103;221;251;Denmark Strait;x
+2934;104;251;251;Eastern Coast of Greenland;x
+2935;105;201;201;Western Coast of Greenland;x
+2936;106;201;251;Labrador Strait;x
+2937;107;221;251;Baffin Bay;x
+2938;108;251;251;Hudson Straits;x
+2939;109;201;201;James Bay;x
+2940;110;201;251;Western Hudson Bay;x
+2941;111;221;251;Eastern Hudson Bay;x
+2942;112;251;251;Foxe Bassin;x
+2943;113;201;201;Gulf of St. Lawrence;x
+2944;114;201;251;Cabot Strait;x
+2945;115;221;251;Bay of Fundy;x
+2946;116;251;251;Strait of Belle Isle;x
+2947;117;201;201;Fortune Bay;x
+2948;118;201;251;Notre Dame Bay;x
+2949;119;221;251;Labrador Sea;x
+2950;120;251;251;Greenland Sea;x
+2951;121;201;201;Northern Atlantic;x
+2952;122;201;251;Masschusetts Bay;x
+2953;123;221;251;Chesapaeake Bay;x
+2954;124;251;251;Cape Hatteras;x
+2955;125;201;201;Coast of Carolina;x
+2956;126;201;251;Coast of Florida;x
+2957;127;221;251;Sea of Sargassos;x
+2958;0;252;252;Florida Straits;x
+2959;1;202;202;Apalachee Bay;x
+2960;2;202;252;Mobile Bay;x
+2961;3;222;252;Galveston Bay;x
+2962;4;252;252;Tampico Bay;x
+2963;5;202;202;Yucatan Sea;x
+2964;6;202;252;Gulf of Mexico;x
+2965;7;222;252;Yucatan Channel;x
+2966;8;252;252;Belize Bay;x
+2967;9;202;202;Moscitos Coast;x
+2968;10;202;252;Gulf of Darien;x
+2969;11;222;252;Jamica Channel;x
+2970;12;252;252;Central Carribean;x
+2971;13;202;202;Northwestern Carribean;x
+2972;14;202;252;Venezualan Gulf;x
+2973;15;222;252;Venezuelan Sea;x
+2974;16;252;252;Eastern Carribean;x
+2975;17;202;202;Windward Islands;x
+2976;18;202;252;Lesser Antilles;x
+2977;19;222;252;Turks & Caicos Sea;x
+2978;20;252;252;Coast of Cuba;x
+2979;21;202;202;Coast of Hispaniola;x
+2980;22;202;252;Guyana Coast;x
+2981;23;222;252;Bay of Belem;x
+2982;24;252;252;Amazonas Gulf;x
+2983;25;202;202;Coast of Brazil;x
+2984;26;202;252;Coast of Recife;x
+2985;27;222;252;Coast of Pernambuc;x
+2986;28;252;252;Todos Santos Bay;x
+2987;29;202;202;Rio De Janeiro;x
+2988;30;202;252;Baia Parangua;x
+2989;31;222;252;Rio De La Plata;x
+2990;32;252;252;Bahia Blanca;x
+2991;33;202;202;Coast of Patagonia;x
+2992;34;202;252;Magellan Strait;x
+2993;35;222;252;South Chilean Coast;x
+2994;36;252;252;Coast of Chile;x
+2995;37;202;202;Atacama Coast;x
+2996;38;202;252;Arica Gulf;x
+2997;39;222;252;Arequipa Bay;x
+2998;40;252;252;Coast of Peru;x
+2999;41;202;202;Guayaguil Bay;x
+3000;42;202;252;Coast of Ecuador;x
+3001;43;222;252;Gulf of Panama;x
+3002;44;252;252;Bay of Costa Rica;x
+3003;45;202;202;Acapulco Bay;x
+3004;46;202;252;Manzazilla Bay;x
+3005;47;222;252;Mazatlan Bay;x
+3006;48;252;252;Gulf of California;x
+3007;49;202;202;Coast of Baja;x
+3008;50;202;252;Coast of California;x
+3009;51;222;252;Santa Catalina Islands;x
+3010;52;252;252;Coast of Oregon;x
+3011;53;202;202;Coast of Columbia;x
+3012;54;202;252;Hecate Strait;x
+3013;55;222;252;Gulf of Alaska;x
+3014;56;252;252;Coast of Alaska;x
+3015;57;202;202;Kuskowim Bay;x
+3016;58;202;252;Hatton Bank;x
+3017;59;222;252;Eastern Gibbs Fracture;x
+3018;60;252;252;Western Gibbs Fracture;x
+3019;61;202;202;Iberian Shelf;x
+3020;62;202;252;Sea of Azores;x
+3021;63;222;252;Corner Seamounts;x
+3022;64;252;252;New England Seamounts;x
+3023;65;202;202;Sable Island Bank;x
+3024;66;202;252;Blake Plataeu;x
+3025;67;222;252;West Bermuda Sea;x
+3026;68;252;252;East Bermuda Sea;x
+3027;69;202;202;Some Funny Seaname;x
+3028;70;202;252;Northern Guiana Basin;x
+3029;71;222;252;Guiana Basin;x
+3030;72;252;252;Southern Guiana Basin;x
+3031;73;202;202;Canary Approach;x
+3032;74;202;252;Cap Verde Approach;x
+3033;75;222;252;Central Atlantic #1;x
+3034;76;252;252;Central Atlantic #2;x
+3035;77;202;202;Central Atlantic #3;x
+3036;78;202;252;Central Atlantic #4;x
+3037;79;222;252;Romanche Gap;x
+3038;80;252;252;East Guinea Basin;x
+3039;81;202;202;West Guinea Basin;x
+3040;82;202;252;Coast of Falklands;x
+3041;83;222;252;New Georgia Islands;x
+3042;84;252;252;Western Atlantic #1;x
+3043;85;202;202;Western Atlantic #2;x
+3044;86;202;252;Western Atlantic #3;x
+3045;87;222;252;Western Atlantic #4;x
+3046;88;252;252;Western Atlantic #5;x
+3047;89;202;202;Western Atlantic #6;x
+3048;90;202;252;East of Magellans;x
+3049;91;222;252;Central Atlantic #5;x
+3050;92;252;252;Central Atlantic #6;x
+3051;93;202;202;Central Atlantic #7;x
+3052;94;202;252;Central Atlantic #8;x
+3053;95;222;252;Eastern Atlantic #1;x
+3054;96;252;252;Eastern Atlantic #2;x
+3055;97;202;202;Eastern Atlantic #3;x
+3056;98;202;252;Eastern Atlantic #4;x
+3057;99;222;252;Eastern Atlantic #5;x
+3058;100;252;252;Eastern Atlantic #6;x
+3059;101;202;202;Southern Atlantic #1;x
+3060;102;202;252;Southern Atlantic #2;x
+3061;103;222;252;Southern Atlantic #3;x
+3062;104;252;252;Southern Atlantic #4;x
+3063;105;202;202;Cape of Storms;x
+3064;106;202;252;Gulf of Bengal;x
+3065;107;222;252;Northen Bay of Bengal;x
+3066;108;252;252;Southern Bay of Bengal;x
+3067;109;202;202;Ceylon Sea;x
+3068;110;202;252;Coast of Maldives;x
+3069;111;222;252;Indian Ocean #1;x
+3070;112;252;252;Indian Ocean #2;x
+3071;113;202;202;Indian Ocean #3;x
+3072;114;202;252;Indian Ocean #4;x
+3073;115;222;252;Indian Ocean #5;x
+3074;116;252;252;Indian Ocean #6;x
+3075;117;202;202;Indian Ocean #7;x
+3076;118;202;252;Indian Ocean #8;x
+3077;119;222;252;Indian Ocean #9;x
+3078;120;252;252;Indian Ocean #10;x
+3079;121;202;202;Indian Ocean #11;x
+3080;122;202;252;Indian Ocean #12;x
+3081;123;222;252;Indian Ocean #13;x
+3082;124;252;252;Indian Ocean #14;x
+3083;125;202;202;Indian Ocean #15;x
+3084;126;202;252;Indian Ocean #16;x
+3085;127;222;252;Indian Ocean #17;x
+3086;0;253;253;Indian Ocean #18;x
+3087;1;203;203;Indian Ocean #19;x
+3088;2;203;253;Indian Ocean #20;x
+3089;3;223;253;Indian Ocean #21;x
+3090;4;253;253;Indian Ocean #22;x
+3091;5;203;203;Indian Ocean #23;x
+3092;6;203;253;Indian Ocean #24;x
+3093;7;223;253;Indian Ocean #25;x
+3094;8;253;253;Indian Ocean #26;x
+3095;9;203;203;Indian Ocean #27;x
+3096;10;203;253;Indian Ocean #28;x
+3097;11;223;253;Indian Ocean #29;x
+3098;12;253;253;Indian Ocean #30;x
+3099;13;203;203;Indian Ocean #31;x
+3100;14;203;253;Indian Ocean #32;x
+3101;15;223;253;Lake Tchad;x
+3102;16;253;253;Lake Victoria;x
+3103;17;203;203;Lake Tangayika;x
+3104;18;203;253;Lake Malawi;x
+3105;19;223;253;Indian Ocean #33;x
+3106;20;253;253;Lake Balchasj;x
+3107;21;203;203;Lake Bajkal;x
+3108;22;203;253;Lake Dongting;x
+3109;23;223;253;Lake Titicaca;x
+3110;24;253;253;Lake Nicaragua;x
+3111;25;203;203;Northern Pacific #10;x
+3112;26;203;253;Lake Ontario;x
+3113;27;223;253;Lake Erie;x
+3114;28;253;253;Lake Huron;x
+3115;29;203;203;Lake Michigan;x
+3116;30;203;253;Lake Superior;x
+3117;31;223;253;Lake Nipigon;x
+3118;32;253;253;Lake Winnipeg;x
+3119;33;203;203;Western Pacific #1;x
+3120;34;203;253;Western Pacific #2;x
+3121;35;223;253;Western Pacific #3;x
+3122;36;253;253;Western Pacific #4;x
+3123;37;203;203;Western Pacific #5;x
+3124;38;203;253;Western Pacific #6;x
+3125;39;223;253;Western Pacific #7;x
+3126;40;253;253;Western Pacific #8;x
+3127;41;203;203;Western Pacific #9;x
+3128;42;203;253;Western Pacific #10;x
+3129;43;223;253;Western Pacific #11;x
+3130;44;253;253;Northern Pacific #1;x
+3131;45;203;203;Northern Pacific #2;x
+3132;46;203;253;Northern Pacific #3;x
+3133;47;223;253;Northern Pacific #4;x
+3134;48;253;253;Northern Pacific #5;x
+3135;49;203;203;Northern Pacific #6;x
+3136;50;203;253;Northern Pacific #7;x
+3137;51;223;253;Northern Pacific #8;x
+3138;52;253;253;Northern Pacific #9;x
+3139;53;203;203;Northern Pacific #10;x
+3140;54;203;253;Central Pacific #1;x
+3141;55;223;253;Central Pacific #2;x
+3142;56;253;253;Central Pacific #3;x
+3143;57;203;203;Central Pacific #4;x
+3144;58;203;253;Central Pacific #5;x
+3145;59;223;253;Central Pacific #6;x
+3146;60;253;253;Central Pacific #7;x
+3147;61;203;203;Central Pacific #8;x
+3148;62;203;253;Central Pacific #9;x
+3149;63;223;253;Central Pacific #10;x
+3150;64;253;253;Coast of Hawaii;x
+3151;65;203;203;Central Pacific #11;x
+3152;66;203;253;Central Pacific #12;x
+3153;67;223;253;Central Pacific #13;x
+3154;68;253;253;Eastern Pacific #1;x
+3155;69;203;203;Eastern Pacific #2;x
+3156;70;203;253;Eastern Pacific #3;x
+3157;71;223;253;Eastern Pacific #4;x
+3158;72;253;253;Eastern Pacific #5;x
+3159;73;203;203;Eastern Pacific #6;x
+3160;74;203;253;Eastern Pacific #7;x
+3161;75;223;253;Eastern Pacific #8;x
+3162;76;253;253;Eastern Pacific #9;x
+3163;77;203;203;Eastern Pacific #10;x
+3164;78;203;253;Eastern Pacific #11;x
+3165;79;223;253;Eastern Pacific #12;x
+3166;80;253;253;Eastern Pacific #13;x
+3167;81;203;203;Eastern Pacific #14;x
+3168;82;203;253;Eastern Pacific #15;x
+3169;83;223;253;Eastern Pacific #16;x
+3170;84;223;253;Eastern Pacific #16;x
+3171;85;203;203;Southern Pacifc #1;x
+3172;86;203;253;Southern Pacific #2;x
+3173;87;223;253;Southern Pacific #3;x
+3174;88;253;253;Southern Pacific #4;x
+3175;89;203;203;Southern Pacific #5;x
+3176;90;203;253;Southern Pacific #6;x
+3177;91;223;253;Southern Pacific #7;x
+3178;92;253;253;Southern Pacific #8;x
+3179;93;203;203;Southern Pacific #9;x
+3180;94;203;253;Southern Pacific #10;x
+3181;95;223;253;Southern Pacific #11;x
+3182;96;253;253;Southern Pacific #12;x
+3183;97;203;203;Southern Pacific #13;x
+3184;98;203;253;Southern Pacific #14;x
+3185;99;223;253;Southern Pacific #15;x
+3186;100;253;253;Southern Pacific #16;x
+3187;101;203;203;Southern Pacific #17;x
+3188;102;203;253;Southern Pacific #18;x
+3189;103;223;253;Southern Pacific #19;x
+3190;104;203;203;Southern Pacific #20;x
+3191;11;224;254;Southern Pacific #21;x
+3192;14;224;254;Southern Pacific #22;x
+3193;107;223;253;Southern Pacific #23;x
+3194;108;253;253;Southern Pacific #24;x
+3195;109;203;203;Southern Pacific #25;x
+3196;110;203;253;Southern Pacific #26;x
+3197;10;254;224;Southern Pacific #27;x
+3198;112;253;253;Southern Pacific #28;x
+3199;113;203;203;Southern Pacific #29;x
+3200;114;203;253;Western Atlantic #7;x
+3201;115;223;253;Western Atlantic #8;x
+3202;116;203;203;Western Atlantic #9;x
+3203;117;203;253;Western Atlantic #10;x
+3204;118;223;253;Western Atlantic #11;x
+3205;119;253;253;Central Atlantic #9;x
+3206;120;203;203;Central Atlantic #10;x
+3207;121;203;253;Central Atlantic #11;x
+3208;122;223;253;Central Atlantic #12;x
+3209;123;253;253;Central Atlantic #13;x
+3210;124;203;203;Central Atlantic #14;x
+3211;125;203;253;Central Atlantic #15;x
+3212;2;204;254;Indian Ocean #37;x
+3213;127;203;253;Indian Ocean #34;x
+3214;0;253;254;Indian Ocean #35;x
+3215;1;254;224;Indian Ocean #36;x
+3216;13;254;224;Southern Pacific #30;x
+3217;3;204;254;Southern Pacific #31;x
+3218;4;224;254;Southern Pacific #32;x
+3219;12;254;254;Southern Pacific #33;x
+3220;28;214;224;Southern Pacific #34;x
+3221;7;254;224;Southern Pacific #35;x
+3222;8;224;254;Southern Pacific #36;x
+3223;9;224;224;Southern Pacific #37;x
+3224;26;254;254;Lake Tana;x
+3225;27;214;254;Great Salt Lake;x
+3226;15;204;254;Indian Ocean #38;x
+3227;16;204;224;Great Slave Lake;x
+3228;17;254;224;Lake Athabasca;x
+3229;18;254;204;Reindeer Lake;x
+3230;19;204;254;Gulf of Ob;x
+3231;20;224;204;Lake Van;x
+3232;21;254;204;Lake Urmia;x
+3233;22;204;224;Issyk Kul;x
+3234;23;224;224;Qinghai Lake;x
+3235;24;204;254;Lake Poyang;x
+3236;25;224;204;Lake Rudolf;x
+3237;29;215;204;Northern Atlantic #2;x
+3238;30;204;254;Lake Mweru;x
+3239;31;254;204;Lake Champlain;x
+3240;32;224;204;Lake Poopo;x
+3241;32;204;224;Arctic Ocean;x
+3242;126;233;253;Northern Atlantic #3;x
+3243;111;223;253;Southern Pacific #38;x
+3244;5;204;254;Western Pacific #13;x
+3245;106;203;253;Southern Pacific #39;x
+3246;49;150;138;Jan Mayen;x
+3247;52;14;236;West Hawaii;x
+3248;53;14;240;West Magellan Strait;x 
+3249;222;29;42;Guangzhouwan;x
+3250;15;185;6;Ceuta;x
+3251;103;130;176;Trankebar;x
+3252;104;18;91;Vaduz;x
+3253;183;210;36;Diu;x
+3254;123;55;26;Bandung;x
+3255;130;75;46;Cuneo;x
+3256;54;14;244;Kampen;x
+3257;55;14;248;Almere;x
+3258;216;153;42;Benevento;x
+3259;168;122;40;Avellino;x
+3260;167;137;82;Rieta;x
+3261;33;40;150;x;Po River;x
+3262;14;8;110;x;Danube River;x
+3263;40;20;158;x;Rhine River;x
+3264;29;16;160;x;Seine River;x
+3265;40;37;171;x;Rhone River;x
+3266;29;33;155;x;Elbe River;x
+3267;20;32;150;x;Vistula River;x
+3268;30;20;125;x;Dnieper River;x
+3269;48;36;155;x;Daugava River;x
+3270;25;35;137;x;Volga River;x
+3271;39;43;161;x;Loire River;x
+3272;26;17;121;x;Oder River;x
+3273;15;103;176;x;Nile River;x
+3274;64;188;106;x;Elephantine;x
+3275;31;61;172;x;Tigris and Euphrates River;x
+3276;27;68;161;x;Indus River;x
+3277;15;102;145;x;Ganges River;x
+3278;28;108;148;x;Mekong River;x
+3279;18;92;162;x;Pearl River;x
+3280;23;93;159;x;Yangtze River;x
+3281;23;76;175;x;Yellow River;x
+3282;121;154;46;x;Dornogovi Aimag;x
+3283;39;62;182;x;Liao River;x
+3284;27;35;125;x;Amur River;x
+3285;122;38;164;x;Tanchon;x
+3286;25;34;143;x;Amnok and Duman River;x
+3287;43;27;166;x;Mississippi River System;x
+3288;39;54;173;x;StLawrence River;x
+3289;19;38;158;x;Rio Grande River;x
+3290;18;58;164;x;Amazon River;x
+3291;38;14;161;x;Orinoco River;x;
+3292;28;126;165;x;Uruguay River;x;
+3293;72;30;168;x;Paraguay River System;x;
+3294;51;30;167;x;Ebro River;x
+3295;93;16;240;x;Lleida;x
+3296;100;17;170;x;Congo River;x
+3297;30;30;146;x;Niger River;x
+3298;203;229;157;x;Sitka 2;x
+3299;213;169;146;x;Yakutat 2;x
+3300;160;239;148;x;Kenai 2;x
+3301;188;8;0;x;Dutch Harbor 2;x
+3302;187;7;123;x;Unalakleet 2;x
+3303;151;182;154;x;Whitehorse 2;x
+3304;183;118;136;x;Dawson 2;x
+3305;184;211;154;x;Ross River 2;x
+3306;135;60;127;x;Fort Simpson 2;x
+3307;70;120;124;x;Inuvik 2;x
+3308;111;209;84;x;Echo Bay 2;x
+3309;111;126;197;x;Reliance 2;x
+3310;104;58;192;x;Vancouver 2;x
+3311;196;159;176;x;Vancouver Island 2;x
+3312;215;59;192;x;Prince Rupert 2;x
+3313;224;184;202;x;Glenora 2;x
+3314;5;74;119;x;Atlin 2;x
+3315;158;226;205;x;Fort Saint John 2;x
+3316;201;155;5;x;Prince George 2;x
+3317;172;213;163;x;Kelowna 2;x
+3318;177;166;149;x;Vernon 2;x
+3319;184;158;131;x;Edmonton 2;x
+3320;191;70;0;x;Athabaska Landing 2;x
+3321;65;91;160;x;Jasper 2;x
+3322;126;150;133;x;Banff 2;x
+3323;1;232;0;x;Calgary 2;x
+3324;78;132;78;x;Denwood 2;x
+3325;125;126;86;x;Fort MacLeod 2;x
+3326;122;226;6;x;Medicine Hat 2;x
+3327;123;29;71;x;Regina 2;x
+3328;194;96;4;x;Stanley 2;x
+3329;192;106;133;x;Prince Albert 2;x
+3330;119;89;129;x;Asquith 2;x
+3331;199;215;132;x;Saskatoon 2;x
+3332;133;230;136;x;Maple Creek 2;x
+3333;68;143;216;x;Winnipeg 2;x
+3334;125;26;192;x;Churchill 2;x
+3335;55;218;7;x;Indian Lakes 2;x
+3336;196;232;7;x;Norway House 2;x
+3337;130;139;169;x;Dauphin 2;x
+3338;2;155;73;x;Brandon 2;x
+3339;118;167;67;x;Pembina 2;x
+3340;187;69;126;x;Arviat 2;x
+3341;77;80;117;x;Echo Bay 2;x
+3342;0;0;196;x;Baffin Island 2;x
+3343;51;135;70;x;Toronto 2;x
+3344;74;106;8;x;Fort Severn 2;x
+3345;185;150;192;x;Fort Albany 2;x
+3346;127;131;123;x;Dryden 2;x
+3347;62;34;194;x;Thunder Bay 2;x
+3348;56;118;192;x;Sault Ste Marie 2;x
+3349;180;127;201;x;Sudbury 2;x
+3350;185;7;63;x;Barrie 2;x
+3351;8;87;67;x;Windsor 2;x
+3352;171;123;68;x;Hamilton 2;x
+3353;122;82;116;x;Kingston 2;x
+3354;184;7;188;x;Ottawa 2;x
+3355;199;70;199;x;Montreal 2;x
+3356;175;203;67;x;Nitchequon 2;x
+3357;125;229;60;x;Charles Fort 2;x
+3358;118;228;197;x;Chicoutimi 2;x
+3359;185;97;62;x;Sept-Iles 2;x
+3360;48;0;195;x;Temiscaming 2;x
+3361;235;193;126;x;Trois Rivieres 2;x
+3362;178;184;189;x;Quebec City 2;x
+3363;155;123;118;x;Sherbrooke 2;x
+3364;230;69;192;x;Rimouski 2;x
+3365;243;185;63;x;Fredericton 2;x
+3366;120;72;188;x;Bathurst 2;x
+3367;115;183;71;x;Prince Edward Island 2;x
+3368;235;61;74;x;Halifax 2;x
+3369;129;104;186;x;Truro 2;x
+3370;197;106;183;x;Cape Breton Island 2;x
+3371;204;208;154;x;Saint Johns 2;x
+3372;12;151;8;x;Millertown 2;x
+3373;0;105;198;x;Hopedale 2;x
+3374;67;150;61;x;St Pierre & Miquelon 2;x
+3375;0;152;0;x;Seattle 2;x
+3376;23;190;192;x;Spokane 2;x
+3377;163;66;191;x;Walla Walla 2;x
+3378;122;162;0;x;Portland 2;x
+3379;167;196;197;x;Baker City 2;x
+3380;226;221;219;x;Klamath Falls 2;x
+3381;15;130;125;x;San Francisco 2;x
+3382;9;120;0;x;Eureka 2;x
+3383;138;126;0;x;Sacramento 2;x
+3384;137;124;133;x;Monterey 2;x
+3385;130;84;71;x;Mariposa 2;x
+3386;200;10;8;x;Los Angeles 2;x
+3387;86;121;6;x;San Diego 2;x
+3388;119;90;195;x;Boise 2;x
+3389;66;29;137;x;Coeur D'Alene 2;x
+3390;218;4;125;x;Pocatello 2;x
+3391;109;101;83;x;Carson City 2;x
+3392;7;192;1;x;Elko 2;x
+3393;198;19;16;x;Las Vegas 2;x
+3394;153;64;0;x;Salt Lake City 2;x
+3395;92;128;77;x;Loa 2;x
+3396;216;134;134;x;Moab 2;x
+3397;17;73;121;x;Phoenix 2;x
+3398;135;202;0;x;Flagstaff 2;x
+3399;206;133;0;x;Tucson 2;x
+3400;83;71;134;x;Santa Fe 2;x
+3401;184;58;133;x;Albuquerque 2;x
+3402;68;169;137;x;Las Cruces 2;x
+3403;206;73;0;x;Denver 2;x
+3404;71;199;2;x;Grand Junction 2;x
+3405;206;202;10;x;Alamosa 2;x
+3406;134;67;70;x;Pueblo 2;x
+3407;20;194;128;x;Chyenne 2;x
+3408;135;111;65;x;Cody 2;x
+3409;142;196;137;x;Casper 2;x
+3410;90;122;118;x;Bozeman 2;x
+3411;202;36;133;x;Missoula 2;x
+3412;7;93;136;x;Great Falls 2;x
+3413;147;67;126;x;Billings 2;x
+3414;205;0;196;x;Bismarck 2;x
+3415;0;22;182;x;Minot 2;x
+3416;74;128;194;x;Dickinson 2;x
+3417;142;81;209;x;Sioux Falls 2;x
+3418;208;133;200;x;Dupree 2;x
+3419;93;125;113;x;Rapid City 2;x
+3420;15;201;62;x;Omaha 2;x
+3421;198;134;60;x;Alliance 2;x
+3422;143;202;62;x;North Platte 2;x
+3423;139;58;199;x;Topeka 2;x
+3424;10;66;186;x;Goodland 2;x
+3425;22;197;195;x;Wichita 2;x
+3426;142;189;201;x;Oklahoma City 2;x
+3427;127;110;113;x;Tahlequah 2;x
+3428;184;47;63;x;Okmulgee 2;x
+3429;125;58;64;x;Houston 2;x
+3430;6;168;61;x;Austin 2;x
+3431;122;169;193;x;Dallas 2;x
+3432;0;174;196;x;Lubbock 2;x
+3433;214;129;114;x;El Paso 2;x
+3434;124;184;57;x;San Antonio 2;x
+3435;5;39;194;x;Laredo 2;x
+3436;71;104;120;x;New Orleans 2;x
+3437;85;169;191;x;Baton Rouge 2;x
+3438;193;231;136;x;Lake Charles 2;x
+3439;202;109;129;x;Shreveport 2;x
+3440;193;246;0;x;Little Rock 2;x
+3441;65;119;130;x;Hot Springs 2;x
+3442;65;230;9;x;Fayetteville 2;x
+3443;201;0;68;x;St Louis 2;x
+3444;207;65;130;x;Joplin 2;x
+3445;73;182;137;x;Malden 2;x
+3446;87;121;68;x;Jefferson City 2;x
+3447;132;77;119;x;Kansas City 2;x
+3448;148;133;202;x;Des Moines 2;x
+3449;11;127;184;x;Oskaloosa 2;x
+3450;134;0;191;x;Cedar Rapids 2;x
+3451;67;100;116;x;Sioux City 2;x
+3452;93;75;117;x;Minneapolis 2;x
+3453;15;10;202;x;Granite Falls 2;x
+3454;0;170;186;x;Moorehead 2;x
+3455;214;189;132;x;Duluth 2;x
+3456;211;199;62;x;Milwaukee 2;x
+3457;217;72;54;x;Eau Claire 2;x
+3458;120;152;195;x;Green Bay 2;x
+3459;141;0;55;x;Madison 2;x
+3460;25;130;54;x;Chicago 2;x
+3461;75;195;59;x;Rockford 2;x
+3462;134;92;3;x;Champaign 2;x
+3463;56;167;133;x;Peoria 2;x
+3464;145;131;55;x;Springfield 2;x
+3465;2;159;118;x;Carbondale 2;x
+3466;230;63;133;x;Indianapolis 2;x
+3467;116;121;57;x;Evansville 2;x
+3468;148;117;157;x;South Bend 2;x
+3469;182;29;0;x;Fort Wayne 2;x
+3470;106;186;0;x;Detroit 2;x
+3471;146;206;185;x;Grand Rapids 2;x
+3472;73;232;120;x;Saginaw 2;x
+3473;236;195;0;x;Traverse City 2;x
+3474;114;7;70;x;Marquette 2;x
+3475;0;0;135;x;Cleveland 2;x
+3476;112;74;6;x;Columbus 2;x
+3477;213;197;189;x;Sandusky 2;x
+3478;250;56;0;x;Dayton 2;x
+3479;174;191;125;x;Cincinnati 2;x
+3480;107;218;164;x;Marietta 2;x
+3481;238;3;55;x;Louisville 2;x
+3482;184;73;118;x;Lexington 2;x
+3483;46;201;143;x;Bowling Green 2;x
+3484;185;104;9;x;Paducah 2;x
+3485;93;117;68;x;Nashville 2;x
+3486;132;115;129;x;Memphis 2;x
+3487;2;232;182;x;Knoxville 2;x
+3488;165;212;196;x;Chattanooga 2;x
+3489;6;239;137;x;Jackson 2;x
+3490;118;244;128;x;Vicksburg 2;x
+3491;68;120;0;x;Biloxi 2;x
+3492;38;166;0;x;Montgomery 2;x
+3493;0;235;10;x;Tuscaloosa 2;x
+3494;126;115;10;x;Mobile 2;x
+3495;169;39;0;x;Tallahassee 2;x
+3496;202;245;62;x;St Augustine 2;x
+3497;55;115;185;x;Tampa 2;x
+3498;73;107;63;x;Atlanta 2;x
+3499;193;112;65;x;Valdosta 2;x
+3500;28;158;42;x;Bermuda 2;x
+3501;62;246;66;x;Savannah 2;x
+3502;225;250;59;x;Charleston 2;x
+3503;0;122;199;x;Columbia 2;x
+3504;2;103;65;x;Raleigh 2;x
+3505;163;163;120;x;Winston-Salem 2;x
+3506;130;115;190;x;Charlotte 2;x
+3507;0;240;62;x;WIlmington 2;x
+3508;199;185;191;x;Richmond 2;x
+3509;243;0;130;x;Manassas 2;x
+3510;41;55;122;x;Fredericksburg 2;x
+3511;55;184;186;x;Norfolk 2;x
+3512;185;184;4;x;Staunton 2;x
+3513;202;104;182;x;Roanoke 2;x
+3514;171;61;0;x;Wheeling 2;x
+3515;39;183;3;x;Huntington 2;x
+3516;231;118;0;x;Baltimore 2;x
+3517;103;0;119;x;Washington 2;x
+3518;112;123;135;x;Hagerstown 2;x
+3519;114;124;6;x;Dover 2;x
+3520;170;0;0;x;Philadelphia 2;x
+3521;43;126;135;x;Scranton 2;x
+3522;237;133;135;x;Williamsport 2;x
+3523;184;197;134;x;Harrisburg 2;x
+3524;105;80;83;x;Pittsburgh 2;x
+3525;89;102;82;x;Erie 2;x
+3526;159;69;88;x;Newark 2;x
+3527;69;67;176;x;Trenton 2;x
+3528;237;0;0;x;Atlantic City 2;x
+3529;176;127;129;x;New York 2;x
+3530;64;120;83;x;Long Island 2;x
+3531;182;137;0;x;Albany 2;x
+3532;57;9;123;x;Binghamton 2;x
+3533;112;196;124;x;Buffalo 2;x
+3534;42;121;0;x;Rochester 2;x
+3535;176;5;125;x;Syracuse 2;x
+3536;237;202;223;x;Watertown 2;x
+3537;66;205;140;x;Plattsburgh 2;x
+3538;48;71;194;x;Hartford 2;x
+3539;138;146;213;x;Providence 2;x
+3540;161;149;203;x;Boston 2;x
+3541;219;135;213;x;New Bedford 2;x
+3542;175;57;189;x;Pittsfield 2;x
+3543;175;186;63;x;Burlington 2;x
+3544;40;195;74;x;Concord 2;x
+3545;174;63;68;x;Lewiston 2;x
+3546;119;111;116;x;Bangor 2;x
+3547;237;138;193;x;Caribou 2;x
+3548;183;126;74;x;Nuuk 2;x
+3549;120;58;74;x;Iceland 2;x
+3550;130;123;145;x;Faroe Islands 2;x
+3551;111;151;118;x;Belfast 2;x
+3552;156;105;66;x;Londonderry 2;x
+3553;39;214;74;x;Armagh 2;x
+3554;159;186;227;x;Donegal 2;x
+3555;32;229;190;x;Galway 2;x
+3556;156;98;201;x;Sligo 2;x
+3557;219;99;56;x;Cork 2;x
+3558;153;224;183;x;Limerick 2;x
+3559;153;148;119;x;Waterford 2;x
+3560;165;234;73;x;Dublin 2;x
+3561;30;98;188;x;Kildare 2;x
+3562;87;231;62;x;Wexford 2;x
+3563;159;222;0;x;Aberdeen 2;x
+3564;36;220;0;x;Inverness 2;x
+3565;41;100;138;x;Dundee 2;x
+3566;167;227;138;x;Edinburgh 2;x
+3567;155;89;132;x;Stirling 2;x
+3568;36;218;138;x;Glasgow 2;x
+3569;50;66;132;x;Dumfries 2;x
+3570;25;30;184;x;Cardiff 2;x
+3571;157;161;74;x;Cardigan 2;x
+3572;42;153;68;x;Llandrindod 2;x
+3573;162;29;54;x;Holyhead 2;x
+3574;97;215;7;x;Liverpool 2;x
+3575;218;230;10;x;Manchester 2;x
+3576;224;101;0;x;Carlisle 2;x
+3577;104;100;0;x;Newcastle On Tyne 2;x
+3578;221;100;128;x;Hull 2;x
+3579;95;95;126;x;Leeds 2;x
+3580;135;180;29;x;Sheffield 2;x
+3581;28;160;192;x;Birmingham 2;x
+3582;101;92;129;x;Chester 2;x
+3583;158;35;177;x;Shrewesbury 2;x
+3584;102;25;185;x;Coventry 2;x
+3585;219;234;126;x;Nottingham 2;x
+3586;150;159;187;x;Leicester 2;x
+3587;102;214;131;x;Lincoln 2;x
+3588;130;103;129;x;Cambridge 2;x
+3589;232;24;58;x;Ipswich 2;x
+3590;89;152;54;x;Chelmsford 2;x
+3591;94;223;184;x;Oxford 2;x
+3592;231;161;70;x;St Albans 2;x
+3593;226;33;184;x;Bristol 2;x
+3594;94;101;187;x;Salisbury 2;x
+3595;225;227;62;x;Bath 2;x
+3596;106;169;195;x;Plymouth 2;x
+3597;231;230;186;x;London 2;x
+3598;93;82;139;x;Canterbury 2;x
+3599;137;0;25;x;Brighton 2;x
+3600;220;101;189;x;Southampton 2;x
+3601;15;116;96;x;Isle of Man 2;x
+3602;190;65;189;x;Trondheim 2;x
+3603;201;196;182;x;Bodo 2;x
+3604;104;121;129;x;Hammerfest 2;x
+3605;69;59;190;x;Alesund 2;x
+3606;233;124;24;x;Bergen 2;x
+3607;255;101;119;x;Christiansand 2;x
+3608;105;5;37;x;Skien 2;x
+3609;106;119;38;x;Drammen 2;x
+3610;194;69;226;x;Christiania 2;x
+3611;37;133;166;x;Hamar 2;x
+3612;93;0;160;x;Lillehammer 2;x
+3613;152;158;90;x;Frederiksstad 2;x
+3614;101;200;100;x;Gavle 2;x
+3615;233;127;9;x;Sundsvall 2;x
+3616;69;184;188;x;Ostersund 2;x
+3617;94;6;127;x;Umea 2;x
+3618;220;8;138;x;Lulea 2;x
+3619;94;59;91;x;Stockholm 2;x
+3620;155;0;161;x;Falun 2;x
+3621;192;131;171;x;Uppsala 2;x
+3622;188;182;226;x;Norrkoping 2;x
+3623;0;4;156;x;Vasteras 2;x
+3624;255;229;4;x;Orebro 2;x
+3625;157;126;41;x;Karlstad 2;x
+3626;66;186;216;x;Gothenburg 2;x
+3627;161;8;38;x;Boras 2;x
+3628;24;201;228;x;Gotland 2;x
+3629;72;74;215;x;Kalmar 2;x
+3630;56;198;107;x;Vaxjo 2;x
+3631;196;72;95;x;Malmo 2;x
+3632;200;182;89;x;Karlskrona 2;x
+3633;94;120;87;x;Oulu 2;x
+3634;156;183;9;x;Kajaani 2;x
+3635;220;137;123;x;Tornio 2;x
+3636;36;133;4;x;Viipuri 2;x
+3637;71;103;90;x;Kotka 2;x
+3638;61;189;72;x;Mikkeli 2;x
+3639;156;58;133;x;Kuopio 2;x
+3640;224;188;231;x;Helsinki 2;x
+3641;101;188;225;x;Hameenlinna 2;x
+3642;234;73;231;x;Turku 2;x
+3643;38;68;126;x;Vaasa 2;x
+3644;114;211;119;x;Tampere 2;x
+3645;223;58;105;x;Aland Islands 2;x
+3646;121;152;30;x;Reval 2;x
+3647;0;152;34;x;Narva 2;x
+3648;0;32;152;x;Parnu 2;x
+3649;193;99;96;x;Dorpat 2;x
+3650;90;62;231;x;Kuressaare 2;x
+3651;4;151;156;x;Riga 2;x
+3652;130;35;150;x;Valmiera 2;x
+3653;196;23;88;x;Daugavpils 2;x
+3654;5;220;37;x;Jelgava 2;x
+3655;137;93;43;x;Ventspils 2;x
+3656;76;152;99;x;Liepaja 2;x
+3657;55;221;104;x;Vilnius 2;x
+3658;7;106;167;x;Kaunas 2;x
+3659;8;214;165;x;Marijampole 2;x
+3660;163;255;87;x;Panevezys 2;x
+3661;197;168;162;x;Siauliai 2;x
+3662;127;102;154;x;Palanga 2;x
+3663;128;75;218;x;Aarhus 2;x
+3664;4;182;233;x;Aalborg 2;x
+3665;157;71;148;x;Ribe 2;x
+3666;129;58;95;x;Kiel 2;x
+3667;7;187;92;x;Flensburg 2;x
+3668;133;195;95;x;Abenra 2;x
+3669;125;198;218;x;Copenhagen 2;x
+3670;113;105;135;x;Odense 2;x
+3671;135;0;215;x;Bornholm 2;x
+3672;120;110;40;x;Amsterdam 2;x
+3673;119;185;167;x;Rotterdam 2;x
+3674;196;64;30;x;Utrecht 2;x
+3675;0;193;161;x;Middelburg 2;x
+3676;192;193;161;x;Eindhoven 2;x
+3677;76;64;142;x;Breda 2;x
+3678;0;0;225;x;Maastricht 2;x
+3679;73;190;158;x;Arnhem 2;x
+3680;202;192;30;x;Groningen 2;x
+3681;201;68;154;x;Zwolle 2;x
+3682;72;197;26;x;Leeuwarden 2;x
+3683;65;66;166;x;Assen 2;x
+3684;0;125;99;x;Brussels 2;x
+3685;2;66;157;x;Bruges 2;x
+3686;122;73;168;x;Ghent 2;x
+3687;137;0;99;x;Antwerp 2;x
+3688;124;138;100;x;Hasselt 2;x
+3689;150;104;123;x;Namur 2;x
+3690;122;136;157;x;Tournai 2;x
+3691;171;158;202;x;Charleroi 2;x
+3692;232;30;71;x;Liege 2;x
+3693;72;104;99;x;Spa 2;x
+3694;90;135;165;x;Luxembourg 2;x
+3695;205;0;164;x;Arlon 2;x
+3696;168;154;120;x;Lille 2;x
+3697;221;155;190;x;Dunkirk 2;x
+3698;14;90;10;x;Arras 2;x
+3699;6;165;198;x;Amiens 2;x
+3700;111;73;170;x;Laon 2;x
+3701;106;186;25;x;Cambrai 2;x
+3702;231;188;26;x;Charleville 2;x
+3703;230;1;226;x;Troyes 2;x
+3704;119;0;91;x;Chaumont 2;x
+3705;240;64;169;x;Chalons 2;x
+3706;110;80;136;x;Strasbourg 2;x
+3707;185;0;233;x;Colmar 2;x
+3708;168;130;225;x;Nancy 2;x
+3709;240;187;150;x;Metz 2;x
+3710;104;183;162;x;Verdun 2;x
+3711;49;126;231;x;Epinal 2;x
+3712;141;31;183;x;Rouen 2;x
+3713;166;105;122;x;Evreux 2;x
+3714;9;37;199;x;Alencon 2;x
+3715;137;161;58;x;Caen 2;x
+3716;185;137;80;x;Channel Islands 2;x
+3717;210;233;135;x;Brest 2;x
+3718;75;90;134;x;St Brieuc 2;x
+3719;146;28;65;x;Vannes 2;x
+3720;122;95;0;x;Nantes 2;x
+3721;18;167;71;x;Rennes 2;x
+3722;148;90;0;x;Paris 2;x
+3723;144;165;184;x;Chartres 2;x
+3724;104;128;214;x;Melun 2;x
+3725;246;128;106;x;Dijon 2;x
+3726;106;0;232;x;Auxerre 2;x
+3727;236;123;226;x;Moulins 2;x
+3728;112;117;157;x;Macon 2;x
+3729;232;4;97;x;Besancon 2;x
+3730;121;134;103;x;Lons 2;x
+3731;88;150;74;x;Angers 2;x
+3732;40;221;123;x;Laval 2;x
+3733;171;216;120;x;Le Mans 2;x
+3734;58;115;170;x;La Roche 2;x
+3735;22;213;0;x;Orleans 2;x
+3736;154;231;8;x;Bourges 2;x
+3737;140;99;113;x;Blois 2;x
+3738;214;35;72;x;Tours 2;x
+3739;215;168;73;x;La Rochelle 2;x
+3740;198;25;193;x;Poitiers 2;x
+3741;87;40;198;x;Angouleme 2;x
+3742;56;91;7;x;Limoges 2;x
+3743;76;150;202;x;Chateauroux 2;x
+3744;177;93;0;x;Tulle 2;x
+3745;108;197;101;x;Clermont-Ferrand 2;x
+3746;237;184;92;x;Aurillac 2;x
+3747;48;230;0;x;Cahors 2;x
+3748;176;65;89;x;Lyon 2;x
+3749;241;62;99;x;St Etienne 2;x
+3750;117;63;93;x;Valence 2;x
+3751;56;197;103;x;Grenoble 2;x
+3752;53;105;136;x;Toulouse 2;x
+3753;175;233;5;x;Montauban 2;x
+3754;22;95;62;x;Foix 2;x
+3755;235;151;131;x;Bordeaux 2;x
+3756;121;169;126;x;Mont de Marsan 2;x
+3757;246;36;123;x;Pau 2;x
+3758;146;90;137;x;Montpellier 2;x
+3759;22;99;132;x;Rodez 2;x
+3760;216;167;190;x;Carcassone 2;x
+3761;9;105;200;x;Perpignan 2;x
+3762;109;74;158;x;Annency 2;x
+3763;203;9;221;x;Chambery 2;x
+3764;42;202;231;x;Marseilles 2;x
+3765;186;193;215;x;Avignon 2;x
+3766;185;60;230;x;Digne 2;x
+3767;53;74;214;x;Toulon 2;x
+3768;186;182;89;x;Frejus 2;x
+3769;70;122;232;x;Nice 2;x
+3770;249;61;36;x;Corsica 2;x
+3771;204;232;70;x;La Coruna 2;x
+3772;80;92;184;x;Oviedo 2;x
+3773;85;226;61;x;Vigo 2;x
+3774;216;92;182;x;Leon 2;x
+3775;238;160;0;x;Santander 2;x
+3776;106;151;10;x;Burgos 2;x
+3777;88;224;200;x;Valladolid 2;x
+3778;248;31;7;x;Soria 2;x
+3779;180;37;8;x;Salamanca 2;x
+3780;107;30;1;x;Avila 2;x
+3781;4;147;37;x;Badajoz 2;x
+3782;85;87;0;x;Almendralejo 2;x
+3783;40;170;5;x;Caceres 2;x
+3784;48;36;120;x;Madrid 2;x
+3785;169;163;135;x;Siguenza 2;x
+3786;180;166;0;x;Toledo 2;x
+3787;172;32;125;x;Cuenca 2;x
+3788;122;8;167;x;Ciudad Real 2;x
+3789;111;30;120;x;BIlbao 2;x
+3790;26;225;194;x;Pamplona 2;x
+3791;161;193;186;x;Logrono 2;x
+3792;83;87;69;x;Zaragoza 2;x
+3793;147;104;197;x;Huesca 2;x
+3794;45;152;135;x;Teruel 2;x
+3795;226;197;39;x;Barcelona 2;x
+3796;19;218;65;x;Gerona 2;x
+3797;153;90;74;x;Lerida 2;x
+3798;169;237;123;x;Tarragona 2;x
+3799;104;235;123;x;Balearic Islands 2;x
+3800;137;226;123;x;Valencia 2;x
+3801;217;91;54;x;Castellon 2;x
+3802;218;246;121;x;Alicante 2;x
+3803;107;13;145;x;Cartagena 2;x
+3804;102;107;117;x;Murcia 2;x
+3805;166;42;62;x;Albacete 2;x
+3806;122;15;30;x;Seville 2;x
+3807;137;144;23;x;Cordoba 2;x
+3808;202;89;3;x;Huelva 2;x
+3809;88;78;109;x;Cadiz 2;x
+3810;169;169;55;x;Granada 2;x
+3811;42;57;187;x;Malaga 2;x
+3812;25;184;68;x;Almeria 2;x
+3813;9;8;150;x;Jaen 2;x
+3814;190;100;206;x;Gibraltar 2;x
+3815;204;170;9;x;Oporto 2;x
+3816;205;230;201;x;Vila Real 2;x
+3817;46;42;171;x;Covilha 2;x
+3818;210;156;123;x;Lisbon 2;x
+3819;77;168;0;x;Coimbra 2;x
+3820;205;42;4;x;Abrantes 2;x
+3821;90;73;99;x;Setubal 2;x
+3822;241;164;61;x;Evora 2;x
+3823;170;112;126;x;Beja 2;x
+3824;31;106;119;x;Faro 2;x
+3825;86;111;156;x;Hamburg 2;x
+3826;217;6;153;x;Lauenburg 2;x
+3827;88;137;168;x;Lubeck 2;x
+3828;61;132;91;x;Stade 2;x
+3829;183;122;231;x;Luneburg 2;x
+3830;111;200;109;x;Heligoland 2;x
+3831;112;76;135;x;Hanover 2;x
+3832;196;0;230;x;Nienburg 2;x
+3833;35;125;232;x;Brunswick 2;x
+3834;162;1;219;x;Gottingen 2;x
+3835;68;90;169;x;Osnabruck 2;x
+3836;183;137;87;x;Bremen 2;x
+3837;192;0;88;x;Oldenburg 2;x
+3838;74;8;227;x;Cloppenburg 2;x
+3839;133;128;234;x;Lingen 2;x
+3840;127;65;137;x;Emden 2;x
+3841;223;131;155;x;Schwerin 2;x
+3842;226;57;163;x;Neustrelitz 2;x
+3843;30;179;22;x;Stettin 2;x
+3844;151;55;32;x;Swinemunde 2;x
+3845;78;109;88;x;Stralsund 2;x
+3846;139;179;160;x;Berlin 2;x
+3847;154;72;164;x;Prenzlau 2;x
+3848;91;184;161;x;Pritzwalk 2;x
+3849;227;66;35;x;Cottbus 2;x
+3850;154;118;217;x;Magdeburg 2;x
+3851;97;133;102;x;Erfurt 2;x
+3852;140;73;140;x;Dessau 2;x
+3853;211;83;150;x;Halle 2;x
+3854;230;197;168;x;Stendal 2;x
+3855;130;84;102;x;Dresden 2;x
+3856;176;213;200;x;Leipzig 2;x
+3857;42;233;188;x;Chemnitz 2;x
+3858;82;182;23;x;Weimar 2;x
+3859;200;184;33;x;Gotha 2;x
+3860;73;60;154;x;Meiningen 2;x
+3861;12;199;165;x;Frankfurt 2;x
+3862;153;199;154;x;Wiesbaden 2;x
+3863;200;118;29;x;Kassel 2;x
+3864;131;128;105;x;Giessen 2;x
+3865;215;68;26;x;Fulda 2;x
+3866;57;122;106;x;Mannheim 2;x
+3867;147;188;27;x;Mainz 2;x
+3868;12;186;43;x;Kaiserlautern 2;x
+3869;205;136;150;x;Trier 2;x
+3870;146;63;40;x;Saarbrucken 2;x
+3871;83;130;99;x;Kreuznach 2;x
+3872;75;122;29;x;Cologne 2;x
+3873;127;72;94;x;Aachen 2;x
+3874;129;0;222;x;Kleves 2;x
+3875;37;0;221;x;Dusseldorf 2;x
+3876;86;10;150;x;Koblenz 2;x
+3877;168;134;93;x;Dortmund 2;x
+3878;10;118;232;x;Munster 2;x
+3879;39;129;92;x;Minden 2;x
+3880;61;124;35;x;Siegen 2;x
+3881;67;9;170;x;Korbach 2;x
+3882;168;0;106;x;Detmold 2;x
+3883;175;6;99;x;Karlsruhe 2;x
+3884;175;132;91;x;Freiburg 2;x
+3885;168;178;44;x;Konstanz 2;x
+3886;24;129;97;x;Stuttgart 2;x
+3887;19;9;88;x;Heilbronn 2;x
+3888;145;0;100;x;Tubingen 2;x
+3889;122;82;102;x;Augsburg 2;x
+3890;227;191;83;x;Ulm 2;x
+3891;153;123;106;x;Sigmaringen 2;x
+3892;213;190;169;x;Nuremburg 2;x
+3893;149;74;163;x;Aschaffenburg 2;x
+3894;91;193;170;x;Wurzburg 2;x
+3895;212;72;156;x;Bayreuth 2;x
+3896;183;9;31;x;Munich 2;x
+3897;174;132;26;x;Landshut 2;x
+3898;59;118;26;x;Ingolstadt 2;x
+3899;52;8;154;x;Regensburg 2;x
+3900;129;85;127;x;Zurich 2;x
+3901;138;123;220;x;Basel 2;x
+3902;82;138;103;x;Bern 2;x
+3903;208;4;106;x;Lucern 2;x
+3904;218;134;102;x;Geneva 2;x
+3905;9;123;218;x;Neuchatel 2;x
+3906;150;63;215;x;Sitten 2;x
+3907;152;201;221;x;Chur 2;x
+3908;91;191;220;x;Innsbruck 2;x
+3909;240;97;188;x;Salzburg 2;x
+3910;211;198;231;x;Bregenz 2;x
+3911;231;222;186;x;Lienz 2;x
+3912;184;104;60;x;Graz 2;x
+3913;19;0;160;x;Judenburg 2;x
+3914;153;125;27;x;Klagenfurt 2;x
+3915;41;94;64;x;Vienna 2;x
+3916;21;138;156;x;Sankt Polten 2;x
+3917;171;131;61;x;Krems 2;x
+3918;145;11;170;x;Linz 2;x
+3919;248;218;11;x;Sopron 2;x
+3920;54;170;30;x;Eisenstadt 2;x
+3921;117;231;61;x;Prague 2;x
+3922;151;131;170;x;Hradec Kralove 2;x
+3923;110;94;72;x;Karlsbad 2;x
+3924;19;99;141;x;Aussig 2;x
+3925;239;95;72;x;Plzen 2;x
+3926;250;223;66;x;Budejovice 2;x
+3927;241;94;120;x;Brno 2;x
+3928;121;219;133;x;Olomouc 2;x
+3929;91;100;100;x;Bratislava 2;x
+3930;148;221;228;x;Trencin 2;x
+3931;208;103;103;x;Nitra 2;x
+3932;83;54;97;x;Banska Bystrica 2;x
+3933;88;234;93;x;Kosice 2;x
+3934;34;187;1;x;Roznava 2;x
+3935;116;106;129;x;Zalaegerszeg 2;x
+3936;210;33;41;x;Pecs 2;x
+3937;79;229;215;x;Budapest 2;x
+3938;110;86;98;x;Gyor 2;x
+3939;204;213;227;x;Szekesfehevar 2;x
+3940;185;30;27;x;Kaposvar 2;x
+3941;135;97;91;x;Kecskemet 2;x
+3942;217;89;219;x;Miskolc 2;x
+3943;78;91;162;x;Oradea 2;x
+3944;26;164;167;x;Debrecen 2;x
+3945;144;161;157;x;Szeged 2;x
+3946;71;100;225;x;Bekescsaba 2;x
+3947;134;28;150;x;Szatmar 2;x
+3948;138;228;42;x;Temesvar 2;x
+3949;21;100;169;x;Resicabanya 2;x
+3950;207;223;151;x;Cluj 2;x
+3951;208;94;160;x;Gyulafehervar 2;x
+3952;216;217;29;x;Deva 2;x
+3953;74;220;157;x;Nagyszeben 2;x
+3954;50;99;91;x;Brasso 2;x
+3955;170;97;165;x;Udvarhely 2;x
+3956;182;94;93;x;Beszterce 2;x
+3957;43;159;162;x;Cernauti 2;x
+3958;2;175;241;x;Suceava 2;x
+3959;176;218;31;x;Bucharest 2;x
+3960;216;32;34;x;Tirgu Jiu 2;x
+3961;72;233;23;x;Craiova 2;x
+3962;214;154;41;x;Tirgoviste 2;x
+3963;55;234;36;x;Braila 2;x
+3964;34;97;234;x;Calarasi 2;x
+3965;179;164;223;x;Iasi 2;x
+3966;240;39;95;x;Botosani 2;x
+3967;52;223;166;x;Bacau 2;x
+3968;248;3;63;x;Galati 2;x
+3969;171;102;27;x;Constanta 2;x
+3970;217;223;37;x;Tulcea 2;x
+3971;104;42;95;x;Chisinau 2;x
+3972;132;206;153;x;Balti 2;x
+3973;168;219;160;x;Izmail 2;x
+3974;151;193;35;x;Kolberg 2;x
+3975;125;4;163;x;Koslin 2;x
+3976;106;193;34;x;Kustrin 2;x
+3977;113;95;118;x;Breslau 2;x
+3978;200;0;23;x;Liegnitz 2;x
+3979;168;155;36;x;Oppeln 2;x
+3980;99;150;138;x;Kattowitz 2;x
+3981;98;62;28;x;Gorlitz 2;x
+3982;247;228;125;x;Troppau 2;x
+3983;7;218;222;x;Tesin 2;x
+3984;136;166;151;x;Danzig 2;x
+3985;138;87;0;x;Tuchel 2;x
+3986;0;134;154;x;Deutsch Krone 2;x
+3987;127;96;90;x;Elbing 2;x
+3988;65;167;43;x;Torun 2;x
+3989;67;38;155;x;Konigsburg 2;x
+3990;190;153;33;x;Allenstein 2;x
+3991;190;28;153;x;Gumbinnen 2;x
+3992;74;163;158;x;Memel 2;x
+3993;29;73;153;x;Posen 2;x
+3994;195;34;42;x;Bromberg 2;x
+3995;72;221;163;x;Gniezno 2;x
+3996;15;150;30;x;Lvov 2;x
+3997;145;103;106;x;Krakow 2;x
+3998;27;89;231;x;Novy Sacz 2;x
+3999;138;223;97;x;Przemysl 2;x
+4000;72;102;165;x;Warsaw 2;x
+4001;138;159;90;x;Suwalki 2;x
+4002;121;40;91;x;Plock 2;x
+4003;0;163;94;x;Lomza 2;x
+4004;81;124;229;x;Skierniewicz 2;x
+4005;66;229;27;x;Siedlice 2;x
+4006;195;105;162;x;Lodz 2;x
+4007;102;0;229;x;Radom 2;x
+4008;9;228;87;x;Tarnow 2;x
+4009;78;150;222;x;Lublin 2;x
+4010;202;156;225;x;Kielce 2;x
+4011;195;222;151;x;Kalisz 2;x
+4012;0;98;220;x;Minsk 2;x
+4013;182;96;40;x;Bialystock 2;x
+4014;214;118;227;x;Turin 2;x
+4015;138;182;96;x;Aosta 2;x
+4016;17;57;217;x;Novara 2;x
+4017;14;199;89;x;Alessandria 2;x
+4018;152;64;98;x;Genoa 2;x
+4019;94;119;134;x;Savona 2;x
+4020;212;68;103;x;Milan 2;x
+4021;134;117;145;x;Bergamo 2;x
+4022;74;193;101;x;Brescia 2;x
+4023;181;11;152;x;Venice 2;x
+4024;42;135;161;x;Verona 2;x
+4025;169;129;163;x;Padua 2;x
+4026;78;60;229;x;Treviso 2;x
+4027;95;64;102;x;Udine 2;x
+4028;205;184;95;x;Trent 2;x
+4029;202;74;218;x;Bozen 2;x
+4030;148;0;37;x;Trieste 2;x
+4031;18;138;34;x;Gorizia 2;x
+4032;106;0;34;x;Parma 2;x
+4033;235;0;27;x;Modena 2;x
+4034;233;135;37;x;Massa 2;x
+4035;121;7;154;x;Bologna 2;x
+4036;115;137;34;x;Ferrara 2;x
+4037;243;6;151;x;Ravenna 2;x
+4038;122;135;169;x;Florence 2;x
+4039;97;124;105;x;Leghorn 2;x
+4040;239;121;166;x;Lucca 2;x
+4041;169;58;36;x;Siena 2;x
+4042;184;201;27;x;Grosetto 2;x
+4043;166;202;167;x;Rome 2;x
+4044;172;55;155;x;Viterbo 2;x
+4045;44;61;161;x;Perugia 2;x
+4046;48;189;27;x;Ancona 2;x
+4047;59;187;152;x;Aquila 2;x
+4048;184;35;73;x;Naples 2;x
+4049;59;137;161;x;Salerno 2;x
+4050;47;22;157;x;Bari 2;x
+4051;115;71;39;x;Foggia 2;x
+4052;67;75;221;x;Brindisi 2;x
+4053;188;22;25;x;Reggio di Calabria 2;x
+4054;194;79;218;x;Catanzaro 2;x
+4055;112;90;87;x;Potenza 2;x
+4056;191;147;168;x;Palermo 2;x
+4057;120;84;42;x;Messina 2;x
+4058;0;204;37;x;Catania 2;x
+4059;134;210;40;x;Cagliari 2;x
+4060;49;162;62;x;Sassari 2;x
+4061;40;227;67;x;Maribor 2;x
+4062;167;223;64;x;Ljubljana 2;x
+4063;48;105;188;x;Postojna 2;x
+4064;170;105;184;x;Pola 2;x
+4065;104;158;56;x;Zagreb 2;x
+4066;112;225;0;x;Sisak 2;x
+4067;233;33;191;x;Karlovac 2;x
+4068;117;169;198;x;Senj 2;x
+4069;27;68;125;x;Varadzin 2;x
+4070;79;169;36;x;Bjelovar 2;x
+4071;20;86;22;x;Pozega 2;x
+4072;249;157;67;x;Fiume 2;x
+4073;151;97;43;x;Osijek 2;x
+4074;207;150;26;x;Split 2;x
+4075;238;151;200;x;Zadar 2;x
+4076;21;151;233;x;Dubrovnik 2;x
+4077;90;166;167;x;Sarajevo 2;x
+4078;230;98;0;x;Bihac 2;x
+4079;76;32;159;x;Banja Luka 2;x
+4080;210;163;162;x;Tuzla 2;x
+4081;23;41;218;x;Foca 2;x
+4082;152;39;234;x;Mostar 2;x
+4083;213;30;156;x;Livno 2;x
+4084;199;223;211;x;Kitwe 2;x
+4085;145;37;101;x;Mitrovica 2;x
+4086;89;112;161;x;Pancevo 2;x
+4087;126;209;0;x;Vukovar 2;x
+4088;10;169;93;x;Belgrade 2;x
+4089;151;99;158;x;Bor 2;x
+4090;147;156;95;x;Kragujevac 2;x
+4091;238;191;31;x;Uzice 2;x
+4092;209;25;234;x;Nis 2;x
+4093;89;174;52;x;Leskovac 2;x
+4094;61;104;124;x;Ulcinj 2;x
+4095;203;40;107;x;Pristina 2;x
+4096;167;212;179;x;Prizren 2;x
+4097;152;254;178;x;Novi Pazar 2;x
+4098;105;150;214;x;Salonika 2;x
+4099;26;230;155;x;Skopje 2;x
+4100;215;18;142;x;Bitola 2;x
+4101;239;161;219;x;Petrich 2;x
+4102;213;99;42;x;Sofia 2;x
+4103;195;204;45;x;Vidin 2;x
+4104;181;79;92;x;Ruse 2;x
+4105;106;154;165;x;Pleven 2;x
+4106;223;215;148;x;Shumen 2;x
+4107;250;169;162;x;Varna 2;x
+4108;246;38;154;x;Plovdiv 2;x
+4109;120;103;154;x;Stara Zagora 2;x
+4110;116;30;156;x;Burgas 2;x
+4111;59;90;42;x;Silistre 2;x
+4112;138;233;159;x;Florina 2;x
+4113;9;205;102;x;Grevena 2;x
+4114;89;99;33;x;Edessa 2;x
+4115;215;105;167;x;Polygyros 2;x
+4116;121;39;40;x;Kavala 2;x
+4117;137;80;223;x;Janina 2;x
+4118;3;208;225;x;Arta 2;x
+4119;66;111;200;x;Corfu 2;x
+4120;73;76;89;x;Zante 2;x
+4121;117;161;34;x;Edirne 2;x
+4122;101;133;216;x;Xanthe 2;x
+4123;241;33;41;x;Dedeagatch 2;x
+4124;131;203;103;x;Larisa 2;x
+4125;165;211;157;x;Volos 2;x
+4126;234;239;111;x;Trikkala 2;x
+4127;142;118;98;x;Athens 2;x
+4128;70;99;131;x;Amfissa 2;x
+4129;201;74;102;x;Lamia 2;x
+4130;71;145;153;x;Missolonghi 2;x
+4131;161;12;160;x;Khalkis 2;x
+4132;96;201;38;x;Nafplion 2;x
+4133;226;85;24;x;Corinth 2;x
+4134;201;209;96;x;Kalamata 2;x
+4135;87;233;133;x;Patras 2;x
+4136;205;93;74;x;Chios 2;x
+4137;27;143;151;x;Myteline 2;x
+4138;87;142;161;x;Cyclades 2;x
+4139;214;13;161;x;Dodecanese 2;x
+4140;230;146;31;x;Chania 2;x
+4141;88;9;159;x;Iraklion 2;x
+4142;216;166;95;x;Tirana 2;x
+4143;82;150;96;x;Shkoder 2;x
+4144;194;119;222;x;Durres 2;x
+4145;108;182;223;x;Vlore 2;x
+4146;115;222;109;x;Gjirokaster 2;x
+4147;0;78;24;x;Malta 2;x
+4148;190;50;28;x;Nicosia 2;x
+4149;113;100;85;x;Limassol 2;x
+4150;63;182;29;x;Famagusta 2;x
+4151;243;37;139;x;Kirklareli 2;x
+4152;38;125;230;x;Gallipoli 2;x
+4153;232;153;24;x;Istanbul 2;x
+4154;40;152;93;x;Uskudar 2;x
+4155;177;157;87;x;Izmit 2;x
+4156;53;33;229;x;Bursa 2;x
+4157;136;152;0;x;Balikesir 2;x
+4158;180;27;226;x;Canakkale 2;x
+4159;169;247;89;x;Afyon 2;x
+4160;89;2;120;x;Kutahya 2;x
+4161;57;156;223;x;Eskishehir 2;x
+4162;22;70;41;x;Izmir 2;x
+4163;154;149;153;x;Manisa 2;x
+4164;93;8;40;x;Denizli 2;x
+4165;230;150;169;x;Mugla 2;x
+4166;234;142;253;x;Konya 2;x
+4167;59;24;102;x;Burdur 2;x
+4168;223;8;30;x;Antalya 2;x
+4169;71;137;2;x;Ankara 2;x
+4170;112;97;70;x;Amasya 2;x
+4171;202;138;0;x;Kayseri 2;x
+4172;55;12;133;x;Sivas 2;x
+4173;192;26;3;x;Kastamonu 2;x
+4174;244;67;233;x;Bolu 2;x
+4175;0;24;118;x;Trabzon 2;x
+4176;131;143;128;x;Sinop 2;x
+4177;7;141;126;x;Giresun 2;x
+4178;192;143;124;x;Kars 2;x
+4179;7;137;8;x;Ardahan 2;x
+4180;128;19;131;x;Erzurum 2;x
+4181;192;18;125;x;Erzincan 2;x
+4182;206;207;33;x;Malatya 2;x
+4183;0;198;0;x;Van 2;x
+4184;58;143;124;x;Bitlis 2;x
+4185;186;61;21;x;Hakkari 2;x
+4186;158;136;227;x;Diyarbakir 2;x
+4187;33;11;223;x;Adana 2;x
+4188;159;141;86;x;Mersin 2;x
+4189;184;228;93;x;Marash 2;x
+4190;130;22;129;x;Aleppo 2;x
+4191;202;197;25;x;Antep 2;x
+4192;96;78;138;x;Urfa 2;x
+4193;225;18;105;x;Antioch 2;x
+4194;159;175;67;x;Dayr al-Zour 2;x
+4195;217;8;228;x;Damascus 2;x
+4196;131;182;35;x;Homs 2;x
+4197;226;150;94;x;Hama 2;x
+4198;100;153;96;x;Latakia 2;x
+4199;149;241;156;x;Suwayda 2;x
+4200;5;53;150;x;Palmyra 2;x
+4201;96;211;218;x;Amman 2;x
+4202;187;187;124;x;Jerash 2;x
+4203;219;217;217;x;Ruwayshid 2;x
+4204;89;164;140;x;Maan 2;x
+4205;233;196;190;x;Baalbeck 2;x
+4206;198;231;200;x;Beirut 2;x
+4207;105;8;217;x;Askaleh 2;x
+4208;154;73;215;x;Sidon 2;x
+4209;53;104;151;x;Acre 2;x
+4210;218;71;94;x;Jerusalem 2;x
+4211;191;198;186;x;Nablus 2;x
+4212;99;72;97;x;Jaffa 2;x
+4213;98;214;94;x;Gaza 2;x
+4214;214;213;90;x;Beersheba 2;x
+4215;229;82;233;x;Aqaba 2;x
+4216;2;174;167;x;Mosul 2;x
+4217;25;135;228;x;Arbil 2;x
+4218;143;108;44;x;Kirkuk 2;x
+4219;22;80;95;x;Baghdad 2;x
+4220;157;83;101;x;Samarra 2;x
+4221;231;136;219;x;Mendeli 2;x
+4222;23;199;92;x;Karbala 2;x
+4223;28;118;88;x;Kut 2;x
+4224;94;151;226;x;Rutbah 2;x
+4225;137;103;91;x;Basra 2;x
+4226;31;89;225;x;Nasiriyya 2;x
+4227;162;209;99;x;Najaf 2;x
+4228;0;243;102;x;Kuwait 2;x
+4229;70;101;24;x;Grodno 2;x
+4230;187;232;31;x;Brest-Litovsk 2;x
+4231;118;229;154;x;Lida 2;x
+4232;231;103;113;x;Baranovichi 2;x
+4233;68;103;93;x;Pinsk 2;x
+4234;126;234;107;x;Slutsk 2;x
+4235;118;231;233;x;Mozyr 2;x
+4236;189;226;93;x;Smolensk 2;x
+4237;10;224;103;x;Orsha 2;x
+4238;202;164;217;x;Vitebsk 2;x
+4239;0;98;99;x;Polotsk 2;x
+4240;131;107;102;x;Pastavy 2;x
+4241;75;151;218;x;Mogilev 2;x
+4242;130;101;223;x;Gomel 2;x
+4243;201;221;88;x;Uzgorord 2;x
+4244;153;163;24;x;Stryi 2;x
+4245;179;37;154;x;Ternopil 2;x
+4246;120;222;167;x;Stanislavov 2;x
+4247;230;224;26;x;Vinnitsa 2;x
+4248;112;100;155;x;Proskorov 2;x
+4249;110;225;153;x;Rovne 2;x
+4250;232;6;215;x;Kovel 2;x
+4251;0;227;215;x;Kiev 2;x
+4252;10;24;154;x;Korosten 2;x
+4253;249;104;163;x;Zhitomir 2;x
+4254;105;104;150;x;Cherkassy 2;x
+4255;224;119;95;x;Chernigov 2;x
+4256;113;57;227;x;Poltava 2;x
+4257;50;217;215;x;Simferopol 2;x
+4258;245;87;26;x;Cherson 2;x
+4259;118;95;93;x;Kerch 2;x
+4260;171;222;229;x;Sevastopol 2;x
+4261;107;92;28;x;Odessa 2;x
+4262;108;216;23;x;Pervomaisk 2;x
+4263;184;41;93;x;Nikolaev 2;x
+4264;230;222;156;x;Krivoy Rog 2;x
+4265;123;227;91;x;Ekaterinoslav 2;x
+4266;236;87;99;x;Melitopol 2;x
+4267;109;221;229;x;Kramatorsk 2;x
+4268;120;37;216;x;Yuzovka 2;x
+4269;247;214;90;x;Mariopol 2;x
+4270;184;222;225;x;Kursk 2;x
+4271;236;99;234;x;Kharkov 2;x
+4272;135;80;138;x;Rostov 2;x
+4273;115;95;217;x;Luhansk 2;x
+4274;138;74;80;x;Archangel 2;x
+4275;168;61;2;x;Petsamo 2;x
+4276;25;197;136;x;Kandalaksha 2;x
+4277;150;189;136;x;Kostomushka 2;x
+4278;210;181;75;x;Mezen 2;x
+4279;150;10;62;x;Naryn Mar 2;x
+4280;27;131;65;x;Ust Sysolsk 2;x
+4281;218;70;0;x;Povyents 2;x
+4282;90;73;135;x;Vologda 2;x
+4283;232;65;129;x;Kotlas 2;x
+4284;216;197;138;x;Uglich 2;x
+4285;63;30;219;x;Belozersk 2;x
+4286;159;120;6;x;Vyterga 2;x
+4287;3;170;217;x;St Petersburg 2;x
+4288;103;103;114;x;Petrozavorsk 2;x
+4289;131;165;225;x;Luga 2;x
+4290;147;111;232;x;Gdov 2;x
+4291;169;241;113;x;Tver 2;x
+4292;169;156;40;x;Rzhev 2;x
+4293;227;192;96;x;Staritsa 2;x
+4294;233;34;41;x;Yaroslavl 2;x
+4295;8;99;15;x;Manzhouli 2;x
+4296;120;26;224;x;Novgorod 2;x
+4297;160;2;1;x;Tikhvin 2;x
+4298;72;155;96;x;Borovichi 2;x
+4299;7;34;228;x;Pskov 2;x
+4300;197;159;87;x;Velikiye Luki 2;x
+4301;227;151;30;x;Moscow 2;x
+4302;131;100;90;x;Borodino 2;x
+4303;168;28;42;x;Kaluga 2;x
+4304;151;27;162;x;Tula 2;x
+4305;30;35;156;x;Ryazan 2;x
+4306;96;27;150;x;Vladimir 2;x
+4307;39;160;39;x;Vyazma 2;x
+4308;184;36;214;x;Peremyshl 2;x
+4309;196;10;59;x;Bryansk 2;x
+4310;42;154;151;x;Orel 2;x
+4311;66;226;214;x;Belgorod 2;x
+4312;151;170;162;x;Voronets 2;x
+4313;97;163;156;x;Nizhni Novgorod 2;x
+4314;99;98;42;x;Penza 2;x
+4315;217;34;167;x;Ivanovo 2;x
+4316;185;183;73;x;Kostorma 2;x
+4317;103;188;134;x;Galich 2;x
+4318;98;92;159;x;Tambov 2;x
+4319;155;134;66;x;Perm 2;x
+4320;151;128;157;x;Vetluga 2;x
+4321;167;0;200;x;Vyatkha 2;x
+4322;34;124;201;x;Glasov 2;x
+4323;226;156;154;x;Kazan 2;x
+4324;29;91;36;x;Sarapol 2;x
+4325;150;90;36;x;Chistopol 2;x
+4326;33;229;29;x;Simbirsk 2;x
+4327;191;115;102;x;Samara 2;x
+4328;162;234;37;x;Syzran 2;x
+4329;0;79;55;x;Astrakhan 2;x
+4330;90;221;23;x;Saratov 2;x
+4331;75;146;191;x;Novo Uzensk 2;x
+4332;218;87;22;x;Tsaritsyn 2;x
+4333;137;78;69;x;Zarevka 2;x
+4334;123;26;68;x;Elitsa 2;x
+4335;161;92;161;x;Ufa 2;x
+4336;157;231;165;x;Busuluk 2;x
+4337;34;227;164;x;Orenburg 2;x
+4338;0;89;130;x;Migolinskaya 2;x
+4339;186;90;127;x;Chirskaya 2;x
+4340;9;206;135;x;Azov 2;x
+4341;131;203;124;x;Ekaterinodar 2;x
+4342;74;82;0;x;Novorossiysk 2;x
+4343;192;206;3;x;Stavropol 2;x
+4344;184;88;2;x;Adygei 2;x
+4345;200;21;59;x;Derbent 2;x
+4346;196;143;55;x;Gunib 2;x
+4347;74;218;138;x;Vladikavkaz 2;x
+4348;0;135;70;x;Grozny 2;x
+4349;56;89;131;x;Pyatigorsk 2;x
+4350;7;214;65;x;Kizylyar 2;x
+4351;33;1;230;x;Ekaterinburg 2;x
+4352;58;14;190;x;Chelyabinsk 2;x
+4353;228;231;156;x;Orsk 2;x
+4354;100;218;163;x;Tyumen 2;x
+4355;232;100;155;x;Berezov 2;x
+4356;101;9;84;x;Tobolsk 2;x
+4357;229;157;94;x;Pogobi 2;x
+4358;25;11;196;x;Ootomari 2;x
+4359;148;191;164;x;Tblisi 2;x
+4360;250;233;225;x;Pasanauri 2;x
+4361;119;8;2;x;Kutaisi 2;x
+4362;182;199;130;x;Akhaltsikhe 2;x
+4363;0;7;72;x;Poti 2;x
+4364;55;200;0;x;Sukhumi 2;x
+4365;130;143;0;x;Batum 2;x
+4366;135;89;0;x;Erivan 2;x
+4367;10;88;0;x;Gyumri 2;x
+4368;46;227;103;x;Kapan 2;x
+4369;45;90;229;x;Nakhichevan 2;x
+4370;0;137;190;x;Baku 2;x
+4371;197;203;94;x;Siyazen 2;x
+4372;128;147;198;x;Sheki 2;x
+4373;129;216;65;x;Ganja 2;x
+4374;119;154;59;x;Agdam 2;x
+4375;5;108;88;x;Lankaran 2;x
+4376;89;85;159;x;Tabriz 2;x
+4377;162;7;218;x;Khvoy 2;x
+4378;122;185;151;x;Urumia 2;x
+4379;209;165;63;x;Mahabad 2;x
+4380;137;108;216;x;Noshehr 2;x
+4381;225;88;170;x;Kermanshah 2;x
+4382;0;115;229;x;Ilam 2;x
+4383;186;247;153;x;Tehran 2;x
+4384;194;181;101;x;Hamadan 2;x
+4385;60;179;232;x;Zanjan 2;x
+4386;137;39;102;x;Isfahan 2;x
+4387;23;76;150;x;Kashan 2;x
+4388;124;174;89;x;Abadan 2;x
+4389;124;240;157;x;Shiraz 2;x
+4390;0;183;90;x;Yasuj 2;x
+4391;121;248;42;x;Kerman 2;x
+4392;183;62;35;x;Zahedan 2;x
+4393;0;247;25;x;Jask 2;x
+4394;66;54;158;x;Chabahar 2;x
+4395;193;180;42;x;Mashhad 2;x
+4396;194;250;218;x;Birjand 2;x
+4397;133;108;28;x;Sabzevar 2;x
+4398;2;108;27;x;Bojnurd 2;x
+4399;51;153;153;x;Mecca 2;x
+4400;177;49;33;x;Jidda 2;x
+4401;87;217;160;x;Medina 2;x
+4402;121;127;49;x;Tabuk 2;x
+4403;179;151;153;x;Abha 2;x
+4404;127;51;37;x;Kaf 2;x
+4405;183;204;168;x;Riyadh 2;x
+4406;0;174;43;x;Rafha 2;x
+4407;118;8;94;x;Halaban 2;x
+4408;167;15;166;x;Hail 2;x
+4409;168;23;102;x;Sharawrah 2;x
+4410;76;80;221;x;Bahrain 2;x
+4411;109;85;41;x;Qatif 2;x
+4412;72;132;41;x;Hufuf 2;x
+4413;232;79;30;x;Doha 2;x
+4414;122;75;152;x;Muscat 2;x
+4415;114;211;24;x;Abu Dhabi 2;x
+4416;234;207;30;x;Dubai 2;x
+4417;230;204;157;x;Suhar 2;x
+4418;200;190;84;x;Nizwa 2;x
+4419;239;76;163;x;Sur 2;x
+4420;113;214;159;x;Duqm 2;x
+4421;39;144;233;x;Mukalla 2;x
+4422;80;34;157;x;Salalah 2;x
+4423;185;15;233;x;Ghayda 2;x
+4424;167;153;214;x;Bayda 2;x
+4425;58;18;227;x;Socotra 2;x
+4426;223;232;65;x;Sana 2;x
+4427;43;55;151;x;Hodeida 2;x
+4428;170;133;99;x;Taizz 2;x
+4429;65;78;230;x;Qaraganda 2;x
+4430;190;142;188;x;Guryev 2;x
+4431;187;76;59;x;Aqtobe 2;x
+4432;63;216;83;x;Yasi 2;x
+4433;96;151;160;x;Bishkek 2;x
+4434;130;232;229;x;Khiva 2;x
+4435;66;73;61;x;Nukus 2;x
+4436;5;221;223;x;Kyzylorda 2;x
+4437;201;21;186;x;Aqtau 2;x
+4438;198;205;57;x;Tashkent 2;x
+4439;8;7;191;x;Dashhowuz 2;x
+4440;207;215;72;x;Shymkent 2;x
+4441;144;80;213;x;Bukhara 2;x
+4442;215;82;212;x;Samarkand 2;x
+4443;32;176;41;x;Qarshi 2;x
+4444;35;84;173;x;Khojand 2;x
+4445;177;59;38;x;Kokand 2;x
+4446;87;45;150;x;Osh 2;x
+4447;182;168;161;x;Ashkabad 2;x
+4448;126;27;191;x;Kizil Arvat 2;x
+4449;198;114;105;x;Merv 2;x
+4450;166;147;30;x;Kulob 2;x
+4451;68;176;25;x;Khorug 2;x
+4452;43;45;162;x;Kabul 2;x
+4453;153;52;170;x;Faizabad 2;x
+4454;95;183;160;x;Balkh 2;x
+4455;72;250;96;x;Herat 2;x
+4456;238;54;132;x;Bamyan 2;x
+4457;189;241;94;x;Farrah 2;x
+4458;73;249;226;x;Kandahar 2;x
+4459;67;247;91;x;Jalalabad 2;x
+4460;167;176;30;x;Ghazni 2;x
+4461;38;172;157;x;Peshawar 2;x
+4462;232;38;156;x;Quetta 2;x
+4463;61;118;232;x;Dalbandin 2;x
+4464;185;118;224;x;Kalat 2;x
+4465;55;109;94;x;Bela 2;x
+4466;180;66;169;x;Chitral 2;x
+4467;118;90;94;x;Karachi 2;x
+4468;153;169;162;x;Maldives 2;x
+4469;9;177;228;x;Bangkok 2;x
+4470;39;230;212;x;Lopburi 2;x
+4471;158;153;191;x;Nakhon Sawan 2;x
+4472;42;246;40;x;Sukothai 2;x
+4473;108;113;37;x;Nakhon Ratchasima 2;x
+4474;146;49;216;x;Prachinburi 2;x
+4475;43;88;201;x;Phuket 2;x
+4476;74;105;220;x;Ratchaburi 2;x
+4477;198;113;219;x;Nakhon Si Thammanet 2;x
+4478;77;118;100;x;Chiang Mai 2;x
+4479;178;175;42;x;Luangprabang 2;x
+4480;176;117;41;x;Vientiane 2;x
+4481;170;118;161;x;Udon Thani 2;x
+4482;95;46;117;x;Sisaket 2;x
+4483;44;41;151;x;Xiangabouli 2;x
+4484;184;236;24;x;Savannakhet 2;x
+4485;170;245;157;x;Satavan 2;x
+4486;42;237;158;x;Pakche 2;x
+4487;236;237;36;x;Oudong 2;x
+4488;241;108;35;x;Chanthaburi 2;x
+4489;117;230;25;x;Battambang 2;x
+4490;199;0;177;x;Kampot 2;x
+4491;103;121;155;x;Stongtreng 2;x
+4492;233;228;48;x;Hanoi 2;x
+4493;248;186;160;x;Haiphong 2;x
+4494;115;181;159;x;Cao Bang 2;x
+4495;234;48;162;x;Son La 2;x
+4496;168;108;166;x;Lang Son 2;x
+4497;54;122;25;x;Thanh Hoa 2;x
+4498;175;107;167;x;Hue 2;x
+4499;58;112;165;x;Vinh 2;x
+4500;246;53;88;x;Tourane 2;x
+4501;195;126;174;x;Pleiku 2;x
+4502;118;175;106;x;Quinhon 2;x
+4503;32;127;102;x;Saigon 2;x
+4504;0;182;181;x;Dongquai 2;x
+4505;57;131;179;x;Hatien 2;x
+4506;64;72;5;x;Vinhlong 2;x
+4507;151;96;218;x;Pattani 2;x
+4508;42;139;105;x;Aden 2;x
+4509;186;250;214;x;Manila 2;x
+4510;117;105;104;x;Vigan 2;x
+4511;55;236;231;x;Legazpi 2;x
+4512;168;245;181;x;Mindoro 2;x
+4513;101;101;204;x;Palawan 2;x
+4514;132;0;233;x;Iloilo 2;x
+4515;243;0;226;x;Tacloban 2;x
+4516;241;9;67;x;Zamboanga 2;x
+4517;0;124;235;x;Davao 2;x
+4518;153;213;43;x;Sulu 2;x
+4519;241;164;0;x;Urga 2;x
+4520;100;26;147;x;Dalandzadgad 2;x
+4521;255;255;44;x;Bayan Tumen 2;x
+4522;177;22;144;x;Altai 2;x
+4523;120;53;154;x;Anqing 2;x
+4524;78;143;73;x;Chizhou 2;x
+4525;212;71;0;x;Fengyang 2;x
+4526;20;147;131;x;Huizhou 2;x
+4527;134;85;134;x;Luzhou 2;x
+4528;148;89;89;x;Ningguo 2;x
+4529;231;122;96;x;Sizhou 2;x
+4530;80;89;136;x;Taiping 2;x
+4531;87;76;0;x;Yingzhou 2;x
+4532;95;217;3;x;Mukden 2;x
+4533;223;78;0;x;Jinzhou 2;x
+4534;111;139;0;x;Port Arthur 2;x
+4535;176;149;130;x;Fuzhou 2;x
+4536;167;241;221;x;Jianning 2;x
+4537;232;118;103;x;Quanzhou 2;x
+4538;106;117;234;x;Taibei 2;x
+4539;217;109;214;x;Tingzhou 2;x
+4540;115;236;98;x;Zhangzhou 2;x
+4541;234;39;86;x;Gansu 2;x
+4542;162;136;118;x;Gongchang 2;x
+4543;22;48;223;x;Lanzhou 2;x
+4544;144;93;90;x;Ningxia 2;x
+4545;153;137;137;x;Pingliang 2;x
+4546;167;175;100;x;Canton 2;x
+4547;240;108;224;x;Chaozhou 2;x
+4548;241;166;92;x;Gauzhou 2;x
+4549;168;53;96;x;Hong Kong 2;x
+4550;133;112;30;x;Waizao 2;x
+4551;179;55;220;x;Macao 2;x
+4552;56;168;220;x;Hainan 2;x
+4553;41;177;89;x;Shaozhou 2;x
+4554;59;55;216;x;Zhaoqing 2;x
+4555;246;247;152;x;Nanning 2;x
+4556;245;105;170;x;Guilin 2;x
+4557;118;49;215;x;Pingle 2;x
+4558;143;144;1;x;Guiyang 2;x
+4559;233;237;87;x;Anshun 2;x
+4560;7;143;1;x;Zhenyuan 2;x
+4561;144;206;137;x;Kaifeng 2;x
+4562;128;24;148;x;Guide 2;x
+4563;136;142;57;x;Henan 2;x
+4564;10;14;199;x;Huaiqing 2;x
+4565;143;26;87;x;Chenzhou 2;x
+4566;102;196;142;x;Nanyang 2;x
+4567;17;44;138;x;Runing 2;x
+4568;21;136;183;x;Weihui 2;x
+4569;134;25;68;x;Hanyang 2;x
+4570;87;154;56;x;Dean 2;x
+4571;20;19;70;x;Huangzhou 2;x
+4572;140;26;186;x;Anlu 2;x
+4573;215;23;64;x;Jingzhou 2;x
+4574;85;23;194;x;Shinan 2;x
+4575;216;211;126;x;Wuchang 2;x
+4576;88;149;189;x;Xiangyang 2;x
+4577;210;80;133;x;Changsha 2;x
+4578;202;140;191;x;Changde 2;x
+4579;20;73;72;x;Baoqing 2;x
+4580;77;86;131;x;Hengzhou 2;x
+4581;31;106;64;x;Yuezhou 2;x
+4582;211;13;198;x;Yongshun 2;x
+4583;170;179;223;x;Yongzhou 2;x
+4584;159;84;0;x;Guihua Tumed 2;x
+4585;220;8;4;x;Jirim Chuulgan 2;x
+4586;230;138;138;x;Ulaan Chab Chuulghan 2;x
+4587;101;139;0;x;Yeke Juu Chuulghan 2;x
+4588;37;233;226;x;Huaian 2;x
+4589;214;154;23;x;Changzhou 2;x
+4590;180;14;0;x;Shanghai 2;x
+4591;106;232;95;x;Suzhou 2;x
+4592;45;23;0;x;Taicangzhou 2;x
+4593;212;210;188;x;Tongzhou 2;x
+4594;8;200;132;x;Xuzhou 2;x
+4595;71;214;189;x;Yangzhou 2;x
+4596;7;160;216;x;Zhenjiang 2;x
+4597;94;247;214;x;Nanchang 2;x
+4598;86;107;97;x;Guangxin 2;x
+4599;8;6;119;x;Jian 2;x
+4600;208;216;0;x;Jianchang 2;x
+4601;74;210;131;x;Jiujiang 2;x
+4602;87;120;215;x;Ganzhou 2;x
+4603;85;218;6;x;Raozhou 2;x
+4604;39;217;5;x;Qiqihar 2;x
+4605;25;87;119;x;Aigun 2;x
+4606;154;87;90;x;Ninguta 2;x
+4607;154;77;132;x;Jilin 2;x
+4608;37;178;229;x;Makhai 2;x
+4609;157;181;217;x;Balekungomi 2;x
+4610;94;40;96;x;Kegudo 2;x
+4611;85;149;123;x;Xian 2;x
+4612;210;24;122;x;Yenan 2;x
+4613;204;15;0;x;Hanzhong 2;x
+4614;206;102;126;x;Jinan 2;x
+4615;235;142;7;x;Caozhou 2;x
+4616;216;12;119;x;Laizhou 2;x
+4617;85;81;185;x;Qingdao 2;x
+4618;88;209;64;x;Qingzhou 2;x
+4619;13;77;125;x;Taian 2;x
+4620;194;164;206;x;Weihaiwei 2;x
+4621;149;209;0;x;Wuding 2;x
+4622;215;76;199;x;Yizhou 2;x
+4623;227;82;48;x;Taiyuan 2;x
+4624;109;239;158;x;Fenzhou 2;x
+4625;213;150;63;x;Luan 2;x
+4626;116;46;97;x;Pingyang 2;x
+4627;143;141;187;x;Datong 2;x
+4628;204;144;2;x;Chongqing 2;x
+4629;86;230;211;x;Chengdu 2;x
+4630;141;11;123;x;Baotung 2;x
+4631;115;110;81;x;Jiading 2;x
+4632;72;139;0;x;Kuizhou 2;x
+4633;106;175;88;x;Longan 2;x
+4634;230;232;222;x;Shunqing 2;x
+4635;147;9;0;x;Tongchuan 2;x
+4636;108;94;146;x;Yibin 2;x
+4637;228;179;100;x;Yazhou 2;x
+4638;140;186;103;x;Kunming 2;x
+4639;52;185;23;x;Dali 2;x
+4640;17;57;223;x;Puer 2;x
+4641;41;142;0;x;Hangzhou 2;x
+4642;88;231;206;x;Huzhou 2;x
+4643;171;95;229;x;Jiaxing 2;x
+4644;185;9;118;x;Jinhua 2;x
+4645;172;136;0;x;Ningbo 2;x
+4646;49;147;130;x;Shaoxing 2;x
+4647;68;127;18;x;Taizhou 2;x
+4648;48;24;136;x;Wenzhou 2;x
+4649;222;209;0;x;Beijing 2;x
+4650;200;198;238;x;Chengde 2;x
+4651;139;77;3;x;Daming 2;x
+4652;75;0;146;x;Jizhou 2;x
+4653;213;148;125;x;Shuntian 2;x
+4654;27;91;1;x;Tianjin 2;x
+4655;34;71;0;x;Zhongding 2;x
+4656;240;20;0;x;Pyongyang 2;x
+4657;87;87;0;x;Chonchon 2;x
+4658;121;23;0;x;Hamhung 2;x
+4659;36;216;122;x;Chongjin 2;x
+4660;153;218;130;x;Kimchaek 2;x
+4661;58;70;0;x;Seoul 2;x
+4662;247;15;126;x;Kaesong 2;x
+4663;105;11;121;x;Haeju 2;x
+4664;249;142;0;x;Sariwon 2;x
+4665;184;77;0;x;Inchon 2;x
+4666;111;147;123;x;Wonsan 2;x
+4667;112;236;201;x;Kangnung 2;x
+4668;247;145;122;x;Wonju 2;x
+4669;158;169;175;x;Pusan 2;x
+4670;42;77;131;x;Taegu 2;x
+4671;40;203;9;x;Pohang 2;x
+4672;44;216;129;x;Kwangju 2;x
+4673;170;203;0;x;Taejon 2;x
+4674;181;202;122;x;Cheju 2;x
+4675;106;88;0;x;Hiroshima 2;x
+4676;21;79;184;x;Okayama 2;x
+4677;239;80;5;x;Yamaguchi 2;x
+4678;153;128;169;x;Matsue 2;x
+4679;163;140;193;x;Hakodate 2;x
+4680;164;22;194;x;Ishikara 2;x
+4681;29;145;186;x;Nemuru 2;x
+4682;232;153;188;x;Niigata 2;x
+4683;38;212;73;x;Kanazawa 2;x
+4684;176;210;60;x;Fukui 2;x
+4685;132;80;87;x;Toyama 2;x
+4686;229;138;73;x;Edo 2;x
+4687;81;131;153;x;Chiba 2;x
+4688;120;17;187;x;Yokohama 2;x
+4689;243;19;188;x;Urawa 2;x
+4690;107;154;72;x;Mito 2;x
+4691;119;0;18;x;Bonin 2;x
+4692;177;199;202;x;Osaka 2;x
+4693;91;71;145;x;Wakayama 2;x
+4694;113;84;61;x;Kyoto 2;x
+4695;38;81;63;x;Nara 2;x
+4696;102;215;56;x;Kobe 2;x
+4697;117;202;0;x;Fukuoka 2;x
+4698;230;215;0;x;Nagasaki 2;x
+4699;118;206;138;x;Kagoshima 2;x
+4700;247;90;137;x;Miyazaki 2;x
+4701;104;70;122;x;Kumamoto 2;x
+4702;238;213;68;x;Kochi 2;x
+4703;142;213;60;x;Matsuyama 2;x
+4704;233;85;54;x;Tokushima 2;x
+4705;177;139;200;x;Sendai 2;x
+4706;236;19;57;x;Fukushima 2;x
+4707;186;11;196;x;Morioka 2;x
+4708;52;153;186;x;Akita 2;x
+4709;219;201;134;x;Aomori 2;x
+4710;107;21;63;x;Yamagata 2;x
+4711;120;138;192;x;Utsunomiya 2;x
+4712;48;71;201;x;Nagoya 2;x
+4713;47;215;192;x;Shizuoka 2;x
+4714;181;82;201;x;Nagano 2;x
+4715;231;249;106;x;Okinawa 2;x
+4716;241;213;132;x;Amari 2;x
+4717;100;173;67;x;Fez 2;x
+4718;251;231;196;x;Wazzan 2;x
+4719;152;240;55;x;Meknes 2;x
+4720;94;39;195;x;Taza 2;x
+4721;221;47;199;x;Wujda 2;x
+4722;214;49;61;x;Rabat 2;x
+4723;28;168;184;x;Tangier 2;x
+4724;169;168;197;x;Tetouan 2;x
+4725;219;175;67;x;Ajdir 2;x
+4726;193;153;109;x;Melilla 2;x
+4727;213;107;61;x;Marrakesh 2;x
+4728;89;147;147;x;Casablanca 2;x
+4729;220;109;185;x;Huribka 2;x
+4730;89;236;56;x;Sawira 2;x
+4731;214;231;68;x;Agadir 2;x
+4732;88;44;135;x;Ifni 2;x
+4733;166;81;53;x;Tarfaya 2;x
+4734;152;239;199;x;Figuig 2;x
+4735;173;160;191;x;Rashidia 2;x
+4736;101;119;183;x;Warzazat 2;x
+4737;26;231;63;x;Algiers 2;x
+4738;121;144;215;x;Bougie 2;x
+4739;1;144;167;x;Setif 2;x
+4740;117;79;153;x;Medea 2;x
+4741;233;174;193;x;Oran 2;x
+4742;56;105;127;x;Tlemcen 2;x
+4743;159;95;120;x;Mustaghanim 2;x
+4744;38;102;66;x;Mascara 2;x
+4745;130;74;160;x;Constantine 2;x
+4746;6;73;160;x;Bone 2;x
+4747;5;210;163;x;Biskra 2;x
+4748;169;247;132;x;Ouargla 2;x
+4749;72;72;168;x;Tuggurt 2;x
+4750;36;233;124;x;Laghwat 2;x
+4751;167;245;118;x;Bechar 2;x
+4752;161;112;65;x;Naama 2;x
+4753;103;104;11;x;Tindouf 2;x
+4754;166;247;202;x;Chenachene 2;x
+4755;140;198;166;x;In Salah 2;x
+4756;119;135;95;x;Ilizi 2;x
+4757;153;121;200;x;Timimoun 2;x
+4758;145;216;42;x;In Guezzam 2;x
+4759;54;245;198;x;Tin Zawatene 2;x
+4760;215;244;71;x;Panama Canal 2;x
+4761;0;26;233;x;Tamanrasset 2;x
+4762;138;199;156;x;Tunis 2;x
+4763;152;144;0;x;Bizerte 2;x
+4764;123;158;76;x;Gafsa 2;x
+4765;189;82;39;x;Kairouan 2;x
+4766;189;210;23;x;Tozeur 2;x
+4767;65;213;38;x;Gabes 2;x
+4768;182;75;163;x;Tripoli 2;x
+4769;130;11;230;x;Ghayran 2;x
+4770;68;199;170;x;Misratah 2;x
+4771;184;205;170;x;Sirt 2;x
+4772;65;202;225;x;Benghazi 2;x
+4773;156;9;24;x;Darna 2;x
+4774;37;135;36;x;Tobruk 2;x
+4775;154;150;27;x;Jaghbub 2;x
+4776;138;215;87;x;Kufra 2;x
+4777;231;230;69;x;Waddan 2;x
+4778;0;151;219;x;Murzuk 2;x
+4779;133;6;98;x;Sabha 2;x
+4780;15;202;157;x;Ghat 2;x
+4781;224;176;84;x;Ghadamis 2;x
+4782;190;139;86;x;Cairo 2;x
+4783;38;79;166;x;Dumyat 2;x
+4784;211;89;220;x;Tanta 2;x
+4785;71;209;215;x;Mansura 2;x
+4786;70;153;97;x;Ziqaziq 2;x
+4787;88;26;228;x;Giza 2;x
+4788;166;218;33;x;Alexandria 2;x
+4789;23;198;30;x;Matruh 2;x
+4790;159;89;22;x;Sidi Barrani 2;x
+4791;221;218;31;x;Siwa 2;x
+4792;182;18;90;x;Suez Canal 2;x
+4793;64;68;138;x;Al Arish 2;x
+4794;104;84;233;x;Sharm al-Shaykh 2;x
+4795;185;22;27;x;Hariga 2;x
+4796;39;198;155;x;Bawiti 2;x
+4797;116;96;138;x;Mut 2;x
+4798;200;216;220;x;Baris 2;x
+4799;76;216;102;x;Asyut 2;x
+4800;84;79;233;x;Bani Suwayf 2;x
+4801;26;215;234;x;Minya 2;x
+4802;154;81;158;x;Fayyum 2;x
+4803;183;90;37;x;Aswan 2;x
+4804;212;215;102;x;Luxor 2;x
+4805;77;23;142;x;Idfu 2;x
+4806;78;107;46;x;Qina 2;x
+4807;149;96;41;x;Qusayr 2;x
+4808;114;147;41;x;Marsa Alam 2;x
+4809;146;144;22;x;Ras Gharib 2;x
+4810;170;229;9;x;Aaiun 2;x
+4811;131;90;91;x;Dakhla 2;x
+4812;122;47;198;x;Nouakchott 2;x
+4813;173;107;192;x;Rosso 2;x
+4814;168;41;54;x;Aleg 2;x
+4815;246;240;64;x;Maghama 2;x
+4816;244;46;56;x;Shingit 2;x
+4817;115;106;65;x;Tishit 2;x
+4818;233;238;198;x;Walata 2;x
+4819;77;126;175;x;Bir Murghayn 2;x
+4820;197;255;181;x;Dakar 2;x
+4821;240;43;196;x;Saint-Louis 2;x
+4822;173;116;59;x;Banjul 2;x
+4823;30;28;115;x;Linguere 2;x
+4824;120;57;26;x;Diourbel 2;x
+4825;103;111;101;x;Kaolack 2;x
+4826;38;125;23;x;Podor 2;x
+4827;245;172;187;x;Matam 2;x
+4828;42;102;56;x;Bakel 2;x
+4829;50;243;58;x;Ziguinchor 2;x
+4830;166;233;69;x;Velingara 2;x
+4831;0;107;117;x;Kayes 2;x
+4832;118;104;194;x;Nioro 2;x
+4833;234;122;60;x;Taoudenni 2;x
+4834;207;245;64;x;Tessalit 2;x
+4835;85;77;165;x;Niamey 2;x
+4836;197;86;159;x;Dosso 2;x
+4837;74;208;158;x;Maradi 2;x
+4838;207;206;150;x;Agades 2;x
+4839;135;73;214;x;Arlit 2;x
+4840;12;91;221;x;Madama 2;x
+4841;166;168;221;x;Zinder 2;x
+4842;205;142;220;x;Bilma 2;x
+4843;100;136;99;x;Abeche 2;x
+4844;216;137;35;x;Mao 2;x
+4845;80;154;228;x;Faya 2;x
+4846;128;9;2;x;Khartoum 2;x
+4847;225;219;159;x;Wad Madani 2;x
+4848;12;9;125;x;Kassala 2;x
+4849;31;113;36;x;Sennar 2;x
+4850;105;77;37;x;Rabak 2;x
+4851;215;163;153;x;Fashoda 2;x
+4852;0;117;0;x;Suakin 2;x
+4853;243;138;40;x;Halaib 2;x
+4854;207;152;95;x;Dongola 2;x
+4855;105;11;161;x;Hayya 2;x
+4856;235;24;156;x;Atbara 2;x
+4857;154;185;0;x;Obeid 2;x
+4858;199;74;94;x;Nuhud 2;x
+4859;128;100;215;x;Kaduqli 2;x
+4860;24;214;96;x;Fasher 2;x
+4861;74;90;95;x;Junayah 2;x
+4862;6;223;214;x;Waw 2;x
+4863;70;152;77;x;Bor 2;x
+4864;128;98;70;x;Yambio 2;x
+4865;165;37;17;x;Lado 2;x
+4866;88;0;134;x;Kapoeta 2;x
+4867;144;104;165;x;Asmara 2;x
+4868;103;141;158;x;Massawa 2;x
+4869;110;153;119;x;Akordat 2;x
+4870;161;130;111;x;Assab 2;x
+4871;230;22;150;x;Gonder 2;x
+4872;187;66;217;x;Debre Tabor 2;x
+4873;221;95;60;x;Matamma 2;x
+4874;225;227;66;x;Debre Markos 2;x
+4875;234;150;151;x;Aksum 2;x
+4876;95;153;137;x;Antalo 2;x
+4877;161;157;100;x;Awsa 2;x
+4878;69;217;206;x;Ankober 2;x
+4879;188;213;197;x;Awasa 2;x
+4880;225;69;147;x;Aselia 2;x
+4881;127;136;57;x;Bonga 2;x
+4882;54;196;232;x;Asosa 2;x
+4883;184;95;214;x;Negele 2;x
+4884;62;96;204;x;Harer 2;x
+4885;181;15;2;x;Goba 2;x
+4886;27;95;13;x;Werder 2;x
+4887;213;105;16;x;Mogadishu 2;x
+4888;32;39;135;x;Baidoa 2;x
+4889;198;216;74;x;Kismayo 2;x
+4890;101;92;13;x;Hobye 2;x
+4891;153;220;141;x;Busaso 2;x
+4892;28;234;154;x;Berbera 2;x
+4893;198;165;197;x;Zeyla 2;x
+4894;72;219;86;x;Djibuti 2;x
+4895;186;182;191;x;Cape Verde 2;x
+4896;54;183;60;x;Bissau 2;x
+4897;91;105;131;x;Gabu 2;x
+4898;48;114;185;x;Boffa 2;x
+4899;22;0;202;x;Timbo 2;x
+4900;97;124;80;x;Freetown 2;x
+4901;72;106;89;x;Zemio 2;x
+4902;19;123;76;x;Kananga 2;x
+4903;141;119;119;x;Lusambo 2;x
+4904;111;86;137;x;Bunkeya 2;x
+4905;10;93;119;x;Mussumba 2;x
+4906;185;26;7;x;Munza 2;x
+4907;39;165;53;x;Nyangwe 2;x
+4908;163;156;43;x;Uvira 2;x
+4909;136;121;107;x;Mungbane 2;x
+4910;0;226;87;x;Baramo 2;x
+4911;185;218;109;x;Mavinga 2;x
+4912;1;113;246;x;Ondjiva 2;x
+4913;104;248;0;x;Saurimo 2;x
+4914;188;215;233;x;Kubanda 2;x
+4915;170;35;41;x;Lusaka 2;x
+4916;167;41;214;x;Mongu 2;x
+4917;68;98;241;x;Kasempa 2;x
+4918;57;229;219;x;Monzo 2;x
+4919;163;227;51;x;Kazembe 2;x
+4920;161;145;195;x;Kasema 2;x
+4921;211;231;47;x;Chipata 2;x
+4922;232;155;7;x;Entebbe 2;x
+4923;94;44;170;x;Mbarara 2;x
+4924;155;151;57;x;Masindi 2;x
+4925;24;98;102;x;Kitgum 2;x
+4926;137;48;158;x;Jinja 2;x
+4927;166;155;137;x;Nairobi 2;x
+4928;63;98;127;x;Marsabit 2;x
+4929;23;166;12;x;Lodwar 2;x
+4930;6;98;40;x;Nakuru 2;x
+4931;222;32;10;x;Kisumu 2;x
+4932;29;157;152;x;Mombasa 2;x
+4933;166;32;139;x;Lamu 2;x
+4934;166;151;19;x;Wajir 2;x
+4935;157;107;93;x;Garissa 2;x
+4936;149;150;94;x;Voi 2;x
+4937;132;223;90;x;Kigali 2;x
+4938;71;148;223;x;Usumbura 2;x
+4939;88;23;183;x;Dar Es Salaam 2;x
+4940;220;209;40;x;Tanga 2;x
+4941;89;157;177;x;Kilwa 2;x
+4942;156;88;44;x;Lindi 2;x
+4943;24;225;43;x;Songea 2;x
+4944;58;128;61;x;Masasi 2;x
+4945;233;167;175;x;Iringa 2;x
+4946;119;88;102;x;Tabora 2;x
+4947;106;31;141;x;Mwanza 2;x
+4948;221;33;41;x;Morogoro 2;x
+4949;30;87;49;x;Ujiji 2;x
+4950;225;164;45;x;Arusha 2;x
+4951;230;25;186;x;Zanzibar 2;x
+4952;49;133;213;x;Maputo 2;x
+4953;48;67;210;x;Chaimate 2;x
+4954;198;93;13;x;Inhambane 2;x
+4955;198;116;53;x;Massekisse 2;x
+4956;61;56;207;x;Sena 2;x
+4957;165;54;199;x;Tete 2;x
+4958;41;216;146;x;Songo 2;x
+4959;217;54;123;x;Zombo 2;x
+4960;153;231;137;x;Sofala 2;x
+4961;107;199;52;x;Mossurize 2;x
+4962;55;174;209;x;Quelimane 2;x
+4963;150;219;181;x;Mocambique 2;x
+4964;7;214;145;x;Angoche 2;x
+4965;192;201;5;x;Shangzhou 2;x
+4966;40;216;185;x;Ibo 2;x
+4967;62;213;43;x;Nampula 2;x
+4968;58;200;123;x;Milange 2;x
+4969;102;25;166;x;Zomba 2;x
+4970;36;105;171;x;Lilongwe 2;x
+4971;153;76;164;x;Harare 2;x
+4972;198;190;47;x;Gweru 2;x
+4973;95;163;26;x;Mutare 2;x
+4974;26;99;151;x;Bulawayo 2;x
+4975;145;159;18;x;Hwange 2;x
+4976;153;38;8;x;Masvingo 2;x
+4977;123;191;208;x;Gaborone 2;x
+4978;181;58;208;x;Serowe 2;x
+4979;241;199;212;x;Nokaneng 2;x
+4980;144;71;98;x;Tsabong 2;x
+4981;105;0;218;x;Linyati 2;x
+4982;49;191;218;x;Otjinene 2;x
+4983;140;108;127;x;Cape Town 2;x
+4984;166;104;70;x;Worcester 2;x
+4985;40;87;82;x;Swettenham 2;x
+4986;57;217;77;x;Mossel Bay 2;x
+4987;174;219;79;x;Beaufort 2;x
+4988;117;196;77;x;Calvinia 2;x
+4989;235;62;204;x;Kimberley 2;x
+4990;69;202;248;x;Dikathong 2;x
+4991;41;89;198;x;Port Elizabeth 2;x
+4992;170;100;201;x;Graaf Reinet 2;x
+4993;178;232;212;x;Bisho 2;x
+4994;49;233;214;x;Mathele 2;x
+4995;110;89;79;x;Umtata 2;x
+4996;212;204;211;x;Bloemfontein 2;x
+4997;93;104;228;x;Winburg 2;x
+4998;191;182;175;x;Philippolis 2;x
+4999;230;101;71;x;Thaba Bosiu 2;x
+5000;137;36;154;x;Pretoria 2;x
+5001;206;40;149;x;Johannesburg 2;x
+5002;212;153;21;x;Klerksdorp 2;x
+5003;118;96;14;x;Mosega 2;x
+5004;199;38;13;x;Lydenburg 2;x
+5005;80;152;10;x;Thohoyandu 2;x
+5006;14;169;150;x;Durban 2;x
+5007;123;98;99;x;Ladysmith 2;x
+5008;56;199;118;x;Ulundi 2;x
+5009;134;169;152;x;Mbabane 2;x
+5010;94;110;218;x;Comoros 2;x
+5011;231;104;227;x;Mayotte 2;x
+5012;87;229;173;x;Seychelles 2;x
+5013;54;93;27;x;Madeira 2;x
+5014;37;232;7;x;Canary Islands 2;x
+5015;219;80;199;x;Hermosillo 2;x
+5016;36;88;60;x;Loreto 2;x
+5017;37;178;154;x;Rosarito 2;x
+5018;102;198;201;x;Nogales 2;x
+5019;227;214;197;x;Guaymas 2;x
+5020;5;45;121;x;Chihuahua 2;x
+5021;126;49;125;x;Paso del Norte 2;x
+5022;119;169;10;x;Delicias 2;x
+5023;106;86;188;x;Parral 2;x
+5024;170;125;39;x;Monterrey 2;x
+5025;0;184;0;x;Morelos 2;x
+5026;73;158;81;x;Reynosa 2;x
+5027;121;40;194;x;Matamoros 2;x
+5028;71;245;134;x;Ciudad Victoria 2;x
+5029;188;42;0;x;Saltillo 2;x
+5030;126;183;128;x;Monclova 2;x
+5031;56;57;119;x;Durango 2;x
+5032;6;183;129;x;Santa Maria del Oro 2;x
+5033;183;182;0;x;Torreon 2;x
+5034;187;186;119;x;Mazatlan 2;x
+5035;0;107;5;x;Culiacan 2;x
+5036;157;131;32;x;Zacatecas 2;x
+5037;89;58;138;x;San Luis Potosi 2;x
+5038;81;180;129;x;Aguascalientes 2;x
+5039;82;181;2;x;Tepic 2;x
+5040;68;116;137;x;Veracruz 2;x
+5041;216;233;131;x;Tampico 2;x
+5042;143;44;187;x;Mintatitlan 2;x
+5043;19;170;184;x;Villahermosa 2;x
+5044;13;117;7;x;Guadalajara 2;x
+5045;206;184;120;x;Guanajuato 2;x
+5046;139;168;122;x;Puerto Vallarta 2;x
+5047;152;102;0;x;Colima 2;x
+5048;6;249;0;x;Morelia 2;x
+5049;2;233;177;x;Los Alaniles 2;x
+5050;90;73;83;x;Mexico City 2;x
+5051;201;51;118;x;Queretaro 2;x
+5052;145;46;73;x;Toluca 2;x
+5053;16;183;121;x;Tulacingo 2;x
+5054;8;182;65;x;Puebla 2;x
+5055;139;173;201;x;Oaxaca 2;x
+5056;134;172;65;x;Collataro 2;x
+5057;192;202;110;x;Acapuilco 2;x
+5058;216;72;54;x;Chilpancingo 2;x
+5059;200;42;58;x;Tuxtla 2;x
+5060;15;47;187;x;Tapachula 2;x
+5061;82;52;201;x;Merida 2;x
+5062;214;138;184;x;Campeche 2;x
+5063;60;168;0;x;Bacalar 2;x
+5064;215;207;221;x;Guatemala 2;x
+5065;217;39;197;x;Quetzaltenango 2;x
+5066;85;182;55;x;Puerto Barrios 2;x
+5067;80;169;183;x;Sayaxche 2;x
+5068;211;186;71;x;Belize 2;x
+5069;169;210;195;x;San Salvador 2;x
+5070;26;103;74;x;San Miguel 2;x
+5071;137;232;66;x;Comayagua 2;x
+5072;143;103;63;x;San Pedro Sula 2;x
+5073;16;232;70;x;La Ceiba 2;x
+5074;147;121;136;x;Puerto Lempira 2;x
+5075;137;117;198;x;Managua 2;x
+5076;22;244;187;x;Rivas 2;x
+5077;21;113;192;x;León 2;x
+5078;9;114;134;x;Bluefields 2;x
+5079;6;248;131;x;San Jose 2;x
+5080;216;127;105;x;Liberia 2;x
+5081;245;149;214;x;Limon 2;x
+5082;146;137;23;x;Panama City 2;x
+5083;137;197;20;x;David 2;x
+5084;56;168;122;x;Penonome 2;x
+5085;170;86;135;x;Sainshand 2;x
+5086;242;233;203;x;Havana 2;x
+5087;85;146;156;x;Jagua 2;x
+5088;178;55;0;x;Camaguey 2;x
+5089;57;174;4;x;Santiago de Cuba 2;x
+5090;194;204;102;x;Port Au Prince 2;x
+5091;50;121;120;x;Santo Domingo 2;x
+5092;186;177;0;x;Cap Haitien 2;x
+5093;131;117;142;x;La Vega 2;x
+5094;115;119;194;x;Jamaica 2;x
+5095;21;128;21;x;Cayman Islands 2;x
+5096;118;200;111;x;Bahamas 2;x
+5097;114;102;164;x;Turks And Caicos 2;x
+5098;128;7;211;x;Nanjing 2;x
+5099;178;117;133;x;Puerto Rico 2;x
+5100;51;230;134;x;Saint Thomas 2;x
+5101;141;43;75;x;Antigua 2;x
+5102;51;82;136;x;Montserrat 2;x
+5103;90;96;101;x;Tortola 2;x
+5104;136;52;124;x;Saint Kitts 2;x
+5105;152;74;212;x;Martinique 2;x
+5106;58;88;107;x;Barbados 2;x
+5107;43;139;99;x;Guadeloupe 2;x
+5108;80;162;202;x;Saint Lucia 2;x
+5109;106;238;0;x;Dominica 2;x
+5110;247;247;8;x;Grenada 2;x
+5111;170;41;134;x;Curacao 2;x
+5112;99;107;78;x;Aruba 2;x
+5113;244;183;107;x;Saint Martin 2;x
+5114;203;148;184;x;Tobago 2;x
+5115;58;113;92;x;Saint Vincent 2;x
+5116;121;194;115;x;Palau 2;x
+5117;46;105;153;x;Targu Mures 2;x
+5118;17;233;35;x;Novi Sad 2;x
+5119;121;36;123;x;Augusta 2;x
+5120;129;115;72;x;Asheville 2;x
+5121;8;59;233;x;Esbjerg 2;x
+5122;106;72;200;x;De Aar 2;x
+5123;232;16;24;x;Suhaj 2;x
+5124;13;64;160;x;Darmstadt 2;x
+5125;198;121;25;x;Siegburg 2;x
+5126;154;85;102;x;Tainan 2;x
+5127;128;111;87;x;Safi 2;x
+5128;183;174;165;x;Salima 2;x
+5129;210;204;64;x;Cebu 2;x
+5130;23;136;212;x;Gaeta 2;x
+5131;19;195;223;x;Lugano 2;x
+5132;235;247;197;x;Niksic 2;x
+5133;186;194;24;x;Beauvais 2;x
+5134;209;173;218;x;Nan 2;x
+5135;117;169;186;x;Mboul 2;x
+5136;176;229;176;x;Mochudi 2;x
+5137;166;39;139;x;Pljevlja 2;x
+5138;226;190;122;x;Stara Ladoga 2;x
+5139;157;87;172;x;Mataka 2;x
+5140;150;157;229;x;Kotor 2;x
+5141;140;102;147;x;Cetinje 2;x
+5142;134;93;233;x;Bielsko 2;x
+5143;179;0;29;x;Matan as Sarah 2;x
+5144;17;14;150;x;Al-Ahsa 2;x
+5145;41;5;28;x;Kola 2;x
+5146;86;22;141;x;Onega 2;x
+5147;126;9;30;x;Kanin 2;x
+5148;43;33;143;x;Sisimiut 2;x
+5149;97;30;26;x;Ungava 2;x
+5150;145;35;154;x;Fort George 2;x
+5151;182;40;30;x;Pickle 2;x
+5152;19;35;146;x;Nunavut 2;x
+5153;88;40;148;x;Fort Resolution 2;x
+5154;133;53;24;x;Fort Vermilion 2;x
+5155;182;53;156;x;Fort Liard 2;x
+5156;52;60;151;x;Fort Yukon 2;x
+5157;134;96;5;x;Khatgal 2;x
+5158;40;161;184;x;Araouane 2;x
+5159;94;179;73;x;Oral 2;x
+5160;130;178;197;x;Turgay 2;x
+5161;164;170;72;x;Zhambyl 2;x
+5162;39;183;63;x;Panajevsk 2;x
+5163;90;47;146;x;Port Hope Simpson 2;x
+5164;127;49;5;x;Port Harrison 2;x
+5165;65;90;72;x;Fort Chimo 2;x
+5166;177;62;129;x;Attawapiskat 2;x
+5167;0;60;9;x;Beatton River 2;x
+5168;36;71;145;x;Fairbanks 2;x
+5169;80;69;16;x;Yukon 2;x
+5170;129;78;138;x;Isortoq 2;x
+5171;35;77;4;x;Kariba 2;x
+5172;94;72;139;x;Aasiaat 2;x
+5173;165;210;17;x;Bulgan 2;x
+5174;159;34;148;x;Nadym 2;x
+5175;46;50;147;x;Aksarka 2;x
+5176;83;40;26;x;Njagan 2;x
+5177;118;54;145;x;Isim 2;x
+5178;160;61;22;x;Amderma 2;x
+5179;116;65;225;x;Inta 2;x
+5180;159;82;101;x;Vojvoz 2;x
+5181;4;75;233;x;Gornopravdinsk 2;x
+5182;124;41;3;x;Izma 2;x
+5183;8;124;192;x;Usogorsk 2;x
+5184;0;75;129;x;Aralsk 2;x
+5185;1;194;205;x;Vänern 2;x
+5186;0;195;240;x;Vättern 2;x
+5187;0;219;242;x;Gulf of Bothnia 2;x
+5188;0;253;248;x;Ålands Hav 2;x
+5189;8;209;190;x;Gulf of Finland 2;x
+5190;12;192;255;x;Western Baltic Sea 2;x
+5191;15;229;242;x;Gulf of Riga 2;x
+5192;12;242;249;x;Southern Baltic Sea 2;x
+5193;4;191;205;x;Öresund 2;x
+5194;15;196;242;x;Kattegat 2;x
+5195;15;216;241;x;Peipsi Järv 2;x
+5196;7;248;255;x;Ladoga 2;x
+5197;6;208;206;x;Onega 2;x
+5198;9;198;247;x;White Sea 2;x
+5199;18;220;247;x;Lofoten Sea 2;x
+5200;7;255;240;x;Northern Norwegian Sea 2;x
+5201;8;201;203;x;Southern Norwegian Sea 2;x
+5202;18;200;253;x;Skagerrack 2;x
+5203;21;228;246;x;Helgoland Bight 2;x
+5204;12;242;255;x;Coast of Holland 2;x
+5205;23;194;207;x;Dogger Bank 2;x
+5206;31;208;243;x;Straits of Dover 2;x
+5207;18;218;243;x;The Channel 2;x
+5208;29;255;244;x;Lands End 2;x
+5209;33;192;207;x;Coast of Britanny 2;x
+5210;21;202;247;x;Quiberon Bay 2;x
+5211;31;228;249;x;Cote D'Argent 2;x
+5212;23;241;254;x;Bay of Biscay 2;x
+5213;33;207;195;x;Cantabrian Sea 2;x
+5214;20;207;245;x;Tyne 2;x
+5215;36;228;246;x;Firth of Forth 2;x
+5216;34;246;243;x;The North Sea 2;x
+5217;27;200;192;x;Moray Firth 2;x
+5218;32;197;255;x;North Channel 2;x
+5219;36;226;254;x;Irish Sea 2;x
+5220;32;245;255;x;St. George's Channel 2;x
+5221;46;210;192;x;Donegal Bay 2;x
+5222;36;201;253;x;Dingle Bay 2;x
+5223;37;215;255;x;Celtic Sea 2;x
+5224;47;250;244;x;Western Approaches 2;x
+5225;36;195;204;x;Finisterre Bay 2;x
+5226;43;198;240;x;Lusitanian Sea 2;x
+5227;41;227;255;x;Gulf of Cadiz 2;x
+5228;48;247;255;x;Straits of Gibraltar 2;x
+5229;46;201;206;x;Gulf of Almeira 2;x
+5230;39;207;255;x;Gulf of Valencia 2;x
+5231;51;224;254;x;Gulf of Lion 2;x
+5232;46;241;252;x;Cote D'Azur 2;x
+5233;50;193;202;x;Ligurian Sea 2;x
+5234;56;192;253;x;Gulf of Mallocra 2;x
+5235;59;211;254;x;Western Mediterranean 2;x
+5236;43;242;255;x;Barbary Coast 2;x
+5237;45;199;192;x;Cape Bon 2;x
+5238;46;193;250;x;Tyrrenean Sea 2;x
+5239;57;212;242;x;Bay of Naples 2;x
+5240;53;248;244;x;Gulf of Gabes 2;x
+5241;53;204;203;x;Malta Channel 2;x
+5242;65;204;249;x;Straits of Messina 2;x
+5243;62;230;252;x;Gulf of Venice 2;x
+5244;62;251;240;x;Adriatic Sea 2;x
+5245;67;205;200;x;Straits of Otranto 2;x
+5246;72;194;253;x;Gulf of Taranto 2;x
+5247;55;211;252;x;Ionian Sea 2;x
+5248;69;255;241;x;Gulf of Sirte 2;x
+5249;70;203;204;x;Gulf of Tobruk 2;x
+5250;65;206;255;x;Bay of Alexandrian 2;x
+5251;58;210;255;x;Palestinian Coast 2;x
+5252;67;240;246;x;Gulf of Cyprus 2;x
+5253;70;209;198;x;Sea of Crete 2;x
+5254;69;192;242;x;Aegean Sea 2;x
+5255;73;220;242;x;Sea of Marmara 2;x
+5256;73;241;247;x;Gulf of Varna 2;x
+5257;77;201;208;x;Gulf of Odessa 2;x
+5258;81;199;255;x;Sea of Azov 2;x
+5259;81;229;255;x;Eastern Black Sea 2;x
+5260;81;255;255;x;Lake Balaton 2;x
+5261;75;194;209;x;Caspian Sea 2;x
+5262;79;195;249;x;Aral Sea 2;x
+5263;74;230;254;x;Gulf of Suez 2;x
+5264;84;255;255;x;Red Sea 2;x
+5265;76;193;196;x;Straits of Obokk 2;x
+5266;78;190;249;x;Bal el Mandeb 2;x
+5267;74;230;246;x;Coast of Mascate 2;x
+5268;77;241;246;x;Mascate Coast 2;x
+5269;75;201;206;x;Straits of Hormuz 2;x
+5270;83;208;248;x;Persian Gulf 2;x
+5271;82;197;247;x;Coast of Malabar 2;x
+5272;99;190;246;x;Straits of Lombok 2;x
+5273;105;225;242;x;Timor Sea 2;x
+5274;110;221;248;x;Mekong Delta 2;x
+5275;120;248;255;x;Gulf of Siam 2;x
+5276;125;192;204;x;Cam Rah Bay 2;x
+5277;124;199;255;x;South China Sea 2;x
+5278;113;215;242;x;Coast of Brunei 2;x
+5279;130;240;247;x;Coast of Annam 2;x
+5280;121;195;210;x;Gulf of Tonkin 2;x
+5281;115;192;255;x;Guanghou Bay 2;x
+5282;114;230;246;x;Taiwan Strait 2;x
+5283;130;250;246;x;Yang Tse Delta 2;x
+5284;117;193;207;x;Yellow Sea 2;x
+5285;133;200;255;x;Korea Bay 2;x
+5286;131;224;253;x;South Korean Sea 2;x
+5287;0;255;242;x;North Korean Sea 2;x
+5288;8;222;255;x;Sea of Japan 2;x
+5289;2;253;255;x;Amakusa Sea 2;x
+5290;4;211;196;x;Setto Inland Sea 2;x
+5291;25;214;255;x;Ryukyu Islands 2;x
+5292;26;241;251;x;Luzon Strait 2;x
+5293;9;210;211;x;Paracel Islands 2;x
+5294;12;202;249;x;Manila Bay 2;x
+5295;11;222;241;x;Coast of Luzon 2;x
+5296;23;243;255;x;Gulf of Leyte 2;x
+5297;29;198;197;x;Sulu Sea 2;x
+5298;15;206;204;x;Philipine Sea 2;x
+5299;39;204;248;x;Torres Strait 2;x
+5300;37;210;211;x;Gulf of Carpentaria 2;x
+5301;66;192;243;x;Micronesia Sea 2;x
+5302;67;213;254;x;Yap Islands 2;x
+5303;68;248;255;x;Mariana Islands 2;x
+5304;52;208;207;x;Tinian Sea 2;x
+5305;66;192;255;x;Iwo Jima Sea 2;x
+5306;78;199;205;x;Horn of Africa 2;x
+5307;77;199;255;x;Coast of Pepper 2;x
+5308;67;220;243;x;Zanzibar Strait 2;x
+5309;76;255;255;x;Mozambique Channel 2;x
+5310;80;196;206;x;Diego Suarez Bay 2;x
+5311;67;196;255;x;Western Arabian Sea 2;x
+5312;82;216;245;x;Eastern Arabian Sea 2;x
+5313;84;254;255;x;The Seychelles 2;x
+5314;70;200;200;x;Coast of Tamatave 2;x
+5315;79;223;244;x;Gulf of Zambeze 2;x
+5316;85;248;255;x;Coast of Natal 2;x
+5317;80;211;200;x;Coast of Transkei 2;x
+5318;87;193;241;x;Coast of Ciskei 2;x
+5319;83;219;255;x;Cape of Good Hope 2;x
+5320;89;245;255;x;Coast of Namibia 2;x
+5321;92;211;255;x;Coast of Gamvia 2;x
+5322;90;241;255;x;Coast of Guinea 2;x
+5323;101;210;201;x;Maueretanian Coast 2;x
+5324;102;206;244;x;Canarian Sea 2;x
+5325;105;217;241;x;Coast of Morocco 2;x
+5326;105;245;255;x;Jan Mayen Sea 2;x
+5327;89;211;195;x;Spitzberg Sea 2;x
+5328;102;211;255;x;Icelandic Sea 2;x
+5329;97;216;241;x;Shetland Straits 2;x
+5330;104;255;246;x;Coast of Iceland 2;x
+5331;106;255;242;x;Coast of Iceland 3;x
+5332;103;194;196;x;Northeastern Atlantic 2;x
+5333;103;194;247;x;Rockall 2;x
+5334;95;214;244;x;Denmark Strait 2;x
+5335;113;230;251;x;Denmark Strait 3;x
+5336;101;255;252;x;Eastern Coast of Greenland 2;x
+5337;96;194;202;x;Western Coast of Greenland 2;x
+5338;114;204;255;x;Labrador Strait 2;x
+5339;114;221;255;x;Baffin Bay 2;x
+5340;117;255;255;x;Hudson Straits 2;x
+5341;99;205;193;x;James Bay 2;x
+5342;103;192;254;x;Western Hudson Bay 2;x
+5343;111;214;255;x;Eastern Hudson Bay 2;x
+5344;120;255;255;x;Foxe Bassin 2;x
+5345;109;194;205;x;Gulf of St. Lawrence 2;x
+5346;111;193;255;x;Cabot Strait 2;x
+5347;112;216;254;x;Bay of Fundy 2;x
+5348;123;255;251;x;Strait of Belle Isle 2;x
+5349;126;204;208;x;Fortune Bay 2;x
+5350;117;203;255;x;Notre Dame Bay 2;x
+5351;109;227;252;x;Labrador Sea 2;x
+5352;126;249;248;x;Greenland Sea 2;x
+5353;115;198;198;x;Northern Atlantic 2;x
+5354;117;202;255;x;Masschusetts Bay 2;x
+5355;128;213;243;x;Chesapaeake Bay 2;x
+5356;121;255;241;x;Cape Hatteras 2;x
+5357;131;204;198;x;Coast of Carolina 2;x
+5358;136;209;252;x;Coast of Florida 2;x
+5359;132;211;242;x;Sea of Sargassos 2;x
+5360;0;255;255;x;Florida Straits 2;x
+5361;7;195;206;x;Apalachee Bay 2;x
+5362;2;201;249;x;Mobile Bay 2;x
+5363;8;212;255;x;Galveston Bay 2;x
+5364;10;249;248;x;Tampico Bay 2;x
+5365;0;195;197;x;Yucatan Sea 2;x
+5366;9;197;251;x;Gulf of Mexico 2;x
+5367;0;218;251;x;Yucatan Channel 2;x
+5368;13;254;247;x;Belize Bay 2;x
+5369;8;204;204;x;Moscitos Coast 2;x
+5370;19;201;255;x;Gulf of Darien 2;x
+5371;17;225;255;x;Jamica Channel 2;x
+5372;21;255;248;x;Central Carribean 2;x
+5373;21;205;202;x;Northwestern Carribean 2;x
+5374;23;207;255;x;Venezualan Gulf 2;x
+5375;15;213;249;x;Venezuelan Sea 2;x
+5376;19;246;255;x;Eastern Carribean 2;x
+5377;25;193;196;x;Windward Islands 2;x
+5378;12;201;250;x;Lesser Antilles 2;x
+5379;17;220;255;x;Turks & Caicos Sea 2;x
+5380;30;247;243;x;Coast of Cuba 2;x
+5381;25;195;209;x;Coast of Hispaniola 2;x
+5382;46;214;244;x;Gulf of Panama 2;x
+5383;34;254;255;x;Bay of Costa Rica 2;x
+5384;48;202;203;x;Acapulco Bay 2;x
+5385;45;206;249;x;Manzazilla Bay 2;x
+5386;45;220;255;x;Mazatlan Bay 2;x
+5387;45;255;248;x;Gulf of California 2;x
+5388;39;195;197;x;Coast of Baja 2;x
+5389;51;207;254;x;Coast of California 2;x
+5390;60;223;255;x;Santa Catalina Islands 2;x
+5391;52;250;255;x;Coast of Oregon 2;x
+5392;54;255;243;x;Coast of Oregon 3;x
+5393;44;201;200;x;Coast of Columbia 2;x
+5394;51;201;197;x;Coast of Columbia 3;x
+5395;46;211;248;x;Hecate Strait 2;x
+5396;52;220;251;x;Gulf of Alaska 2;x
+5397;46;250;251;x;Coast of Alaska 2;x
+5398;66;194;197;x;Kuskowim Bay 2;x
+5399;56;205;246;x;Hatton Bank 2;x
+5400;54;244;255;x;Western Gibbs Fracture 2;x
+5401;52;199;202;x;Iberian Shelf 2;x
+5402;64;192;255;x;Sea of Azores 2;x
+5403;62;252;243;x;New England Seamounts 2;x
+5404;56;206;206;x;Sable Island Bank 2;x
+5405;69;208;245;x;Blake Plataeu 2;x
+5406;66;219;251;x;West Bermuda Sea 2;x
+5407;73;253;244;x;East Bermuda Sea 2;x
+5408;72;209;196;x;Some Funny Seaname 2;x
+5409;73;197;255;x;Northern Guiana Basin 2;x
+5410;75;224;251;x;Guiana Basin 2;x
+5411;63;211;200;x;Canary Approach 2;x
+5412;82;206;243;x;Cap Verde Approach 2;x
+5413;74;225;249;x;Central Atlantic #1 2;x
+5414;87;197;194;x;Central Atlantic #3 2;x
+5415;82;198;245;x;Central Atlantic #4 2;x
+5416;97;228;246;x;Eastern Atlantic #1 2;x
+5417;100;194;204;x;Cape of Storms 2;x
+5418;105;211;253;x;Coast of Maldives 2;x
+5419;113;218;255;x;Indian Ocean #1 2;x
+5420;112;193;194;x;Indian Ocean #3 2;x
+5421;114;210;255;x;Indian Ocean #4 2;x
+5422;114;245;242;x;Indian Ocean #10 2;x
+5423;125;192;205;x;Indian Ocean #11 2;x
+5424;124;201;242;x;Indian Ocean #12 2;x
+5425;129;222;242;x;Indian Ocean #13 2;x
+5426;116;255;254;x;Indian Ocean #14 2;x
+5427;117;201;255;x;Indian Ocean #16 2;x
+5428;6;246;252;x;Lake Victoria 2;x
+5429;7;204;205;x;Lake Tangayika 2;x
+5430;27;204;254;x;Lake Malawi 2;x
+5431;27;198;255;x;Lake Dongting 2;x
+5432;24;252;243;x;Lake Nicaragua 2;x
+5433;27;210;255;x;Lake Ontario 2;x
+5434;19;220;247;x;Lake Erie 2;x
+5435;34;246;255;x;Lake Huron 2;x
+5436;23;196;195;x;Lake Michigan 2;x
+5437;34;194;247;x;Lake Superior 2;x
+5438;24;218;249;x;Lake Nipigon 2;x
+5439;34;255;252;x;Lake Winnipeg 2;x
+5440;38;255;255;x;Northern Pacific #1 2;x
+5441;41;217;255;x;Northern Pacific #4 2;x
+5442;54;215;255;x;Northern Pacific #4 3;x
+5443;51;203;207;x;Northern Pacific #6 2;x
+5444;56;208;200;x;Northern Pacific #6 3;x
+5445;44;214;252;x;Northern Pacific #8 2;x
+5446;61;215;255;x;Northern Pacific #8 3;x
+5447;60;218;246;x;Central Pacific #2 2;x
+5448;49;218;246;x;Central Pacific #2 3;x
+5449;67;195;200;x;Central Pacific #8 2;x
+5450;66;203;195;x;Central Pacific #8 3;x
+5451;57;207;255;x;Central Pacific #9 2;x
+5452;63;202;206;x;Central Pacific #11 2;x
+5453;66;200;209;x;Central Pacific #11 3;x
+5454;60;255;243;x;Eastern Pacific #1 2;x
+5455;67;210;199;x;Eastern Pacific #2 2;x
+5456;77;209;245;x;Eastern Pacific #3 2;x
+5457;71;218;245;x;Eastern Pacific #4 2;x
+5458;73;210;255;x;Eastern Pacific #7 2;x
+5459;117;220;247;x;Central Atlantic #12 2;x
+5460;124;255;243;x;Central Atlantic #13 2;x
+5461;127;194;203;x;Central Atlantic #14 2;x
+5462;130;197;253;x;Central Atlantic #15 2;x
+5463;24;245;251;x;Lake Tana 2;x
+5464;32;205;248;x;Great Salt Lake 2;x
+5465;15;212;225;x;Great Slave Lake 2;x
+5466;27;246;233;x;Lake Athabasca 2;x
+5467;13;247;196;x;Reindeer Lake 2;x
+5468;22;221;212;x;Lake Van 2;x
+5469;20;255;210;x;Lake Urmia 2;x
+5470;14;222;219;x;Qinghai Lake 2;x
+5471;15;208;255;x;Lake Poyang 2;x
+5472;22;222;197;x;Lake Rudolf 2;x
+5473;26;216;212;x;Northern Atlantic #2 2;x
+5474;37;200;255;x;Lake Mweru 2;x
+5475;28;249;200;x;Lake Champlain 2;x
+5476;120;237;245;x;Northern Atlantic #3 2;x
+5477;118;228;255;x;Northern Atlantic #3 3;x
+5478;51;156;147;x;Jan Mayen 2;x
+5479;215;24;50;x;Guangzhouwan 2;x
+5480;20;190;15;x;Ceuta 2;x
+5481;113;15;92;x;Vaduz 2;x
+5482;136;84;56;x;Cuneo 2;x
+5483;45;9;249;x;Kampen 2;x
+5484;56;14;255;x;Almere 2;x
+5485;223;145;39;x;Benevento 2;x
+5486;159;129;43;x;Avellino 2;x
+5487;165;139;90;x;Rieta 2;x
+5488;42;46;153;x;Po River 2;x
+5489;16;17;111;x;Danube River 2;x
+5490;40;10;161;x;Rhine River 2;x
+5491;20;23;154;x;Seine River 2;x
+5492;38;38;169;x;Rhone River 2;x
+5493;19;37;148;x;Elbe River 2;x
+5494;11;36;149;x;Vistula River 2;x
+5495;37;13;126;x;Dnieper River 2;x
+5496;47;42;145;x;Daugava River 2;x
+5497;31;26;129;x;Volga River 2;x
+5498;40;40;157;x;Loire River 2;x
+5499;20;21;111;x;Oder River 2;x
+5500;16;107;176;x;Nile River 2;x
+5501;63;196;96;x;Elephantine 2;x
+5502;22;66;181;x;Tigris and Euphrates River 2;x
+5503;20;99;147;x;Mekong River 2;x
+5504;9;94;172;x;Pearl River 2;x
+5505;17;86;168;x;Yangtze River 2;x
+5506;22;72;172;x;Yellow River 2;x
+5507;112;149;42;x;Dornogovi Aimag 2;x
+5508;39;63;190;x;Liao River 2;x
+5509;34;33;115;x;Amur River 2;x
+5510;125;32;174;x;Tanchon 2;x
+5511;29;33;150;x;Amnok and Duman River 2;x
+5512;39;23;166;x;Mississippi River System 2;x
+5513;48;60;175;x;StLawrence River 2;x
+5514;23;35;168;x;Rio Grande River 2;x
+5515;44;27;161;x;Ebro River 2;x
+5516;102;13;237;x;Lleida 2;x
+5517;208;17;224;x;Zouar 2;x
+5518;207;66;80;Gilgit 2;x
+5519;195;91;82;Kashgar 2;x
+5520;208;48;147;Naryn 2;x
+5521;24;146;44;Alma Ata 2;x
+5522;164;167;151;Qaratal 2;x
+5523;140;201;81;Zhambyl 2;x
+5524;46;132;24;Kokshetau 2;x
+5525;69;125;91;Omsk 2;x
+5526;97;121;228;Bakchar 2;x
+5527;183;205;201;Nizhnevartovsk 2;x
+5528;188;234;160;Nyda 2;x
+5529;56;75;152;Napalkovo;x
+5530;107;188;3;x;Brunei 2;x
+5531;210;212;206;x;Kuching 2;x
+5532;77;219;95;x;Bintulu 2;x
+5533;239;50;70;x;Api 2;x
+5534;145;112;42;x;Sandakan 2;x
+5535;96;32;224;x;Jambi 2;x
+5536;111;67;144;x;Palembang 2;x
+5537;161;45;157;x;Inderagiri 2;x
+5538;142;48;91;x;Siak 2;x
+5539;189;246;188;x;Tanjungpinang 2;x
+5540;24;136;251;x;Lampung 2;x
+5541;189;106;150;x;Palakpinang 2;x
+5542;130;43;38;x;Banda Aceh 2;x
+5543;53;185;20;x;Medan 2;x
+5544;49;215;88;x;Tapaktuan 2;x
+5545;83;7;118;x;Padang 2;x
+5546;87;7;248;x;Sibolga 2;x
+5547;131;251;177;x;Bencoolen 2;x
+5548;191;107;1;x;Gunungsitoli 2;x
+5549;2;241;170;x;Batavia 2;x
+5550;223;42;198;x;Bogor 2;x
+5551;149;46;74;x;Cirebon 2;x
+5552;26;168;107;x;Yogyakarta 2;x
+5553;28;227;175;x;Semarang 2;x
+5554;148;47;189;x;Surabaya 2;x
+5555;97;60;246;x;Surakarta 2;x
+5556;135;153;182;x;Probolinggo 2;x
+5557;234;212;85;x;Madura 2;x
+5558;207;11;60;x;Muraleve 2;x
+5559;31;224;128;x;Banjarmasin 2;x
+5560;56;189;206;x;Pasir 2;x
+5561;194;143;172;x;Tarakan 2;x
+5562;48;66;151;x;Pontianak 2;x
+5563;112;133;235;x;Kota Waringin 2;x
+5564;246;34;11;x;Sintang 2;x
+5565;251;43;78;x;Samarinda 2;x
+5566;252;222;214;x;Makassar 2;x
+5567;3;39;248;x;Bone 2;x
+5568;59;90;139;x;Mamuju 2;x
+5569;88;41;99;x;Menado 2;x
+5570;83;4;13;x;Luwuk 2;x
+5571;16;183;114;x;Palu 2;x
+5572;21;100;255;x;Kendari 2;x
+5573;205;236;46;x;Bulon 2;x
+5574;202;3;198;x;Bali 2;x
+5575;183;95;56;x;Flores 2;x
+5576;174;132;195;x;Sumbawa 2;x
+5577;32;124;160;x;Sumba 2;x
+5578;16;4;161;x;Lombok 2;x
+5579;126;84;198;x;Roti 2;x
+5580;157;248;108;x;Alor 2;x
+5581;237;244;141;x;Kaupeng 2;x
+5582;52;94;197;x;Dili 2;x
+5583;170;179;31;x;Ternate 2;x
+5584;143;39;21;x;Jilolo 2;x
+5585;127;43;229;x;Ambon 2;x
+5586;248;86;60;x;Ceram 2;x
+5587;53;42;42;x;Aru 2;x
+5588;74;39;138;x;Biak 2;x
+5589;24;134;179;x;Sorong 2;x
+5590;1;38;1;x;Merah 2;x
+5591;169;127;227;x;New Ireland 2;x
+5592;48;214;156;x;Merauke 2;x
+5593;240;205;218;x;Christmas Island 2;x
+5594;25;68;130;x;Port Moresby 2;x
+5595;193;104;17;x;Kerema 2;x
+5596;203;193;245;x;Lae 2;x
+5597;118;107;47;x;Madang 2;x
+5598;63;236;225;x;Solomon Islands 2;x
+5599;48;7;96;x;New Britain 2;x
+5600;85;46;102;x;Bougainville 2;x
+5601;46;46;147;x;Tongareva 2;x
+5602;175;211;133;x;Natuna 2;x
+5603;229;64;246;x;Bandung 2;x
+5604;106;132;178;x;Nicobar Isles 2;x
+5605;107;84;31;x;Coast of Atjeh 2;x
+5606;18;165;118;x;Coast of Sumatra 2;x
+5607;191;50;161;x;Christmas Island 2;x
+5608;160;147;52;x;Coast of Java 2;x
+5609;192;35;136;x;Coast of Surabaya 2;x
+5610;229;60;85;x;The Moluccas 2;x
+5611;146;75;33;x;Java Sea 2;x
+5612;138;131;178;x;Straits of Makassar 2;x
+5613;198;172;229;x;Karimata Strait 2;x
+5614;205;16;67;x;Straits of Johore 2;x
+5615;199;110;12;x;Sea of Celebes 2;x
+5616;94;205;133;x;Sea of Ternete 2;x
+5617;138;147;28;x;Sea of Banda 2;x
+5618;162;195;18;x;Palau Islands 2;x
+5619;40;96;226;x;Biak Bay 2;x
+5620;182;163;10;x;Vilian Strait 2;x
+5621;71;192;114;x;Trobrian Islands 2;x
+5622;176;95;103;x;Kolepom Bay 2;x
+5623;79;115;157;x;Gilbert Sea 2;x
+5624;68;80;189;x;Solomon Sea 2;x
+5625;127;123;13;x;Melanesia Sea 2;x
+5626;68;115;8;x;Straits of Lombok 2 2;x
+5627;57;89;35;x;Timor Sea 2 2;x
+5628;236;1;174;x;Torres Strait 2 2;x
+5629;249;161;206;x;Gulf of Carpentaria 2 2;x
+5630;111;45;70;Southern Solomans;x
+5631;120;77;161;Dingus;x

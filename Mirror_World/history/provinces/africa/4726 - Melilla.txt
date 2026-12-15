@@ -1,0 +1,7 @@
+owner = DSP
+controller = DSP
+add_core = DMR
+trade_goods = fish
+life_rating = 35
+colonial = 2
+

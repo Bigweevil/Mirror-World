@@ -1,0 +1,6 @@
+owner = DCM
+controller = DCM
+add_core = DDA
+trade_goods = silk
+life_rating = 35
+

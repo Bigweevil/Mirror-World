@@ -1,0 +1,10 @@
+owner = DVE
+controller = DVE
+add_core = DVE
+add_core = DRO
+trade_goods = fruit
+life_rating = 35
+1861.1.1 = {
+	naval_base = 1
+}
+

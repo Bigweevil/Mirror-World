@@ -1,0 +1,9 @@
+army = {
+	name = "Ejertzitoa Nazionala"
+	location = 3789
+	regiment = {
+		name= "1. Brigada de Infantería"
+		type = infantry
+		home = 3789
+	}
+}

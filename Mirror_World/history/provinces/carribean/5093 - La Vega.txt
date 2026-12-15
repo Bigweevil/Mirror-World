@@ -1,0 +1,10 @@
+owner = DSC
+controller = DSC
+add_core = DIB
+trade_goods = tobacco
+life_rating = 35
+colonial = 2
+1861.1.1 = {
+owner = DDO
+controller = DDO
+}

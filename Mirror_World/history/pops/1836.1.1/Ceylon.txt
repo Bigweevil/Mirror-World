@@ -1,0 +1,77 @@
+#Ceylon (1224000) #now Sri Lanka
+#Under rule of Britain 1836
+#Colombo (400000/100000 POPS)
+
+#Jaffna (288000/72000 POPS)
+
+#Kandy (304000/76000 POPS)
+
+#Trincomalee (208000/52000 POPS)
+
+#Maldives (24000/6000 POPS) #now independent
+1325 = {
+	aristocrats = {
+		culture = dravidian
+		religion = placeholder
+		size = 50
+	}
+
+	clergymen = {
+		culture = dravidian
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = dravidian
+		religion = placeholder
+		size = 500
+	}
+
+	soldiers = {
+		culture = dravidian
+		religion = placeholder
+		size = 75
+	}
+
+	farmers = {
+		culture = dravidian
+		religion = placeholder
+		size = 5325
+	}
+
+}
+
+
+# two earths copies
+4468 = {
+    aristocrats = {
+        culture = alternate_dravidian
+        religion = sunni
+        size = 50
+    }
+
+    clergymen = {
+        culture = alternate_dravidian
+        religion = sunni
+        size = 135
+    }
+
+    artisans = {
+        culture = alternate_dravidian
+        religion = sunni
+        size = 500
+    }
+
+    soldiers = {
+        culture = alternate_dravidian
+        religion = sunni
+        size = 75
+    }
+
+    farmers = {
+        culture = alternate_dravidian
+        religion = sunni
+        size = 5325
+    }
+}

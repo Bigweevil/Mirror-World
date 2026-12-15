@@ -1,0 +1,14 @@
+owner = VIN
+controller = VIN
+add_core = VIN
+
+trade_goods = fish
+life_rating = 25
+
+1836.1.2 = {
+	remove_core = DCB
+	owner = DNB
+	controller = DNB
+	add_core = DNB
+	colonial = 0
+}

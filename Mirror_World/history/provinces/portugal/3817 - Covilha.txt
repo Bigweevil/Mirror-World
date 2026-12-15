@@ -1,0 +1,7 @@
+owner = DSP
+controller = DSP
+add_core = DSP
+add_core = DPO
+trade_goods = wool
+life_rating = 35
+

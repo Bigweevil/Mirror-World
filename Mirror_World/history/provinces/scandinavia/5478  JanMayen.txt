@@ -1,0 +1,6 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+trade_goods = fish
+life_rating = 35
+

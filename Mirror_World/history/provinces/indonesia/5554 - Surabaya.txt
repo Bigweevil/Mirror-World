@@ -1,0 +1,10 @@
+owner = DJV
+controller = DJV
+add_core = DJV
+#add_core = INO
+trade_goods = sulphur
+life_rating = 35
+1861.1.1 = {
+	naval_base = 2
+}
+

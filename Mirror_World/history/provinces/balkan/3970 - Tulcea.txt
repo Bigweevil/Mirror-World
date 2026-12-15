@@ -1,0 +1,12 @@
+owner = DUR
+controller = DUR
+add_core = DBU
+add_core = DUR
+#add_core = ROM
+ 
+trade_goods = coal
+life_rating = 35
+1861.1.1 = {
+	remove_core = DWA
+}
+

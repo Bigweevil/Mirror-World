@@ -1,0 +1,172 @@
+country_event = {
+	id = 1500000052
+	title = "EVTNAME70000"
+	desc = "EVTDESC70000"
+	picture = "Slaves"
+	trigger = {
+		country = {
+			slavery = yes_slavery
+			capital_scope = {
+				NOT = { continent = europe }
+			}
+		}
+	}
+	is_triggered_only = yes
+	allow_multiple_instances = yes
+	
+	option = {
+		name = "EVTOPTA70000"
+		is_slave = yes
+		country = {
+			any_state = {
+				limit = {
+					is_slave = no
+				}
+				any_pop = { consciousness = 1 }
+			}
+			any_state = {
+				limit = {
+					is_slave = yes
+				}
+				any_pop = { consciousness = -0.5 }
+			}
+		}
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				owner = { tag = DUS }
+				any_owned_province = {
+					OR = {
+						province_id = 3381 #California
+						province_id = 3403 #Colorado
+						province_id = 3388 #Idaho
+						province_id = 3460 #Illinois
+						province_id = 3448 #Iowa
+						province_id = 3470 #Michigan
+						province_id = 3452 #Minnesota
+						province_id = 3413 #Montana
+						province_id = 3394 #Nevada-Utah
+						province_id = 3414 #N. Dakota
+						province_id = 3417 #S. Dakota
+						province_id = 3378 #Oregon
+						province_id = 3375 #Washington
+						province_id = 3456 #Wisconsin
+						province_id = 3407 #Wyoming
+						is_core = DNB
+					}
+				}
+			}
+			modifier = {
+				factor = 0
+				owner = {
+					tag = DUS
+					NOT = { has_country_flag = kansas_nebraska_act_acting }
+				}
+				any_owned_province = {
+					OR = {
+						province_id = 3423 #Kansas
+						province_id = 3420 #Nebraska
+					}
+				}
+			}
+			modifier = {
+				factor = 0.5
+				owner = {
+					tag = DUS
+					has_country_flag = kansas_nebraska_act_acting
+				}
+				any_owned_province = {
+					province_id = 3420 #Nebraska
+				}
+			}
+			modifier = {
+				factor = 1.5
+				owner = { tag = DUS }
+				any_owned_province = {
+					province_id = 3426 #Oklahoma
+				}
+			}
+			modifier = {
+				factor = 1.75
+				owner = { tag = DUS }
+				any_owned_province = {
+					OR = {
+						province_id = 3397 #Arizona
+						province_id = 3400 #New Mexico
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "EVTOPTB70000"
+		is_slave = no
+		country = {
+			any_state = {
+				limit = {
+					is_slave = yes
+				}
+				any_pop = { consciousness = 1 }
+			}
+			any_state = {
+				limit = {
+					is_slave = no
+				}
+				any_pop = { consciousness = -0.5 }
+			}
+		}
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				owner = { 
+					tag = DSB 
+				}
+			}
+			modifier = {
+				factor = 0
+				owner = { tag = DUS }
+				any_owned_province = {
+					OR = {
+						province_id = 3497 #Florida
+						is_core = DTE
+						is_core = DCU
+						AND = {
+							is_core = DMX
+							NOT = { is_core = DUS }
+						}
+					}
+				}
+			}
+			modifier = {
+				factor = 0.25
+				owner = { tag = DUS }
+				any_owned_province = {
+					OR = {
+						province_id = 3397 #Arizona
+						province_id = 3400 #New Mexico
+					}
+				}
+			}
+			modifier = {
+				factor = 1.5
+				owner = {
+					tag = DUS
+					has_country_flag = kansas_nebraska_act_acting
+				}
+				any_owned_province = {
+					province_id = 3420 #Nebraska
+				}
+			}
+			modifier = {
+				factor = 0.5
+				owner = { tag = DUS }
+				any_owned_province = {
+					province_id = 3426 #Oklahoma
+				}
+			}
+		}		
+	}
+}

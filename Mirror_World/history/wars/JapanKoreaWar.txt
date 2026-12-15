@@ -1,0 +1,30 @@
+name = "Japanese Restoration of Korea"
+
+1835.10.2 = {
+	add_attacker = DJP
+	add_defender = DMC
+	add_defender = DKB
+	
+	
+	# actor
+	# receiver
+	# casus_belli - cb type
+	# country - 3rd party
+	# state_province_id - target state capital
+	war_goal = {
+		casus_belli = conquest
+		actor = DJP
+		receiver = DKB
+	}
+	war_goal = {
+		casus_belli = demand_reperations
+		actor = DMC
+		receiver = DJP
+	}
+
+}
+
+1866.6.6 = {
+	rem_attacker = DJP
+	rem_defender = DKB
+}

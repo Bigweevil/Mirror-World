@@ -1,0 +1,9 @@
+owner = DUR
+controller = DUR
+add_core = DBU
+add_core = DUR
+#add_core = ROM
+ 
+trade_goods = grain
+life_rating = 36
+

@@ -1,0 +1,42 @@
+province_event = {
+	id = 1500000070
+	title = "Treaty Port Infrastructure"
+	desc = "Colonial ports had significant amounts of investment, especially in infrastructure. In this case, that infrastructure is focused on extracting resources more efficiently."
+	
+	trigger = {
+		OR = {
+			province_id = 4617
+			province_id = 4620
+			province_id = 4549
+			province_id = 4551
+			province_id = 4638
+			province_id = 4590
+			province_id = 4643
+			province_id = 4645
+			province_id = 5479
+			province_id = 4534
+			#province_id = 1499
+			#province_id = 2562
+		}
+		NOT = {
+			has_province_modifier = treaty_port_buff
+			owned_by = DCH
+		}
+		OR = {
+			is_colonial = yes
+			owned_by = DJP
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "Invest!"
+		add_province_modifier = { 
+			name = treaty_port_buff 
+			duration = -1
+		}
+	}
+}

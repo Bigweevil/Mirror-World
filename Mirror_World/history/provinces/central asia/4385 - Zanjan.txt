@@ -1,0 +1,7 @@
+owner = DAZ
+controller = DAZ
+add_core = DAZ
+add_core = DPE
+trade_goods = cattle
+life_rating = 35
+

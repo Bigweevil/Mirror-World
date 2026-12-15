@@ -1,0 +1,16 @@
+owner = DLM
+controller = DLM
+add_core = DLM
+add_core = LST
+
+#add_core = DES
+
+#add_core = CAL
+trade_goods = grain
+life_rating = 40
+
+1861.1.1 = {
+owner = DUS
+controller = DUS
+add_core = DUS
+}

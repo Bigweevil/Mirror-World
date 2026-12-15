@@ -1,0 +1,6 @@
+owner = DEH
+controller = DEH
+add_core = DEH
+trade_goods = iron
+life_rating = 35
+

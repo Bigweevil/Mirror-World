@@ -1,0 +1,6 @@
+owner = DJV
+controller = DJV
+add_core = DJV
+trade_goods = sulphur
+life_rating = 35
+

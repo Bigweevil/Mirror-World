@@ -1,0 +1,13 @@
+owner = DWI
+controller = DWI
+add_core = DWI
+trade_goods = iron
+life_rating = 38
+fort = 1
+1861.1.1 = { 
+	railroad = 1 
+	fort = 2
+}
+
+
+

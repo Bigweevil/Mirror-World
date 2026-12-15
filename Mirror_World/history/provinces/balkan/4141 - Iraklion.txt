@@ -1,0 +1,12 @@
+owner = DVE
+controller = DVE
+add_core = DVE
+add_core = DGR
+trade_goods = fruit
+life_rating = 36
+
+1861.1.1 = {
+	controller = DUR 
+	owner = DUR
+}
+

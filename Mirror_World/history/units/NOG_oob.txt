@@ -1,0 +1,19 @@
+army = {
+	name = "Yesgai Army"
+	location = 4431
+	regiment = {
+		name= "1.1st Division"
+		type = irregular
+		home = 4335
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = irregular
+		home = 4435
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = irregular
+		home = 4435
+	}
+}

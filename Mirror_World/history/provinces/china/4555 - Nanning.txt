@@ -1,0 +1,8 @@
+owner = DDA
+controller = DDA
+add_core = DCH
+add_core = DDA
+#add_core = GXI
+trade_goods = cotton
+life_rating = 32
+

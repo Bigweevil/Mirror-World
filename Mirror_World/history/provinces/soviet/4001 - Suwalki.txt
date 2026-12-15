@@ -1,0 +1,8 @@
+owner = DLT
+controller = DLT
+add_core = DLT
+add_core = DYA
+add_core = DPC
+trade_goods = grain
+life_rating = 35
+

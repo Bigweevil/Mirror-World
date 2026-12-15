@@ -1,0 +1,6 @@
+owner = DCM
+controller = DCM
+add_core = DDA
+trade_goods = tropical_wood
+life_rating = 35
+

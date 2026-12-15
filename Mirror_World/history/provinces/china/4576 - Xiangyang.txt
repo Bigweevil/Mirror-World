@@ -1,0 +1,9 @@
+owner = DTP
+controller = DTP
+add_core = DTP
+add_core = DCH
+#add_core = TPG
+#add_core = HNN
+trade_goods = grain
+life_rating = 32
+

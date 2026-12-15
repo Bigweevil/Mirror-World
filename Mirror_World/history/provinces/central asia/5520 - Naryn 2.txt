@@ -1,0 +1,7 @@
+# 5520 - Naryn 2: made in ModEditor from #1190 Naryn (without buildings)
+owner = KZH
+controller = KZH
+add_core = KZH
+trade_goods = grain
+life_rating = 35
+

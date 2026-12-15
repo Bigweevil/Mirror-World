@@ -1,0 +1,13 @@
+owner = DML
+controller = DML
+add_core = DML
+#add_core = ROM
+
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	controller = DRM
+	owner = DRM
+	remove_core = DML
+}
+

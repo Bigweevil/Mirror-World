@@ -1,0 +1,108 @@
+army = {
+	name = "First Army of Poland"
+	location = 4000
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 4004
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 4006
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 4010
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3993
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3993
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3986
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 4250
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 4249
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 4248
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 4247
+	}
+}
+army = {
+	name = "Second Army of Poland"
+	location = 3996
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 4002
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 4000
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 4007
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 4005
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3998
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 4009
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3997
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 4244
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 4008
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3999
+	}
+}

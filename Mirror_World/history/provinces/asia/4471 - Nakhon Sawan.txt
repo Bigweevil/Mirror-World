@@ -1,0 +1,5 @@
+owner = DCM
+controller = DCM
+add_core = DCM
+trade_goods = opium
+life_rating = 35

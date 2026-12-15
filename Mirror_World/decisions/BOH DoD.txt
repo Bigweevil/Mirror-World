@@ -1,0 +1,252 @@
+political_decisions = {
+	form_elbians = {
+		picture = elbian_confederation
+		potential = {
+			tag = DBO
+		}
+		allow = {
+			OR = {
+				AND = {
+					DBO = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					BRN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					THU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DBR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DHN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DRE = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					POM = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DHO = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+				}
+				AND = {
+					DBO = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					BRN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					THU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DBR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DHN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DRE = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DLI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DHK = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					DOL = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+					FRI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+				}
+			}
+		}
+
+		effect = {
+			add_accepted_culture = alternate_north_german
+			add_accepted_culture = pomeranian
+			any_country = {
+				limit = {
+					primary_culture = alternate_north_german
+					NOT = { tag = KRL }
+					NOT = { tag = DPR }
+					NOT = { tag = FRI }
+					  OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			any_country = {
+				limit = {
+					primary_culture = pomeranian
+					NOT = { tag = KRL }
+					NOT = { tag = DPR }
+					NOT = { tag = FRI }
+					  OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			any_country = {
+				limit = {
+					primary_culture = rheinish
+					NOT = { tag = KRL }
+					NOT = { tag = DPR }
+					NOT = { tag = FRI }
+					  OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			DBO = { all_core = { add_core = CAE remove_core = DBO } }
+			POM = { all_core = { add_core = CAE } }
+			DHO = { all_core = { add_core = CAE } }
+			THU = { all_core = { add_core = CAE } }
+			DBR = { all_core = { add_core = CAE } }
+			DHN = { all_core = { add_core = CAE } }
+			DRE = { all_core = { add_core = CAE } }
+			DHK = { all_core = { add_core = CAE } }
+			DLI = { all_core = { add_core = CAE } }
+			DOL = { all_core = { add_core = CAE } }
+			FRI = { all_core = { add_core = CAE } }
+			change_tag = CAE
+			remove_country_modifier =  boh_mob
+		}
+	}
+
+	claim_prussia = {
+		picture = prussia
+		potential = {
+			tag = CAE
+			NOT = {has_country_flag = claim_prussia}
+		}
+		allow = {
+			state_n_government = 1
+			CAE = { all_core = { owned_by = THIS} }
+			owns = 3989
+			owns = 3984
+		}
+		effect = {
+			set_country_flag = claim_prussia
+			DPR = { all_core = { add_core = THIS } }
+		}
+	}
+
+	integrate_rheinish_boh = {
+		picture = MarzBerlin
+		potential = {
+			tag = CAE
+			NOT = {has_country_flag = integrate_rheinish_boh}
+		}
+		allow = {
+			nationalism_n_imperialism = 1
+			owns = 3872
+		}
+		effect = {
+			set_country_flag = integrate_rheinish_boh
+			add_accepted_culture = rheinish
+		}
+	}
+
+	centralize_hre = { 
+		picture = Reich_kaiser
+		potential = { 
+			tag = DBO 
+			is_greater_power = yes
+			NOT = { year = 1848 }
+			HLR = { exists = no }
+			DSG = { exists = no }
+			DNF = { exists = no }
+			DGE = { exists = no }
+		}
+	
+		allow = { 
+			BEG = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			FRI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DHE = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DFM = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DNA = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DHK = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			MNR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DLI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DOL = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DRE = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DHN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DBR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			THU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			BRN = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DSA = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			POM = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DAU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DBV = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			TIR = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DWU = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DBA = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+			DWI = { all_core = { OR = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } } }
+		}
+		
+		effect = {
+			change_tag = HLR 	
+			set_country_flag = HRE_formation
+			any_country = {
+				limit = {
+					is_culture_group = germanic
+					OR = {
+						in_sphere = THIS
+						vassal_of = THIS
+						}
+					NOT = { tag = DPR }
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			set_global_flag = hre_formed
+			prestige = 50 
+		} 
+	}
+
+	move_to_frankfurt = {
+		picture = frankfurt_parliament 
+		potential = { 
+			tag = HLR 
+			NOT = { has_country_flag = frankfurt_unify }
+		}
+		
+		allow = { 
+			is_greater_power = yes 
+			nationalism_n_imperialism = 1 
+			owns = 3861
+		}
+		
+		effect = { 
+			set_country_flag = frankfurt_unify 
+			capital = 3861
+			prestige = 50
+			primary_culture = rheinish
+			add_accepted_culture = alternate_czech
+			add_accepted_culture = alternate_north_german
+			add_accepted_culture = alternate_south_german
+			add_accepted_culture = pomeranian
+			DAU = { all_core = { add_core = HLR remove_core = DAU } }
+			DBV = { all_core = { add_core = HLR remove_core = DBV } }
+			TIR = { all_core = { add_core = HLR remove_core = TIR } }
+			DWU = { all_core = { add_core = HLR remove_core = DWU } }
+			DBA = { all_core = { add_core = HLR remove_core = DBA } }
+			DWI = { all_core = { add_core = HLR remove_core = DWI } }
+			BEG = { all_core = { add_core = HLR remove_core = BEG } }
+			FRI = { all_core = { add_core = HLR remove_core = FRI } }
+			DHE = { all_core = { add_core = HLR remove_core = DHE } }
+			DFM = { all_core = { add_core = HLR remove_core = DFM } }
+			DNA = { all_core = { add_core = HLR remove_core = DNA } }
+			DHK = { all_core = { add_core = HLR remove_core = DHK } }
+			MNR = { all_core = { add_core = HLR remove_core = MNR } }
+			DLI = { all_core = { add_core = HLR remove_core = DLI } }
+			DOL = { all_core = { add_core = HLR remove_core = DOL } }
+			DRE = { all_core = { add_core = HLR remove_core = DRE } }
+			DHN = { all_core = { add_core = HLR remove_core = DHN } }
+			DBR = { all_core = { add_core = HLR remove_core = DBR } }
+			THU = { all_core = { add_core = HLR remove_core = THU } }
+			BRN = { all_core = { add_core = HLR remove_core = BRN } }
+			DSA = { all_core = { add_core = HLR remove_core = DSA } }
+			POM = { all_core = { add_core = HLR } }
+			RHI = { all_core = { add_core = HLR } }
+			DPR = { all_core = { add_core = HLR } }
+			DHO = { all_core = { add_core = HLR } }
+			FRA_412 = { add_core = HLR }
+			3861 = {
+				life_rating = 5
+				add_province_modifier = {
+						name = gateway_to_the_HRE
+						duration = 1825
+					}
+			}
+		}
+	
+	}
+}

@@ -1,0 +1,6 @@
+owner = DNJ
+controller = DNJ
+add_core = DNJ
+trade_goods = wool
+life_rating = 10
+

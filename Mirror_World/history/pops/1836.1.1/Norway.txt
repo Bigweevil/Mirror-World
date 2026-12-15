@@ -1,0 +1,759 @@
+#Trondelag-Nordland Region - 304000
+#Trondheim (140000/35000 POPS)
+305 = {
+    bureaucrats = {
+        culture = norwegian
+        religion = placeholder
+        size = 1500
+    }
+
+    officers = {
+        culture = norwegian
+        religion = placeholder
+        size = 50
+    }
+
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 3250
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 30250
+    }
+}
+#Bodo (56000/14000 POPS)
+306 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 12100
+    }
+
+    farmers = {
+        culture = finnish
+        religion = placeholder
+        size = 1100
+    }
+}
+#Hammerfest (36000/9000 POPS)
+307 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 500
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 4400
+    }
+
+    farmers = {
+        culture = sami
+        religion = placeholder
+        size = 2000
+    }
+
+    farmers = {
+        culture = finnish
+        religion = placeholder
+        size = 2000
+    }
+}
+#Alesund (72000/18000 POPS)
+308 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 1100
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 16825
+    }
+}
+#Jan Mayen (60/15 POPS)
+3246 = {
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 15
+    }
+}
+#Vestlandet-Sorlandet Region : 544000
+#Bergen (180000/45000 POPS)
+309 = {
+    bureaucrats = {
+        culture = norwegian
+        religion = placeholder
+        size = 2500
+    }
+
+    officers = {
+        culture = norwegian
+        religion = placeholder
+        size = 100
+    }
+
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 200
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 5000
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 38200
+    }
+}
+#Christiansand (164000/41000 POPS)
+310 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 175
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 2000
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 37825
+    }
+}
+#Skien (68000/17000 POPS)
+311 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 16075
+    }
+}
+#Drammen (132000/33000 POPS)
+312 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 125
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 2000
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 250
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 31125
+    }
+}
+#Ostlandet Region - 352000
+#Christiania (108000/27000 POPS)
+313 = {
+    bureaucrats = {
+        culture = norwegian
+        religion = placeholder
+        size = 2500
+    }
+
+    officers = {
+        culture = norwegian
+        religion = placeholder
+        size = 100
+    }
+
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 125
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 7000
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 18275
+    }
+}
+#Hamar (80000/20000 POPS)
+314 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 1100
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 150
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 18750
+    }
+}
+#Lillehammer (96000/24000 POPS)
+315 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 125
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 1250
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 22425
+    }
+}
+#Frederiksstad (68000/17000 POPS)
+316 = {
+    clergymen = {
+        culture = norwegian
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = norwegian
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = norwegian
+        religion = placeholder
+        size = 150
+    }
+
+    farmers = {
+        culture = norwegian
+        religion = placeholder
+        size = 16025
+    }
+}
+
+
+# two earths copies
+3602 = {
+    bureaucrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 1650
+    }
+
+    officers = {
+        culture = scandinavian
+        religion = protestant
+        size = 55
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 445
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 3575
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1264
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 33275
+    }
+}
+
+3603 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 148
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 114
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 13310
+    }
+
+    farmers = {
+        culture = alternate_finnish
+        religion = protestant
+        size = 1212
+    }
+}
+
+3604 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 148
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 550
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 57
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 4840
+    }
+
+    farmers = {
+        culture = alternate_sami
+        religion = protestant
+        size = 2000
+    }
+
+    farmers = {
+        culture = alternate_finnish
+        religion = protestant
+        size = 2205
+    }
+}
+
+3605 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 221
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 1210
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 114
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 18507
+    }
+}
+
+5478 = {
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 15
+    }
+}
+
+3606 = {
+    bureaucrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 2750
+    }
+
+    officers = {
+        culture = scandinavian
+        religion = protestant
+        size = 110
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 594
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 5500
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1264
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 42020
+    }
+}
+
+3607 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 518
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 2200
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1264
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 41607
+    }
+}
+
+3608 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 221
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 114
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 17682
+    }
+}
+
+3609 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 369
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 2200
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 286
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 34237
+    }
+}
+
+3610 = {
+    bureaucrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 2750
+    }
+
+    craftsmen = {
+        culture = scandinavian
+        religion = protestant
+        size = 5663
+    }
+
+    officers = {
+        culture = scandinavian
+        religion = protestant
+        size = 110
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 369
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 7700
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1264
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 20102
+    }
+}
+
+3611 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 297
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 1210
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 171
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 20625
+    }
+}
+
+3612 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 369
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 1375
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 229
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 24667
+    }
+}
+
+3613 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 221
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 171
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 17627
+    }
+}

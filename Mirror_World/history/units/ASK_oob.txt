@@ -1,0 +1,54 @@
+army = {
+	name = "Caucasian Army"
+	location = 4343
+	regiment = {
+		name= "1.1st Division"
+		type = irregular
+		home = 4343
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = irregular
+		home = 4343
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = irregular
+		home = 4343
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = irregular
+		home = 4342
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = irregular
+		home = 4344
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = irregular
+		home = 4349
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = irregular
+		home = 4349
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = irregular
+		home = 4347
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = irregular
+		home = 4348
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = irregular
+		home = 4332
+	}
+}

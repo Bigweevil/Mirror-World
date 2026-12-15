@@ -1,0 +1,8 @@
+owner = DJP
+controller = DJP
+add_core = DJP
+trade_goods = iron
+life_rating = 35
+
+
+

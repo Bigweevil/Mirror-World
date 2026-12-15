@@ -1,0 +1,7 @@
+owner = DBO
+controller = DBO
+add_core = DBO
+#add_core = CZH
+trade_goods = coal
+life_rating = 38
+

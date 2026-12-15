@@ -1,0 +1,7 @@
+# 5525 - Omsk 2: made in ModEditor from #1064 Omsk (without buildings)
+owner = SIB
+controller = SIB
+add_core = SIB
+trade_goods = sulphur
+life_rating = 35
+

@@ -1,0 +1,10 @@
+owner = DAF
+controller = DAF
+add_core = DAF
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	owner = DAF
+	controller = DAF
+}
+

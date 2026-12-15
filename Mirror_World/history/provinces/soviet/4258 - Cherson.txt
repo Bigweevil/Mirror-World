@@ -1,0 +1,6 @@
+owner = DCR
+controller = DCR
+add_core = DCR
+trade_goods = fish
+life_rating = 37
+

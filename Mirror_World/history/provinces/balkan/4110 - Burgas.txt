@@ -1,0 +1,7 @@
+owner = DUR
+controller = DUR
+add_core = DBU
+add_core = DUR
+trade_goods = grain
+life_rating = 36
+naval_base = 1

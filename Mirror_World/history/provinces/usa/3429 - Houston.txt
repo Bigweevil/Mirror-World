@@ -1,0 +1,24 @@
+owner = DLM
+controller = DLM
+add_core = DLM
+add_core = LST
+trade_goods = cattle
+life_rating = 35
+1861.1.1 = {
+add_core = DUS
+}
+1861.1.1 = {
+	controller = DSB
+	owner = DSB
+	add_core = DSB
+#	state_building = {
+#		level = 1
+#		building = canned_food_factory
+#		upgrade = yes
+#	}
+}
+1861.1.1 = { railroad = 2 }
+
+1835.1.1 = {
+	controller = DSP
+} 

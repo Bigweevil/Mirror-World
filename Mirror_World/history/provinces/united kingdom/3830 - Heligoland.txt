@@ -1,0 +1,7 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+add_core = DHO
+trade_goods = fish
+life_rating = 35
+

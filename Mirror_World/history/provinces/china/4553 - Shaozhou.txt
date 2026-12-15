@@ -1,0 +1,10 @@
+owner = DTP
+controller = DTP
+add_core = DTP
+add_core = DCH
+#add_core = TPG
+#add_core = GNG
+#add_core = GXI
+trade_goods = tropical_wood
+life_rating = 32
+

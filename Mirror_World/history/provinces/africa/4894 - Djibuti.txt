@@ -1,0 +1,6 @@
+owner = DEH
+controller = DEH
+add_core = DEH
+trade_goods = cattle
+life_rating = 35
+

@@ -1,0 +1,7 @@
+owner = DHU
+controller = DHU
+add_core = DHU
+add_core = DSL
+trade_goods = coal
+life_rating = 35
+

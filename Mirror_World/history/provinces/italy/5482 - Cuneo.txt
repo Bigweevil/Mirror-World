@@ -1,0 +1,12 @@
+owner = DSR
+controller = DSR
+add_core = DSR
+#add_core = ITA
+
+trade_goods = fruit
+life_rating = 38
+1861.1.1 = {
+	owner = DIT
+	controller = DIT
+}
+

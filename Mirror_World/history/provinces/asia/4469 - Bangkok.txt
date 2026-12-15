@@ -1,0 +1,6 @@
+owner = DIA
+controller = DIA
+add_core = DIA
+trade_goods = grain
+life_rating = 35
+

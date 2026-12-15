@@ -1,0 +1,114 @@
+army = {
+	name = "First Army of Venice"
+	location = 4023
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 4023
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 4025
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 4024
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 4127
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 4127
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 4128
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 4133
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 4132
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 4134
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 4135
+	}
+}
+navy = {
+	name = "Venice Navy"
+	location = 4023
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+		ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+}

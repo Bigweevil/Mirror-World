@@ -1,0 +1,6 @@
+owner = DRA
+controller = DRA
+add_core = DRA
+trade_goods = timber
+life_rating = 40
+

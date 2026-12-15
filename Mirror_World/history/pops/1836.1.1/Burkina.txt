@@ -1,0 +1,16 @@
+#Volta Region (1212000)
+#uncolonized in 1836/ruled by the Mossi Kingdoms in 1836
+#Wagadugu (440000/110000 POPS)
+
+#Wahiguya (332000/83000 POPS)
+
+#Dori (268000/67000 POPS)
+
+#Fada Ngoura (172000/43000 POPS)
+
+#Worodugu Region (320000)
+#uncolonized in 1836/ruled by the Bobo Dioulasso Emirate 1836
+#Bobo Dioulasso (140000/35000 POPS)
+
+#Orodaro (180000/45000 POPS)
+

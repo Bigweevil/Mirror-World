@@ -1,0 +1,12 @@
+owner = DYA
+controller = DYA
+add_core = DYA
+add_core = DPC
+trade_goods = timber
+life_rating = 37
+#state_building = {
+#	level = 1
+#	building = liquor_distillery
+#	upgrade = yes
+#}
+

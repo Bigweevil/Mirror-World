@@ -1,0 +1,6 @@
+owner = DAF
+controller = DAF
+add_core = DAF
+trade_goods = cotton
+life_rating = 35
+

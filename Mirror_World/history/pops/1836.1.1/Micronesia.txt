@@ -1,0 +1,139 @@
+#Western Micronesia (27600)
+#colonized by Spain in 1836
+#Guam (6000/1500 POPS)
+
+#Saipan (5600/1400 POPS)
+
+#uncolonized in 1836
+#Palau (8000/2000 POPS)
+2518 = {
+	aristocrats = {
+		culture = micronesian
+		religion = placeholder
+		size = 25
+	}
+
+	clergymen = {
+		culture = micronesian
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = micronesian
+		religion = placeholder
+		size = 100
+	}
+
+	soldiers = {
+		culture = micronesian
+		religion = placeholder
+		size = 25
+	}
+
+	farmers = {
+		culture = micronesian
+		religion = placeholder
+		size = 1800
+	}
+}
+#Yap (2200/550 POPS)
+
+#Truk (3140/785 POPS)
+
+#Ponape (2660/665 POPS)
+610 = {
+	aristocrats = {
+		culture = micronesian
+		religion = placeholder
+		size = 10
+	}
+
+	clergymen = {
+		culture = micronesian
+		religion = placeholder
+		size = 15
+	}
+
+	artisans = {
+		culture = micronesian
+		religion = placeholder
+		size = 35
+	}
+
+	soldiers = {
+		culture = micronesian
+		religion = placeholder
+		size = 5
+	}
+
+	farmers = {
+		culture = micronesian
+		religion = placeholder
+		size = 600
+	}
+}
+#Northern Micronesia (180)
+#uncolonized in 1836
+#Bonin (60/15 POPS)
+1654 = {
+	farmers = {
+		culture = micronesian
+		religion = placeholder
+		size = 15
+	}
+}
+#Wake (60/15 POPS)
+
+#Marcus (60/15 POPS)
+
+#Easterns Micronesia (21000)
+#uncolonized in 1836
+#Marshall Islands (6000/1500 POPS)
+
+#Nauru (1000/250 POPS)
+
+#Gilbert Islands (14000/3250 POPS)
+
+
+
+# two earths copies
+5116 = {
+    aristocrats = {
+        culture = alternate_micronesian
+        religion = animist
+        size = 25
+    }
+
+    clergymen = {
+        culture = alternate_micronesian
+        religion = animist
+        size = 50
+    }
+
+    artisans = {
+        culture = alternate_micronesian
+        religion = animist
+        size = 100
+    }
+
+    soldiers = {
+        culture = alternate_micronesian
+        religion = animist
+        size = 25
+    }
+
+    farmers = {
+        culture = alternate_micronesian
+        religion = animist
+        size = 1800
+    }
+}
+
+4691 = {
+    farmers = {
+        culture = alternate_micronesian
+        religion = animist
+        size = 11
+    }
+}

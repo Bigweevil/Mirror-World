@@ -1,0 +1,30 @@
+army = {
+	name = "First Army of Ukraine"
+	location = 4251
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 4251
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 4253
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 4255
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 4256
+	}
+
+	regiment = {
+		name= "5.1st Division"
+		type = infantry
+		home = 4256
+	}
+}

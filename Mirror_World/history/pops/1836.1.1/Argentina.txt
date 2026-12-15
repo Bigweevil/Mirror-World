@@ -1,0 +1,222 @@
+#Buenos Aires Region (272000)
+#Under rule of Argentina 1836
+#Buenos Aires (132000/33000 POPS)
+
+#Junin (56000/14000 POPS)
+
+#Azul (12000/3000 POPS)
+
+#La Plata (4000/1000 POPS)
+
+#Mar del Plata (12000/3000 POPS)
+
+#Under loose authority of Argentina 1836
+#Trenque Lanquen (12000/9000 POPS)
+
+#Bahia Blanca (24000/6000 POPS)
+
+#Carmen (20000/5000 POPS)
+
+#Corrientes Region (164000)
+#Under rule of Argentina 1836
+#Corrientes (96000/24000 POPS)
+
+#Curuzu Cuatia (16000/4000 POPS)
+
+#Santo Tomas (28000/7000 POPS)
+
+#Colon (8000/2000 POPS)
+
+#Parana (16000/4000 POPS)
+
+#Santa Fe Region (72000)
+#Under rule of Argentina 1836
+#Santa Esperitu (8000/2000 POPS)
+
+#Rosario (56000/14000 POPS)
+2362 = {
+    aristocrats = {
+        culture = platinean
+        religion = placeholder
+        size = 467
+    }
+
+    bureaucrats = {
+        culture = platinean
+        religion = placeholder
+        size = 51
+    }
+
+    officers = {
+        culture = platinean
+        religion = placeholder
+        size = 34
+    }
+
+    clergymen = {
+        culture = platinean
+        religion = placeholder
+        size = 297
+    }
+
+    artisans = {
+        culture = platinean
+        religion = placeholder
+        size = 6800
+    }
+
+    soldiers = {
+        culture = platinean
+        religion = placeholder
+        size = 255
+    }
+
+    farmers = {
+        culture = platinean
+        religion = placeholder
+        size = 15895
+    }
+}
+#Reconquista (8000/2000 POPS)
+
+#Chaco Region (76000) #see Paraguay.txt for balance of region
+#Under loose authority of Argentina 1836
+#Resistencia (16000/4000 POPS)
+
+#Villa Angela (16000/4000 POPS)
+
+#Under loose authority of Paraguay 1836
+#Formosa (24000/6000 POPS) #now part of Argentina
+
+#Xolotas (20000/5000 POPS) #now part of Argentina
+
+#Salta Region (36000)
+#Under rule of Argentina 1836
+#Salta (16000/4000 POPS)
+2368 = {
+    aristocrats = {
+        culture = platinean
+        religion = placeholder
+        size = 127
+    }
+
+    bureaucrats = {
+        culture = platinean
+        religion = placeholder
+        size = 25
+    }
+
+    officers = {
+        culture = platinean
+        religion = placeholder
+        size = 17
+    }
+
+    clergymen = {
+        culture = platinean
+        religion = placeholder
+        size = 85
+    }
+
+    artisans = {
+        culture = platinean
+        religion = placeholder
+        size = 2550
+    }
+
+    soldiers = {
+        culture = platinean
+        religion = placeholder
+        size = 85
+    }
+
+    farmers = {
+        culture = platinean
+        religion = placeholder
+        size = 3910
+    }
+}
+#Jujuy (8000/2000 POPS)
+
+#Cochinoca (4000/1000 POPS)
+
+#Equia (4000/1000 POPS)
+
+#Rivadavia (4000/1000 POPS)
+
+#Tucuman Region (36000)
+#Under rule of Argentina 1836
+#Tucuman (20000/5000 POPS)
+
+#Catamarca (12000/3000 POPS)
+
+#Vinchina (4000/1000 POPS)
+
+#Santiago del Estero Region (40000)
+#Under rule of Argentina 1836
+#Santiago del Estero (16000/4000 POPS)
+
+#Anatuya (16000/4000 POPS)
+
+#Mailin (8000/2000 POPS)
+
+#Cordoba Region (136000)
+#Under rule of Argentina 1836
+#Cordoba de Argentina (84000/21000 POPS)
+
+#Villa Nueva (8000/2000 POPS)
+
+#Rio Cuarto (8000/2000 POPS)
+
+#San Luis (8000/2000 POPS)
+
+#Under the loose rule of Argentina 1836
+#Renanco (20000/5000 POPS)
+
+#Mercedes (8000/2000 POPS)
+
+#La Rioja Region (40000)
+#Under rule of Argentina 1836
+#La Rioja (16000/4000 POPS)
+
+#Santa Rita (8000/2000 POPS)
+
+#San Juan de la Frontera (12000/3000 POPS)
+
+#Calingasta (4000/1000 POPS)
+
+#Mendoza Region (32000)
+#Under rule of Argentina 1836
+#Mendoza (12000/3000 POPS)
+
+#San Rafael (8000/2000 POPS)
+
+#Under the loose rule of Argentina 1836
+#Neuquen (12000/3000 POPS)
+
+#Rio Negro-La Pampa Region (52000)
+#Under the loose rule of Argentina 1836
+#Viedma (12000/3000 POPS)
+
+#Telen (12000/3000 POPS)
+
+#Bariloche (16000/4000 POPS)
+
+#Curaco (12000/3000 POPS)
+
+#Patagonia Region (20000)
+#Under the loose rule of Argentina 1836
+#Rawson (4000/1000 POPS)
+
+#Esquel (4000/1000 POPS)
+
+#Puerto Deseado (4000/1000 POPS)
+
+#Rio Gallegos (4000/1000 POPS)
+
+#Rio Grande (4000/1000 POPS)
+
+#Paraguay Region (16000) #see Paraguay.txt & Brazil.txt for balance of region
+#Under loose authority of Paraguay 1836
+#Posadas (16000/4000 POPS) #now part of Argentina
+

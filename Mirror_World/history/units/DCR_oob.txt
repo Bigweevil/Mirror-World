@@ -1,0 +1,54 @@
+army = {
+	name = "First Army of Crimea"
+	location = 4265
+	regiment = {
+		name= "1.1st Division"
+		type = irregular
+		home = 4265
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = irregular
+		home = 4262
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = irregular
+		home = 4261
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = irregular
+		home = 4267
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = irregular
+		home = 4257
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = irregular
+		home = 4271
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = irregular
+		home = 4273
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = irregular
+		home = 4269
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = irregular
+		home = 4272
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = irregular
+		home = 4272
+	}
+}

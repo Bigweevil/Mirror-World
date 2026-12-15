@@ -1,0 +1,9 @@
+owner = DHU
+controller = DHU
+add_core = DHU
+add_core = DWA
+#add_core = ROM
+
+trade_goods = wool
+life_rating = 35
+

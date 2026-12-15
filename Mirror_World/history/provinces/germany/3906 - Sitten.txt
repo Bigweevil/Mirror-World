@@ -1,0 +1,7 @@
+owner = DSR
+controller = DSR
+add_core = DSR
+add_core = OCC
+trade_goods = coal
+life_rating = 35
+

@@ -1,0 +1,108 @@
+army = {
+	name = "First Septiman Army"
+	location = 3529
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3538
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3520
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3520
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3523
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3544
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3516
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3535
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3529
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3529
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3529
+	}
+}
+army = {
+	name = "Second Septiman Army"
+	location = 3508
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3520
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3520
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3534
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3532
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3544
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3531
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3544
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3540
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3522
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3540
+	}
+}

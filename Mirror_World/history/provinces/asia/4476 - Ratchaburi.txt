@@ -1,0 +1,8 @@
+owner = DIA
+controller = DIA
+add_core = DIA
+trade_goods = iron
+life_rating = 35
+
+
+

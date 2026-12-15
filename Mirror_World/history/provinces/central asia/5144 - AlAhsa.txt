@@ -1,0 +1,6 @@
+owner = DNJ
+controller = DNJ
+add_core = DNJ
+trade_goods = grain
+life_rating = 10
+

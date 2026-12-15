@@ -1,0 +1,11 @@
+owner = DPR
+controller = DPR
+add_core = DPR
+#add_core = GER
+#add_core = PLC
+add_core = DLT
+add_core = DPC
+trade_goods = grain
+life_rating = 38
+fort = 1
+1861.1.1 = { railroad = 3 }

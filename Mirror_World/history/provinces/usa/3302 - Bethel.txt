@@ -1,0 +1,8 @@
+owner = DJP
+controller = DJP 
+add_core = AIN
+colonial = 2
+trade_goods = fish
+life_rating = 20
+colonial = 2
+

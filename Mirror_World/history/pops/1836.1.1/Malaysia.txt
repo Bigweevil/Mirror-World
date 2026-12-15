@@ -1,0 +1,414 @@
+#file includes modern Malaysia, Singapore and Brunei
+#Malaya Region (780800)
+#Ruled By Britain 1836
+#Singapore (36000/9000 POPS)
+
+#Malacca (52800/13200 POPS)
+
+#Penang (84000/21000 POPS)
+
+#Under Malay Rule 1836 (324000)
+#Johor Bahru (108000/27000 POPS)
+1385 = {
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 250
+    }
+
+    bureaucrats = {
+        culture = malay
+        religion = placeholder
+        size = 125
+    }
+
+    officers = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 250
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 1250
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 22050
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 1450
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 500
+    }
+}
+#Kuala Lumpur (68000/17000 POPS)
+
+#Kuantan (32000/8000 POPS)
+
+#Ipoh (116000/29000 POPS)
+
+#under Overlordship of Siam 1836 (284000)
+#Alor Setar (116000/29000 POPS)
+
+#Kota Bharu (168000/42000 POPS)
+
+#Northern Borneo Region (252000)
+#Under the Rule of Brunei in 1836 (212000)
+#Brunei (24000/6000 POPS)
+1393 = {
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    bureaucrats = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    officers = {
+        culture = malay
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 300
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 5425
+    }
+}
+#Kuching (88000/22000 POPS)
+1394 = {
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 100
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 500
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 1100
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 8300
+    }
+
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 125
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 525
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 125
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 10125
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 475
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 500
+    }
+}
+#Bintulu (44000/11000 POPS)
+1395 = {
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 150
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 2725
+    }
+
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 100
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 350
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 7375
+    }
+}
+#Api (56000/14000 POPS)
+1396 = {
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 250
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 5575
+    }
+
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 350
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 6425
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 500
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 475
+    }
+}
+#Under the Rule of Sulu in 1836 (40000)
+#Sandakan (40000/10000 POPS)
+1397 = {
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 300
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 75
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 6475
+    }
+
+    aristocrats = {
+        culture = malay
+        religion = placeholder
+        size = 25
+    }
+
+    clergymen = {
+        culture = malay
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = malay
+        religion = placeholder
+        size = 150
+    }
+
+    soldiers = {
+        culture = malay
+        religion = placeholder
+        size = 25
+    }
+
+    farmers = {
+        culture = malay
+        religion = placeholder
+        size = 2750
+    }
+}

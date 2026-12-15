@@ -1,0 +1,6 @@
+owner = DJP
+controller = DJP
+add_core = DJP
+trade_goods = silk
+life_rating = 35
+

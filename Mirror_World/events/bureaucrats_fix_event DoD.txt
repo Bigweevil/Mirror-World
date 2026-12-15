@@ -1,0 +1,32 @@
+country_event = {
+	id = 40404041
+	title = "40404041"
+	desc = "admin buff"
+	picture = "xinhai"
+	
+	trigger = {
+		tag = DIK
+		NOT = { has_country_flag = admin_buff }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	immediate = {
+		name = "Guh"
+		set_country_flag = admin_buff
+		any_country = {	
+			any_pop = {
+				limit = {
+					type = bureaucrats
+				}
+					reduce_pop = 2
+				}
+			}
+		}
+	
+	option = {
+		name = "Thanks!"
+	}
+}

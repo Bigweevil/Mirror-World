@@ -1,0 +1,12 @@
+owner = DMO
+controller = DMO
+add_core = DMO
+#add_core = ITA
+
+trade_goods = coal
+life_rating = 38
+1861.1.1 = {
+	controller = DIT
+	owner = DIT
+	#add_core = ITA
+}

@@ -1,0 +1,11 @@
+owner = DMC
+controller = DMC
+add_core = DCH
+add_core = DMC
+#add_core = HUI
+trade_goods = silk
+life_rating = 32
+1861.1.1 = {
+	controller = REB
+}
+

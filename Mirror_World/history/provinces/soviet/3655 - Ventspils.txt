@@ -1,0 +1,10 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+#add_core = UBD
+add_core = DLA
+#add_core = PLC
+trade_goods = fish
+life_rating = 35
+
+

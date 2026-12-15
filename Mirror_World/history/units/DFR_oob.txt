@@ -1,0 +1,1348 @@
+#Sphere of Influence
+DBE = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DLX = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DNE = {
+	value = -100
+		#relation
+
+	level = 3
+		#3=cordial, 4 = friendly, 5 sphere
+
+}
+DPA = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DSI = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DWI = {
+	value = 125		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DSR = {
+	value = 125		#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+DGR = {
+	value = 75	#relation
+	level = 4		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 10
+}
+DEG = {
+	value = 0
+}
+DRU = {
+	value = -75
+}
+DAU = {
+	value = 0
+}
+DUS = {
+	value = 50
+}
+DPR = {
+	value = -25
+}
+DUR = {
+	value = 0
+}
+DSP = {
+	value = 55
+}
+DBZ = {
+	value = 75
+}
+
+leader = {
+	name = "Jean-Baptiste Drouet"
+	picture = fra_gen_drouet
+	date = 1803.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Bertrand Clauzel"
+	picture = fra_gen_clauzel
+	date = 1803.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Honoré Reille"
+	picture = fra_gen_reille
+	date = 1807.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Louis-Isidore Harispe"
+	picture = fra_gen_harispe
+	date = 1836.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Guillaume Dode"
+	picture = fra_gen_dode
+	date = 1809.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Guy-Victor Duperré"
+	picture = fra_adm_duperre
+	date = 1811.1.1
+	type = sea
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Jacques Achard"
+	picture = fra_gen_achard
+	date = 1823.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Henri de Castelanne"
+	picture = fra_gen_castelanne
+	date = 1823.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Jean-Baptiste Vaillant"
+	picture = fra_gen_vaillant
+	date = 1832.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Bernard Magnan"
+	picture = fra_gen_magnan
+	date = 1835.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Thomas Bugeaud"
+	picture = fra_gen_bugeaud
+	date = 1836.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Louis Baraguey d'Hilliers"
+	picture = fra_gen_baraguey
+	date = 1836.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Charles Baudin"
+	picture = fra_adm_baudin
+	date = 1836.1.1 #1838
+	type = sea
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+army = {
+	name = "Garde Royale"
+	location = 3722
+	regiment = {
+		name= "1.Garde Royale"
+		type = hussar
+		home = 3722
+	}
+
+	regiment = {
+		name= "2.Garde Royale"
+		type = infantry
+		home = 3723
+	}
+
+	regiment = {
+		name= "3.Garde Royale"
+		type = infantry
+		home = 3724
+	}
+
+	regiment = {
+		name= "4.Garde Royale"
+		type = infantry
+		home = 3737
+	}
+	
+	regiment = {
+		name= "1.Cavalerie de la Garde"
+		type = infantry
+		home = 3755
+	}
+
+	regiment = {
+		name= "2.Cavalerie de la Garde"
+		type = artillery
+		home = 3717
+	}
+
+	regiment = {
+		name= "3.Cavalerie de la Garde"
+		type = artillery
+		home = 3715
+	}
+
+	regiment = {
+		name= "4.Cavalerie de la Garde"
+		type = artillery
+		home = 3703
+	}
+	
+	regiment = {
+		name= "1.2ème Division"
+		type = artillery
+		home = 3748
+	}
+	
+	regiment = {
+		name= "1.3ème Division"
+		type = artillery
+		home = 3744
+	}
+}
+army = {
+	name = "1ère Armée"
+	location = 3735
+	regiment = {
+		name= "1.1ère Division d'Infanterie"
+		type = hussar
+		home = 3735
+	}
+
+	regiment = {
+		name= "2.1ère Division d'Infanterie"
+		type = infantry
+		home = 3697
+	}
+
+	regiment = {
+		name= "3.1ère Division d'Infanterie"
+		type = infantry
+		home = 3698
+	}
+
+	regiment = {
+		name= "1.2ème Division d'Infanterie"
+		type = infantry
+		home = 3738
+	}
+
+	regiment = {
+		name= "2.2ème Division d'Infanterie"
+		type = infantry
+		home = 5133
+	}
+
+	regiment = {
+		name= "3.2ème Division d'Infanterie"
+		type = artillery
+		home = 3701
+	}
+
+	regiment = {
+		name= "1.3ème Division d'Infanterie"
+		type = artillery
+		home = 3699
+	}
+
+	regiment = {
+		name= "2.3ème Division d'Infanterie"
+		type = artillery
+		home = 3700
+	}
+
+	regiment = {
+		name= "3.3ème Division d'Infanterie"
+		type = artillery
+		home = 3696
+	}
+	
+	regiment = {
+		name= "1.10ème Division d'Infanterie"
+		type = artillery
+		home = 3708
+	}
+}
+	
+army = {
+	name = "Armée d'Algerie"
+	location = 3704
+	regiment = {
+		name= "1.4ème Division d'Infanterie"
+		type = hussar
+		home = 3722
+	}
+
+	regiment = {
+		name= "2.4ème Division d'Infanterie"
+		type = infantry
+		home = 3720
+	}
+
+	regiment = {
+		name= "3.4ème Division d'Infanterie"
+		type = infantry
+		home = 3729
+	}
+
+	regiment = {
+		name= "1.5ème Division d'Infanterie"
+		type = infantry
+		home = 3736
+	}
+
+	regiment = {
+		name= "2.5ème Division d'Infanterie"
+		type = infantry
+		home = 3730
+	}
+
+	regiment = {
+		name= "3.5ème Division d'Infanterie"
+		type = artillery
+		home = 3728
+	}
+
+	regiment = {
+		name= "1.6ème Division d'Infanterie"
+		type = artillery
+		home = 3726
+	}
+
+	regiment = {
+		name= "2.6ème Division d'Infanterie"
+		type = artillery
+		home = 3739
+	}
+
+	regiment = {
+		name= "3.6ème Division d'Infanterie"
+		type = artillery
+		home = 3756
+	}
+	
+	regiment = {
+		name= "1.1ème Division"
+		type = artillery
+		home = 4737
+	}
+}
+army = {
+	name = "7ème Division d'Infanterie"
+	location = 3732
+	regiment = {
+		name= "1.7ème Division d'Infanterie"
+		type = hussar
+		home = 3712
+	}
+
+	regiment = {
+		name= "2.7ème Division d'Infanterie"
+		type = infantry
+		home = 3713
+	}
+
+	regiment = {
+		name= "3.7ème Division d'Infanterie"
+		type = infantry
+		home = 3714
+	}
+
+	regiment = {
+		name= "1.1ère Division de cavalerie"
+		type = infantry
+		home = 3719
+	}
+
+	regiment = {
+		name= "2.1ère Division de cavalerie"
+		type = infantry
+		home = 3733
+	}
+
+	regiment = {
+		name= "3.1ère Division de cavalerie"
+		type = artillery
+		home = 3718
+	}
+	
+	regiment = {
+		name= "3.10ème Division d'Infanterie"
+		type = artillery
+		home = 3741
+	}
+
+	regiment = {
+		name= "1.11ème Division d'Infanterie"
+		type = artillery
+		home = 3764
+	}
+
+	regiment = {
+		name= "2.11ème Division d'Infanterie"
+		type = artillery
+		home = 3751
+	}
+
+	regiment = {
+		name= "3.11ème Division d'Infanterie"
+		type = artillery
+		home = 3725
+	}
+
+}
+
+army = {
+	name = "Force d'intervention Espagnole"
+	location = 3755
+	regiment = {
+		name= "1.8ème Division d'Infanterie"
+		type = hussar
+		home = 3752
+	}
+
+	regiment = {
+		name= "2.8ème Division d'Infanterie"
+		type = infantry
+		home = 3754
+	}
+
+	regiment = {
+		name= "3.8ème Division d'Infanterie"
+		type = infantry
+		home = 3770
+	}
+
+	regiment = {
+		name= "1.9ème Division d'Infanterie"
+		type = infantry
+		home = 3753
+	}
+
+	regiment = {
+		name= "2.9ème Division d'Infanterie"
+		type = infantry
+		home = 3767
+	}
+
+	regiment = {
+		name= "3.9ème Division d'Infanterie"
+		type = artillery
+		home = 3731
+	}
+
+	regiment = {
+		name= "1.2ème Division de cavalerie"
+		type = artillery
+		home = 3759
+	}
+
+	regiment = {
+		name= "2.2ème Division de cavalerie"
+		type = artillery
+		home = 3760
+	}
+
+	regiment = {
+		name= "3.2ème Division de cavalerie"
+		type = artillery
+		home = 3757
+	}
+	
+	regiment = {
+		name= "2.10ème Division d'Infanterie"
+		type = artillery
+		home = 3704
+	}
+}
+
+army = {
+	name = "Force d'intervention Italia"
+	location = 3764
+	regiment = {
+		name= "1.8ème Division d'Infanterie"
+		type = hussar
+		home = 3758
+	}
+
+	regiment = {
+		name= "2.8ème Division d'Infanterie"
+		type = infantry
+		home = 3746
+	}
+
+	regiment = {
+		name= "3.8ème Division d'Infanterie"
+		type = infantry
+		home = 3750
+	}
+
+	regiment = {
+		name= "1.9ème Division d'Infanterie"
+		type = infantry
+		home = 3745
+	}
+
+	regiment = {
+		name= "2.9ème Division d'Infanterie"
+		type = infantry
+		home = 3749
+	}
+
+	regiment = {
+		name= "3.9ème Division d'Infanterie"
+		type = artillery
+		home = 3727
+	}
+
+	regiment = {
+		name= "1.2ème Division de cavalerie"
+		type = artillery
+		home = 3743
+	}
+
+	regiment = {
+		name= "2.2ème Division de cavalerie"
+		type = artillery
+		home = 3711
+	}
+
+	regiment = {
+		name= "3.2ème Division de cavalerie"
+		type = artillery
+		home = 3705
+	}
+	
+	regiment = {
+		name= "2.10ème Division d'Infanterie"
+		type = artillery
+		home = 3721
+	}
+}
+
+army = {
+	name = "Force d'intervention d'Algerie"
+	location = 4738
+	regiment = {
+		name= "1.8ème Division d'Infanterie"
+		type = hussar
+		home = 3715
+	}
+
+	regiment = {
+		name= "2.8ème Division d'Infanterie"
+		type = infantry
+		home = 3715
+	}
+
+	regiment = {
+		name= "3.8ème Division d'Infanterie"
+		type = infantry
+		home = 3715
+	}
+
+	regiment = {
+		name= "1.9ème Division d'Infanterie"
+		type = infantry
+		home = 3722
+	}
+
+	regiment = {
+		name= "2.9ème Division d'Infanterie"
+		type = infantry
+		home = 3722
+	}
+
+	regiment = {
+		name= "3.9ème Division d'Infanterie"
+		type = artillery
+		home = 3722
+	}
+
+	regiment = {
+		name= "1.2ème Division de cavalerie"
+		type = artillery
+		home = 3722
+	}
+
+	regiment = {
+		name= "2.2ème Division de cavalerie"
+		type = artillery
+		home = 3755
+	}
+
+	regiment = {
+		name= "3.2ème Division de cavalerie"
+		type = artillery
+		home = 3755
+	}
+	
+	regiment = {
+		name= "2.10ème Division d'Infanterie"
+		type = artillery
+		home = 3755
+	}
+}
+
+army = {
+	name = "Force d'Marine"
+	location = 3717
+	regiment = {
+		name= "1.8ème Division d'Infanterie"
+		type = hussar
+		home = 3729
+	}
+
+	regiment = {
+		name= "2.8ème Division d'Infanterie"
+		type = infantry
+		home = 3729
+	}
+
+	regiment = {
+		name= "3.8ème Division d'Infanterie"
+		type = infantry
+		home = 3729
+	}
+
+	regiment = {
+		name= "1.9ème Division d'Infanterie"
+		type = infantry
+		home = 3744
+	}
+
+	regiment = {
+		name= "2.9ème Division d'Infanterie"
+		type = infantry
+		home = 3744
+	}
+
+	regiment = {
+		name= "3.9ème Division d'Infanterie"
+		type = artillery
+		home = 3744
+	}
+
+	regiment = {
+		name= "1.2ème Division de cavalerie"
+		type = artillery
+		home = 3751
+	}
+
+	regiment = {
+		name= "2.2ème Division de cavalerie"
+		type = artillery
+		home = 3751
+	}
+
+	regiment = {
+		name= "3.2ème Division de cavalerie"
+		type = artillery
+		home = 3751
+	}
+	
+	regiment = {
+		name= "2.10ème Division d'Infanterie"
+		type = artillery
+		home = 3751
+	}
+}
+
+navy = {
+	name = "Escadre du Nord"
+	location = 3717
+	ship = {
+		name= "Couronne"
+		type = manowar
+	}
+
+	ship = {
+		name= "Superbe"
+		type = manowar
+	}
+
+	ship = {
+		name= "Jean Bart"
+		type = manowar
+	}
+
+	ship = {
+		name= "Dix-huit Fructidor"
+		type = manowar
+	}
+
+	ship = {
+		name= "Wagram"
+		type = manowar
+	}
+
+	ship = {
+		name= "Trocadero "
+		type = manowar
+	}
+
+	ship = {
+		name= "Zélandais"
+		type = manowar
+	}
+
+	ship = {
+		name= "Superbe"
+		type = manowar
+	}
+
+	ship = {
+		name= "Austerlitz"
+		type = manowar
+	}
+
+	ship = {
+		name= "Magnifique"
+		type = manowar
+	}
+
+	ship = {
+		name= "République Française"
+		type = manowar
+	}
+
+	ship = {
+		name= "Conquérant"
+		type = manowar
+	}
+
+	ship = {
+		name= "Neptune"
+		type = manowar
+	}
+
+	ship = {
+		name= "Algesiras"
+		type = manowar
+	}
+
+	ship = {
+		name= "Nestor"
+		type = manowar
+	}
+
+	ship = {
+		name= "Duchesse de Berry"
+		type = frigate
+	}
+
+	ship = {
+		name= "Thétis"
+		type = frigate
+	}
+
+	ship = {
+		name= "Astrée"
+		type = frigate
+	}
+
+	ship = {
+		name= "Amazone"
+		type = frigate
+	}
+
+	ship = {
+		name= "Clorinde"
+		type = frigate
+	}
+
+	ship = {
+		name= "Maure"
+		type = frigate
+	}
+
+	ship = {
+		name= "Vestale"
+		type = frigate
+	}
+
+	ship = {
+		name= "Magicienne"
+		type = frigate
+	}
+
+	ship = {
+		name= "Marie Thérese"
+		type = frigate
+	}
+
+	ship = {
+		name= "Venus"
+		type = frigate
+	}
+
+	ship = {
+		name= "Sirène"
+		type = frigate
+	}
+
+	ship = {
+		name= "Atalante"
+		type = frigate
+	}
+
+	ship = {
+		name= "Surveillante"
+		type = frigate
+	}
+
+	ship = {
+		name= "Iphigénie"
+		type = frigate
+	}
+
+	ship = {
+		name= "Sultane"
+		type = frigate
+	}
+
+	ship = {
+		name= "1ère Flotille de Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2ème Flotille de Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3ème Flotille de Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "Triton"
+		type = manowar
+	}
+
+	ship = {
+		name= "Etats de Bourgogne"
+		type = manowar
+	}
+
+	ship = {
+		name= "Souverain"
+		type = manowar
+	}
+
+	ship = {
+		name= "Marengo"
+		type = manowar
+	}
+
+	ship = {
+		name= "Ville de Marseilles"
+		type = manowar
+	}
+
+	ship = {
+		name= "Hercule"
+		type = manowar
+	}
+
+	ship = {
+		name= "Montebello "
+		type = manowar
+	}
+
+	ship = {
+		name= "Centaure"
+		type = manowar
+	}
+
+	ship = {
+		name= "Jupiter"
+		type = manowar
+	}
+
+	ship = {
+		name= "Duc d’Angouleme"
+		type = manowar
+	}
+
+	ship = {
+		name= "Hercules"
+		type = manowar
+	}
+
+	ship = {
+		name= "Généreux"
+		type = manowar
+	}
+
+	ship = {
+		name= "Diadème"
+		type = manowar
+	}
+
+	ship = {
+		name= "Couronne"
+		type = manowar
+	}
+
+	ship = {
+		name= "Suffren"
+		type = manowar
+	}
+
+	ship = {
+		name= "Trident"
+		type = manowar
+	}
+
+	ship = {
+		name= "Royal Louis "
+		type = manowar
+	}
+
+	ship = {
+		name= "Commerces de Paris"
+		type = manowar
+	}
+
+	ship = {
+		name= "Terpsichore"
+		type = frigate
+	}
+
+	ship = {
+		name= "Arthémise"
+		type = frigate
+	}
+
+	ship = {
+		name= "Belle Gabrielle"
+		type = frigate
+	}
+
+	ship = {
+		name= "Didon"
+		type = frigate
+	}
+
+	ship = {
+		name= "Caroline"
+		type = frigate
+	}
+
+	ship = {
+		name= "Herminie"
+		type = frigate
+	}
+
+	ship = {
+		name= "Melpomène"
+		type = frigate
+	}
+
+	ship = {
+		name= "Uranie"
+		type = frigate
+	}
+
+	ship = {
+		name= "Andromède"
+		type = frigate
+	}
+
+	ship = {
+		name= "Jeanne d’Arc"
+		type = frigate
+	}
+
+	ship = {
+		name= "Belle Poule"
+		type = frigate
+	}
+
+	ship = {
+		name= "Erigone"
+		type = frigate
+	}
+
+	ship = {
+		name= "Nereide"
+		type = frigate
+	}
+
+	ship = {
+		name= "Gloire"
+		type = frigate
+	}
+
+	ship = {
+		name= "Reine Blanche"
+		type = frigate
+	}
+
+	ship = {
+		name= "4ème Flotille de Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "5ème Flotille de Transport"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "6ème Flotille de Transport"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "7ème Flotille de Transport"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "8ème Flotille de Transport"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "9ème Flotille de Transport"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "10ème Flotille de Transport"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "Dvenadtsat' Apostolov"
+		type = manowar
+	}
+
+	ship = {
+		name= "Poltava"
+		type = manowar
+	}
+
+	ship = {
+		name= "Ratnyi"
+		type = manowar
+	}
+
+	ship = {
+		name= "Hiagudil"
+		type = manowar
+	}
+
+	ship = {
+		name= "Gangut"
+		type = manowar
+	}
+
+	ship = {
+		name= "Ezekiel"
+		type = manowar
+	}
+
+	ship = {
+		name= "Tsar Konstantin"
+		type = manowar
+	}
+
+	ship = {
+		name= "Yaroslav"
+		type = manowar
+	}
+
+	ship = {
+		name= "Izyaslav"
+		type = manowar
+	}
+
+	ship = {
+		name= "Pravyi"
+		type = manowar
+	}
+
+	ship = {
+		name= "Isidor"
+		type = manowar
+	}
+
+	ship = {
+		name= "Anapa"
+		type = manowar
+	}
+
+	ship = {
+		name= "Maria"
+		type = manowar
+	}
+
+	ship = {
+		name= "Dimitri Donskoi"
+		type = manowar
+	}
+
+	ship = {
+		name= "Paraskevia"
+		type = manowar
+	}
+
+	ship = {
+		name= "Sv Ytoslav"
+		type = manowar
+	}
+
+	ship = {
+		name= "Spyesttunyi"
+		type = frigate
+	}
+
+	ship = {
+		name= "Narva"
+		type = frigate
+	}
+
+	ship = {
+		name= "Premyslav"
+		type = frigate
+	}
+
+	ship = {
+		name= "Riga"
+		type = frigate
+	}
+
+	ship = {
+		name= "Viatcheslav"
+		type = frigate
+	}
+
+	ship = {
+		name= "Emmanuel"
+		type = frigate
+	}
+
+	ship = {
+		name= "Borislav"
+		type = frigate
+	}
+
+	ship = {
+		name= "Legkii"
+		type = frigate
+	}
+
+	ship = {
+		name= "3. Transportnaya Flotiliya"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "4. Transportnaya Flotiliya"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "Nord Adler"
+		type = manowar
+	}
+
+	ship = {
+		name= "Prints Gustav"
+		type = manowar
+	}
+
+	ship = {
+		name= "Ne Tron Menya"
+		type = manowar
+	}
+
+	ship = {
+		name= "Svyastoslav"
+		type = manowar
+	}
+
+	ship = {
+		name= "Chrabryi"
+		type = manowar
+	}
+
+	ship = {
+		name= "Smelyi"
+		type = manowar
+	}
+
+	ship = {
+		name= "Tri Svyatitelei"
+		type = manowar
+	}
+
+	ship = {
+		name= "Yupiter"
+		type = manowar
+	}
+
+	ship = {
+		name= "Chesma"
+		type = manowar
+	}
+
+	ship = {
+		name= "Mironosets"
+		type = manowar
+	}
+
+	ship = {
+		name= "Asia"
+		type = manowar
+	}
+
+	ship = {
+		name= "Feodor Stralitat"
+		type = frigate
+	}
+
+	ship = {
+		name= "Ioann Bogoslav"
+		type = frigate
+	}
+
+	ship = {
+		name= "Kazanskaia Bogoroditsa"
+		type = frigate
+	}
+
+	ship = {
+		name= "Navarchia V Gospodne"
+		type = frigate
+	}
+
+	ship = {
+		name= "Soshestvie Ducha"
+		type = frigate
+	}
+
+	ship = {
+		name= "Sv Piotr Apostol"
+		type = frigate
+	}
+
+	ship = {
+		name= "Tsar Konstantin"
+		type = frigate
+	}
+
+	ship = {
+		name= "Archipelag"
+		type = frigate
+	}
+
+	ship = {
+		name= "Tickvinskaya Bogoroditsa"
+		type = frigate
+	}
+
+	ship = {
+		name= "Tosmanska"
+		type = frigate
+	}
+
+	ship = {
+		name= "Nazareth"
+		type = frigate
+	}
+
+	ship = {
+		name= "Kronstadt"
+		type = frigate
+	}
+
+	ship = {
+		name= "1. Transportnaya Flotiliya"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2. Transportnaya Flotiliya"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "1. Transportnaya Flotiliya3"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2. Transportnaya Flotiliya4"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "1. Transportnaya Flotiliya5"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2. Transportnaya Flotiliya6"
+		type = clipper_transport
+	}
+	
+	ship = {
+		name= "1. Transportnaya Flotiliya7"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2. Transportnaya Flotiliya8"
+		type = clipper_transport
+	}
+
+}

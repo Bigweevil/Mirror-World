@@ -1,0 +1,73 @@
+political_decisions = {
+	build_kiel_canal_DOD = {
+		potential = {
+			NOT = { is_canal_enabled = 7 }
+			owns = 3666
+			is_greater_power = yes
+			mechanical_production = 1
+		}
+		allow = {
+			invention = machine_tools
+			invention = nitroglycerin
+			steel_steamers = 1
+		}
+		effect = {
+			treasury = -50000
+			enable_canal = 7
+			3666 = { set_province_flag = kiel_canal }
+			prestige = 5
+		}
+	}
+
+	build_suez_canal_DOD = {
+		picture = suezcanal
+		potential = {
+			NOT = { is_canal_enabled = 8 }
+			is_greater_power = yes
+			mechanical_production = 1
+		}
+		allow = {
+			OR = {
+				4792 = { owner = { in_sphere = THIS } }
+				owns = 4792
+			}
+			invention = machine_tools
+			invention = nitroglycerin		
+			iron_steamers = 1
+		}
+		effect = {
+			treasury = -250000
+			4792 = { secede_province = THIS }
+			enable_canal = 8
+			4792 = { set_province_flag = suez_canal }
+			prestige = 10
+			set_global_flag = suez_canal_built
+		}
+	}
+
+	build_panama_canal_DOD = {
+		potential = {
+			NOT = { is_canal_enabled = 9 }
+			is_greater_power = yes
+			mechanical_production = 1
+		}
+		allow = {
+			OR = {
+				4760 = { owner = { in_sphere = THIS } }
+				owns = 4760
+			}
+			invention = machine_tools
+			invention = nitroglycerin
+			invention = steam_shovel
+			invention = prophylaxis_against_malaria
+			steel_steamers = 1
+		}
+		effect = {
+			treasury = -250000
+			4760 = { secede_province = THIS }
+			enable_canal = 9
+			4760 = { set_province_flag = panama_canal }
+			prestige = 10
+		}
+	}
+}

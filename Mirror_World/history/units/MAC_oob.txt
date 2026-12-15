@@ -1,0 +1,24 @@
+army = {
+	name = "Macedonian Resistance"
+	location = 4098
+	regiment = {
+		name= "1. Infantry"
+		type = infantry
+		home = 4099
+	}
+    	regiment = {
+		name= "2. Infantry"
+		type = infantry
+		home = 4099
+	}
+	regiment = {
+		name= "3. Infantry"
+		type = infantry
+		home = 4100
+	}
+    	regiment = {
+		name= "4. Infantry"
+		type = infantry
+		home = 4100
+	}
+}

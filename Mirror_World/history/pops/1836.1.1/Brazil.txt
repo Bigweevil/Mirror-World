@@ -1,0 +1,174 @@
+#Rio Negro Region (12000) #see Colombia.txt for balance of region
+#Under loose authority of Colombia 1836
+#Marabitanas (12000/3000 POPS) #now part of Brazil
+
+#Amazonas Region (80000)
+#Under rule of Brazil 1836
+#Manaus (40000/10000 POPS)
+
+#Under loose authority of Brazil 1836
+#Cachoeira (8000/2000 POPS)
+
+#Tefe (4000/1000 POPS)
+
+#Borba (12000/3000 POPS)
+
+#Tabatinga (4000/1000 POPS)
+
+#Oriximina (8000/2000 POPS)
+
+#Forte Sao Joaquim (4000/1000 POPS) #now Roraima state Brazil
+
+#Para Region (128000)
+#Under rule of Brazil 1836
+#Belem (60000/15000 POPS)
+
+#Santarem (20000/5000 POPS)
+
+#Under loose authority of Brazil 1836
+#Obidos (8000/2000 POPS)
+
+#Cachimbo (12000/3000 POPS)
+
+#Amapa (8000/2000 POPS)
+
+#Macapa (8000/2000 POPS)
+
+#Altamira (12000/3000 POPS)
+
+#Mato Grosso Region (108000)
+#Under the rule of Brazil 1836
+#Dourados (44000/11000 POPS)
+
+#Under loose authority of Brazil 1836
+#Vila Bela (28000/7000 POPS)
+
+#Cuiaba (28000/7000 POPS)
+
+#Corumba (8000/2000 POPS)
+
+#Paraguay Region (20000) #see Paraguay.txt & Argentina.txt for balance of region
+#Under loose authority of Paraguay 1836
+#Igautemi (20000/5000 POPS) #now part of Brazil
+
+#Goias Region (64000)
+#Under the rule of Brazil 1836
+#Vila Boa (44000/11000 POPS)
+
+#Under loose authority of Brazil 1836
+#Aganja (8000/2000 POPS)
+
+#Palmas (12000/3000 POPS)
+
+#Maranhao Region (412000)
+#Under the rule of Brazil 1836
+#Sao Luis (160000/40000 POPS)
+
+#Chapada (48000/12000 POPS)
+
+#Teresina (160000/40000 POPS)
+
+#Oieras (44000/11000 POPS)
+
+#Paraiba Region (456000)
+#Under the rule of Brazil 1836
+#Paraiba (92000/23000 POPS)
+
+#Fortaleza (180000/45000 POPS)
+
+#Crato (52000/13000 POPS)
+
+#Natal (132000/33000 POPS)
+
+#Pernambuco Region (516000)
+#Under the rule of Brazil 1836
+#Recife (164000/41000 POPS)
+
+#Cabreibo (80000/20000 POPS)
+
+#Maceio (152000/38000 POPS)
+
+#Aracaju (120000/30000 POPS)
+
+#Bahia Region (896000)
+#Under the rule of Brazil 1836
+#Salvador de Bahia (356000/89000 POPS)
+
+#Juazeiro (180000/45000 POPS)
+
+#Vila do Barra (140000/35000 POPS)
+
+#Porto Seguro (120000/30000 POPS)
+
+#Vitoria da Conquista (100000/25000 POPS)
+
+#Minas Gerais Region (716000)
+#Under the rule of Brazil 1836
+#Ouro Preto (232000/58000 POPS)
+
+#Sabara (104000/26000 POPS)
+
+#Januaria (100000/25000 POPS)
+
+#Paracatu (80000/20000 POPS)
+
+#Uberaba (68000/17000 POPS)
+
+#Sao Joao del Rey (132000/33000 POPS)
+
+#Rio de Janeiro Region (976000)
+#Under the rule of Brazil 1836
+#Rio de Janeiro (696000/174000 POPS)
+
+#Campos (160000/40000 POPS)
+
+#Vitoria (120000/30000 POPS)
+
+#Sao Paulo Region (580000)
+#Under the rule of Brazil 1836
+#Sorocaba (8000/2000 POPS)
+
+#Sao Paulo (252000/63000 POPS)
+
+#Santos (132000/33000 POPS)
+
+#Campiras (64000/16000 POPS)
+
+#Assis (52000/14000 POPS)
+
+#Iguape (64000/16000 POPS)
+
+#Araraquara (8000/2000 POPS)
+
+#Parana Region (512000)
+#Under the rule of Brazil 1836
+#Curitiba (172000/43000 POPS)
+
+#Garapuava (40000/10000 POPS)
+
+#Lajes (60000/15000 POPS)
+
+#Castro (72000/18000 POPS)
+
+#Desterro (88000/22000 POPS)
+
+#Sao Miguel (80000/20000 POPS)
+
+#Sao Pedro Region (532000)
+#Under the rule of Brazil 1836
+#Porto Alegre (224000/56000 POPS)
+
+#Sao Pedro (44000/11000 POPS)
+
+#Passo Fundo (112000/28000 POPS)
+
+#Santa Maria (88000/22000 POPS)
+
+#Alegrete (64000/16000 POPS)
+
+#Beni Region (32000) #see Bolivia.txt for balance of region
+#Under loose authority of Bolivia 1836
+#Tarauaca (16000/4000 POPS) #now part of Brazil - Acre State
+
+#Forte do Principe (16000/4000 POPS) #now part of Brazil - Rondonia State
+

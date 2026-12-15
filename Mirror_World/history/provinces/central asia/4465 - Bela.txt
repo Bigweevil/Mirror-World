@@ -1,0 +1,7 @@
+owner = DKA
+controller = DKA
+add_core = DKA
+#add_core = HND
+trade_goods = tea
+life_rating = 35
+

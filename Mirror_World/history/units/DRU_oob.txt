@@ -1,0 +1,722 @@
+#Sphere of Influence
+
+DFI = {
+
+	value = 200
+	level = 5 	
+	influence_value = 25
+}
+
+DSW = {
+
+	value = 125
+	level = 3 	
+	influence_value = 40
+}
+
+DER = {
+	
+	value = 125
+	level = 4
+	influence_value = 25
+}
+
+DGR = {
+	
+	value = 125
+	level = 4
+	influence_value = 25
+}
+
+DKR = {
+	
+	value = 125
+	level = 4
+	influence_value = 25
+}
+
+DCH = {
+	value = 75
+}
+
+DPR = {
+	value = 125
+}
+
+DAU = {
+	value = 100
+}
+
+DEG = {
+	value = 0
+}
+
+DFR = {
+	value = -75
+}
+
+DUR = {
+	value = 25
+}
+
+DSP = {
+	value = 0
+}
+
+DUS = {
+	value = 0
+}
+
+DPE = {
+	value = 125
+	level = 4
+	influence_value = 45
+}
+
+DCI = {
+	value = -200
+	level = 1
+	influence_value = 1
+}
+
+DDE = {
+	
+	value = 125
+}
+
+leader = {
+	name = "Illarion Vasilchikov"
+	picture = rus_gen_vasilchikov
+	date = 1801.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Ivan Paskevich"
+	picture = rus_gen_paskevich
+	date = 1812.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Pyotr Volkonsky"
+	picture = rus_gen_volkonsky
+	date = 1812.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Mikhail Vorontsov"
+	picture = rus_gen_vorontsov
+	date = 1814.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.3
+}
+leader = {
+	name = "Alexander Chernyshev"
+	picture = rus_gen_chernyshev
+	date = 1821.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Mikhail Lazarev"
+	picture = rus_adm_lazarev
+	date = 1827.1.1
+	type = sea
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Fyodor von Berg"
+	picture = rus_gen_berg
+	date = 1828.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Mikhail Gorchakov"
+	picture = rus_gen_gorchakov
+	date = 1830.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Nikolai Muraviev-Karsky"
+	picture = rus_gen_muravievkarsky
+	date = 1832.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Aleksandr Menshikov"
+	picture = rus_adm_menshikov
+	date = 1833.1.1
+	type = sea
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Matvey Khrapovitsky"
+	picture = rus_gen_khrapovitsky
+	date = 1835.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Pyotr Chicherin"
+	picture = rus_gen_chicherin
+	date = 1835.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Ferdinand Wrangel"
+	picture = rus_adm_wrangel
+	date = 1836.1.1
+	type = sea
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Pyotr Gorchakov"
+	picture = rus_gen_gorchakovpyotr
+	date = 1820.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Dimitry von der Osten-Sacken"
+	picture = rus_gen_ostensacken
+	date = 1824.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Vladimir Sievers"
+	picture = rus_gen_sievers
+	date = 1823.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Alexander von Lüders"
+	picture = rus_gen_lueders
+	date = 1829.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Vasily Bebutov"
+	picture = rus_gen_bebutov
+	date = 1825.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.2
+}
+leader = {
+	name = "Nikolay Read"
+	picture = rus_gen_read
+	date = 1835.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+}
+leader = {
+	name = "Nikokay Sukhozanet"
+	picture = rus_gen_sukhozanet
+	date = 1824.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.1
+}
+leader = {
+	name = "Fyodor Litke"
+	picture = rus_adm_litke
+	date = 1835.1.1
+	type = sea
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+army = {
+	name = "Army Corps of the Guard"
+	location = 3651
+	regiment = {
+		name= "1.1-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = hussar
+		home = 4287
+	}
+
+	regiment = {
+		name= "2.1-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4239
+	}
+
+	regiment = {
+		name= "3.1-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4299
+	}
+
+	regiment = {
+		name= "1.2-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4301
+	}
+
+	regiment = {
+		name= "2.2-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = infantry
+		home = 3640
+	}
+
+	regiment = {
+		name= "3.2-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4012
+	}
+
+	regiment = {
+		name= "1.3-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = artillery
+		home = 3657
+	}
+
+	regiment = {
+		name= "2.3-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4287
+	}
+
+	regiment = {
+		name= "3.3-ya Gvardeiskaya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4305
+	}
+	
+	regiment = {
+		name= "1.1-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 4270
+	}
+
+	regiment = {
+		name= "2.2-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 4294
+	}
+
+}
+
+army = {
+	name = "1. Line Corps"
+	location = 4229
+	regiment = {
+		name= "1.1-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = hussar
+		home = 4287
+	}
+
+	regiment = {
+		name= "2.1-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = infantry
+		home = 4292
+	}
+
+	regiment = {
+		name= "3.1-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = infantry
+		home = 4309
+	}
+
+	regiment = {
+		name= "4.1-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = infantry
+		home = 4271
+	}
+
+	regiment = {
+		name= "1.2-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = infantry
+		home = 4301
+	}
+
+	regiment = {
+		name= "2.2-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = artillery
+		home = 4261
+	}
+
+	regiment = {
+		name= "3.2-ya Gvardeiskaya Kavaleriiskaya Diviziya"
+		type = artillery
+		home = 4287
+	}
+	
+	regiment = {
+		name= "1.Azov Cossacks"
+		type = artillery
+		home = 4340
+	}
+
+	regiment = {
+		name= "2.Azov Cossacks"
+		type = artillery
+		home = 4340
+	}
+
+	regiment = {
+		name= "3.Azov Cossacks"
+		type = artillery
+		home = 4272
+	}
+}
+
+army = {
+	name = "2. Line Corps"
+	location = 4012
+	regiment = {
+		name= "1.1-ya Grenaderskaya Diviziya"
+		type = hussar
+		home = 4351
+	}
+
+	regiment = {
+		name= "2.1-ya Grenaderskaya Diviziya"
+		type = infantry
+		home = 4272
+	}
+
+	regiment = {
+		name= "3.1-ya Grenaderskaya Diviziya"
+		type = infantry
+		home = 4255
+	}
+
+	regiment = {
+		name= "1.2-ya Grenaderskaya Diviziya"
+		type = infantry
+		home = 4251
+	}
+
+	regiment = {
+		name= "2.2-ya Grenaderskaya Diviziya"
+		type = infantry
+		home = 4301
+	}
+
+	regiment = {
+		name= "3.2-ya Grenaderskaya Diviziya"
+		type = artillery
+		home = 4282
+	}
+
+	regiment = {
+		name= "1.3-ya Grenaderskaya Diviziya"
+		type = artillery
+		home = 4306
+	}
+
+	regiment = {
+		name= "2.3-ya Grenaderskaya Diviziya"
+		type = artillery
+		home = 4337
+	}
+
+	regiment = {
+		name= "3.3-ya Grenaderskaya Diviziya"
+		type = artillery
+		home = 4290
+	}
+	
+	regiment = {
+		name= "3.1-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 4310
+	}
+
+
+}
+
+
+army = {
+	name = "3. Line Corps"
+	location = 4007
+	regiment = {
+		name= "1.1-ya Pekhotnaya Diviziya"
+		type = hussar
+		home = 4236
+	}
+
+	regiment = {
+		name= "2.1-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4359
+	}
+
+	regiment = {
+		name= "3.1-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4311
+	}
+
+	regiment = {
+		name= "1.2-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4303
+	}
+
+	regiment = {
+		name= "2.2-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 3646
+	}
+
+	regiment = {
+		name= "3.2-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4000
+	}
+
+	regiment = {
+		name= "1.3-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4256
+	}
+
+	regiment = {
+		name= "2.3-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4233
+	}
+
+	regiment = {
+		name= "3.3-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4006
+	}
+	
+	regiment = {
+		name= "1.Chernomoriya"
+		type = artillery
+		home = 4342
+	}
+
+}
+
+army = {
+	name = "4. Line Corps"
+	location = 4000
+	regiment = {
+		name= "1.2-ya Kavalerijskaya Diviziya"
+		type = hussar
+		home = 4330
+	}
+
+
+
+	regiment = {
+		name= "3.2-ya Kavalerijskaya Diviziya"
+		type = infantry
+		home = 4318
+	}
+
+	regiment = {
+		name= "1.3-ya Kavalerijskaya Diviziya"
+		type = infantry
+		home = 4327
+	}
+
+	regiment = {
+		name= "2.3-ya Kavalerijskaya Diviziya"
+		type = infantry
+		home = 3658
+	}
+
+	regiment = {
+		name= "3.3-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 4257
+	}
+
+	regiment = {
+		name= "1.4-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 4241
+	}
+
+	regiment = {
+		name= "2.4-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 4249
+	}
+
+	regiment = {
+		name= "3.4-ya Kavalerijskaya Diviziya"
+		type = artillery
+		home = 3642
+	}
+
+	regiment = {
+		name= "2.Chernomoriya"
+		type = artillery
+		home = 4343
+	}
+
+	regiment = {
+		name= "3.Chernomoriya"
+		type = artillery
+		home = 4343
+	}
+}
+
+army = {
+	name = "5. Line Corps"
+	location = 4251
+	regiment = {
+		name= "1.4-ya Pekhotnaya Diviziya"
+		type = hussar
+		home = 4230
+	}
+
+	regiment = {
+		name= "2.4-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4250
+	}
+
+	regiment = {
+		name= "3.4-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4242
+	}
+
+	regiment = {
+		name= "1.5-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4296
+	}
+
+	regiment = {
+		name= "2.5-ya Pekhotnaya Diviziya"
+		type = infantry
+		home = 4353
+	}
+
+	regiment = {
+		name= "3.5-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4335
+	}
+
+	regiment = {
+		name= "1.6-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4313
+	}
+
+	regiment = {
+		name= "2.6-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4319
+	}
+
+
+	
+	regiment = {
+		name= "3.6-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4324
+	}	
+}
+
+army = {
+	name = "6. Line Corps"
+	location = 4256
+	regiment = {
+		name= "1.1. Don Cossacks"
+		type = hussar
+		home = 4332
+	}
+
+	regiment = {
+		name= "2.1. Don Cossacks"
+		type = infantry
+		home = 4312
+	}
+
+	regiment = {
+		name= "3.1. Don Cossacks"
+		type = infantry
+		home = 4338
+	}
+
+	regiment = {
+		name= "1.2. Don Cossacks"
+		type = infantry
+		home = 4332
+	}
+
+	regiment = {
+		name= "2.2. Don Cossacks"
+		type = infantry
+		home = 4312
+	}
+
+	regiment = {
+		name= "3.2. Don Cossacks"
+		type = artillery
+		home = 4333
+	}
+
+
+
+	regiment = {
+		name= "2.7-ya Pekhotnaya Diviziya"
+		type = artillery
+		home = 4314
+	}
+	
+	regiment = {
+		name = "3.7-ya Pekhotnaya Diviziya"
+		home = 4304
+		type = artillery
+	}
+	
+	regiment = {
+		name = "3.7-ya Pekhotnaya Diviziya"
+		home = 4262
+		type = artillery
+	}
+}

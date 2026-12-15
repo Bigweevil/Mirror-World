@@ -1,0 +1,218 @@
+#Xinjiang Region (1356000)
+#under the "rule" of China in 1836
+#Kashgar (268000/67000 POPS)
+1594 = {
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 1088
+	}
+
+	bureaucrats = {
+		culture = turkic
+		religion = placeholder
+		size = 248
+	}
+
+	officers = {
+		culture = turkic
+		religion = placeholder
+		size = 322
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 520
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 2572
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 520
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 46254
+	}
+
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 222
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 124
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 568
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 98
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 10852
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 50
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 494
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 1434
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 24
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 964
+	}
+}
+#Ili (168000/42000 POPS)
+
+#Tulta (88000/22000 POPS)
+
+#Aksu (192000/48000 POPS)
+1597 = {
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 950
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 500
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 2400
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 500
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 43650
+	}
+}
+#Khotan (88000/22000 POPS)
+1598 = {
+	aristocrats = {
+		culture = turkic
+		religion = placeholder
+		size = 425
+	}
+
+	clergymen = {
+		culture = turkic
+		religion = placeholder
+		size = 225
+	}
+
+	artisans = {
+		culture = turkic
+		religion = placeholder
+		size = 1100
+	}
+
+	soldiers = {
+		culture = turkic
+		religion = placeholder
+		size = 225
+	}
+
+	farmers = {
+		culture = turkic
+		religion = placeholder
+		size = 20025
+	}
+}
+#Kumul (188000/47000 POPS)
+
+#Urumqi (332000/83000 POPS)
+
+#Lopnur (32000/8000 POPS)
+
+
+5519 = {
+	aristocrats = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 1340
+	}
+	bureaucrats = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 252
+	}
+	officers = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 328
+	}
+	clergymen = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 732
+	}
+	artisans = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 4702
+	}
+	soldiers = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 632
+	}
+	farmers = {
+		culture = alternate_turkic
+		religion = placeholder
+		size = 59860
+	}
+}

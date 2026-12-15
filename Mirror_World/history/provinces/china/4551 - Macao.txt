@@ -1,0 +1,8 @@
+owner = DSP
+controller = DSP
+add_core = DCH
+#add_core = TPG
+colonial = 2
+trade_goods = silk
+life_rating = 35
+

@@ -1,0 +1,55 @@
+
+army = {
+	name = "First Army of Hungary"
+	location = 3937
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3933
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3936
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3940
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3939
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3938
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3929
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3943
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3944
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3945
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3937
+	}
+}

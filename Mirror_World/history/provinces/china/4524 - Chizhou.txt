@@ -1,0 +1,14 @@
+owner = DTP
+controller = DTP
+add_core = DTP
+add_core = DCH
+#add_core = TPG
+#add_core = HUI
+trade_goods = tea
+life_rating = 32
+1861.1.1 = {
+	controller = DTP
+	owner = DTP
+	
+}
+

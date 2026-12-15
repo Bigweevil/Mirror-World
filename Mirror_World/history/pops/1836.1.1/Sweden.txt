@@ -1,0 +1,1361 @@
+#Norrland Region 328000
+#Gavle (104000/26000 POPS)
+317 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 225
+    }
+
+    bureaucrats = {
+        culture = swedish
+        religion = placeholder
+        size = 2250
+    }
+
+    officers = {
+        culture = swedish
+        religion = placeholder
+        size = 150
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 262
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 3000
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 33187
+    }
+}
+#Sundsvall (80000/20000 POPS)
+318 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 75
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 28650
+    }
+}
+#Ostersund (44000/11000 POPS)
+319 = {
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 150
+    }
+
+    labourers = {
+        culture = swedish
+        religion = placeholder
+        size = 14025
+    }
+
+    labourers = {
+        culture = norwegian
+        religion = placeholder
+        size = 1650
+    }
+}
+#Umea (56000/14000 POPS)
+320 = {
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 112
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 1125
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    labourers = {
+        culture = swedish
+        religion = placeholder
+        size = 17887
+    }
+
+    farmers = {
+        culture = finnish
+        religion = placeholder
+        size = 1650
+    }
+}
+#Lulea (44000/11000 POPS)
+321 = {
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 600
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    labourers = {
+        culture = swedish
+        religion = placeholder
+        size = 9375
+    }
+
+    artisans = {
+        culture = finnish
+        religion = placeholder
+        size = 150
+    }
+
+    farmers = {
+        culture = sami
+        religion = placeholder
+        size = 3000
+    }
+
+    farmers = {
+        culture = finnish
+        religion = placeholder
+        size = 1650
+    }
+}
+#Svealand Region : 1178000
+#Stockholm (196000/49000 POPs)
+322 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    bureaucrats = {
+        culture = swedish
+        religion = placeholder
+        size = 5625
+    }
+
+    officers = {
+        culture = swedish
+        religion = placeholder
+        size = 750
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 15000
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 12000
+    }
+
+    craftsmen = {
+        culture = swedish
+        religion = placeholder
+        size = 14650
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 6000
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 27825
+    }
+}
+#Falun (144000/36000 POPS)
+323 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 2620
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 49120
+    }
+}
+#Uppsala (88000/22000 POPS)
+324 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 150
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 187
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 1875
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 29287
+    }
+}
+#Norrkoping (221000/55250 POPS)
+325 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 4500
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+	craftsmen = {
+        culture = swedish
+        religion = placeholder
+        size = 30000
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 46125
+    }
+}
+#Vasteras (212000/53000 POPS)
+326 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 325
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 325
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 4125
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 73125
+    }
+}
+#Orebro (127000/31750 POPS)
+327 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 325
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 187
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 2250
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 43462
+    }
+}
+#Karlstad (190000/47500 POPS)
+328 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 600
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 450
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 3750
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 64950
+    }
+}
+#Gotaland Region : 1457000
+#Goteborg (168000/42000 POPS)
+329 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    bureaucrats = {
+        culture = swedish
+        religion = placeholder
+        size = 1125
+    }
+
+    officers = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 7500
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 50555
+    }
+}
+#Boras (220000/55000 POPS)
+330 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 750
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 3750
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 76125
+    }
+}
+#Visby (40000/10000 POPS)
+331 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 150
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 1050
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 150
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 13575
+    }
+}
+#Kalmar (182000/45500 POPS)
+332 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 337
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 3750
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 62212
+    }
+}
+#Vaxjo (276000/69000 POPS)
+333 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 750
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 562
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 5250
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 95437
+    }
+}
+#Malmo (312000/77000 POPS)
+334 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 1125
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 562
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 5625
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 2475
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 103687
+    }
+}
+#Karlskrona (259000/64750 POPS)
+335 = {
+    aristocrats = {
+        culture = swedish
+        religion = placeholder
+        size = 937
+    }
+
+    clergymen = {
+        culture = swedish
+        religion = placeholder
+        size = 562
+    }
+
+    artisans = {
+        culture = swedish
+        religion = placeholder
+        size = 4687
+    }
+
+    soldiers = {
+        culture = swedish
+        religion = placeholder
+        size = 1650
+    }
+
+    farmers = {
+        culture = swedish
+        religion = placeholder
+        size = 90937
+    }
+}
+
+
+# two earths copies
+3614 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 247
+    }
+
+    bureaucrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 2475
+    }
+
+    officers = {
+        culture = scandinavian
+        religion = protestant
+        size = 165
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 777
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 3300
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 36505
+    }
+}
+
+3615 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 82
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 445
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 1815
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 430
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 31515
+    }
+}
+
+3616 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 221
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 171
+    }
+
+    labourers = {
+        culture = scandinavian
+        religion = protestant
+        size = 15427
+    }
+
+    labourers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1815
+    }
+}
+
+3617 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 332
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 1237
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 430
+    }
+
+    labourers = {
+        culture = scandinavian
+        religion = protestant
+        size = 19675
+    }
+
+    farmers = {
+        culture = alternate_finnish
+        religion = protestant
+        size = 1818
+    }
+}
+
+3618 = {
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 221
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 660
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    labourers = {
+        culture = scandinavian
+        religion = protestant
+        size = 10312
+    }
+
+    artisans = {
+        culture = alternate_finnish
+        religion = protestant
+        size = 164
+    }
+
+    farmers = {
+        culture = alternate_sami
+        religion = protestant
+        size = 3000
+    }
+
+    farmers = {
+        culture = alternate_finnish
+        religion = protestant
+        size = 1818
+    }
+}
+
+3619 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 412
+    }
+
+    bureaucrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 6187
+    }
+
+    officers = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1112
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 16500
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 13200
+    }
+
+    craftsmen = {
+        culture = scandinavian
+        religion = protestant
+        size = 33869
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 6897
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 30607
+    }
+}
+
+3620 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 412
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1112
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 2882
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 54032
+    }
+}
+
+3621 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 165
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 553
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 2062
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 92215
+    }
+}
+
+3622 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 412
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1112
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 4950
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    craftsmen = {
+        culture = scandinavian
+        religion = protestant
+        size = 48884
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 50737
+    }
+}
+
+3623 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 357
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 963
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 4537
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 100437
+    }
+}
+
+3624 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 357
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 553
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 2475
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 47808
+    }
+}
+
+3625 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 660
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1336
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 4125
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 71445
+    }
+}
+
+3626 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 412
+    }
+
+    bureaucrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 1237
+    }
+
+    officers = {
+        culture = scandinavian
+        religion = protestant
+        size = 412
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1112
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 8250
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 55610
+    }
+}
+
+3627 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1112
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 4125
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 83737
+    }
+}
+
+3628 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 165
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 221
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 1155
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 171
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 14932
+    }
+}
+
+3629 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 495
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 999
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 4125
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 68433
+    }
+}
+
+3630 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 825
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1668
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 5775
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 104980
+    }
+}
+
+3631 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 1237
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1668
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 6187
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 2844
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 114055
+    }
+}
+
+3632 = {
+    aristocrats = {
+        culture = scandinavian
+        religion = protestant
+        size = 1030
+    }
+
+    clergymen = {
+        culture = scandinavian
+        religion = protestant
+        size = 1668
+    }
+
+    artisans = {
+        culture = scandinavian
+        religion = protestant
+        size = 5155
+    }
+
+    soldiers = {
+        culture = scandinavian
+        religion = protestant
+        size = 1896
+    }
+
+    farmers = {
+        culture = scandinavian
+        religion = protestant
+        size = 100030
+    }
+}
+
+5631 = {
+    bankers = {
+        culture = polar_bears
+        religion = placeholder
+        size = 100000
+    }
+}

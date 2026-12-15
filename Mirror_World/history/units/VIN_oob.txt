@@ -1,0 +1,54 @@
+army = {
+	name = "First Vinlander Army"
+	location = 3362
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 3362
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 3355
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = infantry
+		home = 3343
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = infantry
+		home = 3475
+	}
+	regiment = {
+		name= "1.1st Division"
+		type = artillery
+		home = 3460
+	}
+	regiment = {
+		name= "2.1st Division"
+		type = artillery
+		home = 3478
+	}
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 3480
+	}
+	regiment = {
+		name= "4.1st Division"
+		type = artillery
+		home = 3545
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = artillery
+		home = 3476
+	}
+	regiment = {
+		name= "5.1st Division"
+		type = hussar
+		home = 3546
+	}
+}

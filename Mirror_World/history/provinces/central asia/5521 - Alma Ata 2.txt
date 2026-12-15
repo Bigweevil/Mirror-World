@@ -1,0 +1,7 @@
+# 5521 - Alma Ata 2: made in ModEditor from #1186 Alma Ata (without buildings)
+owner = KZH
+controller = KZH
+add_core = KZH
+trade_goods = grain
+life_rating = 35
+

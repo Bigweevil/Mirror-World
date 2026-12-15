@@ -1,0 +1,12 @@
+owner = DUK
+controller = DUK
+add_core = DUK
+add_core = DPC
+trade_goods = grain
+life_rating = 40
+#state_building = {
+#	level = 1
+#	building = glass_factory
+#	upgrade = yes
+#}
+

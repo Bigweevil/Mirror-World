@@ -1,0 +1,19 @@
+owner = BTV
+controller = BTV
+add_core = BTV
+naval_base = 1
+trade_goods = fruit
+life_rating = 35
+1836.1.2 = {
+	remove_core = DCB
+	owner = DSF
+	controller = DSF
+	add_core = DSF
+	colonial = 0
+}
+1861.1.1 = { 
+	railroad = 1 
+	naval_base = 1
+}
+
+

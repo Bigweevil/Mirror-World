@@ -1,0 +1,219 @@
+political_decisions = {
+	form_italy_DOD = {
+		potential = {
+			is_culture_group = italian
+			NOT = {has_country_flag = form_italy}
+			NOT = { tag = DYU }
+		}
+		allow = {
+							state_n_government = 1
+							DSR = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+							DPA = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+							DTU = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+							FRR = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+							DMO = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+							DAR = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+							DLO = {
+								all_core = {
+									OR = {
+										owned_by = THIS
+										owner = {
+										  OR = {
+											in_sphere = THIS
+											vassal_of = THIS
+											}
+										}
+									}
+								} 
+							}
+		}
+		effect = {
+			set_country_flag = form_italy
+			add_accepted_culture = alternate_north_italian
+			add_accepted_culture = alternate_south_italian
+			any_country = {
+				limit = {
+					primary_culture = alternate_north_italian
+					NOT = { tag = DVE }
+					 OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			any_country = {
+				limit = {
+					primary_culture = alternate_south_italian
+					NOT = { tag = ARN }
+					 OR = {
+					   in_sphere = THIS
+					   vassal_of = THIS
+					}
+					NOT = {
+						tag = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			DSI = {all_core = { add_core = DIT } }
+			DPA = {all_core = { add_core = DIT remove_core = DPA } }
+			DSR = {all_core = { add_core = DIT remove_core = DSR } }
+			DLO = {all_core = { add_core = DIT remove_core = DLO } }
+			DAR = {all_core = { add_core = DIT remove_core = DAR } }
+			DMO = {all_core = { add_core = DIT remove_core = DMO } }
+			FRR = {all_core = { add_core = DIT remove_core = FRR } }
+			DTU = {all_core = { add_core = DIT remove_core = DTU } }
+			change_tag = DIT
+		}
+	}
+
+	claim_the_adriatic_DOD = {
+      		picture = illyria
+        	potential = {
+        		tag = DIT
+    	       		NOT = { has_country_flag = italia_ulterior }
+			NOT = { primary_culture = venetian }
+    	    }
+   	     allow = {
+   	         is_greater_power = yes
+   	         all_core = { owned_by = THIS }
+  	      }
+	
+    	    effect = {
+    	        set_country_flag = italia_ulterior
+   	        AUS_729 = { add_core = DIT }
+    	        AUS_778  = { add_core = DIT }
+    	        AUS_780 = { add_core = DIT }
+   	     }
+	}
+
+	greek_accepted = {
+		picture = greeks
+		potential = {
+			has_country_flag = greek_italy
+			NOT = {has_country_flag = greek_accepted}
+		}
+		allow = {
+			owns = 4127
+			idealism = 1
+		}
+		effect = {
+			add_accepted_culture = alternate_greek
+			set_country_flag = greek_accepted
+		}
+	}
+
+	italian_italia = {
+		picture = fiume_port
+		potential = {
+			tag = DIT
+			primary_culture = alternate_north_italian
+			NOT = { has_country_flag = italian_italia }
+		}
+		allow = {
+			DIT  = { all_core = { owned_by = THIS } }
+		}
+		effect = {
+			4018 = { #Genoa
+				life_rating = 2
+			}
+			4020 = { #Milan
+				life_rating = 2
+			}
+			4044 = { #Viterbo
+				life_rating = 2
+			}
+			4048 = { #Naples
+				life_rating = 2
+			}
+			4040 = { #Lucca
+				life_rating = 2
+			}
+			4038 = { #Florence
+				life_rating = 2
+			}
+			4032 = { #Parma
+				life_rating = 2
+			}
+			4033 = { #Modena
+				life_rating = 2
+			}
+		}
+	}
+}

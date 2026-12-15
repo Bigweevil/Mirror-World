@@ -1,0 +1,7 @@
+# 5527 - Nizhnevartovsk 2: made in ModEditor from #1065 Nizhnevartovsk (without buildings)
+owner = RUS
+controller = RUS
+add_core = RUS
+trade_goods = timber
+life_rating = 15
+

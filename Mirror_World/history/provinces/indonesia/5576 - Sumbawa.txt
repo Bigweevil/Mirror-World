@@ -1,0 +1,6 @@
+owner = DBL
+controller = DBL
+add_core = DBL
+trade_goods = timber
+life_rating = 35
+

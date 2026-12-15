@@ -1,0 +1,8 @@
+owner = DTB
+controller = DTB
+add_core = DCH
+#add_core = XBI
+add_core = DTB
+trade_goods = coal
+life_rating = 32
+

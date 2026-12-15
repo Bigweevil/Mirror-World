@@ -1,0 +1,98 @@
+political_decisions = {
+    form_tatarstan = { 
+	picture = Tatarstan
+        potential = { 
+		primary_culture = alternate_tatar
+		NOT = { TAR = { exists = yes } }
+        }
+       
+        allow = { 
+            	SIB = { all_core = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } }
+		DCR = { all_core = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } }
+		NOG = { all_core = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } }
+		ASK = { all_core = { owner = { OR = { tag = THIS in_sphere = THIS vassal_of = THIS } } } }
+        }
+   
+		effect = { 
+			any_country = {
+				limit = {
+					is_culture_group = tatar_group
+					OR = {
+						in_sphere = THIS
+						vassal_of = THIS
+					}
+				}
+				annex_to = THIS
+			}
+			change_tag = TAR 
+			DCR = { all_core = { add_core = TAR } }
+			ASK = { all_core = { add_core = TAR } }
+			NOG = { all_core = { add_core = TAR } }
+			SIB = { all_core = { add_core = TAR } }
+			add_accepted_culture = alternate_tatar
+			add_accepted_culture = alternate_north_caucasian
+			add_accepted_culture = alternate_azerbaijani
+			add_accepted_culture = alternate_turkic
+			years_of_research = 3.0
+			prestige = 20 
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    TAR_encourage_sedentarization = {
+	picture = sponsor_transcontinental
+        potential = {
+		OR = {
+        	    tag = TAR
+	            tag = TKS
+		}
+            NOT = { has_country_flag = TAR_urbanization}
+        }
+        allow = {
+            civilized = yes
+            owns = 4260 #Sebestapol
+            owns = 4329 #Astrakhan
+	    owns = 4430
+	    owns = 4356
+            medicine = 1 #City planning has a health component to it.
+
+        }
+        effect = {
+            set_country_flag = TAR_urbanization           
+            RUS_1182 = {
+                    life_rating = 3
+                    add_province_modifier = {
+                        name = baby_boom
+                        duration = 3000
+                    }     
+            }
+	    RUS_964 = {
+                    life_rating = 3
+                    add_province_modifier = {
+                        name = baby_boom
+                        duration = 3000
+                    }     
+            }            
+            RUS_1041 = {
+                    life_rating = 3
+                    add_province_modifier = {
+                        name = baby_boom
+                        duration = 3000
+                    }     
+            }
+		RUS_1064 = {
+                    life_rating = 3
+                    add_province_modifier = {
+                        name = baby_boom
+                        duration = 3000
+                    }     
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+
+    }
+}

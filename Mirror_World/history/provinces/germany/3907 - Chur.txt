@@ -1,0 +1,6 @@
+owner = DWI
+controller = DWI
+add_core = DWI
+trade_goods = cattle
+life_rating = 38
+

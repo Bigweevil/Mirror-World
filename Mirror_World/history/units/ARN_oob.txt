@@ -1,0 +1,430 @@
+DPA = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+FRR = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+PRV = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+army = {
+	name = "Esercito delle Due Sicilia"
+	location = 4048
+	regiment = {
+		name= "1. Fanteria di Linea - Re e Regina"
+		type = hussar
+		home = 4048
+	}
+
+	regiment = {
+		name= "2. Fanteria di Linea - Duca di Calabria"
+		type = hussar
+		home = 4051
+	}
+
+	regiment = {
+		name= "3. Fanteria di Linea - Duca di Noto"
+		type = artillery
+		home = 4049
+	}
+
+	regiment = {
+		name= "4. Fanteria di Linea"
+		type = artillery
+		home = 5130
+	}
+
+	regiment = {
+		name= "1. Cavalleria di Linea"
+		type = artillery
+		home = 4048
+	}
+
+	regiment = {
+		name= "2. Cavalleria di Linea"
+		type = artillery
+		home = 4047
+	}
+
+	regiment = {
+		name= "3. Cavalleria di Linea"
+		type = artillery
+		home = 4050
+	}
+
+	regiment = {
+		name= "1. Guardia Reale"
+		type = artillery
+		home = 4056
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = artillery
+		home = 4058
+	}
+
+	regiment = {
+		name= "3. Guardia Reale"
+		type = artillery
+		home = 4053
+	}
+
+	regiment = {
+		name= "1. Truppe Svizzere"
+		type = artillery
+		home = 4054
+	}
+
+	regiment = {
+		name= "2. Truppe Svizzere"
+		type = artillery
+		home = 4055
+	}
+}
+army = {
+	name = "Esercito delle Due Catalan"
+	location = 3795
+	regiment = {
+		name= "1. Fanteria di Linea - Re e Regina"
+		type = hussar
+		home = 3795
+	}
+	regiment = {
+		name= "1. Guardia Reale"
+		type = artillery
+		home = 3795
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = artillery
+		home = 3796
+	}
+
+	regiment = {
+		name= "3. Guardia Reale"
+		type = artillery
+		home = 3798
+	}
+
+	regiment = {
+		name= "4. Truppe Svizzere"
+		type = artillery
+		home = 5485
+	}
+
+	regiment = {
+		name= "5. Truppe Svizzere"
+		type = artillery
+		home = 4059
+	}
+	regiment = {
+		name= "1. Guardia Reale"
+		type = infantry
+		home = 4059
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = infantry
+		home = 5486
+	}
+	regiment = {
+		name= "1. Guardia Reale"
+		type = infantry
+		home = 5486
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = infantry
+		home = 5486
+	}
+}
+army = {
+	name = "Esercito delle Due Tunis"
+	location = 4051
+	regiment = {
+		name= "1. Fanteria di Linea - Re e Regina"
+		type = hussar
+		home = 4051
+	}
+	regiment = {
+		name= "1. Guardia Reale"
+		type = artillery
+		home = 4763
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = artillery
+		home = 3802
+	}
+
+	regiment = {
+		name= "3. Guardia Reale"
+		type = artillery
+		home = 3800
+	}
+
+	regiment = {
+		name= "4. Truppe Svizzere"
+		type = artillery
+		home = 3794
+	}
+
+	regiment = {
+		name= "5. Truppe Svizzere"
+		type = artillery
+		home = 3800
+	}
+	regiment = {
+		name= "1. Guardia Reale"
+		type = infantry
+		home = 3792
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = infantry
+		home = 4056
+	}
+	regiment = {
+		name= "1. Guardia Reale"
+		type = infantry
+		home = 4058
+	}
+
+	regiment = {
+		name= "2. Guardia Reale"
+		type = infantry
+		home = 4053
+	}
+}
+navy = {
+	name = "Catalan Navy"
+	location = 3795
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "manowar"
+		type = manowar
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "frigate"
+		type = frigate
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}		
+}

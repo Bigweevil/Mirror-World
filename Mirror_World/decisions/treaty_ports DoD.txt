@@ -1,0 +1,468 @@
+political_decisions = {
+	hong_kong_treaty_port_DOD = {
+		picture = hong_kong_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4549 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4549 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	qingdao_treaty_port_DOD = {
+		picture = qingdao_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4617 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4617 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	weihaiwei_treaty_port_DOD = {
+		picture = weihaiwei_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4620 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4620 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	macao_treaty_port_DOD = {
+		picture = macao_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4551 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4551 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	shanghai_treaty_port_DOD = {
+		picture = shanghai_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4590 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4590 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	jiaxing_treaty_port_DOD = {
+		picture = jiaxing_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4643 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4643 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ningbo_treaty_port_DOD = {
+		picture = ningbo_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4645 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4645 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	kwangchowan_treaty_port_DOD = {
+		picture = kwangchowan_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			5479 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			5479 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	lushun_treaty_port_DOD = {
+		picture = port_arthur
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4534 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+			
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4534 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	hainan_treaty_port = {
+		picture = hainan_china
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			4552 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			4552 = { 
+				secede_province = THIS 
+				change_controller = THIS
+				add_province_modifier = { 
+					name = treaty_port_buff 
+					duration = -1 
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	tainan_treaty_port = {
+		picture = anglo_jap_alliance
+		
+		potential = {
+			has_country_modifier = negotiating_treaty
+			5126 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			4538 = { 
+				owner = { 
+					has_country_modifier = negotiating_unequal_treaty 
+					civilized = no 
+					truce_with = THIS 
+				} 
+			}
+			NOT = { 
+				has_country_modifier = chinese_treaty_port 
+			}
+		}
+		
+		allow = {
+		}
+		
+		effect = {
+			add_country_modifier = { 
+				name = chinese_treaty_port 
+				duration = 1095 
+			}
+			remove_country_modifier = negotiating_treaty
+			5126 = { 
+				secede_province = THIS 
+				change_controller = THIS
+			}
+			4538 = { 
+				secede_province = THIS 
+				change_controller = THIS
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

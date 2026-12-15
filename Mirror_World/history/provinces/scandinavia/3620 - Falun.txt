@@ -1,0 +1,9 @@
+owner = DSC
+controller = DSC
+add_core = DSC
+trade_goods = iron
+life_rating = 38
+1861.1.1 = { railroad = 1 }
+
+
+

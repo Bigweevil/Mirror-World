@@ -1,0 +1,125 @@
+#Leaders
+leader = {
+	name = "Mohammed Shah Qajar"
+	date = 1834.1.1
+	type = land
+	personality = defence_1.1
+	background = attack_1.1
+	prestige = 0.5
+}
+
+army = {
+	name = "Army of Persia"
+	location = 4383
+	regiment = {
+		name= "1. Cavalry Brigade"
+		type = cavalry
+		home = 4383
+	}
+
+	regiment = {
+		name= "2. Cavalry Brigade"
+		type = cavalry
+		home = 4395
+	}
+
+
+
+	regiment = {
+		name= "1. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4386
+	}
+
+	regiment = {
+		name= "2. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4389
+	}
+
+	regiment = {
+		name= "3. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4390
+	}
+	regiment = {
+		name= "4. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4381
+	}
+
+
+
+	regiment = {
+		name= "6. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4381
+	}
+
+	regiment = {
+		name= "7. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4384
+	}
+
+	regiment = {
+		name= "8. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4387
+	}
+
+	regiment = {
+		name= "9. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4389
+	}
+	regiment = {
+		name= "10. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4376
+	}
+
+	regiment = {
+		name= "11. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4398
+	}
+
+	regiment = {
+		name= "12. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4379
+	}
+
+
+
+	regiment = {
+		name= "14. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4398
+	}
+
+	regiment = {
+		name= "15 Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4396
+	}
+	regiment = {
+		name= "16. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4383
+	}
+
+	regiment = {
+		name= "17. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4380
+	}
+
+	regiment = {
+		name= "18. Bakhsh-i Piyadenizam"
+		type = infantry
+		home = 4393
+	}
+
+}

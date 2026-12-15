@@ -1,0 +1,1100 @@
+#Bosnia Region (864000)
+#under the rule of Ottoman Empire in 1836
+#Sarajevo (148000/37000 POPS)
+783 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 650
+    }
+
+    bureaucrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 1375
+    }
+
+    officers = {
+        culture = bosniak
+        religion = placeholder
+        size = 225
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 200
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 4000
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 275
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 15575
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 1750
+    }
+
+    soldiers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 9050
+    }
+
+    clergymen = {
+        culture = croat
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = croat
+        religion = placeholder
+        size = 475
+    }
+
+    farmers = {
+        culture = croat
+        religion = placeholder
+        size = 3450
+    }
+
+    clergymen = {
+        culture = sephardic
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = sephardic
+        religion = placeholder
+        size = 775
+    }
+}
+#Bihac (100000/25000 POPS)
+784 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 400
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 175
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 250
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 16425
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 300
+    }
+
+    soldiers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 3525
+    }
+
+    clergymen = {
+        culture = croat
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = croat
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = croat
+        religion = placeholder
+        size = 2750
+    }
+}
+#Banja Luka (116000/29000 POPS)
+785 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 500
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 800
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 4550
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 175
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 500
+    }
+
+    soldiers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 18225
+    }
+
+    clergymen = {
+        culture = croat
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = croat
+        religion = placeholder
+        size = 150
+    }
+
+    soldiers = {
+        culture = croat
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = croat
+        religion = placeholder
+        size = 3675
+    }
+}
+#Tuzla (168000/42000 POPS)
+786 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 700
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 175
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 1150
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 250
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 14725
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 175
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 700
+    }
+
+    soldiers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 19025
+    }
+
+    clergymen = {
+        culture = croat
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = croat
+        religion = placeholder
+        size = 250
+    }
+
+    soldiers = {
+        culture = croat
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = croat
+        religion = placeholder
+        size = 4575
+    }
+}
+#Foca (92000/23000 POPS)
+787 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 400
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 75
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 600
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 5825
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 550
+    }
+
+    soldiers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 15200
+    }
+}
+#Mostar (104000/26000 POPS)
+788 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 600
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 3850
+    }
+
+    clergymen = {
+        culture = croat
+        religion = placeholder
+        size = 125
+    }
+
+    artisans = {
+        culture = croat
+        religion = placeholder
+        size = 500
+    }
+
+    soldiers = {
+        culture = croat
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = croat
+        religion = placeholder
+        size = 14275
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 50
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 200
+    }
+
+    soldiers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 5650
+    }
+}
+#Livno (136000/34000 POPS)
+789 = {
+    aristocrats = {
+        culture = bosniak
+        religion = placeholder
+        size = 350
+    }
+
+    clergymen = {
+        culture = bosniak
+        religion = placeholder
+        size = 25
+    }
+
+    artisans = {
+        culture = bosniak
+        religion = placeholder
+        size = 250
+    }
+
+    soldiers = {
+        culture = bosniak
+        religion = placeholder
+        size = 50
+    }
+
+    farmers = {
+        culture = bosniak
+        religion = placeholder
+        size = 1350
+    }
+
+    clergymen = {
+        culture = croat
+        religion = placeholder
+        size = 125
+    }
+
+    artisans = {
+        culture = croat
+        religion = placeholder
+        size = 800
+    }
+
+    soldiers = {
+        culture = croat
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = croat
+        religion = placeholder
+        size = 13975
+    }
+
+    clergymen = {
+        culture = serb
+        religion = placeholder
+        size = 150
+    }
+
+    artisans = {
+        culture = serb
+        religion = placeholder
+        size = 650
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 100
+    }
+
+    farmers = {
+        culture = serb
+        religion = placeholder
+        size = 16200
+    }
+}
+
+
+# two earths copies
+4077 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 812
+    }
+
+    bureaucrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 1718
+    }
+
+    officers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 281
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 250
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 5000
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 343
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 19468
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 2187
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 11312
+    }
+
+    clergymen = {
+        culture = alternate_croat
+        religion = catholic
+        size = 116
+    }
+
+    artisans = {
+        culture = alternate_croat
+        religion = catholic
+        size = 741
+    }
+
+    farmers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 5390
+    }
+
+    clergymen = {
+        culture = alternate_sephardic
+        religion = jewish
+        size = 31
+    }
+
+    artisans = {
+        culture = alternate_sephardic
+        religion = jewish
+        size = 968
+    }
+}
+
+4078 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 500
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 218
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 937
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 312
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 20531
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 93
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 375
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 4406
+    }
+
+    clergymen = {
+        culture = alternate_croat
+        religion = catholic
+        size = 77
+    }
+
+    artisans = {
+        culture = alternate_croat
+        religion = catholic
+        size = 312
+    }
+
+    farmers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 4296
+    }
+}
+
+4079 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 625
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 62
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 1000
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 5687
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 218
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 625
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 22781
+    }
+
+    clergymen = {
+        culture = alternate_croat
+        religion = catholic
+        size = 116
+    }
+
+    artisans = {
+        culture = alternate_croat
+        religion = catholic
+        size = 233
+    }
+
+    soldiers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 156
+    }
+
+    farmers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 5741
+    }
+}
+
+4080 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 875
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 218
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 1437
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 312
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 18406
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 218
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 875
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 23781
+    }
+
+    clergymen = {
+        culture = alternate_croat
+        religion = catholic
+        size = 116
+    }
+
+    artisans = {
+        culture = alternate_croat
+        religion = catholic
+        size = 390
+    }
+
+    soldiers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 156
+    }
+
+    farmers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 7147
+    }
+}
+
+4081 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 500
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 93
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 750
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 7281
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 187
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 687
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 19000
+    }
+}
+
+4082 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 562
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 62
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 750
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 62
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 4812
+    }
+
+    clergymen = {
+        culture = alternate_croat
+        religion = catholic
+        size = 195
+    }
+
+    artisans = {
+        culture = alternate_croat
+        religion = catholic
+        size = 781
+    }
+
+    soldiers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 156
+    }
+
+    farmers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 22303
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 62
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 250
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 7062
+    }
+}
+
+4083 = {
+    aristocrats = {
+        culture = alternate_serb
+        religion = sunni
+        size = 437
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = sunni
+        size = 31
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = sunni
+        size = 312
+    }
+
+    soldiers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 62
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = sunni
+        size = 1687
+    }
+
+    clergymen = {
+        culture = alternate_croat
+        religion = catholic
+        size = 195
+    }
+
+    artisans = {
+        culture = alternate_croat
+        religion = catholic
+        size = 1250
+    }
+
+    soldiers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 156
+    }
+
+    farmers = {
+        culture = alternate_croat
+        religion = catholic
+        size = 21835
+    }
+
+    clergymen = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 187
+    }
+
+    artisans = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 812
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 125
+    }
+
+    farmers = {
+        culture = alternate_serb
+        religion = orthodox
+        size = 20250
+    }
+}

@@ -1,0 +1,7 @@
+owner = DNA
+controller = DNA
+add_core = DNA
+#add_core = GER
+trade_goods = cattle
+life_rating = 38
+

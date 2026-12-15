@@ -1,0 +1,7 @@
+owner = DBV
+controller = DBV
+add_core = DBV
+#add_core = GER
+trade_goods = coal
+life_rating = 38
+

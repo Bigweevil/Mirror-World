@@ -1,0 +1,14 @@
+army = {
+	name = "Albanian Resistance"
+	location = 4144
+	regiment = {
+		name= "1. Infantry"
+		type = infantry
+		home = 4144
+	}
+    	regiment = {
+		name= "2. Infantry"
+		type = infantry
+		home = 4143
+	}
+}
