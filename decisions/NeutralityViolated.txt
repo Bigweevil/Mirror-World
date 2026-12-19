@@ -913,47 +913,6 @@ political_decisions = {
 			}
 		}
 	}
-	PBA_violate_neutrality = {
-		picture = declare_neutrality
-		alert = no
-		potential = {
-			ai = no
-			PBA = { 
-				NOT = { tag = THIS }
-				exists = yes 
-				has_country_modifier = generic_neutrality 
-			}
-		}
-		allow = {
-			PBA = { has_country_modifier = generic_neutrality }
-			war_policy = jingoism
-			NOT = { 
-				is_sphere_leader_of = PBA 
-				truce_with = PBA 
-				alliance_with = PBA 
-			}
-		}
-		effect = {
-			badboy = 15
-			PBA = { 
-				set_country_flag = neutrality_violated 
-				remove_country_modifier = generic_neutrality 
-				relation = { who = THIS value = -200 } 
-			}
-			diplomatic_influence = { who = PBA value = -200 }
-			any_country = {
-				limit = {
-					OR = {
-						alliance_with = PBA
-						is_sphere_leader_of = PBA
-						relation = { who = PBA value = 50 }
-					}
-				}
-				leave_alliance = THIS
-				relation = { who = THIS value = -200 }
-			}
-		}
-	}
 	POR_violate_neutrality = {
 		picture = declare_neutrality
 		alert = no

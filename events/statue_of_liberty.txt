@@ -73,13 +73,6 @@ country_event = {
 	}
 	
 	option = {
-		name = "Portugal-Brazil"
-		PBA = {
-			country_event = { id=19300 days=0 }
-		}
-	}
-	
-	option = {
 		name = "Argentina"
 		ARG = {
 			country_event = { id=19300 days=0 }
