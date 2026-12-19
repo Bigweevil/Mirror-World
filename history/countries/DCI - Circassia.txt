@@ -1,6 +1,6 @@
 capital = 4347
 primary_culture = alternate_north_caucasian
-religion = sunni
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_productivity

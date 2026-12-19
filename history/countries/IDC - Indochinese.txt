@@ -1,6 +1,6 @@
 capital = 4492
 primary_culture = alternate_vietnamese
-religion = mahayana
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

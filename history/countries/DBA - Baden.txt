@@ -1,6 +1,6 @@
 capital = 3883
 primary_culture = rheinish
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

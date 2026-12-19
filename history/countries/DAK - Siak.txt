@@ -1,6 +1,6 @@
 capital = 3097
 primary_culture = alternate_malay
-religion = sunni
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

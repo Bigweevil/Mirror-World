@@ -1,6 +1,6 @@
 capital = 4296
 primary_culture = alternate_russian
-religion = orthodox
+religion = placeholder
 government = democracy
 plurality = 0.0
 nationalvalue = nv_order

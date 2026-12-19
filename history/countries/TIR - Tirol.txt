@@ -1,6 +1,6 @@
 capital = 3896
 primary_culture = alternate_south_german
-religion = catholic
+religion = placeholder
 government = democracy
 plurality = 0.0
 nationalvalue = nv_order

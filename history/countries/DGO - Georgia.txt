@@ -1,6 +1,6 @@
 capital = 4364
 primary_culture = alternate_georgian
-religion = orthodox
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

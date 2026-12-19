@@ -1,7 +1,7 @@
 capital = 3694
 primary_culture = rheinish
 culture = alternate_french
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_productivity

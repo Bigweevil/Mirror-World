@@ -1,6 +1,6 @@
 capital = 3789
 primary_culture = alternate_spanish
-religion = protestant
+religion = placeholder
 government = prussian_constitutionalism
 plurality = 0.0
 nationalvalue = nv_order
@@ -34,8 +34,6 @@ school_reforms = no_schools
 #FUCKHPMKILLHPMRAPEHPM child_labor_legal
 #FUCKHPMKILLHPMRAPEHPM culture_voting_only
 #FUCKHPMKILLHPMRAPEHPM quota_immigration
-
-set_country_flag = protestant_country
 
 ruling_party = AAA_conservative_3
 last_election = 1834.1.1

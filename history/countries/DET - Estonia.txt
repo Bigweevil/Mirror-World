@@ -1,6 +1,6 @@
 capital = 3646
 primary_culture = alternate_estonian
-religion = protestant
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

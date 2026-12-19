@@ -1,7 +1,7 @@
 capital = 2645
 primary_culture = alternate_caribeno
 culture = alternate_afro_caribeno
-religion = catholic
+religion = placeholder
 government = presidential_dictatorship
 plurality = 0.0
 nationalvalue = nv_productivity

@@ -1,6 +1,6 @@
 capital = 2811
 primary_culture = alternate_polar_bears
-religion = theravada
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

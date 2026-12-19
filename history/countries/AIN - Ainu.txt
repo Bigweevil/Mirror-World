@@ -1,6 +1,6 @@
 capital = 3185
 primary_culture = alternate_japanese
-religion = animist
+religion = placeholder
 government = hms_government
 plurality = 0.0
 nationalvalue = nv_tradition

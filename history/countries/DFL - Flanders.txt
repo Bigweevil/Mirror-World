@@ -1,7 +1,7 @@
 capital = 3684
 primary_culture = alternate_flemish
 culture = alternate_dutch
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

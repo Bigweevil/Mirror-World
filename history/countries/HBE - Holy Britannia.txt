@@ -1,7 +1,7 @@
 capital = 1887
 primary_culture = beornian
 culture = english
-religion = animist
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order
@@ -35,8 +35,6 @@ school_reforms = no_schools
  
  
  
-
-set_country_flag = protestant_country
 
 ruling_party = AAA_conservative_5
 upper_house = {

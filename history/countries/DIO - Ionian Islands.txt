@@ -1,6 +1,6 @@
 capital = 4119
 primary_culture = alternate_greek
-religion = orthodox
+religion = placeholder
 government = presidential_dictatorship
 plurality = 0.0
 nationalvalue = nv_order

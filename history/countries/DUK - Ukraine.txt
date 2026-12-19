@@ -1,7 +1,7 @@
 capital = 4251
 primary_culture = alternate_ukrainian
 culture = alternate_ashkenazi
-religion = orthodox
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

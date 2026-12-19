@@ -1,6 +1,6 @@
 capital = 3530
 primary_culture = septiman
-religion = protestant
+religion = placeholder
 government = democracy
 plurality = 0.0
 nationalvalue = nv_order

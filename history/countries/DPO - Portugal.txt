@@ -1,6 +1,6 @@
 capital = 3818
 primary_culture = alternate_portuguese
-religion = catholic
+religion = placeholder
 government = hms_government
 plurality = 0.0
 nationalvalue = nv_equality

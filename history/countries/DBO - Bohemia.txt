@@ -1,6 +1,6 @@
 capital = 3921
 primary_culture = alternate_czech
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 25.0
 nationalvalue = nv_order

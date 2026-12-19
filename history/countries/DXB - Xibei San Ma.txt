@@ -1,6 +1,6 @@
 capital = 3196
 primary_culture = alternate_beifaren
-religion = sunni
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order
