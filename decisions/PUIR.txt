@@ -1,24 +1,4 @@
 political_decisions = {
-	establish_shinto_worship_bureau = {
-		potential = {
-			tag = JAP
-			NOT = {
-				has_country_flag = state_shinto
-			}
-		}
-		allow = {
-			civilized = yes
-			invention = political_religion
-		}
-
-		effect = {
-			prestige = 5
-			set_country_flag = state_shinto
-		}
-		ai_will_do = {
-			factor = 1
-		}
-	}
 	enact_meiji_constitution1 = {
 		potential = {
 			tag = JAP
