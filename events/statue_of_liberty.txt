@@ -77,9 +77,7 @@ country_event = {
 		ARC = {
 			country_event = { id=19300 days=0 }
 		}
-	}
-	
-	
+	}	
 	option = {
 		name = "Nevermind."
 		clr_global_flag = statue_of_liberty_has_been_built
