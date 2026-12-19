@@ -1,4 +1,4 @@
-capital = 5077 #Leon
+capital = 2654 #Leon
 primary_culture = alternate_central_american
 religion = catholic
 government = democracy

@@ -168,7 +168,7 @@ political_decisions = {
 		potential = {
 			tag = RUS
 			MCK = {
-					owns = 1082 }
+					owns = 3185 }
 			NOT = {
 				has_country_flag = peking_convention
 				war_with = CHI
@@ -187,7 +187,7 @@ political_decisions = {
 			CHI_1082 = {
 				add_core = RUS
 			}
-			1469 = {
+			1344 = {
 				add_core = RUS
 				remove_core = CHI
 			}
@@ -203,11 +203,11 @@ political_decisions = {
 	russian_vladivostok = {
 		potential = {
 		tag = RUS
-		owns = 1085
-		owns = 1084
-		owns = 2617
-		owns = 1083
-        	owns = 1082
+		owns = 3185
+		owns = 3185
+		owns = 2811
+		owns = 3185
+        	owns = 3185
 		NOT = {
 				has_global_flag = russian_vladivostok
 			}
@@ -218,19 +218,19 @@ political_decisions = {
 		}
 		
 		effect = {
-			1085 = {
+			3185 = {
 				change_province_name = "Blagoveshchensk"
 			}
-			1084 = {
+			3185 = {
 				change_province_name = "Nikolayevsk-na-amure"
 			}
-			1083 = {
+			3185 = {
 				change_province_name = "Khabarovsk"
 			}
-			2617 = {
+			2811 = {
 				change_province_name = "Pashkovo"
 			}
-			1082 = {
+			3185 = {
 				change_province_name = "Vladivostok"
 				state_scope = {
 					change_region_name = "Primorye"

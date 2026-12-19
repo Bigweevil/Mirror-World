@@ -28,7 +28,7 @@
 }
 
 # two earths copies
-5012 = {
+2919 = {
     aristocrats = {
         culture = alternate_french
         religion = catholic

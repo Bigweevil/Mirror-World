@@ -417,7 +417,7 @@
     }
 }
 
-5082 = {
+2649 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic
@@ -491,7 +491,7 @@
     }
 }
 
-5083 = {
+2648 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic
@@ -553,7 +553,7 @@
     }
 }
 
-5084 = {
+2647 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic

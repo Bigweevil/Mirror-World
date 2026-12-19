@@ -130,7 +130,7 @@
 }
 
 # two earths copies
-5010 = {
+2984 = {
     clergymen = {
         culture = alternate_melanesian
         religion = sunni
@@ -192,7 +192,7 @@
     }
 }
 
-5011 = {
+2920 = {
     clergymen = {
         culture = alternate_melanesian
         religion = sunni

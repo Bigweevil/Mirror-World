@@ -1,4 +1,4 @@
-capital = 1982
+capital = 1978
 primary_culture = alternate_polar_bears
 religion = catholic
 government = hms_government

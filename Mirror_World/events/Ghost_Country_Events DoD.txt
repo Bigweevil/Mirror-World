@@ -4,7 +4,7 @@ country_event = {
 	
 	trigger = {
 		tag = GHO
-		owns = 1128
+		owns = 3185
 		NOT = { tag = REB }
 		OR = {
 			DCB = {
@@ -2752,7 +2752,7 @@ country_event = {
 		}
 		any_country = {
 			limit = {
-				owns = 1128
+				owns = 3185
 			}
 			country_event = { id = 91304 days = 3 }
 		}

@@ -285,7 +285,7 @@
     }
 }
 
-5132 = {
+2463 = {
     clergymen = {
         culture = alternate_serb
         religion = orthodox
@@ -335,7 +335,7 @@
     }
 }
 
-5141 = {
+2454 = {
     bureaucrats = {
         culture = alternate_serb
         religion = orthodox
@@ -373,7 +373,7 @@
     }
 }
 
-5137 = {
+2458 = {
     clergymen = {
         culture = alternate_serb
         religion = orthodox
@@ -423,7 +423,7 @@
     }
 }
 
-5140 = {
+2455 = {
     clergymen = {
         culture = alternate_croat
         religion = catholic

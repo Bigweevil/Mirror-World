@@ -221,7 +221,7 @@
 }
 
 # two earths copies
-5101 = {
+2619 = {
     aristocrats = {
         culture = burgundian
         religion = protestant
@@ -283,7 +283,7 @@
     }
 }
 
-5102 = {
+2618 = {
     aristocrats = {
         culture = scandinavian
         religion = protestant
@@ -333,7 +333,7 @@
     }
 }
 
-5103 = {
+2617 = {
     aristocrats = {
         culture = scandinavian
         religion = protestant
@@ -383,7 +383,7 @@
     }
 }
 
-5104 = {
+2616 = {
     aristocrats = {
         culture = burgundian
         religion = protestant

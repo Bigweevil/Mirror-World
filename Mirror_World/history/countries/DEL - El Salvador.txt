@@ -1,4 +1,4 @@
-capital = 5069
+capital = 2663
 primary_culture = alternate_central_american
 religion = catholic
 government = presidential_dictatorship

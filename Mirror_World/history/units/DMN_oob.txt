@@ -9,11 +9,11 @@ leader = {
 }
 army = {
 	name = "Army of the Prince-Bishop"
-	location = 5141
+	location = 2454
 	regiment = {
 		name= "1st Montenegrin Infantry"
 		type = irregular
-		home = 5141
+		home = 2454
 	}
 }
 

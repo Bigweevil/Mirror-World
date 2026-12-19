@@ -91,7 +91,7 @@
 }
 
 # two earths copies
-5096 = {
+2633 = {
     clergymen = {
         culture = alternate_afro_caribeno
         religion = catholic
@@ -153,7 +153,7 @@
     }
 }
 
-5097 = {
+2624 = {
     clergymen = {
         culture = alternate_afro_caribbean
         religion = protestant

@@ -511,7 +511,7 @@
 	}
 }
 
-5158 = {
+2396 = {
 	aristocrats = {
 		culture = alternate_afro_asiatic
 		religion = sunni

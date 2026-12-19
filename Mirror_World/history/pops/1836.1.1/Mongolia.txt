@@ -535,7 +535,7 @@
     }
 }
 
-5085 = {
+2646 = {
     aristocrats = {
         culture = alternate_mongol
         religion = gelugpa
@@ -567,7 +567,7 @@
     }
 }
 
-5157 = {
+2397 = {
     aristocrats = {
         culture = oirat
         religion = gelugpa
@@ -599,7 +599,7 @@
     }
 }
 
-5173 = {
+2381 = {
     aristocrats = {
         culture = oirat
         religion = gelugpa

@@ -30,7 +30,7 @@ political_decisions = {
 						province_id = 4620
 						province_id = 4643
 						province_id = 4549
-						province_id = 2674
+						province_id = 3182
   					}
 				}
 			}
@@ -55,7 +55,7 @@ political_decisions = {
 				}
 				annex_to = THIS
 			}
-			capital = 5098
+			capital = 2622
 		}
   		ai_will_do = {
   			factor = 1

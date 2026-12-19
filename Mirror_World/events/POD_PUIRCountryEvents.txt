@@ -121,7 +121,7 @@ country_event = {
 			THIS = { diplomatic_influence = { who = FROM value = 100 } }
 		}
 		relation = { who = FROM value = 50 }
-		1909 = { secede_province = THIS }
+		1887 = { secede_province = THIS }
 		random_country = {
 			limit = {
 				tag = ATJ
@@ -162,7 +162,7 @@ country_event = {
 		diplomatic_influence = { who = FROM value = -100 }
 		relation = { who = FROM value = -50 }
 		leave_alliance = FROM
-		1909 = { add_core = THIS }
+		1887 = { add_core = THIS }
 		casus_belli = {
 			target = FROM
 			type = humiliate

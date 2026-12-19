@@ -1,4 +1,4 @@
-capital = 2295
+capital = 1344
 primary_culture = south_andean
 culture = north_andean
 religion = placeholder

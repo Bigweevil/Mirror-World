@@ -1,4 +1,4 @@
-capital = 2454
+capital = 1983
 primary_culture = alternate_melanesian
 religion = protestant
 government = absolute_monarchy

@@ -1,4 +1,4 @@
-capital = 1982
+capital = 1978
 primary_culture = polar_bears
 religion = placeholder
 government = hms_government

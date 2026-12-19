@@ -1,4 +1,4 @@
-capital = 5050
+capital = 2692
 primary_culture = lusitanian
 religion = catholic
 government = democracy

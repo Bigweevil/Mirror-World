@@ -1,4 +1,4 @@
-capital = 5481
+capital = 1124
 primary_culture = alternate_polar_bears
 set_country_flag = world_bank_off
 set_country_flag = ghostland

@@ -1,4 +1,4 @@
-capital = 5006
+capital = 2988
 primary_culture = alternate_boer
 religion = protestant
 government = democracy

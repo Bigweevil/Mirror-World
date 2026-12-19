@@ -99,30 +99,30 @@ political_decisions = {
 		allow = {
 			medicine = 1
 			idealism = 1
-			2418 = {empty = yes}
-			2413 = {empty = yes}
-			2415 = {empty = yes}
+			1894 = {empty = yes}
+			1894 = {empty = yes}
+			1894 = {empty = yes}
 		}
 		effect = {
 			set_country_flag = conquest_of_jungle
-			2418 = {secede_province = AZL}
-			2417 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
 			2550 = {secede_province = AZL}
-			2549 = {secede_province = AZL}
-			2407 = {secede_province = AZL}
+			3185 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
 			2404 = {secede_province = AZL}
 			2405 = {secede_province = AZL}
-			2600 = {secede_province = AZL}
-			2413 = {secede_province = AZL}
-			2411 = {secede_province = AZL}
-			2412 = {secede_province = AZL}
-			2415 = {secede_province = AZL}
-			2414 = {secede_province = AZL}
-			2408 = {secede_province = AZL}
-			2402 = {secede_province = AZL}
-			2403 = {secede_province = AZL}
-			2532 = {secede_province = AZL}
-			2401 = {secede_province = AZL}
+			2812 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1894 = {secede_province = AZL}
+			1946 = {secede_province = AZL}
+			1946 = {secede_province = AZL}
+			3185 = {secede_province = AZL}
+			1946 = {secede_province = AZL}
 		}
 	}
 

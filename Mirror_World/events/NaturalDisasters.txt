@@ -14,7 +14,7 @@ country_event = {
 	
 	trigger = {
 		year = 1908
-		owns = 2694
+		owns = 3187
 	}
 	
 	mean_time_to_happen = {
@@ -23,7 +23,7 @@ country_event = {
 	
 	option = {
 		name = "EVTOPTA21500"
-		2694 = {
+		3187 = {
 			any_pop = {
 				#reduce_pop = 0.90
 			}

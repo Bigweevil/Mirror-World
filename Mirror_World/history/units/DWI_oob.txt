@@ -62,7 +62,7 @@ army = {
 	regiment = {
 		name= "6. Brigade"
 		type = artillery
-		home = 5131
+		home = 2464
 	}
 	regiment = {
 		name= "7. Brigade"

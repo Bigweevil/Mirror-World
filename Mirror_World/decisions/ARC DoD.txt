@@ -145,18 +145,18 @@ political_decisions = {
 			NBG = {all_core = {add_core = ARC remove_core = NBG}}
 			VIN = {all_core = {add_core = ARC remove_core = VIN}}
 			PLA = {all_core = {add_core = ARC remove_core = PLA}}
-			TEX_132 = {add_core = ARC}
-			TEX_105 = {add_core = ARC}
-			USA_129 = {add_core = ARC}
-			USA_127 = {add_core = ARC}
-			USA_106 = {add_core = ARC}
-			USA_124 = {add_core = ARC}
-			USA_115 = {add_core = ARC}
-			USA_118 = {add_core = ARC}
-			USA_148 = {add_core = ARC}
-			USA_150 = {add_core = ARC}
-			ENG_36 = {add_core = ARC}
-			ENG_30 = {add_core = ARC}
+			TEX_132_c2 = {add_core = ARC}
+			TEX_105_c2 = {add_core = ARC}
+			USA_129_c2 = {add_core = ARC}
+			USA_127_c2 = {add_core = ARC}
+			USA_106_c2 = {add_core = ARC}
+			USA_124_c2 = {add_core = ARC}
+			USA_115_c2 = {add_core = ARC}
+			USA_118_c2 = {add_core = ARC}
+			USA_148_c2 = {add_core = ARC}
+			USA_150_c2 = {add_core = ARC}
+			ENG_36_c2 = {add_core = ARC}
+			ENG_30_c2 = {add_core = ARC}
 			change_tag = ARC
 		}
 	}
@@ -226,8 +226,8 @@ political_decisions = {
 			NOT = {has_country_flag = pla_lusitanian}
 		}
 		allow = {
-			TEX_132 = {owned_by = ARC}
-			TEX_105 = {owned_by = ARC}
+			TEX_132_c2 = {owned_by = ARC}
+			TEX_105_c2 = {owned_by = ARC}
 		}
 		effect = {
 			set_country_flag = pla_lusitanian

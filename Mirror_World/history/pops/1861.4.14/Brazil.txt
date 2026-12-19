@@ -1,0 +1,217 @@
+#Rio Negro Region (12000) #see Colombia.txt for balance of region
+#Marabitanas (12000/3000 POPS) #now part of Brazil
+
+#Amazonas Region (101300)
+#Manaus (50500/12625 POPS)
+#Cachoeira (10200/2550 POPS)
+#Tefe (5100/1275 POPS)
+2404 = {
+	aristocrats = {
+		culture = amazonian
+		religion = animist
+		size = 15
+	}
+
+	clergymen = {
+		culture = amazonian
+		religion = animist
+		size = 30
+	}
+
+	artisans = {
+		culture = amazonian
+		religion = animist
+		size = 65
+	}
+
+	soldiers = {
+		culture = amazonian
+		religion = animist
+		size = 20
+	}
+
+	farmers = {
+		culture = amazonian
+		religion = animist
+		size = 1145
+	}
+}
+#Borba (15100/3775 POPS)
+2405 = {
+	aristocrats = {
+		culture = amazonian
+		religion = animist
+		size = 65
+	}
+
+	clergymen = {
+		culture = amazonian
+		religion = animist
+		size = 95
+	}
+
+	artisans = {
+		culture = amazonian
+		religion = animist
+		size = 190
+	}
+
+	soldiers = {
+		culture = amazonian
+		religion = animist
+		size = 35
+	}
+
+	farmers = {
+		culture = amazonian
+		religion = animist
+		size = 3390
+	}
+}
+#Tabatinga (5100/1275 POPS)
+#Oriximina (10200/2550 POPS)
+#Forte Sao Joaquim (5100/1275 POPS) #now Roraima state Brazil
+#Pará Region (278700)
+#Belem (130700/32675 POPS)
+#Santarem (43600/10900 POPS)
+#Obidos (17400/4350 POPS)
+#Cachimbo (26100/6525 POPS)
+#Amapa (17400/4350 POPS)
+#Macapa (17400/4350 POPS)
+#Altamira (26100/6525 POPS)
+#Mato Grosso Region (167500)
+#Dourados (68300/17075 POPS)
+#Vila Bela (43400/10850 POPS)
+#Cuiaba (43400/10850 POPS)
+#Corumba (12400/3100 POPS)
+#Paraguay Region (20000) #see Paraguay.txt & Argentina.txt for balance of region
+#Igautemi (31000/7750 POPS) #now part of Brazil
+#Goiás Region (140000)
+#Vila Boa (96200/24050 POPS)
+#Aganja (17500/4375 POPS)
+#Palmas (26300/6575 POPS)
+#Maranhão Region (374700)
+#Sao Luis (288400/72100 POPS)
+#Chapada (86300/21575 POPS)
+
+
+#Piaui Region (200200)
+#Teresina (157000/39250 POPS)
+#Oieras (43200/10800 POPS)
+#Paraiba Region (179600)
+#Paraiba (179600/44900 POPS)
+#Ceará Region (467600)
+#Fortaleza (362600/90650 POPS)
+#Crato (105000/26250 POPS)
+#Rio Grande do Norte Region (185000)
+#Natal (185000/46250 POPS)
+#Pernambuco Region (308500)
+#Recife (207300/51825 POPS)
+#Cabrobo (101200/25300 POPS)
+#Alagoas Region (252100)
+#Maceio (252100/63025 POPS)
+#Sergipe Region (251800)
+#Aracaju (251800/62950 POPS)
+#Bahia Region (1200000)
+#Salvador de Bahia (474700/118675 POPS)
+#Juazeiro (240000/60000 POPS)
+#Vila do Barra (186600/46650 POPS)
+#Porto Seguro (160000/40000 POPS)
+#Vitoria da Conquista (138700/34675 POPS)
+#Minas Gerais Region (1350000)
+#Ouro Preto (443300/110825 POPS)
+#Sabara (204200/51050 POPS)
+#Januaria (185200/46300 POPS)
+#Paracatu (146600/36650 POPS)
+#Uberaba (125900/31475 POPS)
+#Sao Joao del Rey (244800/61200 POPS)
+#Rio de Janeiro Region (1325000)
+#Rio de Janeiro (1081600/270400 POPS)
+#Campos (243400/60850 POPS)
+#Espírito Santo Region (175600)
+#Vitoria (175600/43900 POPS)
+#São Paulo Region (700000)
+#Sorocaba (9700/2425 POPS)
+#Sao Paulo (303800/75950 POPS)
+#Santos (159200/39800 POPS)
+#Campiras (77300/19325 POPS)
+#Assis (62800/15700 POPS)
+#Iguape (77500/19375 POPS)
+#Araraquara (9700/2425 POPS)
+#Paraná Region (296200)
+#Curitiba (179000/44750 POPS)
+#Garapuava (42400/10600 POPS)
+#Castro (74800/18700 POPS)
+
+
+###HERE
+
+
+#Santa Catarina Region (202500)
+#Lajes (53300/13325 POPS) 5330 Brazilian, 3555 Afro-Brazilian, 4440 Guarani
+#Desterro (78200/19550 POPS) 14220 Brazilian, 5330 Afro-Brazilian
+#Sao Miguel (71000/17750 POPS) 11540 Brazilian, 6210 Afro-Brazilian
+#Rio Grande do Sul Region (390700)
+#Porto Alegre (173600/43400 POPS) 33325 Brazilian, 10075 Afro-Brazilian
+#Sao Pedro (34100/8525 POPS) 5425 Brazilian, 3100 Afro-Brazilian
+#Passo Fundo (86900/21725 POPS) 13940 Brazilian, 3910 Afro-Brazilian, 3875 Guarani
+#Santa Maria (68200/17050 POPS) 12400 Brazilian, 4650 Afro-Brazilian
+#Alegrete (27900/6975 POPS) 3100 Brazilian, 3875 Afro-Brazilian
+#Beni Region (40320) #see Bolivia.txt for balance of region
+#Tarauaca (20160/5040 POPS) #now part of Brazil - Acre State
+#Forte do Principe (20160/5040 POPS) #now part of Brazil - Rondonia State
+2550 = {
+	clergymen = {
+		culture = brazilian
+		religion = catholic
+		size = 30
+	}
+
+	artisans = {
+		culture = brazilian
+		religion = catholic
+		size = 65
+	}
+
+	soldiers = {
+		culture = brazilian
+		religion = catholic
+		size = 30
+	}
+
+	farmers = {
+		culture = brazilian
+		religion = catholic
+		size = 1140
+	}
+
+	aristocrats = {
+		culture = amazonian
+		religion = animist
+		size = 60
+	}
+
+	clergymen = {
+		culture = amazonian
+		religion = animist
+		size = 95
+	}
+
+	artisans = {
+		culture = amazonian
+		religion = animist
+		size = 190
+	}
+
+	soldiers = {
+		culture = amazonian
+		religion = animist
+		size = 30
+	}
+
+	farmers = {
+		culture = amazonian
+		religion = animist
+		size = 3400
+	}
+}

@@ -1,4 +1,4 @@
-capital = 2447
+capital = 1983
 primary_culture = alternate_brazilian
 culture = alternate_afro_brazilian
 religion = catholic

@@ -10,7 +10,7 @@
 
 
 # two earths copies
-5481 = {
+1124 = {
     farmers = {
         culture = rheinish 
         religion = catholic

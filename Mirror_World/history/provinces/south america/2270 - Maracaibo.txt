@@ -1,7 +1,7 @@
-owner = VNZ
-controller = VNZ
-add_core = VNZ
-#add_core = GCO
+owner = BRG
+controller = BRG
 trade_goods = coffee
 life_rating = 36
+colonial = 2
+#add_core = GCO
 

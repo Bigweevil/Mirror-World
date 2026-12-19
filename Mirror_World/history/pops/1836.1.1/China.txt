@@ -18927,7 +18927,7 @@
     }
 }
 
-5098 = {
+2622 = {
     aristocrats = {
         culture = alternate_nanfaren
         religion = mahayana
@@ -21527,7 +21527,7 @@
     }
 }
 
-4965 = {
+3196 = {
     aristocrats = {
         culture = alternate_beifaren
         religion = mahayana
@@ -25249,7 +25249,7 @@
     }
 }
 
-5479 = {
+1126 = {
     clergymen = {
         culture = alternate_nanfaren
         religion = mahayana
@@ -25311,7 +25311,7 @@
     }
 }
 
-5507 = {
+1067 = {
     aristocrats = {
         culture = alternate_mongol
         religion = gelugpa

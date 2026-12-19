@@ -1654,7 +1654,7 @@
 
 }
 
-5510 = {
+1901 = {
 	aristocrats = {
 		culture = alternate_korean
 		religion = mahayana

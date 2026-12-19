@@ -1,4 +1,4 @@
-capital = 1321
+capital = 2811
 primary_culture = polar_bears
 religion = placeholder
 government = absolute_monarchy

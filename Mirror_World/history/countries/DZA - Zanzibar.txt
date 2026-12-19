@@ -1,4 +1,4 @@
-capital = 4951
+capital = 3217
 primary_culture = alternate_polar_bears
 religion = sunni
 government = absolute_monarchy

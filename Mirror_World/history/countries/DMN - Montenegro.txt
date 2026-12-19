@@ -1,4 +1,4 @@
-capital = 5141
+capital = 2454
 primary_culture = alternate_serb
 religion = orthodox
 government = absolute_monarchy

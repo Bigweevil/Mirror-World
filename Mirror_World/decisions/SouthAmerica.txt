@@ -55,10 +55,10 @@ political_decisions = {
 		picture = banda_oriental
 		potential = {
 			tag = BRZ
-			owns = 2344
-			owns = 2345
-			owns = 2346
-			owns = 2347
+			owns = 1887
+			owns = 1887
+			owns = 1887
+			owns = 1887
 			has_country_flag = cisplatina_is_ours
 			NOT = {
 				has_global_flag = brazil_has_renamed_cisplatina
@@ -66,11 +66,11 @@ political_decisions = {
 		}
 		
 		allow = {
-			owns = 2344
+			owns = 1887
 		}
 		
 		effect = {
-			2344 = {
+			1887 = {
 				change_province_name = "Montevideu"
 				state_scope = {
 					change_region_name = "Cisplatina"
@@ -90,18 +90,18 @@ political_decisions = {
 				tag = PRG
 			}
 			has_global_flag = brazil_has_renamed_cisplatina
-			owns = 2344
-			owns = 2345
-			owns = 2346
-			owns = 2347
+			owns = 1887
+			owns = 1887
+			owns = 1887
+			owns = 1887
 		}
 		
 		allow = {
-			owns = 2344
+			owns = 1887
 		}
 		
 		effect = {
-			2344 = {
+			1887 = {
 				change_province_name = "Montevideo"
 				state_scope = {
 					change_region_name = "Uruguay"
@@ -149,19 +149,19 @@ political_decisions = {
 		
 		effect = {
 			set_country_flag = rio_grande_del_sur_is_ours
-			2463 = { 
+			1960 = { 
 				add_core = THIS
 			}
-			2464 = { 
+			1960 = { 
 				add_core = THIS
 			}
-			2465 = { 
+			1960 = { 
 				add_core = THIS
 			}
-			2466 = { 
+			3185 = { 
 				add_core = THIS
 			}
-			2467 = { 
+			3185 = { 
 				add_core = THIS
 			}
 		}
@@ -194,7 +194,7 @@ political_decisions = {
 	found_the_school_of_military_aviation = { #original VIP event idea by General Perón, scripted by Scythe
 		potential = {
 			tag = ARG
-			owns = 2379 #Cordoba de Argentina
+			owns = 1923 #Cordoba de Argentina
 			NOT = { has_country_flag = foundation_of_the_school_of_military_aviation }
 		}
 		allow = {
@@ -217,7 +217,7 @@ political_decisions = {
 				has_country_flag = valpariasoharbor_built
 			}
 			tag = CHL
-			owns = 2325
+			owns = 3187
 		}
 		
 		allow = {
@@ -225,7 +225,7 @@ political_decisions = {
 		}
 		
 		effect = {
-			2325 = {
+			3187 = {
 				life_rating = 10
 				add_province_modifier = {
 					name = gateway_to_harbor
@@ -240,8 +240,8 @@ political_decisions = {
 	annex_easter_island = {
 		potential = {
 			civilized = yes
-			owns = 2332
-			2336 = { empty = yes }
+			owns = 3187
+			3187 = { empty = yes }
 		}
 		
 		allow = {
@@ -251,7 +251,7 @@ political_decisions = {
 		
 		effect = {
 			prestige = 3
-			2336 = {
+			3187 = {
 				secede_province = THIS
 			}
 		}
@@ -260,7 +260,7 @@ political_decisions = {
 	establish_the_observatorio_astronomico = { #original VIP event idea by mfigueras, text and script by Scythe
 		potential = {
 			tag = ECU
-			owns = 2279 #Quito
+			owns = 2811 #Quito
 			exists = GER
 			NOT = {
 				has_country_flag = establish_the_observatorio_astronomico

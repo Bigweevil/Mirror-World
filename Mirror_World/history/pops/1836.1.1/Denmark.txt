@@ -569,7 +569,7 @@
     }
 }
 
-5121 = {
+2524 = {
     artisans = {
         culture = scandinavian
         religion = protestant

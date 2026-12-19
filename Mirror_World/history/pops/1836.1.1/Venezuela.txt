@@ -11,79 +11,6 @@
 #Llanos Region (88000)
 #Ruled by Venezuela 1836
 #Guanare (16000/4000 POPS)
-2265 = {
-    aristocrats = {
-        culture = north_andean
-        religion = placeholder
-        size = 98
-    }
-
-    bureaucrats = {
-        culture = north_andean
-        religion = placeholder
-        size = 24
-    }
-
-    officers = {
-        culture = north_andean
-        religion = placeholder
-        size = 24
-    }
-
-    clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 73
-    }
-
-    artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 147
-    }
-
-    soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 49
-    }
-
-    farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 2538
-    }
-
-    clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 19
-    }
-
-    artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 49
-    }
-
-    soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 9
-    }
-
-    farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 512
-    }
-
-    slaves = {
-        culture = north_andean
-        religion = placeholder
-        size = 394
-    }
-}
 #Calabozo (40000/10000 POPS)
 
 #Barinas (32000/8000 POPS)
@@ -93,99 +20,29 @@
 #Maracaibo (100000/25000 POPS)
 2270 = {
     aristocrats = {
-        culture = north_andean
-        religion = placeholder
-        size = 542
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 25
     }
-
-    bureaucrats = {
-        culture = north_andean
-        religion = placeholder
-        size = 147
-    }
-
-    officers = {
-        culture = north_andean
-        religion = placeholder
-        size = 122
-    }
-
     clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 197
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 70
     }
-
     artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 690
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 400
     }
-
     soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 147
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 80
     }
-
     farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 12102
-    }
-
-    clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 49
-    }
-
-    artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 493
-    }
-
-    soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 98
-    }
-
-    farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 7247
-    }
-
-    slaves = {
-        culture = north_andean
-        religion = placeholder
-        size = 1972
-    }
-
-    clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 9
-    }
-
-    artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 49
-    }
-
-    soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 9
-    }
-
-    farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 916
+        culture = alternate_afro_caribbean
+        religion = protestant
+        size = 6925
     }
 }
 #Valera (128000/32000 POPS)
@@ -199,79 +56,6 @@
 #Angostura (32000/8000 POPS)
 
 #Curiapo (104000/26000 POPS)
-2276 = {
-    aristocrats = {
-        culture = north_andean
-        religion = placeholder
-        size = 542
-    }
-
-    bureaucrats = {
-        culture = north_andean
-        religion = placeholder
-        size = 24
-    }
-
-    officers = {
-        culture = north_andean
-        religion = placeholder
-        size = 24
-    }
-
-    clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 221
-    }
-
-    artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 1035
-    }
-
-    soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 221
-    }
-
-    farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 18635
-    }
-
-    clergymen = {
-        culture = north_andean
-        religion = placeholder
-        size = 73
-    }
-
-    artisans = {
-        culture = north_andean
-        religion = placeholder
-        size = 246
-    }
-
-    soldiers = {
-        culture = north_andean
-        religion = placeholder
-        size = 49
-    }
-
-    farmers = {
-        culture = north_andean
-        religion = placeholder
-        size = 3573
-    }
-
-    slaves = {
-        culture = north_andean
-        religion = placeholder
-        size = 1084
-    }
-}
 #under "rule" of Venezuela 1836
 #El Jobal (12000/4000 POPS)
 

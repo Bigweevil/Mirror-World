@@ -608,6 +608,7 @@ army = {
 army = {
 	name = "5. Line Corps"
 	location = 958
+
 	regiment = {
 		name= "1.4-ya Pekhotnaya Diviziya"
 		type = hussar
@@ -619,59 +620,60 @@ army = {
 		type = infantry
 		home = 957
 	}
-
+	
 	regiment = {
 		name= "3.4-ya Pekhotnaya Diviziya"
 		type = infantry
 		home = 949
 	}
-
+	
 	regiment = {
 		name= "1.5-ya Pekhotnaya Diviziya"
 		type = infantry
 		home = 1003
 	}
-
+	
 	regiment = {
 		name= "2.5-ya Pekhotnaya Diviziya"
 		type = infantry
 		home = 1060
 	}
-
+	
 	regiment = {
 		name= "3.5-ya Pekhotnaya Diviziya"
 		type = artillery
 		home = 1042
 	}
-
+	
 	regiment = {
 		name= "1.6-ya Pekhotnaya Diviziya"
 		type = artillery
 		home = 1020
 	}
-
+	
 	regiment = {
 		name= "2.6-ya Pekhotnaya Diviziya"
 		type = artillery
 		home = 1026
 	}
-
+	
 	regiment = {
 		name= "3.6-ya Pekhotnaya Diviziya"
 		type = artillery
-		home = 1063
+		home = 960
 	}
 	
 	regiment = {
 		name= "3.6-ya Pekhotnaya Diviziya"
 		type = artillery
 		home = 1031
-	}	
+	}
 }
 
 army = {
 	name = "6. Line Corps"
 	location = 963
+
 	regiment = {
 		name= "1.1. Don Cossacks"
 		type = hussar
@@ -683,37 +685,37 @@ army = {
 		type = infantry
 		home = 1019
 	}
-
+	
 	regiment = {
 		name= "3.1. Don Cossacks"
 		type = infantry
 		home = 1045
 	}
-
+	
 	regiment = {
 		name= "1.2. Don Cossacks"
 		type = infantry
 		home = 1039
 	}
-
+	
 	regiment = {
 		name= "2.2. Don Cossacks"
 		type = infantry
 		home = 1019
 	}
-
+	
 	regiment = {
 		name= "3.2. Don Cossacks"
 		type = artillery
 		home = 1040
 	}
-
+	
 	regiment = {
-		name = "1.7-ya Pekhotnaya Diviziya"
-		home = 1075
+		name= "1.7-ya Pekhotnaya Diviziya"
 		type = artillery
+		home = 963
 	}
-
+	
 	regiment = {
 		name= "2.7-ya Pekhotnaya Diviziya"
 		type = artillery
@@ -721,14 +723,14 @@ army = {
 	}
 	
 	regiment = {
-		name = "3.7-ya Pekhotnaya Diviziya"
-		home = 1011
+		name= "3.7-ya Pekhotnaya Diviziya"
 		type = artillery
+		home = 1011
 	}
 	
 	regiment = {
-		name = "3.7-ya Pekhotnaya Diviziya"
-		home = 969
+		name= "3.7-ya Pekhotnaya Diviziya"
 		type = artillery
+		home = 969
 	}
 }

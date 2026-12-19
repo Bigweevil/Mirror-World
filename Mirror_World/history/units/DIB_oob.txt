@@ -17,23 +17,23 @@ leader = {
 
 army = {
 	name = "Armée d'Haiti"
-	location = 5092
+	location = 2639
 	regiment = {
 		name= "1. Infanterie"
 		type = irregular
-		home = 5090
+		home = 2641
 	}
 
 	regiment = {
 		name= "2. Infanterie"
 		type = irregular
-		home = 5090
+		home = 2641
 	}
 
 	regiment = {
 		name= "3. Infanterie"
 		type = irregular
-		home = 5092
+		home = 2639
 	}
 
 }

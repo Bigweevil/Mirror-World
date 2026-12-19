@@ -116,7 +116,7 @@
 
 
 # two earths copies
-5091 = {
+2640 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -172,7 +172,7 @@
     }
 }
 
-5093 = {
+2638 = {
     aristocrats = {
         culture = vinlander
         religion = catholic

@@ -255,7 +255,7 @@
 
 
 # two earths copies
-4977 = {
+3065 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -287,7 +287,7 @@
     }
 }
 
-4979 = {
+3054 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -349,7 +349,7 @@
     }
 }
 
-4980 = {
+3052 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -411,7 +411,7 @@
     }
 }
 
-5136 = {
+2459 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -443,7 +443,7 @@
     }
 }
 
-4978 = {
+3057 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant

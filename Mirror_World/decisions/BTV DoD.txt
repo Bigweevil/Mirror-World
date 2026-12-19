@@ -62,7 +62,7 @@ political_decisions = {
         allow = {
             3684 = { owned_by = THIS }
             3685 = { owned_by = THIS }
-            5172 = { owned_by = THIS }
+            2382 = { owned_by = THIS }
         }
 
         effect = {
@@ -84,20 +84,20 @@ political_decisions = {
 		allow = {
 			medicine = 1
 			idealism = 1
-			2083 = {empty = yes}
-			2079 = {empty = yes}
+			1983 = {empty = yes}
+			1983 = {empty = yes}
 		}
 		effect = {
 			set_country_flag = westward_colonization
-			2086 = { secede_province = BTV}
-			2084 = { secede_province = BTV}
-			2085 = { secede_province = BTV}
-			2083 = { secede_province = BTV}
-			2078 = { secede_province = BTV}
-			2079 = { secede_province = BTV}
-			2080 = { secede_province = BTV}
-			4982 = { secede_province = BTV}
-			4981 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			1983 = { secede_province = BTV}
+			3050 = { secede_province = BTV}
+			3051 = { secede_province = BTV}
 			GER_2084 = {life_rating = 15} 
 			GER_2078 = {life_rating = 15}
 		}
@@ -112,17 +112,17 @@ political_decisions = {
 		allow = {
 			medicine = 1
 			idealism = 1
-			4975 = {empty = yes}
+			3067 = {empty = yes}
 		}
 		effect = {
 			set_country_flag = eastward_colonization
-			4974 = { secede_province = BTV}
-			4976 = { secede_province = BTV}
-			4972 = { secede_province = BTV}
-			4975 = { secede_province = BTV}
-			4973 = { secede_province = BTV}
-			4971 = { secede_province = BTV}
-			5171 = { secede_province = BTV}
+			3070 = { secede_province = BTV}
+			3066 = { secede_province = BTV}
+			3073 = { secede_province = BTV}
+			3067 = { secede_province = BTV}
+			3072 = { secede_province = BTV}
+			3083 = { secede_province = BTV}
+			2383 = { secede_province = BTV}
 			ENG_2068 = {life_rating = 15} 
 		}
 	}

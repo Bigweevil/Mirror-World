@@ -1,4 +1,4 @@
-capital = 1321
+capital = 2811
 primary_culture = alternate_polar_bears
 religion = theravada
 government = absolute_monarchy

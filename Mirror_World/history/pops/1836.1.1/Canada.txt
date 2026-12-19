@@ -3667,7 +3667,7 @@
     }
 }
 
-5153 = {
+2401 = {
     aristocrats = {
         culture = alternate_native_american_minor
         religion = catholic
@@ -3699,7 +3699,7 @@
     }
 }
 
-5155 = {
+2399 = {
     aristocrats = {
         culture = alternate_native_american_minor
         religion = catholic
@@ -3827,7 +3827,7 @@
     }
 }
 
-5152 = {
+2402 = {
     aristocrats = {
         culture = alternate_native_american_minor
         religion = catholic
@@ -4147,7 +4147,7 @@
     }
 }
 
-5167 = {
+2387 = {
     aristocrats = {
         culture = qingqiuan
         religion = mahayana
@@ -4561,7 +4561,7 @@
     }
 }
 
-5154 = {
+2400 = {
     aristocrats = {
         culture = alternate_native_american_minor
         religion = catholic
@@ -5551,7 +5551,7 @@
     }
 }
 
-5151 = {
+2403 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -5583,7 +5583,7 @@
     }
 }
 
-5166 = {
+2388 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -5831,7 +5831,7 @@
     }
 }
 
-5149 = {
+2446 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -5893,7 +5893,7 @@
     }
 }
 
-5164 = {
+2390 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -5955,7 +5955,7 @@
     }
 }
 
-5165 = {
+2389 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -6049,7 +6049,7 @@
     }
 }
 
-5150 = {
+2445 = {
     aristocrats = {
         culture = vinlander
         religion = catholic
@@ -6805,7 +6805,7 @@
     }
 }
 
-5163 = {
+2391 = {
     aristocrats = {
         culture = vinlander
         religion = catholic

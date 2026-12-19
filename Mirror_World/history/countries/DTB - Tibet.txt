@@ -1,4 +1,4 @@
-capital = 1587
+capital = 4541
 primary_culture = alternate_tibetan
 religion = gelugpa
 government = absolute_monarchy

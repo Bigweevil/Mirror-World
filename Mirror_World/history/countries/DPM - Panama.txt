@@ -1,4 +1,4 @@
-capital = 5082
+capital = 2649
 primary_culture = alternate_central_american
 culture = alternate_north_andean
 religion = catholic

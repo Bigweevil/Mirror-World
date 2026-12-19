@@ -1218,7 +1218,7 @@
 
 
 # two earths copies
-4939 = {
+3248 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni
@@ -1298,7 +1298,7 @@
 	}
 }
 
-4940 = {
+3245 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni
@@ -1366,7 +1366,7 @@
 	}
 }
 
-4941 = {
+3244 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni
@@ -1434,7 +1434,7 @@
 	}
 }
 
-4942 = {
+3243 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni
@@ -1472,7 +1472,7 @@
 	}
 }
 
-4943 = {
+3241 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -1546,7 +1546,7 @@
 	}
 }
 
-4944 = {
+3240 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -1614,7 +1614,7 @@
 	}
 }
 
-4945 = {
+3223 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -1742,7 +1742,7 @@
 	}
 }
 
-4946 = {
+3222 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -1846,7 +1846,7 @@
 	}
 }
 
-4947 = {
+3221 = {
 	aristocrats = {
 		culture = alternate_nilo_saharan
 		religion = animist
@@ -2004,7 +2004,7 @@
 	}
 }
 
-4948 = {
+3220 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -2132,7 +2132,7 @@
 	}
 }
 
-4949 = {
+3219 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -2230,7 +2230,7 @@
 	}
 }
 
-4950 = {
+3218 = {
 	aristocrats = {
 		culture = alternate_nilo_saharan
 		religion = animist
@@ -2322,7 +2322,7 @@
 	}
 }
 
-4951 = {
+3217 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni

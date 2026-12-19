@@ -24,65 +24,65 @@ leader = {
 
 army = {
 	name = "1st Yellow Standard Army"
-	location = 5098
+	location = 2622
 	regiment = {
 		name= "1st Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 
 	regiment = {
 		name= "2nd Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 
 	regiment = {
 		name= "3rd Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 	
 	regiment = {
 		name= "4th Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 
 	regiment = {
 		name= "5th Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 
 	regiment = {
 		name= "6th Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 	
 	regiment = {
 		name= "7th Yellow Standard"
 		type = infantry
-		home = 5098
+		home = 2622
 	}
 
 	regiment = {
 		name= "8th Yellow Standard"
 		type = hussar
-		home = 5098
+		home = 2622
 	}
 
 	regiment = {
 		name= "9th Yellow Standard"
 		type = hussar
-		home = 5098
+		home = 2622
 	}
 	
 	regiment = {
 		name= "10th Yellow Standard"
 		type = hussar
-		home = 5098
+		home = 2622
 	}
 }
 

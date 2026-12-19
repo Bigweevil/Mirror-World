@@ -268,7 +268,7 @@
 	}
 }
 
-5126 = {
+2517 = {
 	aristocrats = {
 		culture = alternate_nanfaren
 		religion = mahayana

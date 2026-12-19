@@ -34,49 +34,6 @@
 #Santa Esperitu (8000/2000 POPS)
 
 #Rosario (56000/14000 POPS)
-2362 = {
-    aristocrats = {
-        culture = platinean
-        religion = placeholder
-        size = 467
-    }
-
-    bureaucrats = {
-        culture = platinean
-        religion = placeholder
-        size = 51
-    }
-
-    officers = {
-        culture = platinean
-        religion = placeholder
-        size = 34
-    }
-
-    clergymen = {
-        culture = platinean
-        religion = placeholder
-        size = 297
-    }
-
-    artisans = {
-        culture = platinean
-        religion = placeholder
-        size = 6800
-    }
-
-    soldiers = {
-        culture = platinean
-        religion = placeholder
-        size = 255
-    }
-
-    farmers = {
-        culture = platinean
-        religion = placeholder
-        size = 15895
-    }
-}
 #Reconquista (8000/2000 POPS)
 
 #Chaco Region (76000) #see Paraguay.txt for balance of region
@@ -93,49 +50,6 @@
 #Salta Region (36000)
 #Under rule of Argentina 1836
 #Salta (16000/4000 POPS)
-2368 = {
-    aristocrats = {
-        culture = platinean
-        religion = placeholder
-        size = 127
-    }
-
-    bureaucrats = {
-        culture = platinean
-        religion = placeholder
-        size = 25
-    }
-
-    officers = {
-        culture = platinean
-        religion = placeholder
-        size = 17
-    }
-
-    clergymen = {
-        culture = platinean
-        religion = placeholder
-        size = 85
-    }
-
-    artisans = {
-        culture = platinean
-        religion = placeholder
-        size = 2550
-    }
-
-    soldiers = {
-        culture = platinean
-        religion = placeholder
-        size = 85
-    }
-
-    farmers = {
-        culture = platinean
-        religion = placeholder
-        size = 3910
-    }
-}
 #Jujuy (8000/2000 POPS)
 
 #Cochinoca (4000/1000 POPS)

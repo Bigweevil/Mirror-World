@@ -4011,7 +4011,7 @@
     }
 }
 
-5117 = {
+2532 = {
     clergymen = {
         culture = alternate_romanian
         religion = orthodox

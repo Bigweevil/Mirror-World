@@ -1,0 +1,18 @@
+#Cameroun Region (728000)
+#uncolonized in 1836/ruled by the Kings of Duala
+#Douala (328000/82000 POPS)
+#Buea (224000/56000 POPS)
+#Kribi (176000/44000 POPS)
+#Sanaga-Kadei Region (940000)
+#uncolonized in 1836
+#Yaounde (344000/86000 POPS)
+#Bafoussam (276000/69000 POPS)
+#Bertoua (320000/80000 POPS)
+#Kwararafa Region (372000) #see Nigeria.txt for balance of region
+#uncolonized in 1836
+#Bamenda (372000/93000 POPS) #now part of Cameroun
+#Adamawa Region (268000) #see Nigeria.txt for balance of region
+#under the rule of Sokoto 1836
+#Ngaoundere (160000/40000 POPS) #now part of Cameroun
+#uncolonized/under the rule of Borno 1836
+#Maroua (108000/27000 POPS) #now part of Cameroun

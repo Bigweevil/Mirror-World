@@ -1,4 +1,4 @@
-capital = 2454
+capital = 1983
 primary_culture = melanesian
 religion = placeholder
 government = absolute_monarchy

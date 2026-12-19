@@ -179,7 +179,7 @@
 #Lopnur (32000/8000 POPS)
 
 
-5519 = {
+3158 = {
 	aristocrats = {
 		culture = alternate_turkic
 		religion = placeholder

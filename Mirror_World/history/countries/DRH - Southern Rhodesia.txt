@@ -1,4 +1,4 @@
-capital = 4971
+capital = 3083
 primary_culture = alternate_british
 culture = alternate_boer
 religion = protestant

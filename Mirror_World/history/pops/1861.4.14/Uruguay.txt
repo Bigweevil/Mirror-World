@@ -1,0 +1,5 @@
+#Uruguay Region (261000)
+#Montevideo (116200/29050 POPS)
+#Paysandu (81200/20300 POPS)
+#Tacuarembo (19000/4750 POPS)
+#Melo (44600/11150 POPS)

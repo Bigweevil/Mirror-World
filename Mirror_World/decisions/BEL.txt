@@ -103,9 +103,9 @@ political_decisions = {
 				}
 				AND = {
 					owns = 1987
-					owns = 1982
-					owns = 1993
-					owns = 1996
+					owns = 1978
+					owns = 1983
+					owns = 1983
 				}
 			}
 			NOT = {
@@ -124,7 +124,7 @@ political_decisions = {
 					any_owned = { life_rating = 20 }
 				}
 			}		
-			1982 = {
+			1978 = {
 				change_province_name = "Leopoldville"
 				state_scope = { 
 					any_owned = { life_rating = 20 }
@@ -139,13 +139,13 @@ political_decisions = {
 			1989 = {
 				change_province_name = "Albertville"
 			}
-			1993 = {
+			1983 = {
 				change_province_name = "Coquilhatville"
 				state_scope = { 
 					any_owned = { life_rating = 20 }
 				}
 			}
-			1996 = {
+			1983 = {
 				change_province_name = "Stanleyville"
 				state_scope = { 
 					any_owned = { life_rating = 20 }

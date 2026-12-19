@@ -506,7 +506,7 @@
 	}
 }
 
-5517 = {
+3171 = {
 	aristocrats = {
 		culture = alternate_nilo_saharan
 		religion = sunni
@@ -604,7 +604,7 @@
 
 }
 
-5522 = {
+3128 = {
 	aristocrats = {
 		culture = alternate_turkic
 		religion = placeholder
@@ -632,7 +632,7 @@
 	}
 }
 
-5523 = {
+3127 = {
 	aristocrats = {
 		culture = alternate_turkic
 		religion = placeholder
@@ -660,7 +660,7 @@
 	}
 }
 
-5528 = {
+3122 = {
 	aristocrats = {
 		culture = alternate_siberian
 		religion = placeholder
@@ -688,7 +688,7 @@
 	}
 }
 
-5529 = {
+3121 = {
 	aristocrats = {
 		culture = alternate_siberian
 		religion = placeholder

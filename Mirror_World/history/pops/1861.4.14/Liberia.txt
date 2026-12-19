@@ -1,0 +1,9 @@
+#Liberia Region (880000)
+#under the rule of Liberia in 1861
+#Monrovia (264000/66000 POPS)
+
+#Harper (208000/52000 POPS)
+#uncolonized in 1836
+#Bopulu (124000/31000 POPS)
+#Gbarnga (132000/33000 POPS)
+#Zwedru (168000/42000 POPS)

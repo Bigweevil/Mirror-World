@@ -1708,7 +1708,7 @@
     }
 }
 
-5129 = {
+2466 = {
     bureaucrats = {
         culture = scandinavian
         religion = catholic

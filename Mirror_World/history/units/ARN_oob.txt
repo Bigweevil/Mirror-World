@@ -37,7 +37,7 @@ army = {
 	regiment = {
 		name= "4. Fanteria di Linea"
 		type = artillery
-		home = 5130
+		home = 2465
 	}
 
 	regiment = {
@@ -117,7 +117,7 @@ army = {
 	regiment = {
 		name= "4. Truppe Svizzere"
 		type = artillery
-		home = 5485
+		home = 1115
 	}
 
 	regiment = {
@@ -134,18 +134,18 @@ army = {
 	regiment = {
 		name= "2. Guardia Reale"
 		type = infantry
-		home = 5486
+		home = 1113
 	}
 	regiment = {
 		name= "1. Guardia Reale"
 		type = infantry
-		home = 5486
+		home = 1113
 	}
 
 	regiment = {
 		name= "2. Guardia Reale"
 		type = infantry
-		home = 5486
+		home = 1113
 	}
 }
 army = {

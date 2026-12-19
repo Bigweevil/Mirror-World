@@ -3,7 +3,7 @@ political_decisions = {
 		picture = constinople
 		potential = {
 			tag = INC
-			NOT = { capital = 2302 }
+			NOT = { capital = 1344 }
 		}
 		allow = {
 			war = no
@@ -11,8 +11,8 @@ political_decisions = {
 		}
 		effect = {
 			prestige = 20
-			capital = 2302
-			2302 = {
+			capital = 1344
+			1344 = {
 				life_rating = 5
 			}
 		}

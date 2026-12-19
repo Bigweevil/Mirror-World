@@ -1352,7 +1352,7 @@
     }
 }
 
-5631 = {
+2305 = {
     bankers = {
         culture = polar_bears
         religion = placeholder

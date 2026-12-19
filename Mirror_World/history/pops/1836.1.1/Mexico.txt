@@ -5143,7 +5143,7 @@
 
 
 # two earths copies
-5015 = {
+2916 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5283,7 +5283,7 @@
     }
 }
 
-5018 = {
+2898 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5375,7 +5375,7 @@
     }
 }
 
-5019 = {
+2896 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5491,7 +5491,7 @@
     }
 }
 
-5016 = {
+2915 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5529,7 +5529,7 @@
     }
 }
 
-5017 = {
+2908 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5645,7 +5645,7 @@
     }
 }
 
-5020 = {
+2895 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5779,7 +5779,7 @@
     }
 }
 
-5021 = {
+2894 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5835,7 +5835,7 @@
     }
 }
 
-5022 = {
+2886 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5891,7 +5891,7 @@
     }
 }
 
-5023 = {
+2882 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -5983,7 +5983,7 @@
     }
 }
 
-5025 = {
+2875 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6039,7 +6039,7 @@
     }
 }
 
-5029 = {
+2839 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6167,7 +6167,7 @@
     }
 }
 
-5030 = {
+2838 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6229,7 +6229,7 @@
     }
 }
 
-5033 = {
+2835 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6333,7 +6333,7 @@
     }
 }
 
-5024 = {
+2880 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6467,7 +6467,7 @@
     }
 }
 
-5026 = {
+2874 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6529,7 +6529,7 @@
     }
 }
 
-5027 = {
+2844 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -6591,7 +6591,7 @@
     }
 }
 
-5028 = {
+2840 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -6653,7 +6653,7 @@
     }
 }
 
-5031 = {
+2837 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6751,7 +6751,7 @@
     }
 }
 
-5032 = {
+2836 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6849,7 +6849,7 @@
     }
 }
 
-5034 = {
+2834 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6935,7 +6935,7 @@
     }
 }
 
-5035 = {
+2833 = {
     aristocrats = {
         culture = lusitanian
         religion = catholic
@@ -6997,7 +6997,7 @@
     }
 }
 
-5036 = {
+2832 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7131,7 +7131,7 @@
     }
 }
 
-5038 = {
+2816 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7193,7 +7193,7 @@
     }
 }
 
-5039 = {
+2815 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7303,7 +7303,7 @@
     }
 }
 
-5037 = {
+2831 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7413,7 +7413,7 @@
     }
 }
 
-5045 = {
+2697 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7553,7 +7553,7 @@
     }
 }
 
-5051 = {
+2691 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7663,7 +7663,7 @@
     }
 }
 
-5040 = {
+2801 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7845,7 +7845,7 @@
     }
 }
 
-5041 = {
+2799 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -7949,7 +7949,7 @@
     }
 }
 
-5042 = {
+2798 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8053,7 +8053,7 @@
     }
 }
 
-5043 = {
+2797 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8145,7 +8145,7 @@
     }
 }
 
-5044 = {
+2701 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8291,7 +8291,7 @@
     }
 }
 
-5046 = {
+2696 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8401,7 +8401,7 @@
     }
 }
 
-5047 = {
+2695 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8463,7 +8463,7 @@
     }
 }
 
-5048 = {
+2694 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8597,7 +8597,7 @@
     }
 }
 
-5049 = {
+2693 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8707,7 +8707,7 @@
     }
 }
 
-5050 = {
+2692 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -8901,7 +8901,7 @@
     }
 }
 
-5052 = {
+2681 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9011,7 +9011,7 @@
     }
 }
 
-5053 = {
+2680 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9121,7 +9121,7 @@
     }
 }
 
-5054 = {
+2679 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9255,7 +9255,7 @@
     }
 }
 
-5055 = {
+2677 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9389,7 +9389,7 @@
     }
 }
 
-5056 = {
+2676 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9499,7 +9499,7 @@
     }
 }
 
-5057 = {
+2675 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9633,7 +9633,7 @@
     }
 }
 
-5058 = {
+2674 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9743,7 +9743,7 @@
     }
 }
 
-5059 = {
+2673 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9853,7 +9853,7 @@
     }
 }
 
-5060 = {
+2672 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -9933,7 +9933,7 @@
     }
 }
 
-5061 = {
+2671 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -10067,7 +10067,7 @@
     }
 }
 
-5062 = {
+2670 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic
@@ -10159,7 +10159,7 @@
     }
 }
 
-5063 = {
+2669 = {
     aristocrats = {
         culture = alternate_mexican
         religion = catholic

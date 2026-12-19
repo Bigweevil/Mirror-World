@@ -98,7 +98,7 @@
 
 
 # two earths copies
-5116 = {
+2535 = {
     aristocrats = {
         culture = alternate_micronesian
         religion = animist

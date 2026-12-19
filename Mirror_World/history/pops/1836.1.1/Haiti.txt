@@ -80,7 +80,7 @@
 
 
 # two earths copies
-5090 = {
+2641 = {
     aristocrats = {
         culture = alternate_afro_caribbean
         religion = catholic
@@ -124,7 +124,7 @@
     }
 }
 
-5092 = {
+2639 = {
     aristocrats = {
         culture = alternate_afro_caribbean
         religion = catholic

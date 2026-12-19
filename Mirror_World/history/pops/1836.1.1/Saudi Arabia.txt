@@ -1342,7 +1342,7 @@
     }
 }
 
-5144 = {
+2451 = {
     aristocrats = {
         culture = alternate_bedouin
         religion = sunni

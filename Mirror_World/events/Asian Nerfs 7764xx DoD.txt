@@ -21,8 +21,8 @@ country_event = {
 				limit = {
 					is_core = DCH
 					NOT = { province_id = 4538 }
-					NOT = { province_id = 5126 }
-					NOT = { province_id = 5479 }
+					NOT = { province_id = 2517 }
+					NOT = { province_id = 1126 }
 					NOT = { province_id = 4549 }
 					NOT = { province_id = 4551 }
 					NOT = { province_id = 4643 }

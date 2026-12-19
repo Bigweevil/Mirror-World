@@ -298,7 +298,7 @@ political_decisions = {
 		
 		potential = {
 			has_country_modifier = negotiating_treaty
-			5479 = { 
+			1126 = { 
 				owner = { 
 					has_country_modifier = negotiating_unequal_treaty 
 					civilized = no 
@@ -320,7 +320,7 @@ political_decisions = {
 				duration = 1095 
 			}
 			remove_country_modifier = negotiating_treaty
-			5479 = { 
+			1126 = { 
 				secede_province = THIS 
 				change_controller = THIS
 				add_province_modifier = { 
@@ -423,7 +423,7 @@ political_decisions = {
 		
 		potential = {
 			has_country_modifier = negotiating_treaty
-			5126 = { 
+			2517 = { 
 				owner = { 
 					has_country_modifier = negotiating_unequal_treaty 
 					civilized = no 
@@ -451,7 +451,7 @@ political_decisions = {
 				duration = 1095 
 			}
 			remove_country_modifier = negotiating_treaty
-			5126 = { 
+			2517 = { 
 				secede_province = THIS 
 				change_controller = THIS
 			}

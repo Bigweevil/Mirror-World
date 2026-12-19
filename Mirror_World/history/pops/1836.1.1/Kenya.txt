@@ -1084,7 +1084,7 @@
 	}
 }
 
-4934 = {
+3293 = {
 	aristocrats = {
 		culture = alternate_afro_asiatic
 		religion = sunni
@@ -1152,7 +1152,7 @@
 	}
 }
 
-4935 = {
+3292 = {
 	aristocrats = {
 		culture = alternate_afro_asiatic
 		religion = animist
@@ -1244,7 +1244,7 @@
 	}
 }
 
-4932 = {
+3297 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni
@@ -1342,7 +1342,7 @@
 	}
 }
 
-4933 = {
+3296 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = sunni
@@ -1410,7 +1410,7 @@
 	}
 }
 
-4936 = {
+3291 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist

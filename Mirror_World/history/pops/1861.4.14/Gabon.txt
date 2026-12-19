@@ -1,0 +1,7 @@
+#Gabon Region (180000)  #see Gulf of Guinea.txt for balance of region
+#uncolonized in 1836/under the influence of Teke
+#Libreville (48000/12000 POPS)
+#Mayumbe (32000/8000 POPS)
+#Moanda (28000/7000 POPS)
+#uncolonized in 1836
+#Makokou (72000/18000 POPS)

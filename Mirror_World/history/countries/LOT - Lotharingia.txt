@@ -1,4 +1,4 @@
-capital = 2463
+capital = 1960
 primary_culture = lotharian
 religion = catholic
 government = prussian_constitutionalism

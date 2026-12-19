@@ -114,7 +114,7 @@
     }
 }
 
-5148 = {
+2447 = {
     clergymen = {
         culture = scandinavian
         religion = protestant
@@ -134,7 +134,7 @@
     }
 }
 
-5170 = {
+2384 = {
     clergymen = {
         culture = scandinavian
         religion = protestant
@@ -154,7 +154,7 @@
     }
 }
 
-5172 = {
+2382 = {
     clergymen = {
         culture = scandinavian
         religion = protestant

@@ -1324,7 +1324,7 @@
 
 
 # two earths copies
-4952 = {
+3216 = {
     aristocrats = {
         culture = alternate_boer
         religion = animist
@@ -1398,7 +1398,7 @@
     }
 }
 
-4953 = {
+3215 = {
     aristocrats = {
         culture = alternate_boer
         religion = animist
@@ -1472,7 +1472,7 @@
     }
 }
 
-4954 = {
+3214 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -1546,7 +1546,7 @@
     }
 }
 
-4955 = {
+3213 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -1614,7 +1614,7 @@
     }
 }
 
-4956 = {
+3212 = {
     aristocrats = {
         culture = scandinavian
         religion = catholic
@@ -1730,7 +1730,7 @@
     }
 }
 
-4962 = {
+3199 = {
     aristocrats = {
         culture = scandinavian
         religion = catholic
@@ -1840,7 +1840,7 @@
     }
 }
 
-4957 = {
+3204 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -1944,7 +1944,7 @@
     }
 }
 
-4958 = {
+3203 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -1982,7 +1982,7 @@
     }
 }
 
-4959 = {
+3202 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2086,7 +2086,7 @@
     }
 }
 
-4960 = {
+3201 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2202,7 +2202,7 @@
     }
 }
 
-4961 = {
+3200 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2240,7 +2240,7 @@
     }
 }
 
-4963 = {
+3198 = {
     aristocrats = {
         culture = scandinavian
         religion = catholic
@@ -2308,7 +2308,7 @@
     }
 }
 
-4964 = {
+3197 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2388,7 +2388,7 @@
     }
 }
 
-4966 = {
+3195 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2438,7 +2438,7 @@
     }
 }
 
-4967 = {
+3194 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2518,7 +2518,7 @@
     }
 }
 
-4968 = {
+3156 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist
@@ -2592,7 +2592,7 @@
     }
 }
 
-5139 = {
+2456 = {
     aristocrats = {
         culture = alternate_bantu
         religion = animist

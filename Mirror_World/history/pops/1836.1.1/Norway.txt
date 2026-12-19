@@ -512,7 +512,7 @@
     }
 }
 
-5478 = {
+1128 = {
     farmers = {
         culture = scandinavian
         religion = protestant

@@ -1,0 +1,113 @@
+#Cundinamarca Region (1155800)
+#Bogota (497800/124450 POPS)
+#Ibaque (166000/41500 POPS)
+#Tunja (106000/26500 POPS)
+#Manizales (227000/56750 POPS)
+2250 = {
+	aristocrats = {
+		culture = north_andean
+		religion = catholic
+		size = 625
+	}
+
+	clergymen = {
+		culture = north_andean
+		religion = catholic
+		size = 550
+	}
+
+	artisans = {
+		culture = north_andean
+		religion = catholic
+		size = 3075
+	}
+
+	soldiers = {
+		culture = north_andean
+		religion = catholic
+		size = 3500
+	}
+
+	farmers = {
+		culture = north_andean
+		religion = catholic
+		size = 49000
+	}
+}
+#Cucuta (159000/39750 POPS)
+#Antioquia Region (855000)
+#Medellin (242000/60500 POPS)
+#Quibdo (91000/22750 POPS)
+#Cartagena de Indias (272000/68000 POPS)
+#Barranquilla (250000/62500 POPS)
+#Cauca Region (538000)
+#Cali (174000/43500 POPS)
+#Popayan (129000/32250 POPS)
+#Buenaventura (84000/21000 POPS)
+#Pasto (151000/37750 POPS)
+#Rio Negro Region (128000) #see Brazil.txt for balance of region
+#San Jose del Guaviare (36000/9000 POPS)
+2260 = {
+	aristocrats = {
+		culture = north_andean
+		religion = catholic
+		size = 75
+	}
+
+	clergymen = {
+		culture = north_andean
+		religion = catholic
+		size = 75
+	}
+
+	artisans = {
+		culture = north_andean
+		religion = catholic
+		size = 150
+	}
+
+	soldiers = {
+		culture = north_andean
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = north_andean
+		religion = catholic
+		size = 2675
+	}
+
+	aristocrats = {
+		culture = amazonian
+		religion = animist
+		size = 100
+	}
+
+	clergymen = {
+		culture = amazonian
+		religion = animist
+		size = 50
+	}
+
+	artisans = {
+		culture = amazonian
+		religion = animist
+		size = 300
+	}
+
+	soldiers = {
+		culture = amazonian
+		religion = animist
+		size = 75
+	}
+
+	farmers = {
+		culture = amazonian
+		religion = animist
+		size = 5475
+	}
+}
+#Obando (20000/5000 POPS)
+#Casanare (60000/15000 POPS)
+#El Encanto (12000/3000 POPS)

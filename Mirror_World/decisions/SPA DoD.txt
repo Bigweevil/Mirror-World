@@ -32,25 +32,25 @@ political_decisions = {
 		}
 	
 		allow = { 
-				5050 = {
+				2692 = {
 					OR = { 
 					owned_by = THIS 
 					owner = { vassal_of = DSP }
 					} 
 				} 
-				2254 = {
+				3185 = {
 					OR = { 
 					owned_by = THIS 
 					owner = { vassal_of = DSP }
 					} 
 				} 
-				5069 = {
+				2663 = {
 					OR = { 
 					owned_by = THIS 
 					owner = { vassal_of = DSP }
 					} 
 				} 
-				2264 = {
+				2811 = {
 					OR = { 
 					owned_by = THIS 
 					owner = { vassal_of = DSP }
@@ -62,7 +62,7 @@ political_decisions = {
 					owner = { vassal_of = DSP }
 					} 
 				} 
-				2279 = {
+				2811 = {
 					OR = { 
 					owned_by = THIS 
 					owner = { vassal_of = DSP }
@@ -102,16 +102,16 @@ political_decisions = {
 			DPU = {
 				add_accepted_culture = alternate_spanish
 			}
-			MEX_2150 = {
+			MEX_2150_c2 = {
 				add_core = DMX
 			}
-			MEX_2172 = {
+			MEX_2172_c2 = {
 				add_core = DMX
 			}
-			MEX_2166 = {
+			MEX_2166_c2 = {
 				add_core = DMX
 			}
-			MEX_2179 = {
+			MEX_2179_c2 = {
 				add_core = DMX
 			}
 		}
@@ -159,7 +159,7 @@ political_decisions = {
 			4728 = { 
 				add_core = THIS 
 			}
-			5127 = {
+			2508 = {
 				add_core = THIS
 			}
 			4729 = {
@@ -195,7 +195,7 @@ political_decisions = {
 		picture = latin_empire
 		potential = { 
 			tag = DSP  
-			owns = 5050
+			owns = 2692
 			NOT = { has_country_flag = mexican_acceptance_flag }
 			has_country_flag = emperor_of_india
 		}

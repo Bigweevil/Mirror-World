@@ -1240,7 +1240,7 @@
     }
 }
 
-5484 = {
+1116 = {
     artisans = {
         culture = alternate_ashkenazi
         religion = jewish
@@ -1408,7 +1408,7 @@
     }
 }
 
-5483 = {
+1118 = {
     aristocrats = {
         culture = alternate_dutch
         religion = protestant

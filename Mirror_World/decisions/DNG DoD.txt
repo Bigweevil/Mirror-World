@@ -45,8 +45,8 @@ political_decisions = {
 		allow = {
 			war = no
 			nationalism_n_imperalism = 1
-			5595 = { empty = yes }
-			5596 = { empty = yes }
+			1994 = { empty = yes }
+			1993 = { empty = yes }
 		}
 		effect = {
 			badboy = 5
@@ -54,10 +54,10 @@ political_decisions = {
 			#enable_canal = 7
 			AST_2528_c2 = { life_rating = 15 }
 			GER_2530_c2 = { life_rating = 15 }
-			5594 = { secede_province = DNG }
-			5595 = { secede_province = DNG }
-			5596 = { secede_province = DNG }
-			5597 = { secede_province = DNG }
+			2241 = { secede_province = DNG }
+			1994 = { secede_province = DNG }
+			1993 = { secede_province = DNG }
+			1992 = { secede_province = DNG }
 		}
 	}
 

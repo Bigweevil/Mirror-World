@@ -8944,7 +8944,7 @@
     }
 }
 
-5124 = {
+2521 = {
     aristocrats = {
         culture = rheinish
         religion = protestant
@@ -10642,7 +10642,7 @@
     }
 }
 
-5125 = {
+2519 = {
     aristocrats = {
         culture = rheinish
         religion = catholic

@@ -171,7 +171,7 @@ political_decisions = {
 	brazzas_expedition = {
 		potential = {
 			tag = FRA
-			owns = 1977
+			owns = 1894
 			NOT = {
 				has_global_flag = brazzaville_formed
 			}
@@ -182,7 +182,7 @@ political_decisions = {
 		}
 		
 		effect = {
-			1977 = {
+			1894 = {
 				change_province_name = "Brazzaville"
 			}
 			prestige = 5
@@ -339,7 +339,7 @@ political_decisions = {
 			tag = FRA
 			is_greater_power = yes
 			ideological_thought = 1
-			1097 = { empty = yes }
+			3185 = { empty = yes }
 			OR = {
 				government = hms_government
 				government = prussian_constitutionalism
@@ -355,7 +355,7 @@ political_decisions = {
 		
 		effect = {
 			prestige = 3
-			1097 = { 
+			3185 = { 
 				secede_province = FRA
 				life_rating = 20
 			}

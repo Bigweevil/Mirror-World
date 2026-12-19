@@ -1,4 +1,4 @@
-capital = 2264
+capital = 2811
 primary_culture = alternate_north_andean
 culture = alternate_south_andean
 religion = catholic

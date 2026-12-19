@@ -165,7 +165,7 @@
 
 
 # two earths copies
-5071 = {
+2661 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic
@@ -216,7 +216,7 @@
     }
 }
 
-5072 = {
+2660 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic
@@ -253,7 +253,7 @@
     }
 }
 
-5073 = {
+2658 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic
@@ -290,7 +290,7 @@
     }
 }
 
-5074 = {
+2657 = {
     aristocrats = {
         culture = alternate_central_american
         religion = catholic

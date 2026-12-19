@@ -29,7 +29,7 @@ leader = {
 
 army = {
 	name = "2. Army"
-	location = 5050
+	location = 2692
 	regiment = {
 		name= "1. División de Infanteru"
 		type = infantry
@@ -39,55 +39,55 @@ army = {
 	regiment = {
 		name= "2. División de Infanteru"
 		type = infantry
-		home = 5052
+		home = 2681
 	}
 
 	regiment = {
 		name= "3. División de Infanteru"
 		type = infantry
-		home = 5052
+		home = 2681
 	}
 
 	regiment = {
 		name= "4. División de Infanteru"
 		type = infantry
-		home = 5054
+		home = 2679
 	}
 	
 	regiment = {
 		name= "1. Hussar"
 		type = hussar
-		home = 5054
+		home = 2679
 	}
 	
 	regiment = {
 		name= "1. Artillery"
 		type = artillery
-		home = 5054
+		home = 2679
 	}
 	
 	regiment = {
 		name= "2. Artillery"
 		type = artillery
-		home = 5055
+		home = 2677
 	}
 	
 	regiment = {
 		name= "3. Artillery"
 		type = artillery
-		home = 5055
+		home = 2677
 	}
 	
 	regiment = {
 		name= "4. Artillery"
 		type = artillery
-		home = 5055
+		home = 2677
 	}
 	
 	regiment = {
 		name= "5. Artillery"
 		type = artillery
-		home = 5065
+		home = 2667
 	}
 
 }

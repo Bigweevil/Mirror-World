@@ -76,8 +76,8 @@ political_decisions = {
 		allow = {
 			4903 = { empty = yes }
 			4904 = { empty = yes }
-			1993 = { empty = yes }
-			1996 = { empty = yes }			
+			1983 = { empty = yes }
+			1983 = { empty = yes }			
 		}
 
 		effect = {

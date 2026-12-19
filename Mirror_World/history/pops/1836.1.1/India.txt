@@ -8870,7 +8870,7 @@
     }
 }
 
-5518 = {
+3166 = {
 	aristocrats = {
 		culture = aryan
 		religion = placeholder

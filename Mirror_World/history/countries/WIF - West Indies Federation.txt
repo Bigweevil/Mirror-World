@@ -1,4 +1,4 @@
-capital = 2237
+capital = 3185
 primary_culture = afro_caribbean
 culture = afro_antillean
 religion = placeholder

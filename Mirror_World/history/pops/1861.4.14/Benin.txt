@@ -1,0 +1,8 @@
+#Dahomey Region (512000)
+#uncolonized in 1836/ruled by Dahomey
+#Cotonou (272000/68000 POPS)
+#Abomey (240000/60000 POPS)
+#Borgu Region (76000) #see Nigeria.txt for balance of region
+#ruled by Sokoto in 1836
+#Nikki (48000/12000 POPS)
+#Jugu (28000/7000 POPS)

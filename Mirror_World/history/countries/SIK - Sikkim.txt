@@ -1,4 +1,4 @@
-capital = 1328
+capital = 2811
 primary_culture = nepali
 religion = placeholder
 government = absolute_monarchy

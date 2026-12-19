@@ -2488,7 +2488,7 @@
 	}
 }
 
-5482 = {
+1120 = {
     aristocrats = {
         culture = alternate_north_italian
         religion = catholic
@@ -4197,7 +4197,7 @@
 	}
 }
 
-5130 = {
+2465 = {
 	aristocrats = {
 		culture = alternate_south_italian
 		religion = catholic
@@ -4757,7 +4757,7 @@
 	}
 }
 
-5485 = {
+1115 = {
     aristocrats = {
         culture = alternate_south_italian
         religion = catholic
@@ -4801,7 +4801,7 @@
     }
 }
 
-5486 = {
+1113 = {
     aristocrats = {
         culture = alternate_south_italian
         religion = catholic
@@ -4845,7 +4845,7 @@
     }
 }
 
-5487 = {
+1112 = {
     aristocrats = {
         culture = alternate_south_italian
         religion = catholic

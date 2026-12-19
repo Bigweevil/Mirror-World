@@ -132,7 +132,7 @@ country_event = {
 					consciousness = 3
 				}
 			}
-			4965 = {
+			3196 = {
 				any_pop = {
 					#reduce_pop = 0.90
 					militancy = 3
@@ -402,7 +402,7 @@ country_event = {
 				consciousness = 1
 			}
 		}
-		4965 = {
+		3196 = {
 			any_pop = {
 				#reduce_pop = 0.98
 				militancy = 1

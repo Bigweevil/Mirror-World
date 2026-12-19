@@ -19,11 +19,11 @@ leader = {
 
 army = {
 	name = "Groﬂherzogliche Armee"
-	location = 5124
+	location = 2521
 	regiment = {
 		name= "1. Groﬂherzogliche Infanterie"
 		type = infantry
-		home = 5124
+		home = 2521
 	}
 
 }

@@ -1061,29 +1061,29 @@ province;red;green;blue;x;x
 1060;223;224;160;Orsk;x
 1061;96;223;160;Tyumen;x
 1062;223;96;160;Berezov;x
-1063;173;34;110;Tomsk;x
+1063;39;63;190;x;Liao River 2;x
 1064;35;36;110;Omsk;x
 1065;160;127;191;Surgut;x
 1066;104;1;74;Tobolsk;x
-1067;35;172;111;Kemerevo;x
-1068;126;76;76;Ulala;x
-1069;208;0;32;Yakutsk;x
-1070;224;1;65;Tunginskoye;x
-1071;224;128;65;Lazo;x
-1072;97;160;223;Okhotsk;x
-1073;97;128;192;Gizhiga;x
-1074;160;96;223;Petropavlovsk;x
-1075;104;34;110;Irkutsk;x
-1076;160;160;96;Chunskoye;x
-1077;35;34;255;Krasnoyarsk;x
-1078;105;155;146;Chita;x
-1079;96;160;96;Nerchinsk;x
-1080;160;160;223;Bauntovskiy;x
-1081;160;32;224;Yaksa;x
-1082;96;208;128;HaIshenwai;x
-1083;224;81;128;Boli;x
-1084;96;80;128;Utchan;x
-1085;160;208;0;Ulusamudan;x
+1067;112;149;42;x;Dornogovi Aimag 2;x
+1068;22;72;172;x;Yellow River 2;x
+1069;17;86;168;x;Yangtze River 2;x
+1070;9;94;172;x;Pearl River 2;x
+1071;20;99;147;x;Mekong River 2;x
+1072;22;66;181;x;Tigris and Euphrates River 2;x
+1073;63;196;96;x;Elephantine 2;x
+1074;16;107;176;x;Nile River 2;x
+1075;20;21;111;x;Oder River 2;x
+1076;40;40;157;x;Loire River 2;x
+1077;31;26;129;x;Volga River 2;x
+1078;47;42;145;x;Daugava River 2;x
+1079;37;13;126;x;Dnieper River 2;x
+1080;11;36;149;x;Vistula River 2;x
+1081;19;37;148;x;Elbe River 2;x
+1082;38;38;169;x;Rhone River 2;x
+1083;20;23;154;x;Seine River 2;x
+1084;40;10;161;x;Rhine River 2;x
+1085;16;17;111;x;Danube River 2;x
 1086;223;160;96;Pogobi;x
 1087;32;16;192;Ootomari;x
 1088;96;17;64;Shumshu;x
@@ -1095,7 +1095,7 @@ province;red;green;blue;x;x
 1094;1;17;65;Poti;x
 1095;64;208;1;Sukhumi;x
 1096;128;144;1;Batum;x
-1097;48;32;144;New Caledonia;x
+1097;42;46;153;x;Po River 2;x
 1098;128;80;0;Erivan;x
 1099;0;80;0;Gyumri;x
 1100;48;223;96;Kapan;x
@@ -1110,38 +1110,38 @@ province;red;green;blue;x;x
 1109;160;16;223;Khvoy;x
 1110;128;176;160;Urumia;x
 1111;204;166;63;Mahabad;x
-1112;191;48;223;Ardabil;x
-1113;192;176;224;Rasht;x
+1112;165;139;90;x;Rieta 2;x
+1113;159;129;43;x;Avellino 2;x
 1114;128;112;223;Noshehr;x
-1115;64;239;160;Sari;x
-1116;64;112;160;Gorgan;x
+1115;223;145;39;x;Benevento 2;x
+1116;56;14;255;x;Almere 2;x
 1117;224;80;160;Kermanshah;x
-1118;128;240;96;Sanandaj;x
+1118;45;9;249;x;Kampen 2;x
 1119;1;112;224;Ilam;x
-1120;94;75;130;Khoramabad;x
+1120;136;84;56;x;Cuneo 2;x
 1121;192;240;160;Tehran;x
 1122;192;176;96;Hamadan;x
 1123;65;176;224;Zanjan;x
-1124;64;48;224;Qazvin;x
-1125;65;176;96;Qom;x
-1126;192;112;160;Semnan;x
+1124;113;15;92;x;Vaduz 2;x
+1125;20;190;15;x;Ceuta 2;x
+1126;215;24;50;x;Guangzhouwan 2;x
 1127;128;49;96;Isfahan;x
-1128;192;49;96;Arak;x
+1128;51;156;147;x;Jan Mayen 2;x
 1129;18;78;140;Kashan;x
-1130;192;112;32;Yazd;x
-1131;0;176;223;Ahvaz;x
+1130;118;228;255;x;Northern Atlantic #3 3;x
+1131;28;249;200;x;Lake Champlain 2;x
 1132;128;176;96;Abadan;x
-1133;128;176;224;Dezful;x
-1134;128;48;223;Dehkord;x
+1133;37;200;255;x;Lake Mweru 2;x
+1134;26;216;212;x;Northern Atlantic #2 2;x
 1135;128;240;160;Shiraz;x
-1136;1;48;224;Bushire;x
+1136;22;222;197;x;Lake Rudolf 2;x
 1137;1;176;96;Yasuj;x
-1138;1;240;160;Kangan;x
-1139;64;112;32;Sirjan;x
+1138;15;208;255;x;Lake Poyang 2;x
+1139;14;222;219;x;Qinghai Lake 2;x
 1140;128;240;32;Kerman;x
-1141;128;112;160;Lengeh;x
-1142;1;112;160;Bandar Abbas;x
-1143;202;204;73;Bam;x
+1141;20;255;210;x;Lake Urmia 2;x
+1142;22;221;212;x;Lake Van 2;x
+1143;13;247;196;x;Reindeer Lake 2;x
 1144;179;62;34;Zahedan;x
 1145;1;240;32;Jask;x
 1146;65;49;160;Chabahar;x
@@ -1258,7 +1258,7 @@ province;red;green;blue;x;x
 1257;144;112;96;Chittagong;x
 1258;160;48;224;Gauhati;x
 1259;176;49;33;Imphal;x
-1260;96;48;223;Dibrugarh;x
+1260;27;246;233;x;Lake Athabasca 2;x
 1261;208;49;160;Cuttack;x
 1262;160;168;224;Keunjahr;x
 1263;80;49;160;Sambalpur;x
@@ -1318,32 +1318,32 @@ province;red;green;blue;x;x
 1317;160;160;80;Calicut;x
 1318;33;33;208;Cochin;x
 1319;33;160;208;Trivandrum;x
-1320;176;48;160;Andaman Islands;x
-1321;160;160;208;Colombo;x
-1322;223;32;80;Jaffna;x
-1323;205;208;160;Kandy;x
-1324;96;32;80;Trincomalee;x
+1320;15;212;225;x;Great Slave Lake 2;x
+1321;32;205;248;x;Great Salt Lake 2;x
+1322;24;245;251;x;Lake Tana 2;x
+1323;34;33;115;x;Amur River 2;x
+1324;127;194;203;x;Central Atlantic #14 2;x
 1325;149;170;163;Maldives;x
 1326;33;48;96;Katmandu;x
 1327;96;80;33;Jumla;x
-1328;224;176;224;Tumlong;x
-1329;96;176;223;Thimpu;x
-1330;176;176;160;Rangoon;x
-1331;16;112;224;Bassein;x
-1332;177;51;48;Pegu;x
-1333;207;112;96;Toungoo;x
-1334;61;181;169;Ava;x
-1335;36;151;231;Kyaukse;x
-1336;57;113;57;Magwe;x
-1337;144;112;223;Prome;x
-1338;144;239;223;Taunggyi;x
-1339;144;239;96;Haka;x
-1340;116;116;41;Lashio;x
-1341;207;239;223;Putao;x
-1342;215;166;72;Myitkyina;x
-1343;208;239;96;Moulmein;x
-1344;149;142;153;Mergui;x
-1345;17;240;96;Sittwe;x
+1328;124;255;243;x;Central Atlantic #13 2;x
+1329;117;220;247;x;Central Atlantic #12 2;x
+1330;73;210;255;x;Eastern Pacific #7 2;x
+1331;77;209;245;x;Eastern Pacific #3 2;x
+1332;67;210;199;x;Eastern Pacific #2 2;x
+1333;60;255;243;x;Eastern Pacific #1 2;x
+1334;66;200;209;x;Central Pacific #11 3;x
+1335;63;202;206;x;Central Pacific #11 2;x
+1336;57;207;255;x;Central Pacific #9 2;x
+1337;66;203;195;x;Central Pacific #8 3;x
+1338;67;195;200;x;Central Pacific #8 2;x
+1339;49;218;246;x;Central Pacific #2 3;x
+1340;60;218;246;x;Central Pacific #2 2;x
+1341;61;215;255;x;Northern Pacific #8 3;x
+1342;44;214;252;x;Northern Pacific #8 2;x
+1343;51;203;207;x;Northern Pacific #6 2;x
+1344;105;225;242;x;Timor Sea 2;x
+1345;41;217;255;x;Northern Pacific #4 2;x
 1346;16;175;224;Bangkok;x
 1347;32;223;208;Lopburi;x
 1348;153;161;192;Nakhon Sawan;x
@@ -1382,14 +1382,14 @@ province;red;green;blue;x;x
 1381;0;192;176;Dongquai;x
 1382;64;128;176;Hatien;x
 1383;71;75;11;Vinhlong;x
-1384;192;1;48;Singapore;x
+1384;38;255;255;x;Northern Pacific #1 2;x
 1385;118;84;109;Johor Bahru;x
-1386;128;128;176;Malacca;x
-1387;200;76;76;Kuala Lumpur;x
-1388;8;103;59;Penang;x
-1389;128;0;176;Alor Setar;x
-1390;0;128;176;Kuantan;x
-1391;128;192;176;Kota Bahru;x
+1386;34;255;252;x;Lake Winnipeg 2;x
+1387;24;218;249;x;Lake Nipigon 2;x
+1388;34;194;247;x;Lake Superior 2;x
+1389;23;196;195;x;Lake Michigan 2;x
+1390;34;246;255;x;Lake Huron 2;x
+1391;19;220;247;x;Lake Erie 2;x
 1392;160;96;208;Pattani;x
 1393;128;1;112;Brunei;x
 1394;1;65;176;Kuching;x
@@ -1467,7 +1467,7 @@ province;red;green;blue;x;x
 1466;104;18;146;Dalandzadgad;x
 1467;255;255;35;Bayan Tumen;x
 1468;173;18;146;Altai;x
-1469;35;18;146;Kyzyl;x
+1469;27;210;255;x;Lake Ontario 2;x
 1470;112;48;160;Anqing;x
 1471;84;144;81;Chizhou;x
 1472;208;81;1;Fengyang;x
@@ -1585,20 +1585,20 @@ province;red;green;blue;x;x
 1584;144;16;0;Tongchuan;x
 1585;115;86;136;Yibin;x
 1586;224;176;96;Yazhou;x
-1587;160;112;96;Lhasa;x
-1588;32;240;96;Chamdo;x
+1587;24;252;243;x;Lake Nicaragua 2;x
+1588;27;198;255;x;Lake Dongting 2;x
 1589;32;112;224;Shigatse;x
-1590;32;112;96;Lhodrak;x
+1590;27;204;254;x;Lake Malawi 2;x
 1591;160;112;160;Changtang;x
 1592;31;240;159;Ngari;x
-1593;223;48;223;Tawang;x
+1593;7;204;205;x;Lake Tangayika 2;x
 1594;160;240;32;Kashgar;x
-1595;160;16;0;Ili;x
-1596;192;208;192;Tulta;x
+1595;6;246;252;x;Lake Victoria 2;x
+1596;117;201;255;x;Indian Ocean #16 2;x
 1597;160;176;96;Aksu;x
 1598;32;112;160;Khotan;x
-1599;32;144;128;Kumul;x
-1600;96;16;0;Urumqi;x
+1599;116;255;254;x;Indian Ocean #14 2;x
+1600;129;222;242;x;Indian Ocean #13 2;x
 1601;144;176;96;Kunming;x
 1602;48;176;32;Dali;x
 1603;16;48;224;Puer;x
@@ -1792,36 +1792,36 @@ province;red;green;blue;x;x
 1791;48;112;65;Bakel;x
 1792;48;239;64;Ziguinchor;x
 1793;176;239;64;Velingara;x
-1794;113;105;224;Bamako;x
+1794;124;201;242;x;Indian Ocean #12 2;x
 1795;9;102;110;Kayes;x
 1796;112;112;191;Nioro;x
-1797;144;17;33;Kita;x
-1798;144;144;160;Bougouni;x
-1799;16;144;32;Sikasso;x
-1800;240;239;191;Segu;x
-1801;239;176;64;Mourdiah;x
-1802;112;175;64;Jenne;x
-1803;240;112;192;Timbuktu;x
-1804;160;131;17;Bandiagara;x
-1805;113;240;65;Gao;x
+1797;125;192;205;x;Indian Ocean #11 2;x
+1798;114;245;242;x;Indian Ocean #10 2;x
+1799;112;193;194;x;Indian Ocean #3 2;x
+1800;113;218;255;x;Indian Ocean #1 2;x
+1801;105;211;253;x;Coast of Maldives 2;x
+1802;100;194;204;x;Cape of Storms 2;x
+1803;97;228;246;x;Eastern Atlantic #1 2;x
+1804;82;198;245;x;Central Atlantic #4 2;x
+1805;87;197;194;x;Central Atlantic #3 2;x
 1806;240;113;65;Taoudenni;x
 1807;209;240;65;Tessalit;x
 1808;80;81;160;Niamey;x
-1809;17;144;96;Say;x
+1809;74;225;249;x;Central Atlantic #1 2;x
 1810;207;80;160;Dosso;x
 1811;80;208;159;Maradi;x
 1812;208;208;160;Agades;x
 1813;143;80;223;Arlit;x
 1814;17;81;223;Madama;x
 1815;174;174;217;Zinder;x
-1816;17;16;224;Kufe;x
+1816;82;206;243;x;Cap Verde Approach 2;x
 1817;208;144;224;Bilma;x
-1818;128;160;208;Massenya;x
-1819;208;144;160;Moundou;x
-1820;80;144;160;Bongor;x
+1818;63;211;200;x;Canary Approach 2;x
+1819;75;224;251;x;Guiana Basin 2;x
+1820;73;197;255;x;Northern Guiana Basin 2;x
 1821;94;144;107;Abeche;x
-1822;144;81;96;Am Timan;x
-1823;192;160;80;Mongo;x
+1822;72;209;196;x;Some Funny Seaname 2;x
+1823;73;253;244;x;East Bermuda Sea 2;x
 1824;208;144;33;Mao;x
 1825;208;17;223;Zouar;x
 1826;80;144;224;Faya;x
@@ -1879,135 +1879,135 @@ province;red;green;blue;x;x
 1878;90;98;125;Gabu;x
 1879;48;112;192;Boffa;x
 1880;32;0;208;Timbo;x
-1881;108;143;114;Dinguiraye;x
-1882;129;64;160;Kankan;x
-1883;160;64;80;Beyla;x
+1881;66;219;251;x;West Bermuda Sea 2;x
+1882;69;208;245;x;Blake Plataeu 2;x
+1883;56;206;206;x;Sable Island Bank 2;x
 1884;96;128;80;Freetown;x
-1885;143;149;140;Falaba;x
-1886;136;62;133;Bo;x
-1887;223;128;80;Monrovia;x
-1888;77;80;32;Harper;x
-1889;85;101;125;Bopolu;x
-1890;161;126;185;Gbarnga;x
-1891;114;135;146;Zwedru;x
-1892;32;191;207;Grand Lahou;x
-1893;160;191;80;Sassandra;x
-1894;160;191;207;Grand Bassam;x
-1895;224;64;80;Bouake;x
-1896;32;64;208;Man;x
-1897;118;99;109;Akoupe;x
-1898;96;192;80;Kong;x
-1899;224;192;80;Bondouku;x
-1900;159;64;208;Odienne;x
-1901;128;33;144;Wagadugu;x
-1902;17;144;160;Wahiguya;x
-1903;144;17;160;Dori;x
-1904;219;138;158;Fada Ngourma;x
-1905;96;64;208;Bobo Dioulasso;x
-1906;229;145;216;Orodaro;x
-1907;128;33;17;Accra;x
-1908;133;4;230;Cape Coast;x
-1909;108;128;100;Sekondi;x
-1910;97;192;208;Kumasi;x
-1911;224;192;208;Kintampo;x
-1912;209;70;113;Wa;x
-1913;194;224;192;Tamale;x
-1914;212;181;255;Lome;x
-1915;119;128;17;Ho;x
-1916;214;215;132;Yendi;x
-1917;64;109;155;Atakpane;x
-1918;141;10;90;Sokode;x
-1919;1;160;17;Cotonou;x
-1920;128;160;17;Abomey;x
-1921;1;33;144;Nikki;x
-1922;200;200;166;Jugu;x
-1923;1;224;17;Lagos;x
-1924;128;96;16;Abeokuta;x
-1925;64;96;16;Ibadan;x
-1926;1;160;144;Ife;x
-1927;128;223;144;Ilorin;x
-1928;235;252;181;Benin;x
-1929;207;17;160;Akure;x
-1930;179;219;230;Lokoja;x
-1931;1;96;144;Warri;x
-1932;1;160;80;Bonny;x
-1933;147;99;74;Awka;x
-1934;128;96;144;Calabar;x
-1935;128;160;144;Aruchukwu;x
-1936;192;224;144;Makurdi;x
-1937;64;96;144;Tukari;x
-1938;192;97;16;Bussa;x
-1939;128;54;146;Zaria;x
-1940;64;223;17;Bida;x
-1941;65;223;144;Abuja;x
-1942;144;144;224;Bauchi;x
-1943;192;96;144;Jos;x
-1944;192;224;17;Gombe;x
-1945;16;144;224;Kano;x
-1946;3;132;169;Kebbi;x
-1947;81;208;32;Katsina;x
-1948;133;133;67;Sokoto;x
-1949;208;17;96;Hadejia;x
-1950;144;17;224;Yola;x
-1951;208;17;32;Kuka;x
+1885;62;252;243;x;New England Seamounts 2;x
+1886;64;192;255;x;Sea of Azores 2;x
+1887;101;255;252;x;Eastern Coast of Greenland 2;x
+1888;52;199;202;x;Iberian Shelf 2;x
+1889;54;244;255;x;Western Gibbs Fracture 2;x
+1890;56;205;246;x;Hatton Bank 2;x
+1891;66;194;197;x;Kuskowim Bay 2;x
+1892;46;250;251;x;Coast of Alaska 2;x
+1893;52;220;251;x;Gulf of Alaska 2;x
+1894;46;211;248;x;Hecate Strait 2;x
+1895;51;201;197;x;Coast of Columbia 3;x
+1896;44;201;200;x;Coast of Columbia 2;x
+1897;52;250;255;x;Coast of Oregon 2;x
+1898;60;223;255;x;Santa Catalina Islands 2;x
+1899;51;207;254;x;Coast of California 2;x
+1900;39;195;197;x;Coast of Baja 2;x
+1901;125;32;174;x;Tanchon 2;x
+1902;45;220;255;x;Mazatlan Bay 2;x
+1903;45;206;249;x;Manzazilla Bay 2;x
+1904;48;202;203;x;Acapulco Bay 2;x
+1905;34;254;255;x;Bay of Costa Rica 2;x
+1906;46;214;244;x;Gulf of Panama 2;x
+1907;25;195;209;x;Coast of Hispaniola 2;x
+1908;30;247;243;x;Coast of Cuba 2;x
+1909;17;220;255;x;Turks & Caicos Sea 2;x
+1910;12;201;250;x;Lesser Antilles 2;x
+1911;25;193;196;x;Windward Islands 2;x
+1912;19;246;255;x;Eastern Carribean 2;x
+1913;15;213;249;x;Venezuelan Sea 2;x
+1914;21;205;202;x;Northwestern Carribean 2;x
+1915;21;255;248;x;Central Carribean 2;x
+1916;109;227;252;x;Labrador Sea 2;x
+1917;17;225;255;x;Jamica Channel 2;x
+1918;19;201;255;x;Gulf of Darien 2;x
+1919;8;204;204;x;Moscitos Coast 2;x
+1920;13;254;247;x;Belize Bay 2;x
+1921;0;218;251;x;Yucatan Channel 2;x
+1922;9;197;251;x;Gulf of Mexico 2;x
+1923;96;194;202;x;Western Coast of Greenland 2;x
+1924;0;195;197;x;Yucatan Sea 2;x
+1925;10;249;248;x;Tampico Bay 2;x
+1926;8;212;255;x;Galveston Bay 2;x
+1927;2;201;249;x;Mobile Bay 2;x
+1928;7;195;206;x;Apalachee Bay 2;x
+1929;0;255;255;x;Florida Straits 2;x
+1930;132;211;242;x;Sea of Sargassos 2;x
+1931;136;209;252;x;Coast of Florida 2;x
+1932;131;204;198;x;Coast of Carolina 2;x
+1933;121;255;241;x;Cape Hatteras 2;x
+1934;128;213;243;x;Chesapaeake Bay 2;x
+1935;114;204;255;x;Labrador Strait 2;x
+1936;117;202;255;x;Masschusetts Bay 2;x
+1937;115;198;198;x;Northern Atlantic 2;x
+1938;126;249;248;x;Greenland Sea 2;x
+1939;117;203;255;x;Notre Dame Bay 2;x
+1940;126;204;208;x;Fortune Bay 2;x
+1941;123;255;251;x;Strait of Belle Isle 2;x
+1942;112;216;254;x;Bay of Fundy 2;x
+1943;111;193;255;x;Cabot Strait 2;x
+1944;109;194;205;x;Gulf of St. Lawrence 2;x
+1945;120;255;255;x;Foxe Bassin 2;x
+1946;99;205;193;x;James Bay 2;x
+1947;111;214;255;x;Eastern Hudson Bay 2;x
+1948;103;192;254;x;Western Hudson Bay 2;x
+1949;117;255;255;x;Hudson Straits 2;x
+1950;114;221;255;x;Baffin Bay 2;x
+1951;113;230;251;x;Denmark Strait 3;x
 1952;80;144;96;Nguru;x
-1953;207;208;33;Dikoa;x
-1954;192;32;80;Sao Tome;x
-1955;144;32;137;Fernando Po;x
-1956;128;159;80;Douala;x
-1957;52;32;128;Buea;x
-1958;208;196;213;Kribi;x
-1959;1;33;208;Yaounde;x
-1960;91;128;32;Bafoussam;x
-1961;128;32;80;Bamenda;x
-1962;128;33;208;Bertoua;x
-1963;255;212;63;Ngaoundere;x
-1964;86;106;137;Maroua;x
-1965;192;32;16;Bangui;x
-1966;1;160;208;Nola;x
-1967;192;160;208;Bouar;x
-1968;64;160;208;Bossangoa;x
+1953;236;1;174;x;Torres Strait 2 2;x
+1954;57;89;35;x;Timor Sea 2 2;x
+1955;68;115;8;x;Straits of Lombok 2 2;x
+1956;127;123;13;x;Melanesia Sea 2;x
+1957;68;80;189;x;Solomon Sea 2;x
+1958;79;115;157;x;Gilbert Sea 2;x
+1959;176;95;103;x;Kolepom Bay 2;x
+1960;40;96;226;x;Biak Bay 2;x
+1961;162;195;18;x;Palau Islands 2;x
+1962;138;147;28;x;Sea of Banda 2;x
+1963;94;205;133;x;Sea of Ternete 2;x
+1964;199;110;12;x;Sea of Celebes 2;x
+1965;205;16;67;x;Straits of Johore 2;x
+1966;198;172;229;x;Karimata Strait 2;x
+1967;138;131;178;x;Straits of Makassar 2;x
+1968;146;75;33;x;Java Sea 2;x
 1969;64;96;81;Zemio;x
-1970;33;167;144;Bangassou;x
-1971;64;33;208;Ndele;x
-1972;192;32;144;Libreville;x
-1973;64;32;144;Bata;x
-1974;141;32;192;Mayumbe;x
-1975;192;160;144;Moanda;x
-1976;64;160;144;Makokou;x
-1977;177;177;99;Nkuna;x
-1978;128;224;240;Madingou;x
-1979;33;128;17;Biloka;x
-1980;130;118;122;Djambala;x
-1981;1;96;17;Impfondo;x
-1982;192;96;112;Kinshasa;x
-1983;129;20;38;Boma;x
+1970;229;60;85;x;The Moluccas 2;x
+1971;192;35;136;x;Coast of Surabaya 2;x
+1972;160;147;52;x;Coast of Java 2;x
+1973;191;50;161;x;Christmas Island 2;x
+1974;18;165;118;x;Coast of Sumatra 2;x
+1975;107;84;31;x;Coast of Atjeh 2;x
+1976;106;132;178;x;Nicobar Isles 2;x
+1977;229;64;246;x;Bandung 2;x
+1978;71;192;114;x;Trobrian Islands 2;x
+1979;175;211;133;x;Natuna 2;x
+1980;46;46;147;x;Tongareva 2;x
+1981;85;46;102;x;Bougainville 2;x
+1982;48;7;96;x;New Britain 2;x
+1983;182;163;10;x;Vilian Strait 2;x
 1984;16;126;73;Kananga;x
-1985;162;211;132;Kumbana;x
+1985;63;236;225;x;Solomon Islands 2;x
 1986;144;128;112;Lusambo;x
 1987;120;82;141;Bunkeya;x
 1988;16;94;126;Mussumba;x
 1989;176;33;16;Munza;x
 1990;33;160;48;Nyangwe;x
 1991;160;160;48;Uvira;x
-1992;128;224;208;Basoko;x
-1993;192;96;240;Irebu;x
-1994;65;224;240;Nsheng;x
-1995;192;32;207;Gemena;x
-1996;1;96;208;Kisangani;x
+1992;118;107;47;x;Madang 2;x
+1993;203;193;245;x;Lae 2;x
+1994;193;104;17;x;Kerema 2;x
+1995;95;214;244;x;Denmark Strait 2;x
+1996;103;194;247;x;Rockall 2;x
 1997;134;112;113;Mungbane;x
 1998;1;224;80;Baramo;x
-1999;207;160;231;Luanda;x
-2000;64;96;112;Cabinda;x
-2001;240;0;23;Mbanza;x
-2002;240;136;0;Quibala;x
-2003;80;192;48;Benguela;x
-2004;128;96;240;Mocamedes;x
-2005;0;223;240;Huambo;x
-2006;57;105;127;Kuito;x
+1999;103;194;196;x;Northeastern Atlantic 2;x
+2000;106;255;242;x;Coast of Iceland 3;x
+2001;97;216;241;x;Shetland Straits 2;x
+2002;102;211;255;x;Icelandic Sea 2;x
+2003;89;211;195;x;Spitzberg Sea 2;x
+2004;105;245;255;x;Jan Mayen Sea 2;x
+2005;105;217;241;x;Coast of Morocco 2;x
+2006;102;206;244;x;Canarian Sea 2;x
 2007;192;223;112;Mavinga;x
 2008;0;107;240;Ondjiva;x
-2009;240;215;0;Malanje;x
+2009;101;210;201;x;Maueretanian Coast 2;x
 2010;113;240;0;Saurimo;x
 2011;191;224;239;Kubanda;x
 2012;160;32;49;Lusaka;x
@@ -2076,17 +2076,17 @@ province;red;green;blue;x;x
 2075;176;65;208;Serowe;x
 2076;240;192;208;Nokaneng;x
 2077;146;80;102;Tsabong;x
-2078;176;192;80;Windhoek;x
-2079;176;64;80;Swakopmund;x
-2080;96;119;103;Tsumeb;x
+2078;90;241;255;x;Coast of Guinea 2;x
+2079;92;211;255;x;Coast of Gamvia 2;x
+2080;89;245;255;x;Coast of Namibia 2;x
 2081;96;1;208;Linyati;x
 2082;49;192;208;Otjinene;x
-2083;128;49;208;Walvis Bay;x
-2084;48;192;80;Angra Pequena;x
-2085;176;192;208;Nugouses;x
-2086;240;192;80;Karasburg;x
+2083;83;219;255;x;Cape of Good Hope 2;x
+2084;87;193;241;x;Coast of Ciskei 2;x
+2085;80;211;200;x;Coast of Transkei 2;x
+2086;85;248;255;x;Coast of Natal 2;x
 2087;130;99;118;Cape Town;x
-2088;239;65;80;Springbok;x
+2088;79;223;244;x;Gulf of Zambeze 2;x
 2089;176;96;80;Worcester;x
 2090;48;96;80;Swettenham;x
 2091;49;224;80;Mossel Bay;x
@@ -2123,15 +2123,15 @@ province;red;green;blue;x;x
 2122;6;156;13;Toliara;x
 2123;96;108;224;Comoros;x
 2124;224;96;223;Mayotte;x
-2125;208;224;144;Mauritius;x
-2126;214;144;224;Bourbon;x
+2125;84;254;255;x;The Seychelles 2;x
+2126;82;216;245;x;Eastern Arabian Sea 2;x
 2127;96;224;176;Seychelles;x
-2128;91;92;34;Diego Garcia;x
-2129;12;78;181;Saint Helena;x
-2130;12;181;86;Ascension;x
-2131;48;32;208;Falkland Islands;x
-2132;181;118;12;Tristan da Cunha;x
-2133;181;16;12;South Georgia;x
+2128;67;196;255;x;Western Arabian Sea 2;x
+2129;80;196;206;x;Diego Suarez Bay 2;x
+2130;76;255;255;x;Mozambique Channel 2;x
+2131;67;220;243;x;Zanzibar Strait 2;x
+2132;77;199;255;x;Coast of Pepper 2;x
+2133;78;199;205;x;Horn of Africa 2;x
 2134;144;160;128;Azores;x
 2135;56;87;25;Madeira;x
 2136;32;239;1;Canary Islands;x
@@ -2235,237 +2235,237 @@ province;red;green;blue;x;x
 2234;176;48;128;Curacao;x
 2235;96;101;78;Aruba;x
 2236;236;192;97;Saint Martin;x
-2237;112;112;128;Trinidad;x
+2237;66;192;255;x;Iwo Jima Sea 2;x
 2238;212;150;177;Tobago;x
-2239;160;1;17;Georgetown;x
-2240;160;128;17;Paramaribo;x
-2241;128;192;80;Cayenne;x
-2242;192;192;208;Mahdia;x
-2243;108;98;81;Essequibo;x
+2239;52;208;207;x;Tinian Sea 2;x
+2240;68;248;255;x;Mariana Islands 2;x
+2241;25;68;130;x;Port Moresby 2;x
+2242;67;213;254;x;Yap Islands 2;x
+2243;37;210;211;x;Gulf of Carpentaria 2;x
 2244;92;34;57;Christmas Island;x
-2245;33;1;144;Apetina;x
-2246;159;0;144;Maripasoula;x
-2247;128;0;80;Bogota;x
-2248;0;192;144;Ibaque;x
-2249;216;216;228;Tunja;x
+2245;39;204;248;x;Torres Strait 2;x
+2246;15;206;204;x;Philipine Sea 2;x
+2247;29;198;197;x;Sulu Sea 2;x
+2248;23;243;255;x;Gulf of Leyte 2;x
+2249;11;222;241;x;Coast of Luzon 2;x
 2250;128;64;144;Manizales;x
-2251;128;192;144;Cucuta;x
-2252;208;112;64;Medellin;x
-2253;0;64;144;Quibdo;x
-2254;112;176;1;Cartagena de Indias;x
-2255;150;90;46;Barranquilla;x
-2256;128;128;80;Cali;x
-2257;0;0;208;Popayan;x
-2258;0;128;80;Buenaventura;x
-2259;128;0;208;Pasto;x
+2251;12;202;249;x;Manila Bay 2;x
+2252;9;210;211;x;Paracel Islands 2;x
+2253;26;241;251;x;Luzon Strait 2;x
+2254;25;214;255;x;Ryukyu Islands 2;x
+2255;4;211;196;x;Setto Inland Sea 2;x
+2256;2;253;255;x;Amakusa Sea 2;x
+2257;8;222;255;x;Sea of Japan 2;x
+2258;0;255;242;x;North Korean Sea 2;x
+2259;131;224;253;x;South Korean Sea 2;x
 2260;64;64;144;San Jose del Gauaviare;x
-2261;191;191;144;Obando;x
-2262;135;86;61;Casanare;x
-2263;64;192;17;El Encanto;x
-2264;176;240;128;Caracas;x
-2265;192;64;17;Guanare;x
-2266;128;64;208;Calabozo;x
-2267;1;191;208;Cumana;x
-2268;80;112;65;San Felipe;x
-2269;240;112;1;Guiria;x
+2261;133;200;255;x;Korea Bay 2;x
+2262;117;193;207;x;Yellow Sea 2;x
+2263;130;250;246;x;Yang Tse Delta 2;x
+2264;114;230;246;x;Taiwan Strait 2;x
+2265;240;205;218;x;Christmas Island 2;x
+2266;115;192;255;x;Guanghou Bay 2;x
+2267;121;195;210;x;Gulf of Tonkin 2;x
+2268;130;240;247;x;Coast of Annam 2;x
+2269;113;215;242;x;Coast of Brunei 2;x
 2270;239;48;1;Maracaibo;x
-2271;219;219;60;Valera;x
-2272;240;176;1;Coro;x
-2273;112;48;128;Barquisimento;x
-2274;192;64;208;Barinas;x
-2275;128;192;208;Angostura;x
-2276;112;112;1;Curiapo;x
-2277;96;96;137;El Jobal;x
-2278;192;192;17;San Fernado de Atabapo;x
-2279;126;201;145;Quito;x
-2280;192;128;80;Guayaquil;x
-2281;192;0;80;Esmereldas;x
-2282;64;0;208;Loja;x
-2283;141;107;149;Zamora;x
-2284;233;192;243;Tena;x
-2285;110;202;98;Galapagos;x
-2286;115;124;126;Iquitos;x
-2287;128;64;80;Yurimagues;x
-2288;128;128;208;Yuncos;x
-2289;0;128;208;Puca Urco;x
-2290;110;219;161;Cajamarca;x
-2291;192;0;208;Piura;x
-2292;64;128;208;Trujillo;x
+2271;124;199;255;x;South China Sea 2;x
+2272;125;192;204;x;Cam Rah Bay 2;x
+2273;120;248;255;x;Gulf of Siam 2;x
+2274;110;221;248;x;Mekong Delta 2;x
+2275;99;190;246;x;Straits of Lombok 2;x
+2276;48;214;156;x;Merauke 2;x
+2277;82;197;247;x;Coast of Malabar 2;x
+2278;83;208;248;x;Persian Gulf 2;x
+2279;75;201;206;x;Straits of Hormuz 2;x
+2280;77;241;246;x;Mascate Coast 2;x
+2281;74;230;246;x;Coast of Mascate 2;x
+2282;78;190;249;x;Bal el Mandeb 2;x
+2283;76;193;196;x;Straits of Obokk 2;x
+2284;84;255;255;x;Red Sea 2;x
+2285;74;230;254;x;Gulf of Suez 2;x
+2286;79;195;249;x;Aral Sea 2;x
+2287;75;194;209;x;Caspian Sea 2;x
+2288;81;255;255;x;Lake Balaton 2;x
+2289;81;229;255;x;Eastern Black Sea 2;x
+2290;81;199;255;x;Sea of Azov 2;x
+2291;77;201;208;x;Gulf of Odessa 2;x
+2292;73;241;247;x;Gulf of Varna 2;x
 2293;160;192;176;Huanuco;x
-2294;118;145;117;Moyobamba;x
-2295;96;192;48;Lima;x
-2296;223;0;176;Huancavelica;x
-2297;96;64;176;Ica;x
-2298;32;192;176;Huaraz;x
-2299;223;192;48;Ayacucho;x
-2300;164;115;91;Pucallpa;x
-2301;28;165;97;Puerto Maldonado;x
-2302;223;64;48;Cusco;x
-2303;114;105;139;Puno;x
-2304;223;192;176;Arequipa;x
-2305;32;0;240;Antofagasta;x
-2306;159;205;21;Sorocaba;x
-2307;16;64;208;Iquique;x
-2308;160;0;112;Arica;x
-2309;32;128;112;Calama;x
-2310;225;188;206;La Paz;x
-2311;160;64;48;Cochabamba;x
-2312;160;64;176;Oruro;x
-2313;96;128;240;Chuquisaca;x
-2314;160;128;112;Potosi;x
-2315;223;0;240;Tarija;x
-2316;96;0;240;Santa Cruz;x
-2317;223;128;176;San Ignacio;x
-2318;223;128;112;Robore;x
-2319;160;192;240;Santa Ana;x
-2320;224;0;16;Riberalta;x
-2321;64;64;208;Cobija;x
-2322;208;128;80;Copiapo;x
-2323;208;0;208;La Serena;x
-2324;208;128;208;Santiago;x
-2325;80;128;208;Valparaiso;x
-2326;112;224;144;Vina del Mar;x
-2327;16;192;80;Talca;x
-2328;144;64;208;Valdivia;x
-2329;144;192;208;Temuco;x
-2330;144;64;80;Cauquenes;x
-2331;144;192;80;Chillan;x
-2332;16;192;208;Osorno;x
-2333;48;224;16;Puerto Aisen;x
-2334;176;224;16;Punta Arenas;x
-2335;112;96;144;Porvenir;x
-2336;154;121;220;Easter Island;x
-2337;0;33;176;Fortin Falcon;x
-2338;96;192;240;Puerto Gaurani;x
-2339;205;159;68;Asuncion;x
-2340;205;30;68;Pilar;x
-2341;54;159;68;Encarnacion;x
-2342;205;31;230;San Pedro;x
-2343;54;30;230;Concepcion;x
-2344;164;110;210;Montevideo;x
-2345;230;159;6;Paysandu;x
-2346;6;30;230;Tacumba;x
-2347;68;159;6;Melo;x
-2348;176;192;144;Buenos Aires;x
-2349;49;128;80;Junin;x
-2350;49;192;144;Azul;x
-2351;176;65;144;La Plata;x
-2352;91;98;146;Mar del Plata;x
-2353;176;127;80;Trenque Lanquen;x
-2354;176;65;17;Bahia Blanca;x
-2355;240;1;144;Carmen;x
-2356;156;33;49;Corrientes;x
-2357;177;150;195;Curuzu Cuatia;x
-2358;165;120;126;Santo Tomas;x
-2359;240;64;17;Colon;x
-2360;112;64;16;Parana;x
-2361;176;1;80;Santa Espiritu;x
-2362;112;192;144;Reconquista;x
-2363;49;192;16;Rosario;x
-2364;176;192;17;Resistencia;x
-2365;160;128;240;Villa Angela;x
-2366;44;108;80;Formosa;x
-2367;160;65;112;Xolotas;x
-2368;32;128;240;Salta;x
-2369;32;64;240;Jujuy;x
-2370;223;0;48;Cochinoca;x
-2371;223;128;240;Equia;x
-2372;32;64;112;Rivadavia;x
-2373;208;192;80;Tucuman;x
-2374;208;192;208;Catamarca;x
-2375;239;185;203;Vinchina;x
-2376;80;64;208;Santiago del Estero;x
-2377;176;0;80;Anatuya;x
-2378;208;65;208;Mailin;x
-2379;176;209;106;Cordoba de Argentina;x
-2380;240;128;144;Villa Nueva;x
-2381;112;128;144;Rio Cuarto;x
-2382;32;191;113;Renanco;x
-2383;112;0;144;San Luis;x
-2384;239;128;16;Mercedes;x
-2385;176;0;16;La Rioja;x
-2386;48;128;16;Santa Rita;x
-2387;176;128;16;San Juan;x
-2388;16;0;208;Calingasta;x
-2389;48;0;144;Mendoza;x
-2390;176;0;144;San Rafael;x
-2391;142;146;147;Nequen;x
-2392;176;128;144;Viedma;x
-2393;240;1;16;Telen;x
-2394;16;128;208;Bariloche;x
-2395;112;128;17;Curaco;x
-2396;176;32;80;Rawson;x
-2397;176;96;144;Esquel;x
-2398;140;125;169;Puerto Deseado;x
-2399;239;160;16;Rio Galleagos;x
-2400;239;96;144;Rio Grande;x
-2401;192;64;144;Marabitanas;x
-2402;111;194;208;Manaus;x
-2403;224;1;17;Cachoeira;x
+2294;73;220;242;x;Sea of Marmara 2;x
+2295;69;192;242;x;Aegean Sea 2;x
+2296;70;209;198;x;Sea of Crete 2;x
+2297;169;127;227;x;New Ireland 2;x
+2298;67;240;246;x;Gulf of Cyprus 2;x
+2299;58;210;255;x;Palestinian Coast 2;x
+2300;65;206;255;x;Bay of Alexandrian 2;x
+2301;70;203;204;x;Gulf of Tobruk 2;x
+2302;69;255;241;x;Gulf of Sirte 2;x
+2303;55;211;252;x;Ionian Sea 2;x
+2304;72;194;253;x;Gulf of Taranto 2;x
+2305;120;77;161;Dingus;x
+2306;67;205;200;x;Straits of Otranto 2;x
+2307;62;251;240;x;Adriatic Sea 2;x
+2308;62;230;252;x;Gulf of Venice 2;x
+2309;65;204;249;x;Straits of Messina 2;x
+2310;53;204;203;x;Malta Channel 2;x
+2311;53;248;244;x;Gulf of Gabes 2;x
+2312;57;212;242;x;Bay of Naples 2;x
+2313;46;193;250;x;Tyrrenean Sea 2;x
+2314;45;199;192;x;Cape Bon 2;x
+2315;43;242;255;x;Barbary Coast 2;x
+2316;111;45;70;Southern Solomans;x
+2317;59;211;254;x;Western Mediterranean 2;x
+2318;56;192;253;x;Gulf of Mallocra 2;x
+2319;50;193;202;x;Ligurian Sea 2;x
+2320;46;241;252;x;Cote D'Azur 2;x
+2321;51;224;254;x;Gulf of Lion 2;x
+2322;39;207;255;x;Gulf of Valencia 2;x
+2323;46;201;206;x;Gulf of Almeira 2;x
+2324;48;247;255;x;Straits of Gibraltar 2;x
+2325;41;227;255;x;Gulf of Cadiz 2;x
+2326;43;198;240;x;Lusitanian Sea 2;x
+2327;36;195;204;x;Finisterre Bay 2;x
+2328;47;250;244;x;Western Approaches 2;x
+2329;37;215;255;x;Celtic Sea 2;x
+2330;36;201;253;x;Dingle Bay 2;x
+2331;46;210;192;x;Donegal Bay 2;x
+2332;32;245;255;x;St. George's Channel 2;x
+2333;36;226;254;x;Irish Sea 2;x
+2334;32;197;255;x;North Channel 2;x
+2335;27;200;192;x;Moray Firth 2;x
+2336;34;246;243;x;The North Sea 2;x
+2337;36;228;246;x;Firth of Forth 2;x
+2338;20;207;245;x;Tyne 2;x
+2339;33;207;195;x;Cantabrian Sea 2;x
+2340;23;241;254;x;Bay of Biscay 2;x
+2341;31;228;249;x;Cote D'Argent 2;x
+2342;21;202;247;x;Quiberon Bay 2;x
+2343;33;192;207;x;Coast of Britanny 2;x
+2344;29;255;244;x;Lands End 2;x
+2345;18;218;243;x;The Channel 2;x
+2346;31;208;243;x;Straits of Dover 2;x
+2347;23;194;207;x;Dogger Bank 2;x
+2348;12;242;255;x;Coast of Holland 2;x
+2349;21;228;246;x;Helgoland Bight 2;x
+2350;18;200;253;x;Skagerrack 2;x
+2351;8;201;203;x;Southern Norwegian Sea 2;x
+2352;7;255;240;x;Northern Norwegian Sea 2;x
+2353;18;220;247;x;Lofoten Sea 2;x
+2354;9;198;247;x;White Sea 2;x
+2355;6;208;206;x;Onega 2;x
+2356;7;248;255;x;Ladoga 2;x
+2357;15;216;241;x;Peipsi Järv 2;x
+2358;15;196;242;x;Kattegat 2;x
+2359;4;191;205;x;Öresund 2;x
+2360;12;242;249;x;Southern Baltic Sea 2;x
+2361;15;229;242;x;Gulf of Riga 2;x
+2362;1;38;1;x;Merah 2;x
+2363;12;192;255;x;Western Baltic Sea 2;x
+2364;8;209;190;x;Gulf of Finland 2;x
+2365;0;253;248;x;Ålands Hav 2;x
+2366;0;219;242;x;Gulf of Bothnia 2;x
+2367;0;195;240;x;Vättern 2;x
+2368;249;161;206;x;Gulf of Carpentaria 2 2;x
+2369;1;194;205;x;Vänern 2;x
+2370;0;75;129;x;Aralsk 2;x
+2371;8;124;192;x;Usogorsk 2;x
+2372;124;41;3;x;Izma 2;x
+2373;4;75;233;x;Gornopravdinsk 2;x
+2374;159;82;101;x;Vojvoz 2;x
+2375;116;65;225;x;Inta 2;x
+2376;160;61;22;x;Amderma 2;x
+2377;118;54;145;x;Isim 2;x
+2378;83;40;26;x;Njagan 2;x
+2379;46;50;147;x;Aksarka 2;x
+2380;159;34;148;x;Nadym 2;x
+2381;165;210;17;x;Bulgan 2;x
+2382;94;72;139;x;Aasiaat 2;x
+2383;35;77;4;x;Kariba 2;x
+2384;129;78;138;x;Isortoq 2;x
+2385;80;69;16;x;Yukon 2;x
+2386;36;71;145;x;Fairbanks 2;x
+2387;0;60;9;x;Beatton River 2;x
+2388;177;62;129;x;Attawapiskat 2;x
+2389;65;90;72;x;Fort Chimo 2;x
+2390;127;49;5;x;Port Harrison 2;x
+2391;90;47;146;x;Port Hope Simpson 2;x
+2392;39;183;63;x;Panajevsk 2;x
+2393;164;170;72;x;Zhambyl 2;x
+2394;130;178;197;x;Turgay 2;x
+2395;94;179;73;x;Oral 2;x
+2396;40;161;184;x;Araouane 2;x
+2397;134;96;5;x;Khatgal 2;x
+2398;52;60;151;x;Fort Yukon 2;x
+2399;182;53;156;x;Fort Liard 2;x
+2400;133;53;24;x;Fort Vermilion 2;x
+2401;88;40;148;x;Fort Resolution 2;x
+2402;19;35;146;x;Nunavut 2;x
+2403;182;40;30;x;Pickle 2;x
 2404;138;90;98;Tefe;x
 2405;224;128;144;Borba;x
 2406;92;34;80;Cocos Islands;x
-2407;64;192;144;Tabatinga;x
-2408;65;192;81;Oriximina;x
+2407;24;134;179;x;Sorong 2;x
+2408;74;39;138;x;Biak 2;x
 2409;68;108;99;Saint Vincent;x
-2410;160;65;17;Belem;x
-2411;96;128;144;Santarem;x
-2412;160;128;144;Obidos;x
-2413;53;100;30;Maraba;x
-2414;96;1;144;Amapa;x
-2415;224;1;144;Macapa;x
-2416;198;206;210;Dourados;x
-2417;1;65;208;Vila Bela;x
-2418;191;32;49;Cuiaba;x
-2419;0;118;230;Corumba;x
-2420;157;54;21;Iguatemi;x
-2421;83;118;68;Vila Boa;x
-2422;64;159;48;Aganja;x
-2423;160;65;144;Palmas;x
-2424;33;192;17;Sao Luis;x
-2425;160;192;17;Chapada;x
-2426;160;192;144;Teresina;x
-2427;33;192;144;Oieras;x
-2428;160;1;80;Paraiba;x
-2429;131;92;31;Fortaleza;x
-2430;224;65;17;Crato;x
-2431;96;65;144;Natal;x
-2432;33;128;80;Recife;x
-2433;96;192;17;Cabrobo;x
-2434;160;128;80;Maceio;x
-2435;192;160;112;Aracaju;x
-2436;1;160;176;Salvador de Bahia;x
-2437;1;97;48;Juazeiro;x
-2438;192;160;48;Vila do Barra;x
-2439;159;13;137;Porto Seguro;x
-2440;192;160;176;Vitoria da Conquista;x
-2441;132;153;248;Ouro Preto;x
-2442;0;118;68;Sabara;x
-2443;205;159;6;Januaria;x
-2444;30;12;136;Paracatu;x
-2445;30;205;21;Uberaba;x
-2446;30;54;137;Sao Joao del Rey;x
-2447;31;205;137;Rio de Janeiro;x
-2448;159;205;137;Campos;x
-2449;150;114;142;Vitoria;x
-2450;83;205;137;Sao Paulo;x
-2451;157;54;136;Santos;x
-2452;205;123;21;Campinas;x
-2453;128;59;54;Assis;x
-2454;160;128;48;Fiji;x
-2455;41;141;108;Iguape;x
-2456;141;66;107;Araraquara;x
-2457;0;54;137;Curitiba;x
-2458;83;205;21;Garapuava;x
-2459;237;205;21;Lajes;x
-2460;150;110;176;Castro;x
-2461;165;114;56;Desterro;x
-2462;168;131;135;Sao Miguel;x
-2463;68;199;176;Porto Alegre;x
-2464;205;158;205;Pelotas;x
-2465;118;0;230;Passo Fundo;x
-2466;137;83;181;Santa Maria;x
-2467;230;159;100;Alegrete;x
+2410;53;42;42;x;Aru 2;x
+2411;248;86;60;x;Ceram 2;x
+2412;127;43;229;x;Ambon 2;x
+2413;143;39;21;x;Jilolo 2;x
+2414;170;179;31;x;Ternate 2;x
+2415;52;94;197;x;Dili 2;x
+2416;237;244;141;x;Kaupeng 2;x
+2417;157;248;108;x;Alor 2;x
+2418;126;84;198;x;Roti 2;x
+2419;16;4;161;x;Lombok 2;x
+2420;32;124;160;x;Sumba 2;x
+2421;174;132;195;x;Sumbawa 2;x
+2422;183;95;56;x;Flores 2;x
+2423;202;3;198;x;Bali 2;x
+2424;205;236;46;x;Bulon 2;x
+2425;21;100;255;x;Kendari 2;x
+2426;16;183;114;x;Palu 2;x
+2427;83;4;13;x;Luwuk 2;x
+2428;88;41;99;x;Menado 2;x
+2429;59;90;139;x;Mamuju 2;x
+2430;3;39;248;x;Bone 2;x
+2431;252;222;214;x;Makassar 2;x
+2432;251;43;78;x;Samarinda 2;x
+2433;246;34;11;x;Sintang 2;x
+2434;112;133;235;x;Kota Waringin 2;x
+2435;48;66;151;x;Pontianak 2;x
+2436;194;143;172;x;Tarakan 2;x
+2437;56;189;206;x;Pasir 2;x
+2438;31;224;128;x;Banjarmasin 2;x
+2439;207;11;60;x;Muraleve 2;x
+2440;234;212;85;x;Madura 2;x
+2441;135;153;182;x;Probolinggo 2;x
+2442;97;60;246;x;Surakarta 2;x
+2443;148;47;189;x;Surabaya 2;x
+2444;28;227;175;x;Semarang 2;x
+2445;145;35;154;x;Fort George 2;x
+2446;97;30;26;x;Ungava 2;x
+2447;43;33;143;x;Sisimiut 2;x
+2448;126;9;30;x;Kanin 2;x
+2449;86;22;141;x;Onega 2;x
+2450;41;5;28;x;Kola 2;x
+2451;17;14;150;x;Al-Ahsa 2;x
+2452;179;0;29;x;Matan as Sarah 2;x
+2453;134;93;233;x;Bielsko 2;x
+2454;140;102;147;x;Cetinje 2;x
+2455;150;157;229;x;Kotor 2;x
+2456;157;87;172;x;Mataka 2;x
+2457;226;190;122;x;Stara Ladoga 2;x
+2458;166;39;139;x;Pljevlja 2;x
+2459;176;229;176;x;Mochudi 2;x
+2460;117;169;186;x;Mboul 2;x
+2461;209;173;218;x;Nan 2;x
+2462;186;194;24;x;Beauvais 2;x
+2463;235;247;197;x;Niksic 2;x
+2464;19;195;223;x;Lugano 2;x
+2465;23;136;212;x;Gaeta 2;x
+2466;210;204;64;x;Cebu 2;x
+2467;183;174;165;x;Salima 2;x
 2468;207;64;48;Sydney;x
 2469;81;224;208;Newcastle;x
 2470;208;96;208;Port Macquarie;x
@@ -2506,7 +2506,7 @@ province;red;green;blue;x;x
 2505;207;0;144;Palmerston;x
 2506;80;0;144;Tennant Creek;x
 2507;144;96;80;Alice Springs;x
-2508;64;176;96;Norfolk Island;x
+2508;128;111;87;x;Safi 2;x
 2509;176;188;148;Auckland;x
 2510;144;0;240;New Plymouth;x
 2511;16;128;240;Napier;x
@@ -2515,31 +2515,31 @@ province;red;green;blue;x;x
 2514;80;192;176;Hokitika;x
 2515;80;64;176;Christchurch;x
 2516;208;64;176;Nelson;x
-2517;85;113;65;Guam;x
+2517;154;85;102;x;Tainan 2;x
 2518;128;192;113;Palau;x
-2519;65;65;112;Yap;x
+2519;198;121;25;x;Siegburg 2;x
 2520;217;140;218;Taveuni;x
-2521;112;240;224;Saipan;x
-2522;128;128;17;Marshall Islands;x
-2523;192;65;240;Nauru;x
-2524;239;208;192;Wake;x
-2525;239;80;192;Marcus;x
-2526;87;200;76;Palmyra;x
-2527;128;192;17;Gilbert Islands;x
+2521;13;64;160;x;Darmstadt 2;x
+2522;232;16;24;x;Suhaj 2;x
+2523;106;72;200;x;De Aar 2;x
+2524;8;59;233;x;Esbjerg 2;x
+2525;129;115;72;x;Asheville 2;x
+2526;121;36;123;x;Augusta 2;x
+2527;17;233;35;x;Novi Sad 2;x
 2528;113;144;64;Port Moresby;x
 2529;144;64;144;Kerema;x
 2530;16;64;144;Lae;x
 2531;87;121;177;Madang;x
-2532;192;65;81;Forte Sao Joaquim;x
+2532;46;105;153;x;Targu Mures 2;x
 2533;49;97;160;Targu Mures;x
 2534;208;64;144;Solomon Islands;x
-2535;80;64;144;New Hebrides;x
-2536;208;192;16;Santa Cruz Islands;x
+2535;121;194;115;x;Palau 2;x
+2536;58;113;92;x;Saint Vincent 2;x
 2537;16;192;144;New Britain;x
 2538;17;224;33;Novi Sad;x
 2539;80;192;16;Bougainville;x
 2540;32;128;48;Tonga;x
-2541;128;128;144;Ellice Islands;x
+2541;203;148;184;x;Tobago 2;x
 2542;188;76;110;Wallis And Futuna;x
 2543;192;0;16;Apia;x
 2544;245;217;121;Pago Pago;x
@@ -2547,12 +2547,12 @@ province;red;green;blue;x;x
 2546;153;130;147;Tongareva;x
 2547;167;248;161;Tokelau;x
 2548;66;113;20;Niue;x
-2549;65;192;208;Tarauaca;x
+2549;244;183;107;x;Saint Martin 2;x
 2550;33;64;144;Forte do Principe;x
 2551;1;42;176;Marquesas;x
 2552;179;68;102;Pitcairn;x
 2553;1;129;176;Tuamotus;x
-2554;205;159;230;Posadas;x
+2554;99;107;78;x;Aruba 2;x
 2555;128;32;128;Augusta;x
 2556;128;112;64;Asheville;x
 2557;0;64;223;Esbjerg;x
@@ -2573,11 +2573,11 @@ province;red;green;blue;x;x
 2572;214;169;216;Nan;x
 2573;112;176;192;Mboul;x
 2574;171;222;170;Mochudi;x
-2575;170;34;135;Ipoh;x
+2575;170;41;134;x;Curacao 2;x
 2576;1;192;48;Natuna;x
 2577;161;47;130;Pljevlja;x
-2578;0;112;53;Tacna;x
-2579;113;65;77;Truk;x
+2578;247;247;8;x;Grenada 2;x
+2579;106;238;0;x;Dominica 2;x
 2580;233;198;113;Stara Ladoga;x
 2581;160;97;175;Mataka;x
 2582;144;160;224;Kotor;x
@@ -2588,7 +2588,7 @@ province;red;green;blue;x;x
 2587;51;9;23;Kola;x
 2588;93;12;151;Onega;x
 2589;135;15;24;Kanin;x
-2590;177;18;152;Chukchi;x
+2590;80;162;202;x;Saint Lucia 2;x
 2591;51;24;153;Sisimiut;x
 2592;93;27;26;Ungava;x
 2593;135;30;154;Fort George;x
@@ -2598,14 +2598,14 @@ province;red;green;blue;x;x
 2597;135;45;29;Fort Vermilion;x
 2598;177;48;157;Fort Liard;x
 2599;51;54;158;Fort Yukon;x
-2600;93;57;31;Altamira;x
+2600;43;139;99;x;Guadeloupe 2;x
 2601;46;66;133;Sandy Desert;x
 2602;88;69;6;Roebourne;x
 2603;130;72;134;Tanami;x
 2604;172;75;77;Normanton;x
 2605;174;45;172;Gibson's Desert;x
 2606;46;81;8;Aktogay;x
-2607;88;84;136;Taklamakan;x
+2607;58;88;107;x;Barbados 2;x
 2608;130;87;9;Khatgal;x
 2609;48;171;193;Araouane;x
 2610;90;174;66;Oral;x
@@ -2613,16 +2613,16 @@ province;red;green;blue;x;x
 2612;174;180;67;Zhambyl;x
 2613;6;183;195;Novyj Urengoj;x
 2614;48;186;68;Panajevsk;x
-2615;132;192;69;Sidorovsk;x
-2616;174;195;197;Korf;x
-2617;6;198;70;Amgun;x
-2618;48;201;198;Talaya;x
-2619;90;204;71;Indigirka;x
-2620;132;207;199;Kolyma;x
-2621;174;210;72;Srednekolymsk;x
-2622;126;159;4;Majn;x
+2615;152;74;212;x;Martinique 2;x
+2616;136;52;124;x;Saint Kitts 2;x
+2617;90;96;101;x;Tortola 2;x
+2618;51;82;136;x;Montserrat 2;x
+2619;141;43;75;x;Antigua 2;x
+2620;51;230;134;x;Saint Thomas 2;x
+2621;178;117;133;x;Puerto Rico 2;x
+2622;128;7;211;x;Nanjing 2;x
 2623;233;177;121;Midway Island;x
-2624;42;48;8;Loango;x
+2624;114;102;164;x;Turks And Caicos 2;x
 2625;84;51;136;Port Hope Simpson;x
 2626;126;54;9;Port Harrison;x
 2627;64;96;64;Fort Chimo;x
@@ -2631,55 +2631,55 @@ province;red;green;blue;x;x
 2630;42;63;138;Fairbanks;x
 2631;84;66;11;Yukon;x
 2632;126;69;139;Isortoq;x
-2633;168;72;12;Palana;x
-2634;0;75;140;Khatyrka;x
+2633;118;200;111;x;Bahamas 2;x
+2634;21;128;21;x;Cayman Islands 2;x
 2635;42;78;13;Kariba;x
 2636;84;81;141;Aasiaat;x
-2637;126;84;14;Navarin;x
-2638;168;87;142;Sugoj;x
-2639;0;90;15;Susuman;x
-2640;42;93;143;Ugolnoe;x
-2641;84;96;16;Ajan;x
-2642;126;99;144;Tomtor;x
-2643;168;102;17;Honuu;x
-2644;0;105;145;Tommot;x
-2645;42;108;18;Artemovskij;x
-2646;42;153;153;Niznevartovsk;x
-2647;126;114;19;Deputackij;x
-2648;168;117;147;Handyga;x
-2649;0;120;20;Tomtor;x
-2650;42;123;148;Malykaj;x
-2651;84;126;21;Zigansk;x
-2652;126;129;149;Kular;x
-2653;168;132;22;Saskylah;x
-2654;0;135;150;Hatanga;x
-2655;42;138;23;Essej;x
-2656;84;141;151;Vanavara;x
-2657;126;144;24;Svetlogorsk;x
-2658;168;147;152;Kheta;x
+2637;115;119;194;x;Jamaica 2;x
+2638;131;117;142;x;La Vega 2;x
+2639;186;177;0;x;Cap Haitien 2;x
+2640;50;121;120;x;Santo Domingo 2;x
+2641;194;204;102;x;Port Au Prince 2;x
+2642;57;174;4;x;Santiago de Cuba 2;x
+2643;178;55;0;x;Camaguey 2;x
+2644;85;146;156;x;Jagua 2;x
+2645;242;233;203;x;Havana 2;x
+2646;170;86;135;x;Sainshand 2;x
+2647;56;168;122;x;Penonome 2;x
+2648;137;197;20;x;David 2;x
+2649;146;137;23;x;Panama City 2;x
+2650;245;149;214;x;Limon 2;x
+2651;216;127;105;x;Liberia 2;x
+2652;6;248;131;x;San Jose 2;x
+2653;9;114;134;x;Bluefields 2;x
+2654;21;113;192;x;León 2;x
+2655;22;244;187;x;Rivas 2;x
+2656;137;117;198;x;Managua 2;x
+2657;147;121;136;x;Puerto Lempira 2;x
+2658;16;232;70;x;La Ceiba 2;x
 2659;0;150;25;Guba;x
-2660;42;153;3;Anuj;x
-2661;6;0;200;Anjuj;x
-2662;84;156;131;Ambarcik;x
-2663;168;162;32;Manily;x
-2664;0;165;5;Omolon;x
-2665;42;168;133;Cokurdah;x
-2666;84;171;6;Komsomolskiy;x
-2667;126;174;134;Kazace;x
-2668;168;177;7;Adyca;x
-2669;0;180;135;Majja;x
-2670;42;183;8;Tiksi;x
-2671;84;186;136;Lena;x
-2672;126;189;9;Borogoncy;x
-2673;168;192;137;Olenek;x
-2674;0;195;10;Novyj Kajak;x
-2675;42;198;138;Ajhal;x
-2676;84;201;11;Kirensk;x
-2677;126;204;139;Nepa;x
+2660;143;103;63;x;San Pedro Sula 2;x
+2661;137;232;66;x;Comayagua 2;x
+2662;26;103;74;x;San Miguel 2;x
+2663;169;210;195;x;San Salvador 2;x
+2664;211;186;71;x;Belize 2;x
+2665;80;169;183;x;Sayaxche 2;x
+2666;85;182;55;x;Puerto Barrios 2;x
+2667;217;39;197;x;Quetzaltenango 2;x
+2668;215;207;221;x;Guatemala 2;x
+2669;60;168;0;x;Bacalar 2;x
+2670;214;138;184;x;Campeche 2;x
+2671;82;52;201;x;Merida 2;x
+2672;15;47;187;x;Tapachula 2;x
+2673;200;42;58;x;Tuxtla 2;x
+2674;216;72;54;x;Chilpancingo 2;x
+2675;192;202;110;x;Acapuilco 2;x
+2676;134;172;65;x;Collataro 2;x
+2677;139;173;201;x;Oaxaca 2;x
 2678;168;207;12;Bulgan;x
-2679;0;210;140;Khovd;x
-2680;84;33;146;Dudinka;x
-2681;126;36;19;Taz;x
+2679;8;182;65;x;Puebla 2;x
+2680;16;183;121;x;Tulacingo 2;x
+2681;145;46;73;x;Toluca 2;x
 2682;168;39;147;Nadym;x
 2683;0;42;20;Vasjugan;x
 2684;42;45;148;Aksarka;x
@@ -2689,17 +2689,17 @@ province;red;green;blue;x;x
 2688;126;75;224;Inta;x
 2689;168;78;97;Vojvoz;x
 2690;0;81;225;Gornopravdinsk;x
-2691;42;84;98;Vorgovo;x
-2692;84;87;226;Kostino;x
-2693;168;93;227;Kotuj;x
-2694;0;96;0;Erbogacen;x
-2695;42;99;128;Lensk;x
-2696;84;102;1;Nerjungri;x
-2697;52;105;128;Tygda;x
+2691;201;51;118;x;Queretaro 2;x
+2692;90;73;83;x;Mexico City 2;x
+2693;2;233;177;x;Los Alaniles 2;x
+2694;6;249;0;x;Morelia 2;x
+2695;152;102;0;x;Colima 2;x
+2696;139;168;122;x;Puerto Vallarta 2;x
+2697;206;184;120;x;Guanajuato 2;x
 2698;42;3;78;Slavgorod;x
 2699;133;33;4;Izma;x
 2700;10;120;195;Usogorsk;x
-2701;94;15;21;Cunyja;x
+2701;13;117;7;x;Guadalajara 2;x
 2702;4;78;135;Aralsk;x
 2703;1;200;200;Vänern;x
 2704;2;200;250;Vättern;x
@@ -2795,11 +2795,11 @@ province;red;green;blue;x;x
 2794;92;250;250;Coast of Caramandel;x
 2795;93;200;200;Coast of Orissa;x
 2796;94;200;250;Ganges Delta;x
-2797;95;220;250;Akyab Bay;x
-2798;96;250;250;Irrawady Delta;x
-2799;97;200;200;Andaman Sea;x
+2797;19;170;184;x;Villahermosa 2;x
+2798;143;44;187;x;Mintatitlan 2;x
+2799;216;233;131;x;Tampico 2;x
 2800;98;200;250;Mergui Archipelago;x
-2801;99;220;250;Straits of Malacca;x
+2801;68;116;137;x;Veracruz 2;x
 2802;100;250;250;Nicobar Isles;x
 2803;101;200;200;Coast of Atjeh;x
 2804;102;200;250;Coast of Sumatra;x
@@ -2813,8 +2813,8 @@ province;red;green;blue;x;x
 2812;110;200;250;Straits of Makassar;x
 2813;111;220;250;Karimata Strait;x
 2814;112;250;250;Straits of Johore;x
-2815;113;200;200;Malayan Sea;x
-2816;114;200;250;Coast of Sarawk;x
+2815;82;181;2;x;Tepic 2;x
+2816;81;180;129;x;Aguascalientes 2;x
 2817;115;220;250;Mekong Delta;x
 2818;116;250;250;Gulf of Siam;x
 2819;117;200;200;Cam Rah Bay;x
@@ -2829,20 +2829,20 @@ province;red;green;blue;x;x
 2828;126;200;250;Korea Bay;x
 2829;127;220;250;South Korean Sea;x
 2830;0;251;251;North Korean Sea;x
-2831;1;201;201;Coast of Olga;x
-2832;2;201;251;Tatar Straits;x
-2833;3;221;251;Amur Delta;x
-2834;4;251;251;Baj of Ayan;x
-2835;5;201;201;Bay of Komenskoie;x
-2836;6;201;251;Coast of Kamchatska;x
-2837;7;221;251;Oktothsk Sea;x
-2838;8;251;251;Coast Sahkalin;x
-2839;9;201;201;Soya Strait;x
-2840;10;201;251;Tsugaru Strait;x
+2831;89;58;138;x;San Luis Potosi 2;x
+2832;157;131;32;x;Zacatecas 2;x
+2833;0;107;5;x;Culiacan 2;x
+2834;187;186;119;x;Mazatlan 2;x
+2835;183;182;0;x;Torreon 2;x
+2836;6;183;129;x;Santa Maria del Oro 2;x
+2837;56;57;119;x;Durango 2;x
+2838;126;183;128;x;Monclova 2;x
+2839;188;42;0;x;Saltillo 2;x
+2840;71;245;134;x;Ciudad Victoria 2;x
 2841;11;221;251;Sea of Japan;x
 2842;12;251;251;Amakusa Sea;x
 2843;13;201;201;Setto Inland Sea;x
-2844;14;201;251;Tokai Sea;x
+2844;121;40;194;x;Matamoros 2;x
 2845;15;221;251;Ryukyu Islands;x
 2846;16;251;251;Luzon Strait;x
 2847;17;201;201;Paracel Islands;x
@@ -2872,31 +2872,31 @@ province;red;green;blue;x;x
 2871;41;201;201;Shark Bay;x
 2872;42;201;251;Northwest Cape;x
 2873;43;221;251;King Sound;x
-2874;44;251;251;Tasman Sea;x
-2875;45;201;201;Southern Tasman Sea;x
+2874;73;158;81;x;Reynosa 2;x
+2875;0;184;0;x;Morelos 2;x
 2876;46;201;251;Cook Strait;x
 2877;47;221;251;Northern Tasman Sea;x
 2878;48;251;251;Cape Farwell;x
 2879;49;201;201;Coast of New Zealand;x
-2880;50;201;251;Cantebury Bight;x
+2880;170;125;39;x;Monterrey 2;x
 2881;51;221;251;Sea of Antarctica;x
-2882;52;251;251;New Caledonian Sea;x
+2882;106;86;188;x;Parral 2;x
 2883;53;201;201;Coral Sea;x
-2884;54;201;251;Gilbert Sea;x
+2884;26;168;107;x;Yogyakarta 2;x
 2885;55;221;251;Solomon Sea;x
-2886;56;251;251;Nauru Island;x
+2886;119;169;10;x;Delicias 2;x
 2887;57;201;201;Melanesia Sea;x
-2888;58;201;251;Micronesia Sea;x
+2888;149;46;74;x;Cirebon 2;x
 2889;59;221;251;Yap Islands;x
 2890;60;251;251;Mariana Islands;x
 2891;61;201;201;Tinian Sea;x
 2892;62;201;251;Iwo Jima Sea;x
 2893;63;221;251;Taihei Ocean;x
-2894;64;251;251;The Kuriles;x
-2895;65;201;201;Bay of Uka;x
-2896;66;201;251;Bay of Oljut;x
+2894;126;49;125;x;Paso del Norte 2;x
+2895;5;45;121;x;Chihuahua 2;x
+2896;227;214;197;x;Guaymas 2;x
 2897;67;221;251;Bay of Anadyr;x
-2898;68;251;251;Western Pacific #12;x
+2898;102;198;201;x;Nogales 2;x
 2899;69;201;201;Horn of Africa;x
 2900;70;201;251;Coast of Pepper;x
 2901;71;221;251;Zanzibar Strait;x
@@ -2906,19 +2906,19 @@ province;red;green;blue;x;x
 2905;75;221;251;Eastern Arabian Sea;x
 2906;76;251;251;The Seychelles;x
 2907;77;201;201;Coast of Tamatave;x
-2908;78;201;251;The Mascareignes;x
+2908;37;178;154;x;Rosarito 2;x
 2909;79;221;251;Gulf of Zambeze;x
 2910;80;251;251;Coast of Natal;x
 2911;81;201;201;Coast of Transkei;x
 2912;82;201;251;Coast of Ciskei;x
 2913;83;221;251;Cape of Good Hope;x
 2914;84;251;251;Coast of Namibia;x
-2915;85;201;201;Coast of Angola;x
-2916;86;201;251;Gulf of Kongo;x
-2917;87;221;251;Coast of Cameroon;x
-2918;88;251;251;Gulf of Nigeria;x
-2919;89;201;201;Ivory Coast;x
-2920;90;201;251;Gold Coast;x
+2915;36;88;60;x;Loreto 2;x
+2916;219;80;199;x;Hermosillo 2;x
+2917;37;232;7;x;Canary Islands 2;x
+2918;54;93;27;x;Madeira 2;x
+2919;87;229;173;x;Seychelles 2;x
+2920;231;104;227;x;Mayotte 2;x
 2921;91;221;251;Coast of Gamvia;x
 2922;92;251;251;Coast of Guinea;x
 2923;93;201;201;Maueretanian Coast;x
@@ -2979,26 +2979,26 @@ province;red;green;blue;x;x
 2978;20;252;252;Coast of Cuba;x
 2979;21;202;202;Coast of Hispaniola;x
 2980;22;202;252;Guyana Coast;x
-2981;23;222;252;Bay of Belem;x
-2982;24;252;252;Amazonas Gulf;x
+2981;223;42;198;x;Bogor 2;x
+2982;2;241;170;x;Batavia 2;x
 2983;25;202;202;Coast of Brazil;x
-2984;26;202;252;Coast of Recife;x
-2985;27;222;252;Coast of Pernambuc;x
-2986;28;252;252;Todos Santos Bay;x
-2987;29;202;202;Rio De Janeiro;x
-2988;30;202;252;Baia Parangua;x
-2989;31;222;252;Rio De La Plata;x
-2990;32;252;252;Bahia Blanca;x
-2991;33;202;202;Coast of Patagonia;x
-2992;34;202;252;Magellan Strait;x
-2993;35;222;252;South Chilean Coast;x
-2994;36;252;252;Coast of Chile;x
-2995;37;202;202;Atacama Coast;x
-2996;38;202;252;Arica Gulf;x
-2997;39;222;252;Arequipa Bay;x
-2998;40;252;252;Coast of Peru;x
-2999;41;202;202;Guayaguil Bay;x
-3000;42;202;252;Coast of Ecuador;x
+2984;94;110;218;x;Comoros 2;x
+2985;134;169;152;x;Mbabane 2;x
+2986;56;199;118;x;Ulundi 2;x
+2987;123;98;99;x;Ladysmith 2;x
+2988;14;169;150;x;Durban 2;x
+2989;80;152;10;x;Thohoyandu 2;x
+2990;199;38;13;x;Lydenburg 2;x
+2991;118;96;14;x;Mosega 2;x
+2992;212;153;21;x;Klerksdorp 2;x
+2993;206;40;149;x;Johannesburg 2;x
+2994;137;36;154;x;Pretoria 2;x
+2995;230;101;71;x;Thaba Bosiu 2;x
+2996;191;182;175;x;Philippolis 2;x
+2997;93;104;228;x;Winburg 2;x
+2998;212;204;211;x;Bloemfontein 2;x
+2999;110;89;79;x;Umtata 2;x
+3000;23;207;255;x;Venezualan Gulf 2;x
 3001;43;222;252;Gulf of Panama;x
 3002;44;252;252;Bay of Costa Rica;x
 3003;45;202;202;Acapulco Bay;x
@@ -3036,26 +3036,26 @@ province;red;green;blue;x;x
 3035;77;202;202;Central Atlantic #3;x
 3036;78;202;252;Central Atlantic #4;x
 3037;79;222;252;Romanche Gap;x
-3038;80;252;252;East Guinea Basin;x
-3039;81;202;202;West Guinea Basin;x
-3040;82;202;252;Coast of Falklands;x
-3041;83;222;252;New Georgia Islands;x
-3042;84;252;252;Western Atlantic #1;x
-3043;85;202;202;Western Atlantic #2;x
-3044;86;202;252;Western Atlantic #3;x
-3045;87;222;252;Western Atlantic #4;x
-3046;88;252;252;Western Atlantic #5;x
-3047;89;202;202;Western Atlantic #6;x
-3048;90;202;252;East of Magellans;x
-3049;91;222;252;Central Atlantic #5;x
-3050;92;252;252;Central Atlantic #6;x
-3051;93;202;202;Central Atlantic #7;x
-3052;94;202;252;Central Atlantic #8;x
+3038;49;233;214;x;Mathele 2;x
+3039;178;232;212;x;Bisho 2;x
+3040;170;100;201;x;Graaf Reinet 2;x
+3041;41;89;198;x;Port Elizabeth 2;x
+3042;69;202;248;x;Dikathong 2;x
+3043;235;62;204;x;Kimberley 2;x
+3044;117;196;77;x;Calvinia 2;x
+3045;174;219;79;x;Beaufort 2;x
+3046;57;217;77;x;Mossel Bay 2;x
+3047;40;87;82;x;Swettenham 2;x
+3048;166;104;70;x;Worcester 2;x
+3049;140;108;127;x;Cape Town 2;x
+3050;49;191;218;x;Otjinene 2;x
+3051;105;0;218;x;Linyati 2;x
+3052;144;71;98;x;Tsabong 2;x
 3053;95;222;252;Eastern Atlantic #1;x
-3054;96;252;252;Eastern Atlantic #2;x
+3054;241;199;212;x;Nokaneng 2;x
 3055;97;202;202;Eastern Atlantic #3;x
 3056;98;202;252;Eastern Atlantic #4;x
-3057;99;222;252;Eastern Atlantic #5;x
+3057;181;58;208;x;Serowe 2;x
 3058;100;252;252;Eastern Atlantic #6;x
 3059;101;202;202;Southern Atlantic #1;x
 3060;102;202;252;Southern Atlantic #2;x
@@ -3063,51 +3063,51 @@ province;red;green;blue;x;x
 3062;104;252;252;Southern Atlantic #4;x
 3063;105;202;202;Cape of Storms;x
 3064;106;202;252;Gulf of Bengal;x
-3065;107;222;252;Northen Bay of Bengal;x
-3066;108;252;252;Southern Bay of Bengal;x
-3067;109;202;202;Ceylon Sea;x
+3065;123;191;208;x;Gaborone 2;x
+3066;153;38;8;x;Masvingo 2;x
+3067;145;159;18;x;Hwange 2;x
 3068;110;202;252;Coast of Maldives;x
 3069;111;222;252;Indian Ocean #1;x
-3070;112;252;252;Indian Ocean #2;x
+3070;26;99;151;x;Bulawayo 2;x
 3071;113;202;202;Indian Ocean #3;x
-3072;114;202;252;Indian Ocean #4;x
-3073;115;222;252;Indian Ocean #5;x
+3072;95;163;26;x;Mutare 2;x
+3073;198;190;47;x;Gweru 2;x
 3074;116;252;252;Indian Ocean #6;x
 3075;117;202;202;Indian Ocean #7;x
-3076;118;202;252;Indian Ocean #8;x
-3077;119;222;252;Indian Ocean #9;x
+3076;191;107;1;x;Gunungsitoli 2;x
+3077;131;251;177;x;Bencoolen 2;x
 3078;120;252;252;Indian Ocean #10;x
 3079;121;202;202;Indian Ocean #11;x
 3080;122;202;252;Indian Ocean #12;x
 3081;123;222;252;Indian Ocean #13;x
 3082;124;252;252;Indian Ocean #14;x
-3083;125;202;202;Indian Ocean #15;x
+3083;153;76;164;x;Harare 2;x
 3084;126;202;252;Indian Ocean #16;x
 3085;127;222;252;Indian Ocean #17;x
-3086;0;253;253;Indian Ocean #18;x
-3087;1;203;203;Indian Ocean #19;x
+3086;87;7;248;x;Sibolga 2;x
+3087;83;7;118;x;Padang 2;x
 3088;2;203;253;Indian Ocean #20;x
 3089;3;223;253;Indian Ocean #21;x
-3090;4;253;253;Indian Ocean #22;x
-3091;5;203;203;Indian Ocean #23;x
-3092;6;203;253;Indian Ocean #24;x
-3093;7;223;253;Indian Ocean #25;x
-3094;8;253;253;Indian Ocean #26;x
-3095;9;203;203;Indian Ocean #27;x
-3096;10;203;253;Indian Ocean #28;x
-3097;11;223;253;Indian Ocean #29;x
-3098;12;253;253;Indian Ocean #30;x
-3099;13;203;203;Indian Ocean #31;x
-3100;14;203;253;Indian Ocean #32;x
-3101;15;223;253;Lake Tchad;x
+3090;49;215;88;x;Tapaktuan 2;x
+3091;53;185;20;x;Medan 2;x
+3092;130;43;38;x;Banda Aceh 2;x
+3093;189;106;150;x;Palakpinang 2;x
+3094;36;105;171;x;Lilongwe 2;x
+3095;24;136;251;x;Lampung 2;x
+3096;189;246;188;x;Tanjungpinang 2;x
+3097;142;48;91;x;Siak 2;x
+3098;161;45;157;x;Inderagiri 2;x
+3099;102;25;166;x;Zomba 2;x
+3100;111;67;144;x;Palembang 2;x
+3101;96;32;224;x;Jambi 2;x
 3102;16;253;253;Lake Victoria;x
 3103;17;203;203;Lake Tangayika;x
 3104;18;203;253;Lake Malawi;x
-3105;19;223;253;Indian Ocean #33;x
+3105;145;112;42;x;Sandakan 2;x
 3106;20;253;253;Lake Balchasj;x
-3107;21;203;203;Lake Bajkal;x
+3107;239;50;70;x;Api 2;x
 3108;22;203;253;Lake Dongting;x
-3109;23;223;253;Lake Titicaca;x
+3109;77;219;95;x;Bintulu 2;x
 3110;24;253;253;Lake Nicaragua;x
 3111;25;203;203;Northern Pacific #10;x
 3112;26;203;253;Lake Ontario;x
@@ -3117,17 +3117,17 @@ province;red;green;blue;x;x
 3116;30;203;253;Lake Superior;x
 3117;31;223;253;Lake Nipigon;x
 3118;32;253;253;Lake Winnipeg;x
-3119;33;203;203;Western Pacific #1;x
-3120;34;203;253;Western Pacific #2;x
-3121;35;223;253;Western Pacific #3;x
-3122;36;253;253;Western Pacific #4;x
-3123;37;203;203;Western Pacific #5;x
-3124;38;203;253;Western Pacific #6;x
-3125;39;223;253;Western Pacific #7;x
-3126;40;253;253;Western Pacific #8;x
-3127;41;203;203;Western Pacific #9;x
-3128;42;203;253;Western Pacific #10;x
-3129;43;223;253;Western Pacific #11;x
+3119;210;212;206;x;Kuching 2;x
+3120;107;188;3;x;Brunei 2;x
+3121;56;75;152;Napalkovo;x
+3122;188;234;160;Nyda 2;x
+3123;183;205;201;Nizhnevartovsk 2;x
+3124;97;121;228;Bakchar 2;x
+3125;69;125;91;Omsk 2;x
+3126;46;132;24;Kokshetau 2;x
+3127;140;201;81;Zhambyl 2;x
+3128;164;167;151;Qaratal 2;x
+3129;24;146;44;Alma Ata 2;x
 3130;44;253;253;Northern Pacific #1;x
 3131;45;203;203;Northern Pacific #2;x
 3132;46;203;253;Northern Pacific #3;x
@@ -3154,9 +3154,9 @@ province;red;green;blue;x;x
 3153;67;223;253;Central Pacific #13;x
 3154;68;253;253;Eastern Pacific #1;x
 3155;69;203;203;Eastern Pacific #2;x
-3156;70;203;253;Eastern Pacific #3;x
-3157;71;223;253;Eastern Pacific #4;x
-3158;72;253;253;Eastern Pacific #5;x
+3156;58;200;123;x;Milange 2;x
+3157;208;48;147;Naryn 2;x
+3158;195;91;82;Kashgar 2;x
 3159;73;203;203;Eastern Pacific #6;x
 3160;74;203;253;Eastern Pacific #7;x
 3161;75;223;253;Eastern Pacific #8;x
@@ -3164,12 +3164,12 @@ province;red;green;blue;x;x
 3163;77;203;203;Eastern Pacific #10;x
 3164;78;203;253;Eastern Pacific #11;x
 3165;79;223;253;Eastern Pacific #12;x
-3166;80;253;253;Eastern Pacific #13;x
+3166;207;66;80;Gilgit 2;x
 3167;81;203;203;Eastern Pacific #14;x
 3168;82;203;253;Eastern Pacific #15;x
 3169;83;223;253;Eastern Pacific #16;x
 3170;84;223;253;Eastern Pacific #16;x
-3171;85;203;203;Southern Pacifc #1;x
+3171;208;17;224;x;Zouar 2;x
 3172;86;203;253;Southern Pacific #2;x
 3173;87;223;253;Southern Pacific #3;x
 3174;88;253;253;Southern Pacific #4;x
@@ -3186,23 +3186,23 @@ province;red;green;blue;x;x
 3185;99;223;253;Southern Pacific #15;x
 3186;100;253;253;Southern Pacific #16;x
 3187;101;203;203;Southern Pacific #17;x
-3188;102;203;253;Southern Pacific #18;x
-3189;103;223;253;Southern Pacific #19;x
-3190;104;203;203;Southern Pacific #20;x
-3191;11;224;254;Southern Pacific #21;x
-3192;14;224;254;Southern Pacific #22;x
-3193;107;223;253;Southern Pacific #23;x
-3194;108;253;253;Southern Pacific #24;x
-3195;109;203;203;Southern Pacific #25;x
-3196;110;203;253;Southern Pacific #26;x
-3197;10;254;224;Southern Pacific #27;x
-3198;112;253;253;Southern Pacific #28;x
-3199;113;203;203;Southern Pacific #29;x
-3200;114;203;253;Western Atlantic #7;x
-3201;115;223;253;Western Atlantic #8;x
-3202;116;203;203;Western Atlantic #9;x
-3203;117;203;253;Western Atlantic #10;x
-3204;118;223;253;Western Atlantic #11;x
+3188;102;13;237;x;Lleida 2;x
+3189;44;27;161;x;Ebro River 2;x
+3190;23;35;168;x;Rio Grande River 2;x
+3191;48;60;175;x;StLawrence River 2;x
+3192;39;23;166;x;Mississippi River System 2;x
+3193;29;33;150;x;Amnok and Duman River 2;x
+3194;62;213;43;x;Nampula 2;x
+3195;40;216;185;x;Ibo 2;x
+3196;192;201;5;x;Shangzhou 2;x
+3197;7;214;145;x;Angoche 2;x
+3198;150;219;181;x;Mocambique 2;x
+3199;55;174;209;x;Quelimane 2;x
+3200;107;199;52;x;Mossurize 2;x
+3201;153;231;137;x;Sofala 2;x
+3202;217;54;123;x;Zombo 2;x
+3203;41;216;146;x;Songo 2;x
+3204;165;54;199;x;Tete 2;x
 3205;119;253;253;Central Atlantic #9;x
 3206;120;203;203;Central Atlantic #10;x
 3207;121;203;253;Central Atlantic #11;x
@@ -3210,18 +3210,18 @@ province;red;green;blue;x;x
 3209;123;253;253;Central Atlantic #13;x
 3210;124;203;203;Central Atlantic #14;x
 3211;125;203;253;Central Atlantic #15;x
-3212;2;204;254;Indian Ocean #37;x
-3213;127;203;253;Indian Ocean #34;x
-3214;0;253;254;Indian Ocean #35;x
-3215;1;254;224;Indian Ocean #36;x
-3216;13;254;224;Southern Pacific #30;x
-3217;3;204;254;Southern Pacific #31;x
-3218;4;224;254;Southern Pacific #32;x
-3219;12;254;254;Southern Pacific #33;x
-3220;28;214;224;Southern Pacific #34;x
-3221;7;254;224;Southern Pacific #35;x
-3222;8;224;254;Southern Pacific #36;x
-3223;9;224;224;Southern Pacific #37;x
+3212;61;56;207;x;Sena 2;x
+3213;198;116;53;x;Massekisse 2;x
+3214;198;93;13;x;Inhambane 2;x
+3215;48;67;210;x;Chaimate 2;x
+3216;49;133;213;x;Maputo 2;x
+3217;230;25;186;x;Zanzibar 2;x
+3218;225;164;45;x;Arusha 2;x
+3219;30;87;49;x;Ujiji 2;x
+3220;221;33;41;x;Morogoro 2;x
+3221;106;31;141;x;Mwanza 2;x
+3222;119;88;102;x;Tabora 2;x
+3223;233;167;175;x;Iringa 2;x
 3224;26;254;254;Lake Tana;x
 3225;27;214;254;Great Salt Lake;x
 3226;15;204;254;Indian Ocean #38;x
@@ -3238,18 +3238,18 @@ province;red;green;blue;x;x
 3237;29;215;204;Northern Atlantic #2;x
 3238;30;204;254;Lake Mweru;x
 3239;31;254;204;Lake Champlain;x
-3240;32;224;204;Lake Poopo;x
-3241;32;204;224;Arctic Ocean;x
+3240;58;128;61;x;Masasi 2;x
+3241;24;225;43;x;Songea 2;x
 3242;126;233;253;Northern Atlantic #3;x
-3243;111;223;253;Southern Pacific #38;x
-3244;5;204;254;Western Pacific #13;x
-3245;106;203;253;Southern Pacific #39;x
+3243;156;88;44;x;Lindi 2;x
+3244;89;157;177;x;Kilwa 2;x
+3245;220;209;40;x;Tanga 2;x
 3246;49;150;138;Jan Mayen;x
 3247;52;14;236;West Hawaii;x
-3248;53;14;240;West Magellan Strait;x 
+3248;88;23;183;x;Dar Es Salaam 2;x
 3249;222;29;42;Guangzhouwan;x
 3250;15;185;6;Ceuta;x
-3251;103;130;176;Trankebar;x
+3251;71;148;223;x;Usumbura 2;x
 3252;104;18;91;Vaduz;x
 3253;183;210;36;Diu;x
 3254;123;55;26;Bandung;x
@@ -3288,14 +3288,14 @@ province;red;green;blue;x;x
 3287;43;27;166;x;Mississippi River System;x
 3288;39;54;173;x;StLawrence River;x
 3289;19;38;158;x;Rio Grande River;x
-3290;18;58;164;x;Amazon River;x
-3291;38;14;161;x;Orinoco River;x;
-3292;28;126;165;x;Uruguay River;x;
-3293;72;30;168;x;Paraguay River System;x;
+3290;132;223;90;x;Kigali 2;x
+3291;149;150;94;x;Voi 2;x
+3292;157;107;93;x;Garissa 2;x
+3293;166;151;19;x;Wajir 2;x
 3294;51;30;167;x;Ebro River;x
 3295;93;16;240;x;Lleida;x
-3296;100;17;170;x;Congo River;x
-3297;30;30;146;x;Niger River;x
+3296;166;32;139;x;Lamu 2;x
+3297;29;157;152;x;Mombasa 2;x
 3298;203;229;157;x;Sitka 2;x
 3299;213;169;146;x;Yakutat 2;x
 3300;160;239;148;x;Kenai 2;x
@@ -4930,703 +4930,3 @@ province;red;green;blue;x;x
 4929;23;166;12;x;Lodwar 2;x
 4930;6;98;40;x;Nakuru 2;x
 4931;222;32;10;x;Kisumu 2;x
-4932;29;157;152;x;Mombasa 2;x
-4933;166;32;139;x;Lamu 2;x
-4934;166;151;19;x;Wajir 2;x
-4935;157;107;93;x;Garissa 2;x
-4936;149;150;94;x;Voi 2;x
-4937;132;223;90;x;Kigali 2;x
-4938;71;148;223;x;Usumbura 2;x
-4939;88;23;183;x;Dar Es Salaam 2;x
-4940;220;209;40;x;Tanga 2;x
-4941;89;157;177;x;Kilwa 2;x
-4942;156;88;44;x;Lindi 2;x
-4943;24;225;43;x;Songea 2;x
-4944;58;128;61;x;Masasi 2;x
-4945;233;167;175;x;Iringa 2;x
-4946;119;88;102;x;Tabora 2;x
-4947;106;31;141;x;Mwanza 2;x
-4948;221;33;41;x;Morogoro 2;x
-4949;30;87;49;x;Ujiji 2;x
-4950;225;164;45;x;Arusha 2;x
-4951;230;25;186;x;Zanzibar 2;x
-4952;49;133;213;x;Maputo 2;x
-4953;48;67;210;x;Chaimate 2;x
-4954;198;93;13;x;Inhambane 2;x
-4955;198;116;53;x;Massekisse 2;x
-4956;61;56;207;x;Sena 2;x
-4957;165;54;199;x;Tete 2;x
-4958;41;216;146;x;Songo 2;x
-4959;217;54;123;x;Zombo 2;x
-4960;153;231;137;x;Sofala 2;x
-4961;107;199;52;x;Mossurize 2;x
-4962;55;174;209;x;Quelimane 2;x
-4963;150;219;181;x;Mocambique 2;x
-4964;7;214;145;x;Angoche 2;x
-4965;192;201;5;x;Shangzhou 2;x
-4966;40;216;185;x;Ibo 2;x
-4967;62;213;43;x;Nampula 2;x
-4968;58;200;123;x;Milange 2;x
-4969;102;25;166;x;Zomba 2;x
-4970;36;105;171;x;Lilongwe 2;x
-4971;153;76;164;x;Harare 2;x
-4972;198;190;47;x;Gweru 2;x
-4973;95;163;26;x;Mutare 2;x
-4974;26;99;151;x;Bulawayo 2;x
-4975;145;159;18;x;Hwange 2;x
-4976;153;38;8;x;Masvingo 2;x
-4977;123;191;208;x;Gaborone 2;x
-4978;181;58;208;x;Serowe 2;x
-4979;241;199;212;x;Nokaneng 2;x
-4980;144;71;98;x;Tsabong 2;x
-4981;105;0;218;x;Linyati 2;x
-4982;49;191;218;x;Otjinene 2;x
-4983;140;108;127;x;Cape Town 2;x
-4984;166;104;70;x;Worcester 2;x
-4985;40;87;82;x;Swettenham 2;x
-4986;57;217;77;x;Mossel Bay 2;x
-4987;174;219;79;x;Beaufort 2;x
-4988;117;196;77;x;Calvinia 2;x
-4989;235;62;204;x;Kimberley 2;x
-4990;69;202;248;x;Dikathong 2;x
-4991;41;89;198;x;Port Elizabeth 2;x
-4992;170;100;201;x;Graaf Reinet 2;x
-4993;178;232;212;x;Bisho 2;x
-4994;49;233;214;x;Mathele 2;x
-4995;110;89;79;x;Umtata 2;x
-4996;212;204;211;x;Bloemfontein 2;x
-4997;93;104;228;x;Winburg 2;x
-4998;191;182;175;x;Philippolis 2;x
-4999;230;101;71;x;Thaba Bosiu 2;x
-5000;137;36;154;x;Pretoria 2;x
-5001;206;40;149;x;Johannesburg 2;x
-5002;212;153;21;x;Klerksdorp 2;x
-5003;118;96;14;x;Mosega 2;x
-5004;199;38;13;x;Lydenburg 2;x
-5005;80;152;10;x;Thohoyandu 2;x
-5006;14;169;150;x;Durban 2;x
-5007;123;98;99;x;Ladysmith 2;x
-5008;56;199;118;x;Ulundi 2;x
-5009;134;169;152;x;Mbabane 2;x
-5010;94;110;218;x;Comoros 2;x
-5011;231;104;227;x;Mayotte 2;x
-5012;87;229;173;x;Seychelles 2;x
-5013;54;93;27;x;Madeira 2;x
-5014;37;232;7;x;Canary Islands 2;x
-5015;219;80;199;x;Hermosillo 2;x
-5016;36;88;60;x;Loreto 2;x
-5017;37;178;154;x;Rosarito 2;x
-5018;102;198;201;x;Nogales 2;x
-5019;227;214;197;x;Guaymas 2;x
-5020;5;45;121;x;Chihuahua 2;x
-5021;126;49;125;x;Paso del Norte 2;x
-5022;119;169;10;x;Delicias 2;x
-5023;106;86;188;x;Parral 2;x
-5024;170;125;39;x;Monterrey 2;x
-5025;0;184;0;x;Morelos 2;x
-5026;73;158;81;x;Reynosa 2;x
-5027;121;40;194;x;Matamoros 2;x
-5028;71;245;134;x;Ciudad Victoria 2;x
-5029;188;42;0;x;Saltillo 2;x
-5030;126;183;128;x;Monclova 2;x
-5031;56;57;119;x;Durango 2;x
-5032;6;183;129;x;Santa Maria del Oro 2;x
-5033;183;182;0;x;Torreon 2;x
-5034;187;186;119;x;Mazatlan 2;x
-5035;0;107;5;x;Culiacan 2;x
-5036;157;131;32;x;Zacatecas 2;x
-5037;89;58;138;x;San Luis Potosi 2;x
-5038;81;180;129;x;Aguascalientes 2;x
-5039;82;181;2;x;Tepic 2;x
-5040;68;116;137;x;Veracruz 2;x
-5041;216;233;131;x;Tampico 2;x
-5042;143;44;187;x;Mintatitlan 2;x
-5043;19;170;184;x;Villahermosa 2;x
-5044;13;117;7;x;Guadalajara 2;x
-5045;206;184;120;x;Guanajuato 2;x
-5046;139;168;122;x;Puerto Vallarta 2;x
-5047;152;102;0;x;Colima 2;x
-5048;6;249;0;x;Morelia 2;x
-5049;2;233;177;x;Los Alaniles 2;x
-5050;90;73;83;x;Mexico City 2;x
-5051;201;51;118;x;Queretaro 2;x
-5052;145;46;73;x;Toluca 2;x
-5053;16;183;121;x;Tulacingo 2;x
-5054;8;182;65;x;Puebla 2;x
-5055;139;173;201;x;Oaxaca 2;x
-5056;134;172;65;x;Collataro 2;x
-5057;192;202;110;x;Acapuilco 2;x
-5058;216;72;54;x;Chilpancingo 2;x
-5059;200;42;58;x;Tuxtla 2;x
-5060;15;47;187;x;Tapachula 2;x
-5061;82;52;201;x;Merida 2;x
-5062;214;138;184;x;Campeche 2;x
-5063;60;168;0;x;Bacalar 2;x
-5064;215;207;221;x;Guatemala 2;x
-5065;217;39;197;x;Quetzaltenango 2;x
-5066;85;182;55;x;Puerto Barrios 2;x
-5067;80;169;183;x;Sayaxche 2;x
-5068;211;186;71;x;Belize 2;x
-5069;169;210;195;x;San Salvador 2;x
-5070;26;103;74;x;San Miguel 2;x
-5071;137;232;66;x;Comayagua 2;x
-5072;143;103;63;x;San Pedro Sula 2;x
-5073;16;232;70;x;La Ceiba 2;x
-5074;147;121;136;x;Puerto Lempira 2;x
-5075;137;117;198;x;Managua 2;x
-5076;22;244;187;x;Rivas 2;x
-5077;21;113;192;x;León 2;x
-5078;9;114;134;x;Bluefields 2;x
-5079;6;248;131;x;San Jose 2;x
-5080;216;127;105;x;Liberia 2;x
-5081;245;149;214;x;Limon 2;x
-5082;146;137;23;x;Panama City 2;x
-5083;137;197;20;x;David 2;x
-5084;56;168;122;x;Penonome 2;x
-5085;170;86;135;x;Sainshand 2;x
-5086;242;233;203;x;Havana 2;x
-5087;85;146;156;x;Jagua 2;x
-5088;178;55;0;x;Camaguey 2;x
-5089;57;174;4;x;Santiago de Cuba 2;x
-5090;194;204;102;x;Port Au Prince 2;x
-5091;50;121;120;x;Santo Domingo 2;x
-5092;186;177;0;x;Cap Haitien 2;x
-5093;131;117;142;x;La Vega 2;x
-5094;115;119;194;x;Jamaica 2;x
-5095;21;128;21;x;Cayman Islands 2;x
-5096;118;200;111;x;Bahamas 2;x
-5097;114;102;164;x;Turks And Caicos 2;x
-5098;128;7;211;x;Nanjing 2;x
-5099;178;117;133;x;Puerto Rico 2;x
-5100;51;230;134;x;Saint Thomas 2;x
-5101;141;43;75;x;Antigua 2;x
-5102;51;82;136;x;Montserrat 2;x
-5103;90;96;101;x;Tortola 2;x
-5104;136;52;124;x;Saint Kitts 2;x
-5105;152;74;212;x;Martinique 2;x
-5106;58;88;107;x;Barbados 2;x
-5107;43;139;99;x;Guadeloupe 2;x
-5108;80;162;202;x;Saint Lucia 2;x
-5109;106;238;0;x;Dominica 2;x
-5110;247;247;8;x;Grenada 2;x
-5111;170;41;134;x;Curacao 2;x
-5112;99;107;78;x;Aruba 2;x
-5113;244;183;107;x;Saint Martin 2;x
-5114;203;148;184;x;Tobago 2;x
-5115;58;113;92;x;Saint Vincent 2;x
-5116;121;194;115;x;Palau 2;x
-5117;46;105;153;x;Targu Mures 2;x
-5118;17;233;35;x;Novi Sad 2;x
-5119;121;36;123;x;Augusta 2;x
-5120;129;115;72;x;Asheville 2;x
-5121;8;59;233;x;Esbjerg 2;x
-5122;106;72;200;x;De Aar 2;x
-5123;232;16;24;x;Suhaj 2;x
-5124;13;64;160;x;Darmstadt 2;x
-5125;198;121;25;x;Siegburg 2;x
-5126;154;85;102;x;Tainan 2;x
-5127;128;111;87;x;Safi 2;x
-5128;183;174;165;x;Salima 2;x
-5129;210;204;64;x;Cebu 2;x
-5130;23;136;212;x;Gaeta 2;x
-5131;19;195;223;x;Lugano 2;x
-5132;235;247;197;x;Niksic 2;x
-5133;186;194;24;x;Beauvais 2;x
-5134;209;173;218;x;Nan 2;x
-5135;117;169;186;x;Mboul 2;x
-5136;176;229;176;x;Mochudi 2;x
-5137;166;39;139;x;Pljevlja 2;x
-5138;226;190;122;x;Stara Ladoga 2;x
-5139;157;87;172;x;Mataka 2;x
-5140;150;157;229;x;Kotor 2;x
-5141;140;102;147;x;Cetinje 2;x
-5142;134;93;233;x;Bielsko 2;x
-5143;179;0;29;x;Matan as Sarah 2;x
-5144;17;14;150;x;Al-Ahsa 2;x
-5145;41;5;28;x;Kola 2;x
-5146;86;22;141;x;Onega 2;x
-5147;126;9;30;x;Kanin 2;x
-5148;43;33;143;x;Sisimiut 2;x
-5149;97;30;26;x;Ungava 2;x
-5150;145;35;154;x;Fort George 2;x
-5151;182;40;30;x;Pickle 2;x
-5152;19;35;146;x;Nunavut 2;x
-5153;88;40;148;x;Fort Resolution 2;x
-5154;133;53;24;x;Fort Vermilion 2;x
-5155;182;53;156;x;Fort Liard 2;x
-5156;52;60;151;x;Fort Yukon 2;x
-5157;134;96;5;x;Khatgal 2;x
-5158;40;161;184;x;Araouane 2;x
-5159;94;179;73;x;Oral 2;x
-5160;130;178;197;x;Turgay 2;x
-5161;164;170;72;x;Zhambyl 2;x
-5162;39;183;63;x;Panajevsk 2;x
-5163;90;47;146;x;Port Hope Simpson 2;x
-5164;127;49;5;x;Port Harrison 2;x
-5165;65;90;72;x;Fort Chimo 2;x
-5166;177;62;129;x;Attawapiskat 2;x
-5167;0;60;9;x;Beatton River 2;x
-5168;36;71;145;x;Fairbanks 2;x
-5169;80;69;16;x;Yukon 2;x
-5170;129;78;138;x;Isortoq 2;x
-5171;35;77;4;x;Kariba 2;x
-5172;94;72;139;x;Aasiaat 2;x
-5173;165;210;17;x;Bulgan 2;x
-5174;159;34;148;x;Nadym 2;x
-5175;46;50;147;x;Aksarka 2;x
-5176;83;40;26;x;Njagan 2;x
-5177;118;54;145;x;Isim 2;x
-5178;160;61;22;x;Amderma 2;x
-5179;116;65;225;x;Inta 2;x
-5180;159;82;101;x;Vojvoz 2;x
-5181;4;75;233;x;Gornopravdinsk 2;x
-5182;124;41;3;x;Izma 2;x
-5183;8;124;192;x;Usogorsk 2;x
-5184;0;75;129;x;Aralsk 2;x
-5185;1;194;205;x;Vänern 2;x
-5186;0;195;240;x;Vättern 2;x
-5187;0;219;242;x;Gulf of Bothnia 2;x
-5188;0;253;248;x;Ålands Hav 2;x
-5189;8;209;190;x;Gulf of Finland 2;x
-5190;12;192;255;x;Western Baltic Sea 2;x
-5191;15;229;242;x;Gulf of Riga 2;x
-5192;12;242;249;x;Southern Baltic Sea 2;x
-5193;4;191;205;x;Öresund 2;x
-5194;15;196;242;x;Kattegat 2;x
-5195;15;216;241;x;Peipsi Järv 2;x
-5196;7;248;255;x;Ladoga 2;x
-5197;6;208;206;x;Onega 2;x
-5198;9;198;247;x;White Sea 2;x
-5199;18;220;247;x;Lofoten Sea 2;x
-5200;7;255;240;x;Northern Norwegian Sea 2;x
-5201;8;201;203;x;Southern Norwegian Sea 2;x
-5202;18;200;253;x;Skagerrack 2;x
-5203;21;228;246;x;Helgoland Bight 2;x
-5204;12;242;255;x;Coast of Holland 2;x
-5205;23;194;207;x;Dogger Bank 2;x
-5206;31;208;243;x;Straits of Dover 2;x
-5207;18;218;243;x;The Channel 2;x
-5208;29;255;244;x;Lands End 2;x
-5209;33;192;207;x;Coast of Britanny 2;x
-5210;21;202;247;x;Quiberon Bay 2;x
-5211;31;228;249;x;Cote D'Argent 2;x
-5212;23;241;254;x;Bay of Biscay 2;x
-5213;33;207;195;x;Cantabrian Sea 2;x
-5214;20;207;245;x;Tyne 2;x
-5215;36;228;246;x;Firth of Forth 2;x
-5216;34;246;243;x;The North Sea 2;x
-5217;27;200;192;x;Moray Firth 2;x
-5218;32;197;255;x;North Channel 2;x
-5219;36;226;254;x;Irish Sea 2;x
-5220;32;245;255;x;St. George's Channel 2;x
-5221;46;210;192;x;Donegal Bay 2;x
-5222;36;201;253;x;Dingle Bay 2;x
-5223;37;215;255;x;Celtic Sea 2;x
-5224;47;250;244;x;Western Approaches 2;x
-5225;36;195;204;x;Finisterre Bay 2;x
-5226;43;198;240;x;Lusitanian Sea 2;x
-5227;41;227;255;x;Gulf of Cadiz 2;x
-5228;48;247;255;x;Straits of Gibraltar 2;x
-5229;46;201;206;x;Gulf of Almeira 2;x
-5230;39;207;255;x;Gulf of Valencia 2;x
-5231;51;224;254;x;Gulf of Lion 2;x
-5232;46;241;252;x;Cote D'Azur 2;x
-5233;50;193;202;x;Ligurian Sea 2;x
-5234;56;192;253;x;Gulf of Mallocra 2;x
-5235;59;211;254;x;Western Mediterranean 2;x
-5236;43;242;255;x;Barbary Coast 2;x
-5237;45;199;192;x;Cape Bon 2;x
-5238;46;193;250;x;Tyrrenean Sea 2;x
-5239;57;212;242;x;Bay of Naples 2;x
-5240;53;248;244;x;Gulf of Gabes 2;x
-5241;53;204;203;x;Malta Channel 2;x
-5242;65;204;249;x;Straits of Messina 2;x
-5243;62;230;252;x;Gulf of Venice 2;x
-5244;62;251;240;x;Adriatic Sea 2;x
-5245;67;205;200;x;Straits of Otranto 2;x
-5246;72;194;253;x;Gulf of Taranto 2;x
-5247;55;211;252;x;Ionian Sea 2;x
-5248;69;255;241;x;Gulf of Sirte 2;x
-5249;70;203;204;x;Gulf of Tobruk 2;x
-5250;65;206;255;x;Bay of Alexandrian 2;x
-5251;58;210;255;x;Palestinian Coast 2;x
-5252;67;240;246;x;Gulf of Cyprus 2;x
-5253;70;209;198;x;Sea of Crete 2;x
-5254;69;192;242;x;Aegean Sea 2;x
-5255;73;220;242;x;Sea of Marmara 2;x
-5256;73;241;247;x;Gulf of Varna 2;x
-5257;77;201;208;x;Gulf of Odessa 2;x
-5258;81;199;255;x;Sea of Azov 2;x
-5259;81;229;255;x;Eastern Black Sea 2;x
-5260;81;255;255;x;Lake Balaton 2;x
-5261;75;194;209;x;Caspian Sea 2;x
-5262;79;195;249;x;Aral Sea 2;x
-5263;74;230;254;x;Gulf of Suez 2;x
-5264;84;255;255;x;Red Sea 2;x
-5265;76;193;196;x;Straits of Obokk 2;x
-5266;78;190;249;x;Bal el Mandeb 2;x
-5267;74;230;246;x;Coast of Mascate 2;x
-5268;77;241;246;x;Mascate Coast 2;x
-5269;75;201;206;x;Straits of Hormuz 2;x
-5270;83;208;248;x;Persian Gulf 2;x
-5271;82;197;247;x;Coast of Malabar 2;x
-5272;99;190;246;x;Straits of Lombok 2;x
-5273;105;225;242;x;Timor Sea 2;x
-5274;110;221;248;x;Mekong Delta 2;x
-5275;120;248;255;x;Gulf of Siam 2;x
-5276;125;192;204;x;Cam Rah Bay 2;x
-5277;124;199;255;x;South China Sea 2;x
-5278;113;215;242;x;Coast of Brunei 2;x
-5279;130;240;247;x;Coast of Annam 2;x
-5280;121;195;210;x;Gulf of Tonkin 2;x
-5281;115;192;255;x;Guanghou Bay 2;x
-5282;114;230;246;x;Taiwan Strait 2;x
-5283;130;250;246;x;Yang Tse Delta 2;x
-5284;117;193;207;x;Yellow Sea 2;x
-5285;133;200;255;x;Korea Bay 2;x
-5286;131;224;253;x;South Korean Sea 2;x
-5287;0;255;242;x;North Korean Sea 2;x
-5288;8;222;255;x;Sea of Japan 2;x
-5289;2;253;255;x;Amakusa Sea 2;x
-5290;4;211;196;x;Setto Inland Sea 2;x
-5291;25;214;255;x;Ryukyu Islands 2;x
-5292;26;241;251;x;Luzon Strait 2;x
-5293;9;210;211;x;Paracel Islands 2;x
-5294;12;202;249;x;Manila Bay 2;x
-5295;11;222;241;x;Coast of Luzon 2;x
-5296;23;243;255;x;Gulf of Leyte 2;x
-5297;29;198;197;x;Sulu Sea 2;x
-5298;15;206;204;x;Philipine Sea 2;x
-5299;39;204;248;x;Torres Strait 2;x
-5300;37;210;211;x;Gulf of Carpentaria 2;x
-5301;66;192;243;x;Micronesia Sea 2;x
-5302;67;213;254;x;Yap Islands 2;x
-5303;68;248;255;x;Mariana Islands 2;x
-5304;52;208;207;x;Tinian Sea 2;x
-5305;66;192;255;x;Iwo Jima Sea 2;x
-5306;78;199;205;x;Horn of Africa 2;x
-5307;77;199;255;x;Coast of Pepper 2;x
-5308;67;220;243;x;Zanzibar Strait 2;x
-5309;76;255;255;x;Mozambique Channel 2;x
-5310;80;196;206;x;Diego Suarez Bay 2;x
-5311;67;196;255;x;Western Arabian Sea 2;x
-5312;82;216;245;x;Eastern Arabian Sea 2;x
-5313;84;254;255;x;The Seychelles 2;x
-5314;70;200;200;x;Coast of Tamatave 2;x
-5315;79;223;244;x;Gulf of Zambeze 2;x
-5316;85;248;255;x;Coast of Natal 2;x
-5317;80;211;200;x;Coast of Transkei 2;x
-5318;87;193;241;x;Coast of Ciskei 2;x
-5319;83;219;255;x;Cape of Good Hope 2;x
-5320;89;245;255;x;Coast of Namibia 2;x
-5321;92;211;255;x;Coast of Gamvia 2;x
-5322;90;241;255;x;Coast of Guinea 2;x
-5323;101;210;201;x;Maueretanian Coast 2;x
-5324;102;206;244;x;Canarian Sea 2;x
-5325;105;217;241;x;Coast of Morocco 2;x
-5326;105;245;255;x;Jan Mayen Sea 2;x
-5327;89;211;195;x;Spitzberg Sea 2;x
-5328;102;211;255;x;Icelandic Sea 2;x
-5329;97;216;241;x;Shetland Straits 2;x
-5330;104;255;246;x;Coast of Iceland 2;x
-5331;106;255;242;x;Coast of Iceland 3;x
-5332;103;194;196;x;Northeastern Atlantic 2;x
-5333;103;194;247;x;Rockall 2;x
-5334;95;214;244;x;Denmark Strait 2;x
-5335;113;230;251;x;Denmark Strait 3;x
-5336;101;255;252;x;Eastern Coast of Greenland 2;x
-5337;96;194;202;x;Western Coast of Greenland 2;x
-5338;114;204;255;x;Labrador Strait 2;x
-5339;114;221;255;x;Baffin Bay 2;x
-5340;117;255;255;x;Hudson Straits 2;x
-5341;99;205;193;x;James Bay 2;x
-5342;103;192;254;x;Western Hudson Bay 2;x
-5343;111;214;255;x;Eastern Hudson Bay 2;x
-5344;120;255;255;x;Foxe Bassin 2;x
-5345;109;194;205;x;Gulf of St. Lawrence 2;x
-5346;111;193;255;x;Cabot Strait 2;x
-5347;112;216;254;x;Bay of Fundy 2;x
-5348;123;255;251;x;Strait of Belle Isle 2;x
-5349;126;204;208;x;Fortune Bay 2;x
-5350;117;203;255;x;Notre Dame Bay 2;x
-5351;109;227;252;x;Labrador Sea 2;x
-5352;126;249;248;x;Greenland Sea 2;x
-5353;115;198;198;x;Northern Atlantic 2;x
-5354;117;202;255;x;Masschusetts Bay 2;x
-5355;128;213;243;x;Chesapaeake Bay 2;x
-5356;121;255;241;x;Cape Hatteras 2;x
-5357;131;204;198;x;Coast of Carolina 2;x
-5358;136;209;252;x;Coast of Florida 2;x
-5359;132;211;242;x;Sea of Sargassos 2;x
-5360;0;255;255;x;Florida Straits 2;x
-5361;7;195;206;x;Apalachee Bay 2;x
-5362;2;201;249;x;Mobile Bay 2;x
-5363;8;212;255;x;Galveston Bay 2;x
-5364;10;249;248;x;Tampico Bay 2;x
-5365;0;195;197;x;Yucatan Sea 2;x
-5366;9;197;251;x;Gulf of Mexico 2;x
-5367;0;218;251;x;Yucatan Channel 2;x
-5368;13;254;247;x;Belize Bay 2;x
-5369;8;204;204;x;Moscitos Coast 2;x
-5370;19;201;255;x;Gulf of Darien 2;x
-5371;17;225;255;x;Jamica Channel 2;x
-5372;21;255;248;x;Central Carribean 2;x
-5373;21;205;202;x;Northwestern Carribean 2;x
-5374;23;207;255;x;Venezualan Gulf 2;x
-5375;15;213;249;x;Venezuelan Sea 2;x
-5376;19;246;255;x;Eastern Carribean 2;x
-5377;25;193;196;x;Windward Islands 2;x
-5378;12;201;250;x;Lesser Antilles 2;x
-5379;17;220;255;x;Turks & Caicos Sea 2;x
-5380;30;247;243;x;Coast of Cuba 2;x
-5381;25;195;209;x;Coast of Hispaniola 2;x
-5382;46;214;244;x;Gulf of Panama 2;x
-5383;34;254;255;x;Bay of Costa Rica 2;x
-5384;48;202;203;x;Acapulco Bay 2;x
-5385;45;206;249;x;Manzazilla Bay 2;x
-5386;45;220;255;x;Mazatlan Bay 2;x
-5387;45;255;248;x;Gulf of California 2;x
-5388;39;195;197;x;Coast of Baja 2;x
-5389;51;207;254;x;Coast of California 2;x
-5390;60;223;255;x;Santa Catalina Islands 2;x
-5391;52;250;255;x;Coast of Oregon 2;x
-5392;54;255;243;x;Coast of Oregon 3;x
-5393;44;201;200;x;Coast of Columbia 2;x
-5394;51;201;197;x;Coast of Columbia 3;x
-5395;46;211;248;x;Hecate Strait 2;x
-5396;52;220;251;x;Gulf of Alaska 2;x
-5397;46;250;251;x;Coast of Alaska 2;x
-5398;66;194;197;x;Kuskowim Bay 2;x
-5399;56;205;246;x;Hatton Bank 2;x
-5400;54;244;255;x;Western Gibbs Fracture 2;x
-5401;52;199;202;x;Iberian Shelf 2;x
-5402;64;192;255;x;Sea of Azores 2;x
-5403;62;252;243;x;New England Seamounts 2;x
-5404;56;206;206;x;Sable Island Bank 2;x
-5405;69;208;245;x;Blake Plataeu 2;x
-5406;66;219;251;x;West Bermuda Sea 2;x
-5407;73;253;244;x;East Bermuda Sea 2;x
-5408;72;209;196;x;Some Funny Seaname 2;x
-5409;73;197;255;x;Northern Guiana Basin 2;x
-5410;75;224;251;x;Guiana Basin 2;x
-5411;63;211;200;x;Canary Approach 2;x
-5412;82;206;243;x;Cap Verde Approach 2;x
-5413;74;225;249;x;Central Atlantic #1 2;x
-5414;87;197;194;x;Central Atlantic #3 2;x
-5415;82;198;245;x;Central Atlantic #4 2;x
-5416;97;228;246;x;Eastern Atlantic #1 2;x
-5417;100;194;204;x;Cape of Storms 2;x
-5418;105;211;253;x;Coast of Maldives 2;x
-5419;113;218;255;x;Indian Ocean #1 2;x
-5420;112;193;194;x;Indian Ocean #3 2;x
-5421;114;210;255;x;Indian Ocean #4 2;x
-5422;114;245;242;x;Indian Ocean #10 2;x
-5423;125;192;205;x;Indian Ocean #11 2;x
-5424;124;201;242;x;Indian Ocean #12 2;x
-5425;129;222;242;x;Indian Ocean #13 2;x
-5426;116;255;254;x;Indian Ocean #14 2;x
-5427;117;201;255;x;Indian Ocean #16 2;x
-5428;6;246;252;x;Lake Victoria 2;x
-5429;7;204;205;x;Lake Tangayika 2;x
-5430;27;204;254;x;Lake Malawi 2;x
-5431;27;198;255;x;Lake Dongting 2;x
-5432;24;252;243;x;Lake Nicaragua 2;x
-5433;27;210;255;x;Lake Ontario 2;x
-5434;19;220;247;x;Lake Erie 2;x
-5435;34;246;255;x;Lake Huron 2;x
-5436;23;196;195;x;Lake Michigan 2;x
-5437;34;194;247;x;Lake Superior 2;x
-5438;24;218;249;x;Lake Nipigon 2;x
-5439;34;255;252;x;Lake Winnipeg 2;x
-5440;38;255;255;x;Northern Pacific #1 2;x
-5441;41;217;255;x;Northern Pacific #4 2;x
-5442;54;215;255;x;Northern Pacific #4 3;x
-5443;51;203;207;x;Northern Pacific #6 2;x
-5444;56;208;200;x;Northern Pacific #6 3;x
-5445;44;214;252;x;Northern Pacific #8 2;x
-5446;61;215;255;x;Northern Pacific #8 3;x
-5447;60;218;246;x;Central Pacific #2 2;x
-5448;49;218;246;x;Central Pacific #2 3;x
-5449;67;195;200;x;Central Pacific #8 2;x
-5450;66;203;195;x;Central Pacific #8 3;x
-5451;57;207;255;x;Central Pacific #9 2;x
-5452;63;202;206;x;Central Pacific #11 2;x
-5453;66;200;209;x;Central Pacific #11 3;x
-5454;60;255;243;x;Eastern Pacific #1 2;x
-5455;67;210;199;x;Eastern Pacific #2 2;x
-5456;77;209;245;x;Eastern Pacific #3 2;x
-5457;71;218;245;x;Eastern Pacific #4 2;x
-5458;73;210;255;x;Eastern Pacific #7 2;x
-5459;117;220;247;x;Central Atlantic #12 2;x
-5460;124;255;243;x;Central Atlantic #13 2;x
-5461;127;194;203;x;Central Atlantic #14 2;x
-5462;130;197;253;x;Central Atlantic #15 2;x
-5463;24;245;251;x;Lake Tana 2;x
-5464;32;205;248;x;Great Salt Lake 2;x
-5465;15;212;225;x;Great Slave Lake 2;x
-5466;27;246;233;x;Lake Athabasca 2;x
-5467;13;247;196;x;Reindeer Lake 2;x
-5468;22;221;212;x;Lake Van 2;x
-5469;20;255;210;x;Lake Urmia 2;x
-5470;14;222;219;x;Qinghai Lake 2;x
-5471;15;208;255;x;Lake Poyang 2;x
-5472;22;222;197;x;Lake Rudolf 2;x
-5473;26;216;212;x;Northern Atlantic #2 2;x
-5474;37;200;255;x;Lake Mweru 2;x
-5475;28;249;200;x;Lake Champlain 2;x
-5476;120;237;245;x;Northern Atlantic #3 2;x
-5477;118;228;255;x;Northern Atlantic #3 3;x
-5478;51;156;147;x;Jan Mayen 2;x
-5479;215;24;50;x;Guangzhouwan 2;x
-5480;20;190;15;x;Ceuta 2;x
-5481;113;15;92;x;Vaduz 2;x
-5482;136;84;56;x;Cuneo 2;x
-5483;45;9;249;x;Kampen 2;x
-5484;56;14;255;x;Almere 2;x
-5485;223;145;39;x;Benevento 2;x
-5486;159;129;43;x;Avellino 2;x
-5487;165;139;90;x;Rieta 2;x
-5488;42;46;153;x;Po River 2;x
-5489;16;17;111;x;Danube River 2;x
-5490;40;10;161;x;Rhine River 2;x
-5491;20;23;154;x;Seine River 2;x
-5492;38;38;169;x;Rhone River 2;x
-5493;19;37;148;x;Elbe River 2;x
-5494;11;36;149;x;Vistula River 2;x
-5495;37;13;126;x;Dnieper River 2;x
-5496;47;42;145;x;Daugava River 2;x
-5497;31;26;129;x;Volga River 2;x
-5498;40;40;157;x;Loire River 2;x
-5499;20;21;111;x;Oder River 2;x
-5500;16;107;176;x;Nile River 2;x
-5501;63;196;96;x;Elephantine 2;x
-5502;22;66;181;x;Tigris and Euphrates River 2;x
-5503;20;99;147;x;Mekong River 2;x
-5504;9;94;172;x;Pearl River 2;x
-5505;17;86;168;x;Yangtze River 2;x
-5506;22;72;172;x;Yellow River 2;x
-5507;112;149;42;x;Dornogovi Aimag 2;x
-5508;39;63;190;x;Liao River 2;x
-5509;34;33;115;x;Amur River 2;x
-5510;125;32;174;x;Tanchon 2;x
-5511;29;33;150;x;Amnok and Duman River 2;x
-5512;39;23;166;x;Mississippi River System 2;x
-5513;48;60;175;x;StLawrence River 2;x
-5514;23;35;168;x;Rio Grande River 2;x
-5515;44;27;161;x;Ebro River 2;x
-5516;102;13;237;x;Lleida 2;x
-5517;208;17;224;x;Zouar 2;x
-5518;207;66;80;Gilgit 2;x
-5519;195;91;82;Kashgar 2;x
-5520;208;48;147;Naryn 2;x
-5521;24;146;44;Alma Ata 2;x
-5522;164;167;151;Qaratal 2;x
-5523;140;201;81;Zhambyl 2;x
-5524;46;132;24;Kokshetau 2;x
-5525;69;125;91;Omsk 2;x
-5526;97;121;228;Bakchar 2;x
-5527;183;205;201;Nizhnevartovsk 2;x
-5528;188;234;160;Nyda 2;x
-5529;56;75;152;Napalkovo;x
-5530;107;188;3;x;Brunei 2;x
-5531;210;212;206;x;Kuching 2;x
-5532;77;219;95;x;Bintulu 2;x
-5533;239;50;70;x;Api 2;x
-5534;145;112;42;x;Sandakan 2;x
-5535;96;32;224;x;Jambi 2;x
-5536;111;67;144;x;Palembang 2;x
-5537;161;45;157;x;Inderagiri 2;x
-5538;142;48;91;x;Siak 2;x
-5539;189;246;188;x;Tanjungpinang 2;x
-5540;24;136;251;x;Lampung 2;x
-5541;189;106;150;x;Palakpinang 2;x
-5542;130;43;38;x;Banda Aceh 2;x
-5543;53;185;20;x;Medan 2;x
-5544;49;215;88;x;Tapaktuan 2;x
-5545;83;7;118;x;Padang 2;x
-5546;87;7;248;x;Sibolga 2;x
-5547;131;251;177;x;Bencoolen 2;x
-5548;191;107;1;x;Gunungsitoli 2;x
-5549;2;241;170;x;Batavia 2;x
-5550;223;42;198;x;Bogor 2;x
-5551;149;46;74;x;Cirebon 2;x
-5552;26;168;107;x;Yogyakarta 2;x
-5553;28;227;175;x;Semarang 2;x
-5554;148;47;189;x;Surabaya 2;x
-5555;97;60;246;x;Surakarta 2;x
-5556;135;153;182;x;Probolinggo 2;x
-5557;234;212;85;x;Madura 2;x
-5558;207;11;60;x;Muraleve 2;x
-5559;31;224;128;x;Banjarmasin 2;x
-5560;56;189;206;x;Pasir 2;x
-5561;194;143;172;x;Tarakan 2;x
-5562;48;66;151;x;Pontianak 2;x
-5563;112;133;235;x;Kota Waringin 2;x
-5564;246;34;11;x;Sintang 2;x
-5565;251;43;78;x;Samarinda 2;x
-5566;252;222;214;x;Makassar 2;x
-5567;3;39;248;x;Bone 2;x
-5568;59;90;139;x;Mamuju 2;x
-5569;88;41;99;x;Menado 2;x
-5570;83;4;13;x;Luwuk 2;x
-5571;16;183;114;x;Palu 2;x
-5572;21;100;255;x;Kendari 2;x
-5573;205;236;46;x;Bulon 2;x
-5574;202;3;198;x;Bali 2;x
-5575;183;95;56;x;Flores 2;x
-5576;174;132;195;x;Sumbawa 2;x
-5577;32;124;160;x;Sumba 2;x
-5578;16;4;161;x;Lombok 2;x
-5579;126;84;198;x;Roti 2;x
-5580;157;248;108;x;Alor 2;x
-5581;237;244;141;x;Kaupeng 2;x
-5582;52;94;197;x;Dili 2;x
-5583;170;179;31;x;Ternate 2;x
-5584;143;39;21;x;Jilolo 2;x
-5585;127;43;229;x;Ambon 2;x
-5586;248;86;60;x;Ceram 2;x
-5587;53;42;42;x;Aru 2;x
-5588;74;39;138;x;Biak 2;x
-5589;24;134;179;x;Sorong 2;x
-5590;1;38;1;x;Merah 2;x
-5591;169;127;227;x;New Ireland 2;x
-5592;48;214;156;x;Merauke 2;x
-5593;240;205;218;x;Christmas Island 2;x
-5594;25;68;130;x;Port Moresby 2;x
-5595;193;104;17;x;Kerema 2;x
-5596;203;193;245;x;Lae 2;x
-5597;118;107;47;x;Madang 2;x
-5598;63;236;225;x;Solomon Islands 2;x
-5599;48;7;96;x;New Britain 2;x
-5600;85;46;102;x;Bougainville 2;x
-5601;46;46;147;x;Tongareva 2;x
-5602;175;211;133;x;Natuna 2;x
-5603;229;64;246;x;Bandung 2;x
-5604;106;132;178;x;Nicobar Isles 2;x
-5605;107;84;31;x;Coast of Atjeh 2;x
-5606;18;165;118;x;Coast of Sumatra 2;x
-5607;191;50;161;x;Christmas Island 2;x
-5608;160;147;52;x;Coast of Java 2;x
-5609;192;35;136;x;Coast of Surabaya 2;x
-5610;229;60;85;x;The Moluccas 2;x
-5611;146;75;33;x;Java Sea 2;x
-5612;138;131;178;x;Straits of Makassar 2;x
-5613;198;172;229;x;Karimata Strait 2;x
-5614;205;16;67;x;Straits of Johore 2;x
-5615;199;110;12;x;Sea of Celebes 2;x
-5616;94;205;133;x;Sea of Ternete 2;x
-5617;138;147;28;x;Sea of Banda 2;x
-5618;162;195;18;x;Palau Islands 2;x
-5619;40;96;226;x;Biak Bay 2;x
-5620;182;163;10;x;Vilian Strait 2;x
-5621;71;192;114;x;Trobrian Islands 2;x
-5622;176;95;103;x;Kolepom Bay 2;x
-5623;79;115;157;x;Gilbert Sea 2;x
-5624;68;80;189;x;Solomon Sea 2;x
-5625;127;123;13;x;Melanesia Sea 2;x
-5626;68;115;8;x;Straits of Lombok 2 2;x
-5627;57;89;35;x;Timor Sea 2 2;x
-5628;236;1;174;x;Torres Strait 2 2;x
-5629;249;161;206;x;Gulf of Carpentaria 2 2;x
-5630;111;45;70;Southern Solomans;x
-5631;120;77;161;Dingus;x

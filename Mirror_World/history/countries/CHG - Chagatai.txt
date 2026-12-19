@@ -1,4 +1,4 @@
-capital = 5157
+capital = 2397
 primary_culture = oirat
 culture = alternate_turkic
 culture = alternate_mongol

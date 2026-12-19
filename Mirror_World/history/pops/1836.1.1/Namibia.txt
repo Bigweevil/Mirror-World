@@ -145,7 +145,7 @@
 
 
 # two earths copies
-4982 = {
+3050 = {
 	aristocrats = {
 		culture = alternate_boer
 		religion = animist
@@ -207,7 +207,7 @@
 	}
 }
 
-4981 = {
+3051 = {
 	aristocrats = {
 		culture = alternate_boer
 		religion = animist

@@ -1,4 +1,4 @@
-capital = 5542
+capital = 3092
 primary_culture = alternate_malay
 religion = sunni
 government = absolute_monarchy

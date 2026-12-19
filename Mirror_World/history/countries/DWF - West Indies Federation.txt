@@ -1,4 +1,4 @@
-capital = 2237
+capital = 3185
 primary_culture = alternate_afro_caribbean
 culture = alternate_afro_antillean
 religion = protestant

@@ -38,7 +38,7 @@ country_event = {
 	
 	trigger = {
 		tag = GHO
-		owns = 5631
+		owns = 2305
 		NOT = { tag = REB }
 		OR = {
 			COM = {
@@ -2786,7 +2786,7 @@ country_event = {
 		}
 		any_country = {
 			limit = {
-				owns = 5631
+				owns = 2305
 			}
 			country_event = { id = 91304 days = 3 }
 		}
@@ -2813,7 +2813,7 @@ country_event = {
 	title = "Ghost Country Cleanup"
 
 	trigger = {
-		owns = 5631
+		owns = 2305
 		NOT = { tag = GHO }
 		OR = {
 			AND = {
@@ -2821,12 +2821,12 @@ country_event = {
 				NOT = { total_amount_of_divisions = 1 }
 				war = no
 			}
-			NOT = { capital = 5631}
+			NOT = { capital = 2305}
 		}
 	}
 
 	option = {
-		5631= { secede_province = GHO }
+		2305= { secede_province = GHO }
 		GHO = { civilized = yes }
 	}
 }

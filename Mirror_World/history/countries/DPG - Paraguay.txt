@@ -1,4 +1,4 @@
-capital = 2339
+capital = 1887
 primary_culture = alternate_platinean
 religion = catholic
 government = democracy

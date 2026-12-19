@@ -170,7 +170,7 @@
 
 
 # two earths copies
-4969 = {
+3099 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist
@@ -268,7 +268,7 @@
 	}
 }
 
-4970 = {
+3094 = {
 	aristocrats = {
 		culture = alternate_bantu
 		religion = animist

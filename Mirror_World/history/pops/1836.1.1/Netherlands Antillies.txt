@@ -87,7 +87,7 @@
 
 
 # two earths copies
-5111 = {
+2575 = {
     bureaucrats = {
         culture = alternate_dutch
         religion = protestant
@@ -131,7 +131,7 @@
     }
 }
 
-5112 = {
+2554 = {
     clergymen = {
         culture = granadan
         religion = catholic
@@ -151,7 +151,7 @@
     }
 }
 
-5113 = {
+2549 = {
     clergymen = {
         culture = alternate_afro_caribbean
         religion = protestant

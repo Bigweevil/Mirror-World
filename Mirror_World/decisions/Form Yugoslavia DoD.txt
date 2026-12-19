@@ -19,7 +19,7 @@ political_decisions = {
 			NOT = { is_vassal = yes }
 			4065 = { owned_by = THIS }
 			4077 = { owned_by = THIS }
-			5141 = { owned_by = THIS }
+			2454 = { owned_by = THIS }
 			4088 = { owned_by = THIS }
 			4074 = { owned_by = THIS }
 		}

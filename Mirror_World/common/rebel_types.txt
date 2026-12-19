@@ -3149,9 +3149,9 @@ zombie_rebels = {
 		1313 = { controlled_by = REB } #Mysore
 		1319 = { controlled_by = REB } #Travancore
 		1326 = { controlled_by = REB } #Nepal
-		1328 = { controlled_by = REB } #Sikkim
-		1329 = { controlled_by = REB } #Bhutan
-		1334 = { controlled_by = REB } #Burms
+		2811 = { controlled_by = REB } #Sikkim
+		2811 = { controlled_by = REB } #Bhutan
+		2810 = { controlled_by = REB } #Burms
 		1346 = { controlled_by = REB } #Siam
 		1356 = { controlled_by = REB } #Luang Prabang
 		1357 = { controlled_by = REB } #Wiang Chhan
@@ -3166,8 +3166,8 @@ zombie_rebels = {
 		1465 = { controlled_by = REB } #Mongolia
 		1502 = { controlled_by = REB } #Guangxi Clique
 		1576 = { controlled_by = REB } #Shanxi
-		1587 = { controlled_by = REB } #Tibet
-		1600 = { controlled_by = REB } #Xinjiang
+		1344 = { controlled_by = REB } #Tibet
+		3182 = { controlled_by = REB } #Xinjiang
 		1601 = { controlled_by = REB } #Yunnan
 		1612 = { controlled_by = REB } #China
 		1624 = { controlled_by = REB } #Korea
@@ -3179,7 +3179,7 @@ zombie_rebels = {
 		1745 = { controlled_by = REB } #Egypt
 		1852 = { controlled_by = REB } #Ethiopia
 		1887 = { controlled_by = REB } #Liberia
-		1948 = { controlled_by = REB } #Sokoto
+		1946 = { controlled_by = REB } #Sokoto
 		2048 = { controlled_by = REB } #Zanzibar
 		2062 = { controlled_by = REB } #Xibei San Ma
 		2087 = { controlled_by = REB } #South Africa
@@ -3198,16 +3198,16 @@ zombie_rebels = {
 		2209 = { controlled_by = REB } #Cuba
 		2213 = { controlled_by = REB } #Haiti
 		2214 = { controlled_by = REB } #Dominican Republic
-		2247 = { controlled_by = REB } #Colombia
-		2264 = { controlled_by = REB } #Venezuela
-		2279 = { controlled_by = REB } #Ecuador
-		2295 = { controlled_by = REB } #Peru
-		2313 = { controlled_by = REB } #Bolivia
-		2324 = { controlled_by = REB } #Chile
-		2339 = { controlled_by = REB } #Paraguay
-		2344 = { controlled_by = REB } #Uruguay
-		2348 = { controlled_by = REB } #Argentina
-		2447 = { controlled_by = REB } #Brazil
+		3185 = { controlled_by = REB } #Colombia
+		2811 = { controlled_by = REB } #Venezuela
+		2811 = { controlled_by = REB } #Ecuador
+		1344 = { controlled_by = REB } #Peru
+		3182 = { controlled_by = REB } #Bolivia
+		3187 = { controlled_by = REB } #Chile
+		1887 = { controlled_by = REB } #Paraguay
+		1887 = { controlled_by = REB } #Uruguay
+		1887 = { controlled_by = REB } #Argentina
+		1983 = { controlled_by = REB } #Brazil
 		2476 = { controlled_by = REB } #Australia
 		2512 = { controlled_by = REB } #New Zealand
 		2560 = { controlled_by = REB } #HesseDarmstadt

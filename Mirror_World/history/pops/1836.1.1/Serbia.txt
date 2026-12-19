@@ -1044,7 +1044,7 @@
     }
 }
 
-5118 = {
+2527 = {
     officers = {
         culture = alternate_serb
         religion = orthodox

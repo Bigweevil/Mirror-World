@@ -274,6 +274,7 @@ political_decisions = {
 					is_culture_group = italian
 					is_culture_group = arab
 					is_culture_group = south_slavic
+					primary_culture = alternate_czech
 					tag = ECU
 					tag = CLM
 					tag = VNZ
@@ -798,7 +799,7 @@ political_decisions = {
 		allow = {
 			prestige = 25
 			war = no
-			2247 = { #Bogota
+			3185 = { #Bogota
 				OR = {
 					owned_by = THIS
 					owner = {
@@ -811,7 +812,7 @@ political_decisions = {
 					}
 				}
 			}
-			2264 = { #Caracas
+			2811 = { #Caracas
 				OR = {
 					owned_by = THIS
 					owner = {
@@ -824,7 +825,7 @@ political_decisions = {
 					}
 				}
 			}
-			2279 = { #Quito
+			2811 = { #Quito
 				OR = {
 					owned_by = THIS
 					owner = {
@@ -874,7 +875,7 @@ political_decisions = {
 
 			}
 			
-			2242 = { add_core = GCO }
+			3185 = { add_core = GCO }
 			2200 = { add_core = GCO }
 			2201 = { add_core = GCO }
 			2202 = { add_core = GCO }

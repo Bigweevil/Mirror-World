@@ -1,4 +1,4 @@
-capital = 2339
+capital = 1887
 primary_culture = platinean
 religion = placeholder
 government = democracy

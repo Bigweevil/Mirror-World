@@ -786,7 +786,7 @@
     }
 }
 
-5135 = {
+2460 = {
     aristocrats = {
         culture = alternate_niger_congo_a
         religion = sunni

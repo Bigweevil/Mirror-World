@@ -1722,7 +1722,7 @@
     }
 }
 
-5143 = {
+2452 = {
     aristocrats = {
         culture = alternate_nilo_saharan
         religion = sunni

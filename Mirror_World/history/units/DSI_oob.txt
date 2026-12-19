@@ -80,7 +80,7 @@ army = {
 	regiment = {
 		name= "4. Fanteria di Linea"
 		type = artillery
-		home = 5130
+		home = 2465
 	}
 
 	regiment = {

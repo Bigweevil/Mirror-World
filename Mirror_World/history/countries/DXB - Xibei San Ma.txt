@@ -1,4 +1,4 @@
-capital = 4965
+capital = 3196
 primary_culture = alternate_beifaren
 religion = sunni
 government = absolute_monarchy

@@ -1,4 +1,4 @@
-capital = 1600
+capital = 3158
 primary_culture = turkic
 culture = beifaren
 religion = placeholder

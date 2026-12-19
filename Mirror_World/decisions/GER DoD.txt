@@ -236,7 +236,7 @@ political_decisions = {
 				tag = HLR
 				}
 			owns = 3875
-			owns = 5125
+			owns = 2519
 			owns = 3872
 			NOT = {
 				has_global_flag = ruhr_boom_has_happened

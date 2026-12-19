@@ -1,4 +1,4 @@
-capital = 5061
+capital = 2671
 primary_culture = alternate_mayan
 culture = alternate_mexican
 religion = catholic

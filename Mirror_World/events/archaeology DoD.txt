@@ -141,8 +141,8 @@ country_event = {
 		}
 		is_greater_power = yes
 		OR = {
-			owns = 4990
-			4990 = {
+			owns = 3042
+			3042 = {
 				owner = {
 					in_sphere = THIS
 				}

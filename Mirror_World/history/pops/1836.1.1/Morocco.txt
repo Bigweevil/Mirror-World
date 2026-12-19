@@ -1917,7 +1917,7 @@
     }
 }
 
-5127 = {
+2508 = {
     aristocrats = {
         culture = alternate_maghrebi
         religion = sunni
@@ -2244,7 +2244,7 @@
     }
 }
 
-5480 = {
+1125 = {
     officers = {
         culture = alternate_spanish
         religion = catholic

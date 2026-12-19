@@ -1,4 +1,4 @@
-capital = 2447
+capital = 1983
 primary_culture = brazilian
 culture = afro_brazilian
 religion = placeholder

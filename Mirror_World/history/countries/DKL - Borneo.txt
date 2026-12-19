@@ -1,4 +1,4 @@
-capital = 5559
+capital = 2438
 primary_culture = alternate_malay
 culture = alternate_asian_minor
 religion = sunni

@@ -35,7 +35,7 @@
 }
 
 # two earths copies
-5068 = {
+2664 = {
     artisans = {
         culture = alternate_british
         religion = protestant

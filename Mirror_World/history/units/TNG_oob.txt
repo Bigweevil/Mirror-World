@@ -34,13 +34,13 @@ army = {
 	regiment = {
 		name= "1st Modern infantry"
 		type = infantry
-		home = 5126
+		home = 2517
 	}
 
 	regiment = {
 		name= "2nd Modern infantry"
 		type = infantry
-		home = 5126
+		home = 2517
 	}
 
 	regiment = {

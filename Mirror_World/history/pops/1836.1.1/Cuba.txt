@@ -269,7 +269,7 @@
 }
 
 # two earths copies
-5086 = {
+2645 = {
 	aristocrats = {
 		culture = alternate_spanish
 		religion = catholic
@@ -367,7 +367,7 @@
 	}
 }
 
-5087 = {
+2644 = {
 	aristocrats = {
 		culture = alternate_caribeno
 		religion = catholic
@@ -423,7 +423,7 @@
 	}
 }
 
-5088 = {
+2643 = {
 	aristocrats = {
 		culture = alternate_caribeno
 		religion = catholic
@@ -479,7 +479,7 @@
 	}
 }
 
-5089 = {
+2642 = {
 	aristocrats = {
 		culture = alternate_caribeno
 		religion = catholic

@@ -1797,7 +1797,7 @@
     }
 }
 
-5134 = {
+2461 = {
     aristocrats = {
         culture = alternate_thai
         religion = theravada

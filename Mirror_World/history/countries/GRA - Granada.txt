@@ -1,4 +1,4 @@
-capital = 2247
+capital = 3185
 primary_culture = granadan
 religion = catholic
 government = democracy

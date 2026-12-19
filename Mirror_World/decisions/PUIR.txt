@@ -1291,7 +1291,7 @@ political_decisions = {
 			owns = 1034 #Samara
         		owns = 1039 #Tsaritsyn
         		owns = 1058 #Ekaterinburg
-        		owns = 2637 #Novo Mariinsk
+        		owns = 2811 #Novo Mariinsk
 		}
 		
 		effect = {
@@ -1313,7 +1313,7 @@ political_decisions = {
 			1058 = {
 				change_province_name = "Sverdlovsk"
 			}
-			2637 = {
+			2811 = {
 				change_province_name = "Anadyr"
 			}
 			prestige = 20
@@ -1342,7 +1342,7 @@ political_decisions = {
 			owns = 1034 #Samara
         		owns = 1039 #Tsaritsyn
         		owns = 1058 #Ekaterinburg
-        		owns = 2637 #Novo Mariinsk
+        		owns = 2811 #Novo Mariinsk
 		}
 		
 		effect = {
@@ -1364,7 +1364,7 @@ political_decisions = {
 			1058 = {
 				change_province_name = "Ekaterinburg"
 			}
-			2637 = {
+			2811 = {
 				change_province_name = "Novo Mariinsk"
 			}
 			clr_country_flag = soviet_cities
@@ -1516,7 +1516,7 @@ political_decisions = {
 			NOT = { has_country_flag = lagos_protectorated }
 		}
 		allow = {
-			2918 = {
+			1887 = {
 				country_units_in_province = THIS
 			}
 			money = 50000
@@ -1722,9 +1722,9 @@ political_decisions = {
 				#	in_sphere = POR
 				#}
 			}
-			owns = 2447 #Rio De Janeiro
-			owns = 2436 #Salvador De Bahia
-			owns = 2432 #Recife
+			owns = 1983 #Rio De Janeiro
+			owns = 1978 #Salvador De Bahia
+			owns = 1894 #Recife
 			
 		}
 		effect = {
@@ -1740,7 +1740,7 @@ political_decisions = {
 			slavery = no_slavery
 			set_country_flag = new_world_nation
 			set_country_flag = south_american_immigrant_nation
-			capital = 2447
+			capital = 1983
 			any_owned = {
 				limit = {
 					is_core = POR
@@ -1824,7 +1824,7 @@ political_decisions = {
 			}
 		}
 		allow = {
-		        2526 = {
+		        3178 = {
 				empty = yes
 			}
 			OR = {
@@ -1837,7 +1837,7 @@ political_decisions = {
 		effect = {
 			prestige = 5
 			set_country_flag = palmyra_annexed
-			2526 = {
+			3178 = {
 				secede_province = HAW
 			}
 		}

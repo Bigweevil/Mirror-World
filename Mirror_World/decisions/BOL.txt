@@ -14,7 +14,7 @@ political_decisions = {
 		allow = {
 			prestige = 25
 			war = no
-			2310 = { #La Paz
+			3182 = { #La Paz
 				OR = {
 					owned_by = THIS
 					owner = {
@@ -27,7 +27,7 @@ political_decisions = {
 					}
 				}
 			}
-			2295 = { #Lima
+			1344 = { #Lima
 				OR = {
 					owned_by = THIS
 					owner = {

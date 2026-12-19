@@ -270,7 +270,7 @@
 }
 
 # two earths copies
-5106 = {
+2607 = {
     aristocrats = {
         culture = alternate_afro_caribbean
         religion = protestant
@@ -332,7 +332,7 @@
     }
 }
 
-5108 = {
+2590 = {
     aristocrats = {
         culture = english
         religion = protestant
@@ -406,7 +406,7 @@
     }
 }
 
-5109 = {
+2579 = {
     aristocrats = {
         culture = burgundian
         religion = protestant
@@ -456,7 +456,7 @@
     }
 }
 
-5110 = {
+2578 = {
     aristocrats = {
         culture = alternate_afro_caribbean
         religion = protestant
@@ -512,7 +512,7 @@
     }
 }
 
-5115 = {
+2536 = {
     aristocrats = {
         culture = english
         religion = protestant

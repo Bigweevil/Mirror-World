@@ -47,7 +47,7 @@
 }
 
 # two earths copies
-5100 = {
+2620 = {
 	aristocrats = {
 		culture = alternate_afro_caribbean
 		religion = protestant

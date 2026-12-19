@@ -4283,7 +4283,7 @@
 
 }
 
-5014 = {
+2917 = {
 	aristocrats = {
 		culture = alternate_spanish
 		religion = catholic
@@ -4371,7 +4371,7 @@
 
 }
 
-5516 = {
+3188 = {
     aristocrats = {
         culture = alternate_catalan
         religion = catholic

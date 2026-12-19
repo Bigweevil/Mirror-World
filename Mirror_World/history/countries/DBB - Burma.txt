@@ -1,4 +1,4 @@
-capital = 1334
+capital = 2810
 primary_culture = alternate_burmese
 religion = theravada
 government = absolute_monarchy

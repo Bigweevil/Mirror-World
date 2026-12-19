@@ -1,0 +1,74 @@
+#Ubangi-Shari Region (228000)
+#uncolonized in 1836
+#Bangui (104000/26000 POPS)
+#Nola (40000/10000 POPS)
+#uncolonized in 1836/under influence of Baguirmi
+#Bouar (28000/7000 POPS)
+#Bossangoa (56000/14000 POPS)
+#Dar Banda Region (128000)
+#uncolonized in 1836/under influence of Azande
+#Zemio (44000/11000 POPS)
+1969 = {
+	aristocrats = {
+		culture = azande
+		religion = animist
+		size = 103.0
+	}
+
+	clergymen = {
+		culture = azande
+		religion = animist
+		size = 51.5
+	}
+
+	artisans = {
+		culture = azande
+		religion = animist
+		size = 309.0
+	}
+
+	soldiers = {
+		culture = azande
+		religion = animist
+		size = 77.25
+	}
+
+	farmers = {
+		culture = azande
+		religion = animist
+		size = 5639.25
+	}
+
+	aristocrats = {
+		culture = african_minor
+		religion = animist
+		size = 77.25
+	}
+
+	clergymen = {
+		culture = african_minor
+		religion = animist
+		size = 51.5
+	}
+
+	artisans = {
+		culture = african_minor
+		religion = animist
+		size = 257.5
+	}
+
+	soldiers = {
+		culture = african_minor
+		religion = animist
+		size = 51.5
+	}
+
+	farmers = {
+		culture = african_minor
+		religion = animist
+		size = 4712.25
+	}
+}
+#Bangassou (56000/14000 POPS)
+#uncolonized in 1836/under influence of Wadai
+#Ndele (28000/7000 POPS)

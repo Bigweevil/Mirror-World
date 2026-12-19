@@ -1974,7 +1974,7 @@
 
 
 # two earths copies
-4983 = {
+3049 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2090,7 +2090,7 @@
     }
 }
 
-4984 = {
+3048 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2218,7 +2218,7 @@
     }
 }
 
-4985 = {
+3047 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2316,7 +2316,7 @@
     }
 }
 
-4986 = {
+3046 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2414,7 +2414,7 @@
     }
 }
 
-4987 = {
+3045 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2488,7 +2488,7 @@
     }
 }
 
-4988 = {
+3044 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2568,7 +2568,7 @@
     }
 }
 
-5122 = {
+2523 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -2624,7 +2624,7 @@
     }
 }
 
-4989 = {
+3043 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -2656,7 +2656,7 @@
     }
 }
 
-4990 = {
+3042 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -2688,7 +2688,7 @@
     }
 }
 
-4991 = {
+3041 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2792,7 +2792,7 @@
     }
 }
 
-4992 = {
+3040 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -2902,7 +2902,7 @@
     }
 }
 
-4993 = {
+3039 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -2934,7 +2934,7 @@
     }
 }
 
-4994 = {
+3038 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -2966,7 +2966,7 @@
     }
 }
 
-4995 = {
+2999 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -2998,7 +2998,7 @@
     }
 }
 
-4996 = {
+2998 = {
     bureaucrats = {
         culture = alternate_boer
         religion = protestant
@@ -3066,7 +3066,7 @@
     }
 }
 
-4997 = {
+2997 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3152,7 +3152,7 @@
     }
 }
 
-4998 = {
+2996 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3208,7 +3208,7 @@
     }
 }
 
-4999 = {
+2995 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -3252,7 +3252,7 @@
     }
 }
 
-5000 = {
+2994 = {
     bureaucrats = {
         culture = alternate_boer
         religion = protestant
@@ -3320,7 +3320,7 @@
     }
 }
 
-5001 = {
+2993 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3376,7 +3376,7 @@
     }
 }
 
-5002 = {
+2992 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3462,7 +3462,7 @@
     }
 }
 
-5003 = {
+2991 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3548,7 +3548,7 @@
     }
 }
 
-5004 = {
+2990 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3604,7 +3604,7 @@
     }
 }
 
-5005 = {
+2989 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3690,7 +3690,7 @@
     }
 }
 
-5006 = {
+2988 = {
     clergymen = {
         culture = alternate_boer
         religion = protestant
@@ -3776,7 +3776,7 @@
     }
 }
 
-5007 = {
+2987 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -3808,7 +3808,7 @@
     }
 }
 
-5008 = {
+2986 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant
@@ -3852,7 +3852,7 @@
     }
 }
 
-5009 = {
+2985 = {
     aristocrats = {
         culture = alternate_boer
         religion = protestant

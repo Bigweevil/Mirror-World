@@ -1,4 +1,4 @@
-capital = 1329
+capital = 2811
 primary_culture = tibetan
 religion = placeholder
 government = absolute_monarchy

@@ -1,0 +1,5 @@
+#Guyana (148000)
+#Georgetown (86000/21500 POPS)
+#Mahdia (6000/1500 POPS)
+#Essequibo (50000/12500 POPS)
+#Biloka (6000/1500 POPS)

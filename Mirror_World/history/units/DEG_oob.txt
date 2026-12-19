@@ -373,7 +373,7 @@ army = {
 	regiment = {
 		name= "3.7th Division"
 		type = artillery
-		home = 4983
+		home = 3049
 	}
 
 	regiment = {
@@ -393,7 +393,7 @@ army = {
 	regiment = {
 		name= "3.9th Division"
 		type = artillery
-		home = 5094
+		home = 2637
 	}
 
 }

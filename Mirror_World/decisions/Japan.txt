@@ -209,20 +209,20 @@ political_decisions = {
 		potential = {
 			tag = JAP
 			owns = 1654
-			owns = 2525
+			owns = 3185
 			NOT = { has_country_flag = bonin_administration }
 		}
 		allow = {
 			civilized = yes
 			owns = 1654
-			owns = 2525
+			owns = 3185
 		}
 		effect = {
 			prestige = 1
 			1654 = {
 				change_province_name = "Iwo Jima"
 			}
-			2525 = {
+			3185 = {
 				add_core = THIS
 				life_rating = 15
 				change_province_name = "Minami Torishima"

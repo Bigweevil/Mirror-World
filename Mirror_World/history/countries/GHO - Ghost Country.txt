@@ -1,4 +1,4 @@
-capital = 1128
+capital = 2305
 primary_culture = polar_bears
 
 set_country_flag = world_bank_off

@@ -55,7 +55,7 @@
 }
 
 # two earths copies
-5114 = {
+2541 = {
     aristocrats = {
         culture = burgundian
         religion = protestant

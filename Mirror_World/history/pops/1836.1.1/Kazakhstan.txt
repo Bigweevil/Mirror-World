@@ -882,7 +882,7 @@
     }
 }
 
-5159 = {
+2395 = {
     clergymen = {
         culture = alternate_tatar
         religion = orthodox
@@ -992,7 +992,7 @@
     }
 }
 
-5160 = {
+2394 = {
     aristocrats = {
         culture = alternate_turkic
         religion = sunni
@@ -1088,7 +1088,7 @@
     }
 }
 
-5161 = {
+2393 = {
     aristocrats = {
         culture = alternate_turkic
         religion = sunni
@@ -1214,7 +1214,7 @@
     }
 }
 
-5184 = {
+2370 = {
     aristocrats = {
         culture = alternate_turkic
         religion = sunni
@@ -1308,7 +1308,7 @@
     }
 }
 
-5520 = {
+3157 = {
     aristocrats = {
         culture = alternate_turkic
         religion = placeholder
@@ -1336,7 +1336,7 @@
     }
 }
 
-5521 = {
+3129 = {
     aristocrats = {
         culture = alternate_turkic
         religion = placeholder

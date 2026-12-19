@@ -1,4 +1,4 @@
-capital = 1600
+capital = 3182
 primary_culture = alternate_turkic
 culture = alternate_beifaren
 religion = sunni

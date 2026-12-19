@@ -1,4 +1,4 @@
-capital = 5090
+capital = 2641
 primary_culture = alternate_afro_caribeno
 culture = alternate_caribeno
 religion = catholic

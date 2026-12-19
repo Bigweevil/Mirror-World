@@ -1,4 +1,4 @@
-capital = 5008
+capital = 2986
 primary_culture = alternate_bantu
 religion = animist
 government = absolute_monarchy
