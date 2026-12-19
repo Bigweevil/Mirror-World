@@ -36,7 +36,6 @@ country_event = {
 			tag = BEL
 			tag = SWI
 			tag = POR
-			tag = PBA
 			tag = BRZ
 			tag = CLM
 			tag = GCO
@@ -124,7 +123,7 @@ country_event = {
 		days = 1
 	}
 	title = "A New General Arrives"
-	desc = "A French soldier, military theorist and the Allied Généralissime during the First World War"
+	desc = "A French soldier, military theorist and the Allied Gï¿½nï¿½ralissime during the First World War"
 	immediate = {
 		define_general = {
 			name = "Ferdinand Foch"
@@ -237,7 +236,7 @@ country_event = {
 	trigger = {
 	ai = no
 	tag = TUR
-	NOT = {has_leader = "Mustafa Kemal Atatürk"}
+	NOT = {has_leader = "Mustafa Kemal Atatï¿½rk"}
 	}
 	mean_time_to_happen = {
 		days = 1
@@ -246,7 +245,7 @@ country_event = {
 	desc = "A Turkish army officer, revolutionary, and the first President of Turkey"
 	immediate = {
 		define_general = {
-			name = "Mustafa Kemal Atatürk"
+			name = "Mustafa Kemal Atatï¿½rk"
 			#+1 attack, +1 defence. +10% morale
 			personality = defence_3.3
 			#+3 attack, +3 defence
@@ -496,7 +495,7 @@ country_event = {
 	trigger = {
 	ai = no
 	tag = EGY
-	NOT = {has_leader = "Ahmed ‘Urabi"}
+	NOT = {has_leader = "Ahmed ï¿½Urabi"}
 	}
 	mean_time_to_happen = {
 		days = 1
@@ -505,7 +504,7 @@ country_event = {
 	desc = "A colonel in the Egyptian army, he participated in a revolt against the Khedive in 1879 and tried to reform Egypt. He was forced into exile by the British in 1882."
 	immediate = {
 		define_general = {
-			name = "Ahmed ‘Urabi"
+			name = "Ahmed ï¿½Urabi"
 			#+1 attack, +1 defence. +10% morale
 			personality = defence_3.3
 			#+3 attack, +3 defence
@@ -611,7 +610,7 @@ country_event = {
 	trigger = {
 	ai = no
 	tag = BEL
-	NOT = {has_leader = "Gérard Mathieu Leman"}
+	NOT = {has_leader = "Gï¿½rard Mathieu Leman"}
 	}
 	mean_time_to_happen = {
 		days = 1
@@ -620,7 +619,7 @@ country_event = {
 	desc = "A Belgian officer, who taught at and later headed the Military School of Brussels. General Leman commanded the defense of Liege in 1914, successfully delaying the German advance."
 	immediate = {
 		define_general = {
-			name = "Gérard Mathieu Leman"
+			name = "Gï¿½rard Mathieu Leman"
 			#+1 attack, +1 defence. +10% morale
 			personality = defence_3.3
 			#+3 attack, +3 defence
@@ -668,7 +667,6 @@ country_event = {
 	ai = no
 	OR = {
 		tag = POR
-		tag = PBA
 	}
 	NOT = {has_leader = "Fernando Tamagnini de Abreu"}
 	}
@@ -757,7 +755,7 @@ country_event = {
 	tag = CLM
 	tag = GCO
 	}
-	NOT = {has_leader = "Ramón González Valencia"}
+	NOT = {has_leader = "Ramï¿½n Gonzï¿½lez Valencia"}
 	}
 	mean_time_to_happen = {
 		days = 1
@@ -766,7 +764,7 @@ country_event = {
 	desc = "A Colombian general and statesman who fought for the Conservative forces during the civil wars of 1876, 1885, and 1899. Later served variously as Minister of War, Vice-President, and President of Colombia between 1901 and 1910."
 	immediate = {
 		define_general = {
-			name = "Ramón González Valencia"
+			name = "Ramï¿½n Gonzï¿½lez Valencia"
 			#+1 attack, +1 defence. +10% morale
 			personality = defence_3.3
 			#+3 attack, +3 defence
@@ -785,7 +783,7 @@ country_event = {
 	trigger = {
 	ai = no
 	tag = MEX
-	NOT = {has_leader = "Porfirio Díaz"}
+	NOT = {has_leader = "Porfirio Dï¿½az"}
 	}
 	mean_time_to_happen = {
 		days = 1
@@ -794,7 +792,7 @@ country_event = {
 	desc = "A Mexican general during the war against Emperor Maximillian and the French, ruled Mexico as President from 1876 until 1911."
 	immediate = {
 		define_general = {
-			name = "Porfirio Díaz"
+			name = "Porfirio Dï¿½az"
 			#+1 attack, +1 defence. +10% morale
 			personality = defence_3.3
 			#+3 attack, +3 defence
