@@ -57,50 +57,43 @@
 # two earths copies
 2541 = {
     aristocrats = {
-        culture = burgundian
-        religion = protestant
-        size = 10
+    	culture = burgundian
+    	religion = placeholder
+    	size = 10
     }
-
     clergymen = {
-        culture = burgundian
-        religion = protestant
-        size = 5
+    	culture = burgundian
+    	religion = placeholder
+    	size = 5
     }
-
     artisans = {
-        culture = burgundian
-        religion = protestant
-        size = 25
+    	culture = burgundian
+    	religion = placeholder
+    	size = 25
     }
-
     farmers = {
-        culture = burgundian
-        religion = protestant
-        size = 60
+    	culture = burgundian
+    	religion = placeholder
+    	size = 60
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 50
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 50
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 150
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 150
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 50
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 50
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 3400
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 3400
     }
 }

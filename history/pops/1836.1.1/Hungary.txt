@@ -1500,421 +1500,175 @@
 
 # two earths copies
 3919 = {
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 125
-    }
-
-    bureaucrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 2000
-    }
-
-    officers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 200
-    }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 75
+        religion = placeholder
+        size = 260
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1500
+        religion = placeholder
+        size = 3700
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 100
+        religion = placeholder
+        size = 425
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 6600
+        religion = placeholder
+        size = 19465
     }
-
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
+        size = 475
+    }
+    bureaucrats = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 2625
+    }
+    officers = {
+        culture = alternate_hungarian
+        religion = placeholder
         size = 350
-    }
-
-    bureaucrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 625
-    }
-
-    officers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 125
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 125
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 10125
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 60
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 200
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 2740
     }
 }
 
 3935 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 450
+        religion = placeholder
+        size = 4850
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 300
+        religion = placeholder
+        size = 1825
     }
-
+    artisans = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 11250
+    }
+    soldiers = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 1900
+    }
+    farmers = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 173175
+    }
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 2000
     }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1500
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 300
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 27450
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 3750
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1250
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 6000
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1250
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 113750
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 650
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 225
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 1750
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 300
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 29075
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 2000
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 2900
-    }
-
     clergymen = {
         culture = alternate_slovene
-        religion = catholic
+        religion = placeholder
         size = 150
     }
-
     artisans = {
         culture = alternate_slovene
-        religion = catholic
+        religion = placeholder
         size = 750
     }
-
     soldiers = {
         culture = alternate_slovene
-        religion = catholic
+        religion = placeholder
         size = 150
     }
-
     farmers = {
         culture = alternate_slovene
-        religion = catholic
+        religion = placeholder
         size = 13950
     }
-
     clergymen = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 50
     }
-
     artisans = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 350
     }
-
     soldiers = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 75
     }
-
     farmers = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 6525
     }
 }
 
 3936 = {
-    aristocrats = {
+    clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 650
-    }
-
-    bureaucrats = {
-        culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 500
     }
-
-    officers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 80
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 250
-    }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1250
+        religion = placeholder
+        size = 2600
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1100
+        religion = placeholder
+        size = 1400
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 21670
+        religion = placeholder
+        size = 44840
     }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 75
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 250
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 50
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 4625
-    }
-
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 500
+        religion = placeholder
+        size = 1150
     }
-
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 375
+        religion = placeholder
+        size = 875
     }
-
     officers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 30
+        religion = placeholder
+        size = 110
     }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 175
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 250
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 18545
-    }
-
     officers = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 15
     }
-
     clergymen = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 75
     }
-
     artisans = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 400
     }
-
     soldiers = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 75
     }
-
     farmers = {
         culture = alternate_croat
-        religion = catholic
+        religion = placeholder
         size = 7435
     }
 }
@@ -1922,297 +1676,95 @@
 3937 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 2750
+        religion = placeholder
+        size = 4050
     }
-
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 3000
+        religion = placeholder
+        size = 8500
     }
-
-    bureaucrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 3000
-    }
-
     officers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 325
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 825
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 9000
-    }
-
-    clerks = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 50
-    }
-
-    craftsmen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1500
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1100
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 61500
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
+        religion = placeholder
         size = 500
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 450
+        religion = placeholder
+        size = 1575
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 7500
+        religion = placeholder
+        size = 29000
     }
-
     clerks = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 50
+        religion = placeholder
+        size = 100
     }
-
     craftsmen = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 1500
+        religion = placeholder
+        size = 3000
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 500
+        religion = placeholder
+        size = 11950
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 38500
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 5000
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 875
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 800
-    }
-
-    bureaucrats = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 2500
-    }
-
-    officers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 175
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 250
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 7500
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 10275
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 6500
+        religion = placeholder
+        size = 107375
     }
 }
 
 3938 = {
+    clergymen = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 725
+    }
+    artisans = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 4350
+    }
+    soldiers = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 1200
+    }
+    farmers = {
+        culture = alternate_hungarian
+        religion = placeholder
+        size = 55575
+    }
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 2250
     }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 575
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 2750
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1100
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 48425
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 75
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 350
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 50
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 4525
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 825
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 25
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 150
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1800
-    }
-
     clergymen = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 275
     }
-
     artisans = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 1500
     }
-
     soldiers = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 300
     }
-
     farmers = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 29925
     }
 }
@@ -2220,421 +1772,136 @@
 3939 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 2100
+        religion = placeholder
+        size = 2875
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 5000
+        religion = placeholder
+        size = 5400
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 2350
+        religion = placeholder
+        size = 4550
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1100
+        religion = placeholder
+        size = 1550
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 41000
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 500
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 150
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 900
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 175
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 16275
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 275
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 250
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1300
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 275
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 23900
+        religion = placeholder
+        size = 81175
     }
 }
 
 3940 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 2000
+        religion = placeholder
+        size = 2450
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 750
+        religion = placeholder
+        size = 975
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 3700
+        religion = placeholder
+        size = 5900
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1100
+        religion = placeholder
+        size = 1350
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 66550
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 450
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 125
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 750
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 150
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 13525
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 825
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 350
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 6525
+        religion = placeholder
+        size = 87425
     }
 }
 
 3941 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 400
+        religion = placeholder
+        size = 675
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 125
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 3200
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 4150
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 9125
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
+        religion = placeholder
         size = 275
     }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 75
-    }
-
     artisans = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 3000
+        religion = placeholder
+        size = 8000
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 100
+        religion = placeholder
+        size = 4300
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = protestant
-        size = 5550
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1650
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1275
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 25
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 150
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 800
+        religion = placeholder
+        size = 16750
     }
 }
 
 3942 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 1750
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 425
+        religion = placeholder
+        size = 725
     }
-
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 3500
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 3750
+        religion = placeholder
+        size = 7800
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 5450
+        religion = placeholder
+        size = 5750
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 36625
+        religion = placeholder
+        size = 62075
     }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 250
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 2450
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 275
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 24125
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1600
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1325
-    }
-
     clergymen = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 50
     }
-
     artisans = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 300
     }
-
     soldiers = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 50
     }
-
     farmers = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 6600
     }
 }
@@ -2642,115 +1909,52 @@
 3944 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 675
+        religion = placeholder
+        size = 975
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 250
+        religion = placeholder
+        size = 400
     }
-
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 2500
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 3350
+        religion = placeholder
+        size = 6950
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1100
+        religion = placeholder
+        size = 1250
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 18725
+        religion = placeholder
+        size = 28525
     }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 300
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 100
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 2500
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 125
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 8975
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 825
-    }
-
     clergymen = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 10
     }
-
     artisans = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 50
     }
-
     soldiers = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 25
     }
-
     farmers = {
         culture = alternate_slovak
-        religion = catholic
+        religion = placeholder
         size = 915
     }
 }
@@ -2758,231 +1962,65 @@
 3945 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1500
+        religion = placeholder
+        size = 4000
     }
-
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 3000
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 625
+        religion = placeholder
+        size = 1575
     }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 2500
+        religion = placeholder
+        size = 8000
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1100
+        religion = placeholder
+        size = 2100
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 54375
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 2500
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 850
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 3900
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 900
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 80850
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 825
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 500
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 5375
+        religion = placeholder
+        size = 141425
     }
 }
 
 3946 = {
     aristocrats = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1100
+        religion = placeholder
+        size = 2050
     }
-
     bureaucrats = {
         culture = alternate_hungarian
-        religion = catholic
+        religion = placeholder
         size = 3000
     }
-
     clergymen = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 300
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 1900
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 5325
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 27375
-    }
-
-    aristocrats = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 950
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 425
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 2250
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 450
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = protestant
-        size = 42925
-    }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_hungarian
-        religion = jewish
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_hungarian
-        religion = jewish
+        religion = placeholder
         size = 825
     }
-
-    clergymen = {
-        culture = alternate_hungarian
-        religion = catholic
-        size = 50
-    }
-
     artisans = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 250
+        religion = placeholder
+        size = 5500
     }
-
     soldiers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 25
+        religion = placeholder
+        size = 5825
     }
-
     farmers = {
         culture = alternate_hungarian
-        religion = catholic
-        size = 1675
+        religion = placeholder
+        size = 72800
     }
 }

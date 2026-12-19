@@ -208,87 +208,59 @@
 
 # two earths copies
 4099 = {
-    aristocrats = {
-        culture = alternate_greek
-        religion = sunni
-        size = 2450
-    }
-
-    clergymen = {
-        culture = alternate_greek
-        religion = sunni
-        size = 325
-    }
-
-    artisans = {
-        culture = alternate_greek
-        religion = sunni
-        size = 2000
-    }
-
-    soldiers = {
-        culture = alternate_greek
-        religion = sunni
-        size = 3000
-    }
-
-    farmers = {
-        culture = alternate_greek
-        religion = sunni
-        size = 25225
-    }
-
     clergymen = {
         culture = alternate_bulgarian
-        religion = orthodox
+        religion = placeholder
         size = 425
     }
-
     artisans = {
         culture = alternate_bulgarian
-        religion = orthodox
+        religion = placeholder
         size = 2100
     }
-
     farmers = {
         culture = alternate_bulgarian
-        religion = orthodox
+        religion = placeholder
         size = 56475
     }
-
     clergymen = {
         culture = alternate_greek
-        religion = orthodox
-        size = 200
+        religion = placeholder
+        size = 525
     }
-
     artisans = {
         culture = alternate_greek
-        religion = orthodox
-        size = 1200
+        religion = placeholder
+        size = 3200
     }
-
     farmers = {
         culture = alternate_greek
-        religion = orthodox
-        size = 11600
+        religion = placeholder
+        size = 36825
     }
-
+    aristocrats = {
+        culture = alternate_greek
+        religion = placeholder
+        size = 2450
+    }
+    soldiers = {
+        culture = alternate_greek
+        religion = placeholder
+        size = 3000
+    }
     clergymen = {
         culture = alternate_sephardic
-        religion = jewish
+        religion = placeholder
         size = 25
     }
-
     artisans = {
         culture = alternate_sephardic
-        religion = jewish
+        religion = placeholder
         size = 700
     }
-
     farmers = {
         culture = alternate_sephardic
-        religion = jewish
+        religion = placeholder
         size = 275
     }
 }
@@ -296,115 +268,82 @@
 4100 = {
     clergymen = {
         culture = alternate_bulgarian
-        religion = orthodox
+        religion = placeholder
         size = 300
     }
-
     artisans = {
         culture = alternate_bulgarian
-        religion = orthodox
+        religion = placeholder
         size = 425
     }
-
     farmers = {
         culture = alternate_bulgarian
-        religion = orthodox
+        religion = placeholder
         size = 36275
     }
-
+    clergymen = {
+        culture = alternate_greek
+        religion = placeholder
+        size = 225
+    }
+    artisans = {
+        culture = alternate_greek
+        religion = placeholder
+        size = 1550
+    }
+    farmers = {
+        culture = alternate_greek
+        religion = placeholder
+        size = 11550
+    }
     aristocrats = {
         culture = alternate_greek
-        religion = sunni
+        religion = placeholder
         size = 1500
     }
-
     bureaucrats = {
         culture = alternate_greek
-        religion = sunni
+        religion = placeholder
         size = 1125
     }
-
     officers = {
         culture = alternate_greek
-        religion = sunni
+        religion = placeholder
         size = 175
     }
-
-    clergymen = {
-        culture = alternate_greek
-        religion = sunni
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_greek
-        religion = sunni
-        size = 1300
-    }
-
     soldiers = {
         culture = alternate_greek
-        religion = sunni
+        religion = placeholder
         size = 1100
     }
-
-    farmers = {
-        culture = alternate_greek
-        religion = sunni
-        size = 1975
-    }
-
     clergymen = {
         culture = alternate_albanian
-        religion = sunni
+        religion = placeholder
         size = 125
     }
-
     artisans = {
         culture = alternate_albanian
-        religion = sunni
+        religion = placeholder
         size = 400
     }
-
     soldiers = {
         culture = alternate_albanian
-        religion = sunni
+        religion = placeholder
         size = 1100
     }
-
     farmers = {
         culture = alternate_albanian
-        religion = sunni
+        religion = placeholder
         size = 12275
     }
-
-    clergymen = {
-        culture = alternate_greek
-        religion = orthodox
-        size = 175
-    }
-
-    artisans = {
-        culture = alternate_greek
-        religion = orthodox
-        size = 250
-    }
-
-    farmers = {
-        culture = alternate_greek
-        religion = orthodox
-        size = 9575
-    }
-
     clergymen = {
         culture = alternate_sephardic
-        religion = jewish
+        religion = placeholder
         size = 25
     }
-
     artisans = {
         culture = alternate_sephardic
-        religion = jewish
+        religion = placeholder
         size = 975
     }
 }

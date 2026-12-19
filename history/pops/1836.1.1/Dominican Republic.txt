@@ -118,112 +118,96 @@
 # two earths copies
 2640 = {
     aristocrats = {
-        culture = vinlander
-        religion = catholic
-        size = 300
+    	culture = vinlander
+    	religion = placeholder
+    	size = 300
     }
-
     clergymen = {
-        culture = vinlander
-        religion = catholic
-        size = 337
+    	culture = vinlander
+    	religion = placeholder
+    	size = 337
     }
-
     artisans = {
-        culture = vinlander
-        religion = catholic
-        size = 350
+    	culture = vinlander
+    	religion = placeholder
+    	size = 350
     }
-
     soldiers = {
-        culture = vinlander
-        religion = catholic
-        size = 75
+    	culture = vinlander
+    	religion = placeholder
+    	size = 75
     }
-
     farmers = {
-        culture = vinlander
-        religion = catholic
-        size = 6150
+    	culture = vinlander
+    	religion = placeholder
+    	size = 6150
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 135
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 135
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 500
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 500
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 100
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 100
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 9350
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 9350
     }
 }
 
 2638 = {
     aristocrats = {
-        culture = vinlander
-        religion = catholic
-        size = 250
+    	culture = vinlander
+    	religion = placeholder
+    	size = 250
     }
-
     clergymen = {
-        culture = vinlander
-        religion = catholic
-        size = 270
+    	culture = vinlander
+    	religion = placeholder
+    	size = 270
     }
-
     artisans = {
-        culture = vinlander
-        religion = catholic
-        size = 400
+    	culture = vinlander
+    	religion = placeholder
+    	size = 400
     }
-
     soldiers = {
-        culture = vinlander
-        religion = catholic
-        size = 75
+    	culture = vinlander
+    	religion = placeholder
+    	size = 75
     }
-
     farmers = {
-        culture = vinlander
-        religion = catholic
-        size = 7175
+    	culture = vinlander
+    	religion = placeholder
+    	size = 7175
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 135
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 135
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 300
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 300
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 75
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 75
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = catholic
-        size = 5575
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 5575
     }
 }

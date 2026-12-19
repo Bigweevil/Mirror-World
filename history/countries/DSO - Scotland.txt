@@ -1,6 +1,6 @@
 capital = 3566
 primary_culture = alternate_british
-religion = protestant
+religion = placeholder
 government = hms_government
 plurality = 0.0
 nationalvalue = nv_order

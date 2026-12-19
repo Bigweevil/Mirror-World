@@ -1,6 +1,6 @@
 capital = 3789
 primary_culture = alternate_spanish
-religion = protestant
+religion = placeholder
 government = prussian_constitutionalism
 plurality = 0.0
 nationalvalue = nv_order

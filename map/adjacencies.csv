@@ -123,7 +123,6 @@
 #
 # Impassables - Himalayas
 #
-1326;1589;impassable;0;0;scary mountain
 1326;1592;impassable;0;0;scary mountain
 #1328;1589;impassable;0;0;scary mountain
 #1329;1589;impassable;0;0;scary mountain
@@ -147,9 +146,6 @@
 #1341;1602;impassable;0;0;Putao-Dali
 
 #Pamirs (based stuff icen/munch added)
-1226;1594;impassable;0;0;Leh-Kashgar
-1210;1594;impassable;0;0;Faizabad-Kashgar
-1208;1594;impassable;0;0;Khorug-Kashgar
 1210;1208;impassable;0;0;Faizabad-Khorug
 1210;1225;impassable;0;0;Faizabad-Gilgit
 1210;1223;impassable;0;0;Faizabad-Chitral
@@ -2003,7 +1999,21 @@
 889;893;sea;0;0;Malatya to Diyarbakir
 889;888;sea;0;0;Malatya to Erzincan
 #Indus River
+#
+# Meme river: Karachi to Mandvi = sea tile 3276
 1288;1293;sea;0;0;Karachi to Mandvi
+1221;1231;sea;0;0;Karachi to Mandvi
+1250;4464;sea;0;0;Karachi to Mandvi
+1250;4467;sea;0;0;Karachi to Mandvi
+1326;4464;sea;0;0;Karachi to Mandvi
+1589;4461;sea;0;0;Karachi to Mandvi
+1589;4462;sea;0;0;Karachi to Mandvi
+1591;3166;sea;0;0;Karachi to Mandvi
+1591;4461;sea;0;0;Karachi to Mandvi
+1591;4466;sea;0;0;Karachi to Mandvi
+1592;4461;sea;0;0;Karachi to Mandvi
+1592;4462;sea;0;0;Karachi to Mandvi
+1598;3166;sea;0;0;Karachi to Mandvi
 1288;1290;sea;0;0;Karachi to Umarkot
 1221;1290;sea;0;0;Kalat to Umarkot
 1221;1289;sea;0;0;Kalat to Sukkur
@@ -2364,7 +2374,6 @@
 2466;4514;sea;2248;0;Tanon Strait #Cebu to Iloilo
 4516;4518;sea;2247;0;Sulu Sea #Zamboanga to Sulu
 4453;4451;impassable;0;0;Faizabad-Khorug
-4453;1225;impassable;0;0;Faizabad-Gilgit
 4453;4466;impassable;0;0;Faizabad-Chitral
 4459;4466;impassable;0;0;Jalalabad-Chitral
 4021;4029;impassable;0;0;Bergamo-Bozen

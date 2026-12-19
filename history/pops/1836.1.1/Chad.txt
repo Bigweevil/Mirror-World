@@ -312,296 +312,171 @@
 
 # two earths copies
 4843 = {
-	aristocrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 350
-	}
-
-	bureaucrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 50
-	}
-
-	officers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-	}
-
-	clergymen = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 200
-	}
-
-	artisans = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 1100
-	}
-
-	soldiers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 1250
-
-	}
-
-	farmers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 13000
-	}
-
-	aristocrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 150
-	}
-
-	clergymen = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-	}
-
-	artisans = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 600
-	}
-
-	soldiers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-
-	}
-
-	farmers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 9000
-	}
-
 	slaves = {
 		culture = alternate_nilo_saharan
-		religion = animist
+		religion = placeholder
 		size = 8000
+	}
+	aristocrats = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 500
+	}
+	bureaucrats = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 50
+	}
+	officers = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 100
+	}
+	clergymen = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 300
+	}
+	artisans = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 1700
+	}
+	soldiers = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 1350
+	}
+	farmers = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 22000
 	}
 }
 
 4844 = {
-	aristocrats = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 2600
-	}
-
-	clergymen = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 1300
-	}
-
-	artisans = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 5300
-	}
-
-	soldiers = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 1400
-
-	}
-
-	farmers = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 93400
-	}
-
-	aristocrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-	}
-
-	clergymen = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 200
-	}
-
-	artisans = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 400
-	}
-
-	soldiers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-
-	}
-
-	farmers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 7200
-	}
-
-	aristocrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 900
-	}
-
-	bureaucrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-	}
-
-	officers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 200
-	}
-
-	clergymen = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 500
-	}
-
-	artisans = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 2400
-	}
-
-	soldiers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 500
-
-	}
-
-	farmers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 23400
-	}
-
 	slaves = {
 		culture = alternate_nilo_saharan
-		religion = animist
+		religion = placeholder
 		size = 48000
+	}
+	aristocrats = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 2600
+	}
+	clergymen = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 1300
+	}
+	artisans = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 5300
+	}
+	soldiers = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 1400
+	}
+	farmers = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 93400
+	}
+	aristocrats = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 1000
+	}
+	clergymen = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 700
+	}
+	artisans = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 2800
+	}
+	soldiers = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 600
+	}
+	farmers = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 30600
+	}
+	bureaucrats = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 100
+	}
+	officers = {
+		culture = alternate_nilo_saharan
+		religion = placeholder
+		size = 200
 	}
 }
 
 3171 = {
 	aristocrats = {
 		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 300
+		religion = placeholder
+		size = 325
 	}
-
 	clergymen = {
 		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 150
+		religion = placeholder
+		size = 200
 	}
-
 	artisans = {
 		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 800
+		religion = placeholder
+		size = 900
 	}
-
 	soldiers = {
 		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 175
-
+		religion = placeholder
+		size = 200
 	}
-
 	farmers = {
 		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 14575
-	}
-
-	aristocrats = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 25
-	}
-
-	clergymen = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 50
-	}
-
-	artisans = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 100
-	}
-
-	soldiers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 25
-
-	}
-
-	farmers = {
-		culture = alternate_nilo_saharan
-		religion = sunni
-		size = 1800
+		religion = placeholder
+		size = 16375
 	}
 }
 
 4845 = {
+
 	aristocrats = {
 		culture = alternate_nilo_saharan
-		religion = sunni
+		religion = placeholder
 		size = 250
 	}
-
 	clergymen = {
 		culture = alternate_nilo_saharan
-		religion = sunni
+		religion = placeholder
 		size = 150
 	}
-
 	artisans = {
 		culture = alternate_nilo_saharan
-		religion = sunni
+		religion = placeholder
 		size = 700
 	}
-
 	soldiers = {
 		culture = alternate_nilo_saharan
-		religion = sunni
+		religion = placeholder
 		size = 150
-
 	}
-
 	farmers = {
 		culture = alternate_nilo_saharan
-		religion = sunni
+		religion = placeholder
 		size = 12750
 	}
-
 }
 
 3128 = {

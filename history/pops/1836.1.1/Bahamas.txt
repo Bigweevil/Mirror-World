@@ -93,88 +93,76 @@
 # two earths copies
 2633 = {
     clergymen = {
-        culture = alternate_afro_caribeno
-        religion = catholic
-        size = 50
+    	culture = alternate_afro_caribeno
+    	religion = placeholder
+    	size = 50
     }
-
     artisans = {
-        culture = alternate_afro_caribeno
-        religion = catholic
-        size = 100
+    	culture = alternate_afro_caribeno
+    	religion = placeholder
+    	size = 100
     }
-
     soldiers = {
-        culture = alternate_afro_caribeno
-        religion = catholic
-        size = 50
+    	culture = alternate_afro_caribeno
+    	religion = placeholder
+    	size = 50
     }
-
     farmers = {
-        culture = alternate_afro_caribeno
-        religion = catholic
-        size = 4050
+    	culture = alternate_afro_caribeno
+    	religion = placeholder
+    	size = 4050
     }
-
     aristocrats = {
-        culture = venetian
-        religion = catholic
-        size = 15
+    	culture = venetian
+    	religion = placeholder
+    	size = 15
     }
-
     bureaucrats = {
-        culture = venetian
-        religion = catholic
-        size = 5
+    	culture = venetian
+    	religion = placeholder
+    	size = 5
     }
-
     clergymen = {
-        culture = venetian
-        religion = catholic
-        size = 15
+    	culture = venetian
+    	religion = placeholder
+    	size = 15
     }
-
     artisans = {
-        culture = venetian
-        religion = catholic
-        size = 150
+    	culture = venetian
+    	religion = placeholder
+    	size = 150
     }
-
     soldiers = {
-        culture = venetian
-        religion = catholic
-        size = 25
+    	culture = venetian
+    	religion = placeholder
+    	size = 25
     }
-
     farmers = {
-        culture = venetian
-        religion = catholic
-        size = 540
+    	culture = venetian
+    	religion = placeholder
+    	size = 540
     }
 }
 
 2624 = {
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 50
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 50
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 100
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 100
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 50
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 50
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 550
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 550
     }
 }

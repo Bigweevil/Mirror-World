@@ -356,353 +356,286 @@
 
 # two earths copies
 3646 = {
-    clergymen = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 1828
-    }
-
-    artisans = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 1566
-    }
-
-    soldiers = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 2299
-    }
-
-    farmers = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 73059
-    }
-
-    aristocrats = {
-        culture = pomeranian
-        religion = protestant
-        size = 505
-    }
-
-    bureaucrats = {
-        culture = pomeranian
-        religion = protestant
-        size = 505
-    }
-
-    officers = {
-        culture = pomeranian
-        religion = protestant
-        size = 168
-    }
-
-    clergymen = {
-        culture = pomeranian
-        religion = protestant
-        size = 180
-    }
-
-    artisans = {
-        culture = pomeranian
-        religion = protestant
-        size = 1113
-    }
-
-    soldiers = {
-        culture = pomeranian
-        religion = protestant
-        size = 68
-    }
-
-    clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 72
-    }
-
-    artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 330
-    }
-
-    soldiers = {
-        culture = scandinavian
-        religion = protestant
-        size = 27
-    }
-
-    farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 440
-    }
-
     aristocrats = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 467
     }
-
     bureaucrats = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 137
     }
-
     officers = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 55
     }
-
     clergymen = {
         culture = scandinavian
-        religion = orthodox
-        size = 72
+        religion = placeholder
+        size = 144
     }
-
     artisans = {
         culture = scandinavian
-        religion = orthodox
-        size = 192
+        religion = placeholder
+        size = 522
     }
-
     soldiers = {
         culture = scandinavian
-        religion = orthodox
-        size = 57
+        religion = placeholder
+        size = 84
+    }
+    clergymen = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 1828
+    }
+    artisans = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 1566
+    }
+    soldiers = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 2299
+    }
+    farmers = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 73059
+    }
+    aristocrats = {
+        culture = pomeranian
+        religion = placeholder
+        size = 505
+    }
+    bureaucrats = {
+        culture = pomeranian
+        religion = placeholder
+        size = 505
+    }
+    officers = {
+        culture = pomeranian
+        religion = placeholder
+        size = 168
+    }
+    clergymen = {
+        culture = pomeranian
+        religion = placeholder
+        size = 180
+    }
+    artisans = {
+        culture = pomeranian
+        religion = placeholder
+        size = 1113
+    }
+    soldiers = {
+        culture = pomeranian
+        religion = placeholder
+        size = 68
+    }
+    farmers = {
+        culture = scandinavian
+        religion = placeholder
+        size = 440
     }
 }
 
 3647 = {
-    clergymen = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 2394
-    }
-
-    artisans = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 4809
-    }
-
-    soldiers = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 939
-    }
-
-    farmers = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 85404
-    }
-
     aristocrats = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 880
     }
-
     clergymen = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 148
     }
-
     artisans = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 110
     }
-
     soldiers = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 57
     }
-
     farmers = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 1210
+    }
+    clergymen = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 2394
+    }
+    artisans = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 4809
+    }
+    soldiers = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 939
+    }
+    farmers = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 85404
     }
 }
 
 3648 = {
     aristocrats = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 472
     }
-
     clergymen = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 180
     }
-
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 742
     }
-
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 68
     }
-
     clergymen = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 2256
     }
-
     artisans = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 1252
     }
-
     soldiers = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 417
     }
-
     farmers = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 43512
     }
 }
 
 3649 = {
-    aristocrats = {
-        culture = pomeranian
-        religion = protestant
-        size = 472
-    }
-
-    clergymen = {
-        culture = pomeranian
-        religion = protestant
-        size = 180
-    }
-
-    artisans = {
-        culture = pomeranian
-        religion = protestant
-        size = 742
-    }
-
-    soldiers = {
-        culture = pomeranian
-        religion = protestant
-        size = 68
-    }
-
-    clergymen = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 1971
-    }
-
-    artisans = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 2718
-    }
-
-    soldiers = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 730
-    }
-
-    farmers = {
-        culture = alternate_estonian
-        religion = protestant
-        size = 72172
-    }
-
     clergymen = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 72
     }
-
     artisans = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 110
     }
-
     soldiers = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 57
     }
-
     farmers = {
         culture = scandinavian
-        religion = orthodox
+        religion = placeholder
         size = 1457
+    }
+    aristocrats = {
+        culture = pomeranian
+        religion = placeholder
+        size = 472
+    }
+    clergymen = {
+        culture = pomeranian
+        religion = placeholder
+        size = 180
+    }
+    artisans = {
+        culture = pomeranian
+        religion = placeholder
+        size = 742
+    }
+    soldiers = {
+        culture = pomeranian
+        religion = placeholder
+        size = 68
+    }
+    clergymen = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 1971
+    }
+    artisans = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 2718
+    }
+    soldiers = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 730
+    }
+    farmers = {
+        culture = alternate_estonian
+        religion = placeholder
+        size = 72172
     }
 }
 
 3650 = {
     aristocrats = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 108
     }
-
     clergymen = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 35
     }
-
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 67
     }
-
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 11
     }
-
     clergymen = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 279
     }
-
     artisans = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 310
     }
-
     soldiers = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 49
     }
-
     farmers = {
         culture = alternate_estonian
-        religion = protestant
+        religion = placeholder
         size = 7581
     }
 }

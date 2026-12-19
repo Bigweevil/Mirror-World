@@ -1,6 +1,6 @@
 capital = 4479
 primary_culture = alternate_lao
-religion = theravada
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

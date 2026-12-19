@@ -610,91 +610,77 @@
 3657 = {
     clergymen = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 180
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 3037
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 2003
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 15071
     }
-
     aristocrats = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 1517
     }
-
     bureaucrats = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 1367
     }
-
     officers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 302
     }
-
     clergymen = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 120
     }
-
     artisans = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 4555
     }
-
     soldiers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 180
     }
-
     farmers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 5256
     }
-
     clergymen = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 180
     }
-
     artisans = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 3949
     }
-
     soldiers = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 271
     }
-
     farmers = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 15131
     }
 }
@@ -702,85 +688,72 @@
 3658 = {
     aristocrats = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 1152
     }
-
     clergymen = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 486
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 1396
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 2003
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 45580
     }
-
     aristocrats = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 302
     }
-
     clergymen = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 29
     }
-
     artisans = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 180
     }
-
     soldiers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 42
     }
-
     farmers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 666
     }
-
     clergymen = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 89
     }
-
     artisans = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 2187
     }
-
     soldiers = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 134
     }
-
     farmers = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 8568
     }
 }
@@ -788,263 +761,223 @@
 3659 = {
     clergymen = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 302
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 1821
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 453
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 30387
     }
-
     aristocrats = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 2368
     }
-
     clergymen = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 332
     }
-
     artisans = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 1458
     }
-
     soldiers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 544
     }
-
     farmers = {
         culture = alternate_polish
-        religion = catholic
+        religion = placeholder
         size = 16074
     }
-
-    clergymen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 89
-    }
-
-    artisans = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 1701
-    }
-
-    soldiers = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 180
-    }
-
-    farmers = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 10239
-    }
-
     clergymen = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 89
     }
-
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 242
     }
-
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 89
     }
-
     farmers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 4464
+    }
+    clergymen = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 89
+    }
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 1701
+    }
+    soldiers = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 180
+    }
+    farmers = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 10239
     }
 }
 
 3660 = {
     aristocrats = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 1244
     }
-
     clergymen = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 453
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 2125
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 681
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 41902
     }
-
-    clergymen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 89
-    }
-
-    artisans = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 3645
-    }
-
-    soldiers = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 180
-    }
-
-    farmers = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 8295
-    }
-
-    clergymen = {
-        culture = pomeranian
-        religion = protestant
-        size = 29
-    }
-
-    artisans = {
-        culture = pomeranian
-        religion = protestant
-        size = 242
-    }
-
-    soldiers = {
-        culture = pomeranian
-        religion = protestant
-        size = 42
-    }
-
-    farmers = {
-        culture = pomeranian
-        religion = protestant
-        size = 910
-    }
-
     clergymen = {
         culture = alternate_ukrainian
-        religion = orthodox
+        religion = placeholder
         size = 58
     }
-
     artisans = {
         culture = alternate_ukrainian
-        religion = orthodox
+        religion = placeholder
         size = 120
     }
-
     soldiers = {
         culture = alternate_ukrainian
-        religion = orthodox
+        religion = placeholder
         size = 42
     }
-
     farmers = {
         culture = alternate_ukrainian
-        religion = orthodox
+        religion = placeholder
         size = 2216
+    }
+    clergymen = {
+        culture = pomeranian
+        religion = placeholder
+        size = 29
+    }
+    artisans = {
+        culture = pomeranian
+        religion = placeholder
+        size = 242
+    }
+    soldiers = {
+        culture = pomeranian
+        religion = placeholder
+        size = 42
+    }
+    farmers = {
+        culture = pomeranian
+        religion = placeholder
+        size = 910
+    }
+    clergymen = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 89
+    }
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 3645
+    }
+    soldiers = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 180
+    }
+    farmers = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 8295
     }
 }
 
 3661 = {
     aristocrats = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 1093
     }
-
     clergymen = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 486
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 1517
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 772
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 48649
     }
-
     clergymen = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 150
     }
-
     artisans = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 1701
     }
-
     soldiers = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 134
     }
-
     farmers = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 6562
     }
 }
@@ -1052,159 +985,115 @@
 3662 = {
     aristocrats = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 424
     }
-
     clergymen = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 180
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 606
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 317
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = catholic
+        religion = placeholder
         size = 19233
     }
-
-    clergymen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 58
-    }
-
-    artisans = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 728
-    }
-
-    soldiers = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 42
-    }
-
-    farmers = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 2825
-    }
-
     clergymen = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 29
     }
-
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 120
     }
-
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 42
     }
-
     farmers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 1031
+    }
+    clergymen = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 58
+    }
+    artisans = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 728
+    }
+    soldiers = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 42
+    }
+    farmers = {
+        culture = alternate_ashkenazi
+        religion = placeholder
+        size = 2825
     }
 }
 
 3992 = {
     aristocrats = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 750
     }
-
     clergymen = {
         culture = pomeranian
-        religion = protestant
-        size = 200
+        religion = placeholder
+        size = 205
     }
-
     artisans = {
         culture = pomeranian
-        religion = protestant
-        size = 2400
+        religion = placeholder
+        size = 2545
     }
-
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 715
     }
-
     farmers = {
         culture = pomeranian
-        religion = protestant
-        size = 19500
+        religion = placeholder
+        size = 19885
     }
-
-    clergymen = {
-        culture = pomeranian
-        religion = jewish
-        size = 5
-    }
-
-    artisans = {
-        culture = pomeranian
-        religion = jewish
-        size = 145
-    }
-
     clergymen = {
         culture = alternate_lithuanian
-        religion = protestant
+        religion = placeholder
         size = 150
     }
-
     artisans = {
         culture = alternate_lithuanian
-        religion = protestant
+        religion = placeholder
         size = 950
     }
-
     soldiers = {
         culture = alternate_lithuanian
-        religion = protestant
+        religion = placeholder
         size = 715
     }
-
     farmers = {
         culture = alternate_lithuanian
-        religion = protestant
-        size = 17100
-    }
-
-    farmers = {
-        culture = pomeranian
-        religion = protestant
-        size = 385
-    }
-
-    farmers = {
-        culture = alternate_lithuanian
-        religion = protestant
-        size = 385
+        religion = placeholder
+        size = 17485
     }
 }

@@ -1,6 +1,6 @@
 capital = 1978
 primary_culture = alternate_polar_bears
-religion = catholic
+religion = placeholder
 government = hms_government
 plurality = 0.0
 nationalvalue = nv_productivity

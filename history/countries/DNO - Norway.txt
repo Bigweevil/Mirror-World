@@ -1,7 +1,7 @@
 capital = 3610
 primary_culture = alternate_norwegian
 culture = alternate_sami
-religion = protestant
+religion = placeholder
 government = hms_government
 plurality = 0.0
 nationalvalue = nv_productivity

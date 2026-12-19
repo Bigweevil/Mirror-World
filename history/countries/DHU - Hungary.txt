@@ -1,7 +1,7 @@
 capital = 3937
 primary_culture = alternate_hungarian
 culture = alternate_slovak
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 25.0
 nationalvalue = nv_order

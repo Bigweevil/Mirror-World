@@ -12,8 +12,8 @@
 # two earths copies
 1124 = {
     farmers = {
-        culture = rheinish 
-        religion = catholic
-        size = 5950
+    	culture = rheinish
+    	religion = placeholder
+    	size = 5950
     }
 }

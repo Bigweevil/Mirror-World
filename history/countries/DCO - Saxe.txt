@@ -1,7 +1,7 @@
 capital = 3859
 primary_culture = alternate_north_german
 culture = alternate_south_german
-religion = protestant
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

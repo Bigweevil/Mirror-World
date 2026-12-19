@@ -1,7 +1,7 @@
 capital = 4527
 primary_culture = alternate_beifaren
 culture = alternate_nanfaren
-religion = mahayana
+religion = placeholder
 government = presidential_dictatorship
 plurality = 0.0
 nationalvalue = nv_order

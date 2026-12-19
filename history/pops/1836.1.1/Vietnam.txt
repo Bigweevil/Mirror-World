@@ -1166,2311 +1166,496 @@
 
 # two earths copies
 4492 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1900
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 30500
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 154600
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 3420
+        religion = placeholder
+        size = 3600
     }
-
     bureaucrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
+        religion = placeholder
+        size = 1100
     }
-
     officers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 594
+        religion = placeholder
+        size = 625
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1544
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 9500
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 9500
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 4275
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1591
+        religion = placeholder
+        size = 1675
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 126231
-    }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 7600
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1187
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1187
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 166
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3325
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 19309
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 180
-    }
-
-    bureaucrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    officers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 31
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 81
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 500
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 500
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 225
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 84
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 6644
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 400
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 63
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 63
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 9
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 175
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 1016
+        religion = placeholder
+        size = 8000
     }
 }
 
 4493 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1525
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 9750
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 245650
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2612
+        religion = placeholder
+        size = 2750
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 106400
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1259
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 6222
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1259
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 113097
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1187
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1187
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 95
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 665
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 12540
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 138
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 5600
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 66
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 328
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 66
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 5953
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 63
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 63
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 5
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 35
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 660
+        religion = placeholder
+        size = 1325
     }
 }
 
 4494 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 997
+        religion = placeholder
+        size = 1250
     }
-
     clergymen = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 475
+        religion = placeholder
+        size = 675
     }
-
     artisans = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2470
+        religion = placeholder
+        size = 3400
     }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
+        religion = placeholder
+        size = 1200
     }
-
     farmers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 44460
+        religion = placeholder
+        size = 61525
     }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1900
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 71
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 285
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 5344
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 190
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 95
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 475
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 95
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 8645
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 53
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 25
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 130
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 2340
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 100
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 4
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 15
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 281
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 10
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 5
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 25
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 5
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 455
+        religion = placeholder
+        size = 2000
     }
 }
 
 4495 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
+        religion = placeholder
+        size = 1375
     }
-
     clergymen = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 522
+        religion = placeholder
+        size = 750
     }
-
     artisans = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2565
+        religion = placeholder
+        size = 3700
     }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
+        religion = placeholder
+        size = 1250
     }
-
     farmers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 46217
+        religion = placeholder
+        size = 67025
     }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 71
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 285
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 5344
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 261
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 119
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 665
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 142
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 12112
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 28
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 135
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 2433
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 4
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 15
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 281
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 14
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 6
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 35
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 8
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 638
+        religion = placeholder
+        size = 1100
     }
 }
 
 4496 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 825
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 5450
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 70280
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1354
+        religion = placeholder
+        size = 1425
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3277
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
+        religion = placeholder
+        size = 1100
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 59285
-    }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1900
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 332
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 6270
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 71
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1567
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1211
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 71
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 173
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3120
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 100
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 18
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 330
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 4
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 83
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 64
+        religion = placeholder
+        size = 2000
     }
 }
 
 4497 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1175
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 6050
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 110425
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2137
+        religion = placeholder
+        size = 2250
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1069
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 5225
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
+        religion = placeholder
+        size = 1100
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 95024
-    }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2850
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 522
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 9880
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 113
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 56
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 275
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 5001
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 28
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 520
+        religion = placeholder
+        size = 3000
     }
 }
 
 4498 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 2550
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 12500
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 237575
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 4512
+        religion = placeholder
+        size = 4750
     }
-
     bureaucrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 807
+        religion = placeholder
+        size = 850
     }
-
     officers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 499
+        religion = placeholder
+        size = 525
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 2137
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 7101
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2137
+        religion = placeholder
+        size = 2250
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 194655
-    }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 8550
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 214
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 974
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 28262
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 71
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3800
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 2779
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 238
-    }
-
-    bureaucrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 43
-    }
-
-    officers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 26
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 113
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 374
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 113
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 10245
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 450
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 11
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 51
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 1488
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 4
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 200
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 146
+        religion = placeholder
+        size = 9000
     }
 }
 
 4499 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1275
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 6550
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 119425
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2375
+        religion = placeholder
+        size = 2500
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1164
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 5842
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1187
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 106281
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 380
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 7172
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 125
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 61
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 308
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 63
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 5594
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 20
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 378
+        religion = placeholder
+        size = 1250
     }
 }
 
 4500 = {
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 760
-    }
-
     clergymen = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 380
+        religion = placeholder
+        size = 700
     }
-
     artisans = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1900
+        religion = placeholder
+        size = 3850
     }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
-    }
-
     farmers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 34010
+        religion = placeholder
+        size = 59950
     }
-
+    aristocrats = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1250
+    }
+    soldiers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1325
+    }
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1900
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 190
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3562
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 427
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 214
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 1045
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 214
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 18976
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 24
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 522
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 404
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 40
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 20
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 100
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1790
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 100
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 10
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 188
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 23
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 11
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 55
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 11
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 999
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 28
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 21
+        religion = placeholder
+        size = 2000
     }
 }
 
 4501 = {
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
     clergymen = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 309
+        religion = placeholder
+        size = 375
     }
-
     artisans = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1615
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 332
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 29379
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
+        religion = placeholder
         size = 1900
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 190
-    }
-
     farmers = {
         culture = alternate_vietnamese
-        religion = catholic
-        size = 3562
+        religion = placeholder
+        size = 34675
     }
-
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
+        religion = placeholder
+        size = 700
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 16
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 85
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 18
+        religion = placeholder
+        size = 350
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1546
-    }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 100
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 10
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 188
+        religion = placeholder
+        size = 2000
     }
 }
 
 4502 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 142
+        religion = placeholder
+        size = 650
     }
-
     clergymen = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 47
+        religion = placeholder
+        size = 275
     }
-
     artisans = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 285
+        religion = placeholder
+        size = 1500
     }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 71
+        religion = placeholder
+        size = 325
     }
-
     farmers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 5154
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 475
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 214
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 1140
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 237
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 20734
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 8
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 15
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 4
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 271
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 25
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 11
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 60
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 13
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 1091
+        religion = placeholder
+        size = 27250
     }
 }
 
 4503 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 2025
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 12300
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 275775
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 3420
+        religion = placeholder
+        size = 3600
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 87400
-    }
-
     bureaucrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 309
+        religion = placeholder
+        size = 325
     }
-
     officers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 285
+        religion = placeholder
+        size = 300
     }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1686
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 7125
-    }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 1686
+        religion = placeholder
+        size = 1775
     }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 153639
-    }
-
     slaves = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 7600
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 71
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1995
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1734
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1520
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1282
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 119
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 1045
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 17931
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 180
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 4600
-    }
-
-    bureaucrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 16
-    }
-
-    officers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 15
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 89
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 375
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 89
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 8086
-    }
-
-    slaves = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 400
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 4
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 105
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 91
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 80
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 68
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 6
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 944
+        religion = placeholder
+        size = 8000
     }
 }
 
 4504 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 855
+        religion = placeholder
+        size = 1075
     }
-
     clergymen = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 451
+        religion = placeholder
+        size = 600
     }
-
     artisans = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 2280
+        religion = placeholder
+        size = 3050
     }
-
     soldiers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 451
+        religion = placeholder
+        size = 550
     }
-
     farmers = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 41562
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 47
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 237
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 4465
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 166
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 71
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 380
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 71
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 6911
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 45
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 24
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 120
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 24
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 2188
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 3
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 13
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = catholic
-        size = 235
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 9
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 4
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 20
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 4
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = animist
-        size = 364
+        religion = placeholder
+        size = 55725
     }
 }
 
 4505 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 425
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 2150
+    }
+    soldiers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 400
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 39725
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 285
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 119
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 142
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 12089
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 285
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 1377
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 237
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 25650
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 15
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 6
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 8
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 636
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 15
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 73
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 13
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 1350
+        religion = placeholder
+        size = 300
     }
 }
 
 4506 = {
+    clergymen = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 275
+    }
+    artisans = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1500
+    }
+    soldiers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 1250
+    }
+    farmers = {
+        culture = alternate_vietnamese
+        religion = placeholder
+        size = 26775
+    }
     aristocrats = {
         culture = alternate_vietnamese
-        religion = mahayana
-        size = 285
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 119
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 665
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 1045
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 11281
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 142
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 760
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 142
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 14155
-    }
-
-    aristocrats = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 15
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 6
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 35
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 55
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = mahayana
-        size = 594
-    }
-
-    clergymen = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 8
-    }
-
-    artisans = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 40
-    }
-
-    soldiers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 8
-    }
-
-    farmers = {
-        culture = alternate_vietnamese
-        religion = theravada
-        size = 745
+        religion = placeholder
+        size = 300
     }
 }

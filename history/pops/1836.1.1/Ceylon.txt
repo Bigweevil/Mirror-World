@@ -46,32 +46,28 @@
 # two earths copies
 4468 = {
     aristocrats = {
-        culture = alternate_dravidian
-        religion = sunni
-        size = 50
+    	culture = alternate_dravidian
+    	religion = placeholder
+    	size = 50
     }
-
     clergymen = {
-        culture = alternate_dravidian
-        religion = sunni
-        size = 135
+    	culture = alternate_dravidian
+    	religion = placeholder
+    	size = 135
     }
-
     artisans = {
-        culture = alternate_dravidian
-        religion = sunni
-        size = 500
+    	culture = alternate_dravidian
+    	religion = placeholder
+    	size = 500
     }
-
     soldiers = {
-        culture = alternate_dravidian
-        religion = sunni
-        size = 75
+    	culture = alternate_dravidian
+    	religion = placeholder
+    	size = 75
     }
-
     farmers = {
-        culture = alternate_dravidian
-        religion = sunni
-        size = 5325
+    	culture = alternate_dravidian
+    	religion = placeholder
+    	size = 5325
     }
 }

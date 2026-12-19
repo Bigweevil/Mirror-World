@@ -1,6 +1,6 @@
 capital = 4062
 primary_culture = alternate_slovene
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

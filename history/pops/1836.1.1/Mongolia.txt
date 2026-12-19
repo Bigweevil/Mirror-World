@@ -307,326 +307,206 @@
 # two earths copies
 4519 = {
     aristocrats = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 1731
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 1731
     }
-
     bureaucrats = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 70
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 126
     }
-
     officers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 304
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 304
     }
-
     clergymen = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 3744
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 3777
     }
-
     artisans = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 4212
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 4398
     }
-
     soldiers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 842
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 888
     }
-
     farmers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 78951
-    }
-
-    bureaucrats = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 28
-    }
-
-    clergymen = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 16
-    }
-
-    artisans = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 93
-    }
-
-    soldiers = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 23
-    }
-
-    farmers = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 772
-    }
-
-    bureaucrats = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 28
-    }
-
-    clergymen = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 17
-    }
-
-    artisans = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 93
-    }
-
-    soldiers = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 23
-    }
-
-    farmers = {
-        culture = alternate_mongol
-        religion = mahayana
-        size = 772
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 80495
     }
 }
 
 4520 = {
     aristocrats = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 982
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 982
     }
-
     clergymen = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 514
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 514
     }
-
     artisans = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 2480
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 2480
     }
-
     soldiers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 514
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 514
     }
-
     farmers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 45115
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 45115
     }
 }
 
 4521 = {
     aristocrats = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 772
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 818
     }
-
     clergymen = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 397
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 443
     }
-
     artisans = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 1918
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 2035
     }
-
     soldiers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 397
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 420
     }
-
     farmers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 34889
-    }
-
-    aristocrats = {
-        culture = alternate_mongol
-        religion = animist
-        size = 46
-    }
-
-    clergymen = {
-        culture = alternate_mongol
-        religion = animist
-        size = 46
-    }
-
-    artisans = {
-        culture = alternate_mongol
-        religion = animist
-        size = 117
-    }
-
-    soldiers = {
-        culture = alternate_mongol
-        religion = animist
-        size = 23
-    }
-
-    farmers = {
-        culture = alternate_mongol
-        religion = animist
-        size = 2574
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 37463
     }
 }
 
 4522 = {
     aristocrats = {
-        culture = oirat
-        religion = gelugpa
-        size = 1044
+    	culture = oirat
+    	religion = placeholder
+    	size = 1044
     }
-
     clergymen = {
-        culture = oirat
-        religion = gelugpa
-        size = 562
+    	culture = oirat
+    	religion = placeholder
+    	size = 562
     }
-
     artisans = {
-        culture = oirat
-        religion = gelugpa
-        size = 2815
+    	culture = oirat
+    	religion = placeholder
+    	size = 2815
     }
-
     soldiers = {
-        culture = oirat
-        religion = gelugpa
-        size = 2046
+    	culture = oirat
+    	religion = placeholder
+    	size = 2046
     }
-
     farmers = {
-        culture = oirat
-        religion = gelugpa
-        size = 51318
+    	culture = oirat
+    	religion = placeholder
+    	size = 51318
     }
 }
 
 2646 = {
     aristocrats = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 327
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 327
     }
-
     clergymen = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 163
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 163
     }
-
     artisans = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 819
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 819
     }
-
     soldiers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 163
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 163
     }
-
     farmers = {
-        culture = alternate_mongol
-        religion = gelugpa
-        size = 15163
+    	culture = alternate_mongol
+    	religion = placeholder
+    	size = 15163
     }
 }
 
 2397 = {
     aristocrats = {
-        culture = oirat
-        religion = gelugpa
-        size = 1205
+    	culture = oirat
+    	religion = placeholder
+    	size = 1205
     }
-
     clergymen = {
-        culture = oirat
-        religion = gelugpa
-        size = 602
+    	culture = oirat
+    	religion = placeholder
+    	size = 602
     }
-
     artisans = {
-        culture = oirat
-        religion = gelugpa
-        size = 2412
+    	culture = oirat
+    	religion = placeholder
+    	size = 2412
     }
-
     soldiers = {
-        culture = oirat
-        religion = gelugpa
-        size = 6870
+    	culture = oirat
+    	religion = placeholder
+    	size = 6870
     }
-
     farmers = {
-        culture = oirat
-        religion = gelugpa
-        size = 212305
+    	culture = oirat
+    	religion = placeholder
+    	size = 212305
     }
 }
 
 2381 = {
     aristocrats = {
-        culture = oirat
-        religion = gelugpa
-        size = 643
+    	culture = oirat
+    	religion = placeholder
+    	size = 643
     }
-
     clergymen = {
-        culture = oirat
-        religion = gelugpa
-        size = 321
+    	culture = oirat
+    	religion = placeholder
+    	size = 321
     }
-
     artisans = {
-        culture = oirat
-        religion = gelugpa
-        size = 1687
+    	culture = oirat
+    	religion = placeholder
+    	size = 1687
     }
-
     soldiers = {
-        culture = oirat
-        religion = gelugpa
-        size = 5213
+    	culture = oirat
+    	religion = placeholder
+    	size = 5213
     }
-
     farmers = {
-        culture = oirat
-        religion = gelugpa
-        size = 50948
+    	culture = oirat
+    	religion = placeholder
+    	size = 50948
     }
 }

@@ -37,32 +37,28 @@
 # two earths copies
 2664 = {
     artisans = {
-        culture = alternate_british
-        religion = protestant
-        size = 25
+    	culture = alternate_british
+    	religion = placeholder
+    	size = 25
     }
-
     clergymen = {
-        culture = alternate_central_american
-        religion = protestant
-        size = 18
+    	culture = alternate_central_american
+    	religion = placeholder
+    	size = 18
     }
-
     artisans = {
-        culture = alternate_central_american
-        religion = protestant
-        size = 125
+    	culture = alternate_central_american
+    	religion = placeholder
+    	size = 125
     }
-
     soldiers = {
-        culture = alternate_central_american
-        religion = protestant
-        size = 10
+    	culture = alternate_central_american
+    	religion = placeholder
+    	size = 10
     }
-
     farmers = {
-        culture = alternate_central_american
-        religion = protestant
-        size = 2062
+    	culture = alternate_central_american
+    	religion = placeholder
+    	size = 2062
     }
 }

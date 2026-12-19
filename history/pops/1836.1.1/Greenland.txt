@@ -90,86 +90,77 @@
 # two earths copies
 3548 = {
     bureaucrats = {
-        culture = scandinavian
-        religion = protestant
-        size = 27
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 27
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 43
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 43
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 16
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 16
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 1100
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 1100
     }
 }
 
 2447 = {
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 10
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 10
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 4
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 4
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 300
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 300
     }
 }
 
 2384 = {
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 10
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 10
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 4
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 4
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 300
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 300
     }
 }
 
 2382 = {
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 5
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 5
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 2
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 2
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 200
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 200
     }
 }

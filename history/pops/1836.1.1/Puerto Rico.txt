@@ -96,94 +96,55 @@
 
 # two earths copies
 2621 = {
-	aristocrats = {
-		culture = vinlander
-		religion = catholic
-		size = 250
-	}
-
-	bureaucrats = {
-		culture = vinlander
-		religion = catholic
-		size = 75
-	}
-
-	clergymen = {
-		culture = vinlander
-		religion = catholic
-		size = 300
-	}
-
-	artisans = {
-		culture = vinlander
-		religion = catholic
-		size = 800
-	}
-
-	soldiers = {
-		culture = vinlander
-		religion = catholic
-		size = 50
-	}
 
 	aristocrats = {
 		culture = vinlander
-		religion = catholic
-		size = 1100
+		religion = placeholder
+		size = 1350
 	}
-
 	bureaucrats = {
 		culture = vinlander
-		religion = catholic
-		size = 25
+		religion = placeholder
+		size = 100
 	}
-
 	clergymen = {
 		culture = vinlander
-		religion = catholic
-		size = 200
+		religion = placeholder
+		size = 500
 	}
-
 	artisans = {
 		culture = vinlander
-		religion = catholic
-		size = 3000
+		religion = placeholder
+		size = 3800
 	}
-
 	soldiers = {
 		culture = vinlander
-		religion = catholic
-		size = 450
+		religion = placeholder
+		size = 500
 	}
-
 	farmers = {
 		culture = vinlander
-		religion = catholic
+		religion = placeholder
 		size = 40850
 	}
-
 	artisans = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 1100
 	}
-
 	soldiers = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 400
 	}
-
 	farmers = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 30600
 	}
-
 	slaves = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 10000
 	}
-
 }

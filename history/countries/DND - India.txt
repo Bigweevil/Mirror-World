@@ -2,7 +2,7 @@ capital = 1268
 primary_culture = alternate_indo_aryan
 culture = alternate_dravidian
 
-religion = hindu
+religion = placeholder
 government = democracy
 plurality = 0.0
 nationalvalue = nv_equality

@@ -131,125 +131,67 @@
 
 # two earths copies
 2984 = {
-    clergymen = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 25
-    }
-
-    artisans = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 50
-    }
-
-    soldiers = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 10
-    }
-
-    farmers = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 400
-    }
-
     aristocrats = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 15
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 15
     }
-
     clergymen = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 25
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 50
     }
-
     artisans = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 50
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 100
     }
-
     soldiers = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 10
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 20
     }
-
     farmers = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 900
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 1300
     }
-
     slaves = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 500
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 500
     }
 }
 
 2920 = {
-    clergymen = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 67
-    }
-
-    artisans = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 50
-    }
-
-    soldiers = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 10
-    }
-
-    farmers = {
-        culture = alternate_melanesian
-        religion = sunni
-        size = 400
-    }
-
     aristocrats = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 15
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 15
     }
-
     clergymen = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 67
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 134
     }
-
     artisans = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 50
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 100
     }
-
     soldiers = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 10
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 20
     }
-
     farmers = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 900
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 1300
     }
-
     slaves = {
-        culture = alternate_melanesian
-        religion = animist
-        size = 500
+    	culture = alternate_melanesian
+    	religion = placeholder
+    	size = 500
     }
 }

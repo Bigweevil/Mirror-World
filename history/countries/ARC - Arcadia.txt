@@ -1,6 +1,6 @@
 capital = 3517
 primary_culture = alternate_yankee
-religion = protestant
+religion = placeholder
 government = democracy
 plurality = 0.0
 nationalvalue = nv_productivity

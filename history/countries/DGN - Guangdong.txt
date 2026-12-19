@@ -1,6 +1,6 @@
 capital = 4546
 primary_culture = alternate_polar_bears
-religion = mahayana
+religion = placeholder
 government = presidential_dictatorship
 plurality = 0.0
 nationalvalue = nv_order

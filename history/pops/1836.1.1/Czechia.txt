@@ -906,853 +906,339 @@
 3921 = {
     bureaucrats = {
         culture = alternate_czech
-        religion = catholic
-        size = 3176
+        religion = placeholder
+        size = 12127
     }
-
     officers = {
         culture = alternate_czech
-        religion = catholic
-        size = 288
+        religion = placeholder
+        size = 1212
     }
-
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 4186
+        religion = placeholder
+        size = 4589
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 11550
+        religion = placeholder
+        size = 40367
     }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 9240
-    }
-
     clerks = {
         culture = alternate_czech
-        religion = catholic
-        size = 115
+        religion = placeholder
+        size = 172
     }
-
     craftsmen = {
         culture = alternate_czech
-        religion = catholic
-        size = 138345
+        religion = placeholder
+        size = 140609
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 300559
+        religion = placeholder
+        size = 306334
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 3465
     }
-
-    bureaucrats = {
-        culture = alternate_czech
-        religion = catholic
-        size = 8951
-    }
-
-    officers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 924
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 317
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 11550
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 2310
-    }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 16650
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 5775
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 86
-    }
-
-    clerks = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    craftsmen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2264
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 5717
     }
 }
 
 3922 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 924
+        religion = placeholder
+        size = 1500
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 4908
+        religion = placeholder
+        size = 9759
     }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
-        size = 1270
+        religion = placeholder
+        size = 13367
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 91187
+        religion = placeholder
+        size = 126557
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 1386
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 519
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 2541
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 12069
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 34303
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2310
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 28
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 1067
     }
 }
 
 3923 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 462
+        religion = placeholder
+        size = 1962
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 635
+        religion = placeholder
+        size = 10163
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 24024
+        religion = placeholder
+        size = 156308
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 1501
     }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 1443
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 7218
-    }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 4993
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 131217
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2310
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 1067
     }
 }
 
 3924 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 86
+        religion = placeholder
+        size = 749
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 577
+        religion = placeholder
+        size = 3984
     }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 0
-    }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 10769
+        religion = placeholder
+        size = 72936
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 750
     }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 663
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 3407
-    }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 2270
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 62167
     }
 }
 
 3925 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 1039
+        religion = placeholder
+        size = 1846
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 5775
+        religion = placeholder
+        size = 11838
     }
-
     clerks = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 57
     }
-
     craftsmen = {
         culture = alternate_czech
-        religion = catholic
-        size = 3672
+        religion = placeholder
+        size = 7344
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 86682
+        religion = placeholder
+        size = 165255
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 1848
     }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 750
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 3753
-    }
-
-    craftsmen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 3672
-    }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
-        size = 8075
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 77506
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2310
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 28
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 1067
+        religion = placeholder
+        size = 8103
     }
 }
 
 3926 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 577
+        religion = placeholder
+        size = 1355
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 3234
+        religion = placeholder
+        size = 9066
     }
-
     clerks = {
         culture = alternate_czech
-        religion = catholic
-        size = 57
+        religion = placeholder
+        size = 114
     }
-
     craftsmen = {
         culture = alternate_czech
-        religion = catholic
-        size = 2448
+        religion = placeholder
+        size = 4896
     }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
-        size = 635
+        religion = placeholder
+        size = 1933
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 59020
+        religion = placeholder
+        size = 122543
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 1386
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 721
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 3522
-    }
-
-    clerks = {
-        culture = alternate_czech
-        religion = catholic
-        size = 57
-    }
-
-    craftsmen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 2448
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 1270
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 62456
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2310
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 28
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 1067
     }
 }
 
 3927 = {
     bureaucrats = {
         culture = alternate_czech
-        religion = catholic
-        size = 1443
+        religion = placeholder
+        size = 4041
     }
-
     officers = {
         culture = alternate_czech
-        religion = catholic
-        size = 143
+        religion = placeholder
+        size = 431
     }
-
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 2107
+        religion = placeholder
+        size = 2978
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 10799
+        religion = placeholder
+        size = 21193
     }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
-        size = 2194
+        religion = placeholder
+        size = 13801
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 200450
+        religion = placeholder
+        size = 257384
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 2887
-    }
-
-    bureaucrats = {
-        culture = alternate_czech
-        religion = catholic
-        size = 2598
-    }
-
-    officers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 288
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 779
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 7507
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 11550
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 55352
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 92
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2887
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 1582
     }
 }
 
 3928 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 866
+        religion = placeholder
+        size = 1269
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 4389
+        religion = placeholder
+        size = 8471
     }
-
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 71108
+        religion = placeholder
+        size = 107186
     }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 1212
     }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 346
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 1732
-    }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 8896
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 35011
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = jewish
-        size = 57
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = jewish
-        size = 2350
-    }
-    farmers = {
-        culture = alternate_czech
-        religion = jewish
-        size = 1067
     }
 }
 
 3982 = {
     bureaucrats = {
         culture = alternate_czech
-        religion = catholic
-        size = 231
+        religion = placeholder
+        size = 1039
     }
-
     officers = {
         culture = alternate_czech
-        religion = catholic
-        size = 28
+        religion = placeholder
+        size = 85
     }
-
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 57
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 519
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 57
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 6219
-    }
-
-    aristocrats = {
-        culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 288
     }
-
-    officers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 57
-    }
-
-    bureaucrats = {
-        culture = alternate_czech
-        religion = catholic
-        size = 808
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 231
-    }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 1790
+        religion = placeholder
+        size = 2309
     }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
-        size = 231
+        religion = placeholder
+        size = 288
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 20339
+        religion = placeholder
+        size = 26558
+    }
+    aristocrats = {
+        culture = alternate_czech
+        religion = placeholder
+        size = 288
     }
 }
 
 3983 = {
     clergymen = {
         culture = alternate_czech
-        religion = catholic
-        size = 143
+        religion = placeholder
+        size = 339
     }
-
     artisans = {
         culture = alternate_czech
-        religion = catholic
-        size = 808
+        religion = placeholder
+        size = 1731
     }
-
     soldiers = {
         culture = alternate_czech
-        religion = catholic
-        size = 143
+        religion = placeholder
+        size = 344
     }
-
     farmers = {
         culture = alternate_czech
-        religion = catholic
-        size = 15072
+        religion = placeholder
+        size = 30784
     }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 23
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 115
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 28
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 1102
-    }
-
     aristocrats = {
         culture = alternate_czech
-        religion = catholic
+        religion = placeholder
         size = 404
-    }
-
-    clergymen = {
-        culture = alternate_czech
-        religion = catholic
-        size = 173
-    }
-
-    artisans = {
-        culture = alternate_czech
-        religion = catholic
-        size = 808
-    }
-
-    soldiers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 173
-    }
-
-    farmers = {
-        culture = alternate_czech
-        religion = catholic
-        size = 14610
     }
 }

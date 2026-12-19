@@ -2422,2381 +2422,1916 @@
 # two earths copies
 4014 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 4000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 4000
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 850
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 850
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 425
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 425
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2325
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2325
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1200
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1200
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 3000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 5000
 	}
-
-	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
-	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 192900
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 192900
 	}
 	craftsmen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 12900
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 12900
 	}
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 10
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 10
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 490
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 490
 	}
 }
 
 1120 = {
     aristocrats = {
         culture = alternate_north_italian
-        religion = catholic
+        religion = placeholder
         size = 850
     }
-
     bureaucrats = {
         culture = alternate_north_italian
-        religion = catholic
+        religion = placeholder
         size = 1750
     }
-
     officers = {
         culture = alternate_north_italian
-        religion = catholic
+        religion = placeholder
         size = 75
     }
-
     clergymen = {
         culture = alternate_north_italian
-        religion = catholic
-        size = 800
+        religion = placeholder
+        size = 900
     }
-
     artisans = {
         culture = alternate_north_italian
-        religion = catholic
-        size = 6000
+        religion = placeholder
+        size = 6300
     }
-
     craftsmen = {
         culture = alternate_north_italian
-        religion = catholic
-        size = 1000
-    }
-
-    soldiers = {
-        culture = alternate_north_italian
-        religion = catholic
+        religion = placeholder
         size = 1100
     }
-
+    soldiers = {
+        culture = alternate_north_italian
+        religion = placeholder
+        size = 1100
+    }
     farmers = {
         culture = alternate_north_italian
-        religion = catholic
+        religion = placeholder
         size = 58325
-    }
-
-    clergymen = {
-        culture = alternate_north_italian
-        religion = jewish
-        size = 100
-    }
-
-    craftsmen = {
-        culture = alternate_north_italian
-        religion = jewish
-        size = 100
-    }
-
-    artisans = {
-        culture = alternate_north_italian
-        religion = jewish
-        size = 300
     }
 }
 
 4015 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 150
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 150
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 775
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 775
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1650
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1650
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 375
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 375
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 14250
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 14250
 	}
-
 	clergymen = {
-		culture = provencal
-		religion = protestant
-		size = 100
+	    culture = provencal
+	    religion = placeholder
+	    size = 100
 	}
-
 	farmers = {
-		culture = provencal
-		religion = protestant
-		size = 20600
+	    culture = provencal
+	    religion = placeholder
+	    size = 20600
 	}
 }
 
 4016 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 950
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 950
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 525
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 525
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 3000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 3000
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 46525
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 46525
 	}
 }
 
 4017 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1500
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 800
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 800
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 9500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 9500
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 65200
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 65200
 	}
 }
 
 4018 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2550
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2550
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 400
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 400
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 250
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 250
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1600
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1600
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 12000
 	}
-	
-	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2000
-	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 3000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 3000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 140000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 140000
 	}
-
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 5
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 5
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 195
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 195
 	}
 }
 
 4019 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1500
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 800
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 800
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 4000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 4000
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 70700
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 70700
 	}
 }
 
 4020 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 7350
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 7350
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1325
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1325
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 600
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 600
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 3350
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 3350
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 12000
 	}
-	
-	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2000
-	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 3000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 3350
 	}
-
-	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 350
-
-	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 275925
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 275925
 	}
-
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 5
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 5
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 95
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 95
 	}
 }
 
 4021 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2500
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1175
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1175
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 5900
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 5900
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1150
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1150
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 107275
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 107275
 	}
 }
 
 4022 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 3900
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 3900
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1775
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1775
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 8850
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 8850
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1750
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1750
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 159075
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 159075
 	}
 }
 
 4023 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 2300
+	    culture = venetian
+	    religion = placeholder
+	    size = 2300
 	}
-
 	bureaucrats = {
-		culture = venetian
-		religion = catholic
-		size = 1600
+	    culture = venetian
+	    religion = placeholder
+	    size = 1600
 	}
-
 	officers = {
-		culture = venetian
-		religion = catholic
-		size = 800
+	    culture = venetian
+	    religion = placeholder
+	    size = 800
 	}
-
 	capitalists = {
-		culture = venetian
-		religion = catholic
-		size = 300
-	}  
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 300
+	}
 	clerks = {
-		culture = venetian
-		religion = catholic
-		size = 3000
+	    culture = venetian
+	    religion = placeholder
+	    size = 3000
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 1125
+	    culture = venetian
+	    religion = placeholder
+	    size = 1125
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 10000
+	    culture = venetian
+	    religion = placeholder
+	    size = 35000
 	}
-	
-	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 5000
-	}
-
 	craftsmen = {
-		culture = venetian
-		religion = catholic
-		size = 35000
+	    culture = venetian
+	    religion = placeholder
+	    size = 35000
 	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 3000
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 5000
 	}
-
-	soldiers = {
-		culture = venetian
-		religion = catholic
-		size = 2000
-	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 90925
+	    culture = venetian
+	    religion = placeholder
+	    size = 90925
 	}
-
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 210
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 210
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 3490
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 3490
 	}
 }
 
 4024 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 2650
+	    culture = venetian
+	    religion = placeholder
+	    size = 2650
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 1300
+	    culture = venetian
+	    religion = placeholder
+	    size = 1300
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 10000
+	    culture = venetian
+	    religion = placeholder
+	    size = 12000
 	}
-	
-	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 2000
-	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 1500
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 1500
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 121050
+	    culture = venetian
+	    religion = placeholder
+	    size = 121050
 	}
 }
 
 4025 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 2900
+	    culture = venetian
+	    religion = placeholder
+	    size = 2900
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 1425
+	    culture = venetian
+	    religion = placeholder
+	    size = 1425
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 7500
+	    culture = venetian
+	    religion = placeholder
+	    size = 7500
 	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 1400
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 1400
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 147775
+	    culture = venetian
+	    religion = placeholder
+	    size = 147775
 	}
 }
 
 4026 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 1175
+	    culture = venetian
+	    religion = placeholder
+	    size = 1175
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 575
+	    culture = venetian
+	    religion = placeholder
+	    size = 575
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 2900
+	    culture = venetian
+	    religion = placeholder
+	    size = 2900
 	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 550
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 550
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 72800
+	    culture = venetian
+	    religion = placeholder
+	    size = 72800
 	}
 }
 
 4027 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 1550
+	    culture = venetian
+	    religion = placeholder
+	    size = 1550
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 750
+	    culture = venetian
+	    religion = placeholder
+	    size = 750
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 3750
+	    culture = venetian
+	    religion = placeholder
+	    size = 3750
 	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 750
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 750
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 78200
+	    culture = venetian
+	    religion = placeholder
+	    size = 78200
 	}
 }
 
 4028 = {
 	aristocrats = {
-		culture = alternate_south_german
-		religion = catholic
-		size = 60 
+	    culture = alternate_south_german
+	    religion = placeholder
+	    size = 60
 	}
-
 	clergymen = {
-		culture = alternate_south_german
-		religion = catholic
-		size = 80 
+	    culture = alternate_south_german
+	    religion = placeholder
+	    size = 80
 	}
-
 	artisans = {
-		culture = alternate_south_german
-		religion = catholic
-		size = 200
+	    culture = alternate_south_german
+	    religion = placeholder
+	    size = 200
 	}
-
 	soldiers = {
-		culture = alternate_south_german
-		religion = catholic
-		size= 50
-
+	    culture = alternate_south_german
+	    religion = placeholder
+	    size = 50
 	}
-
 	farmers = {
-		culture = alternate_south_german
-		religion = catholic
-		size = 4610 
+	    culture = alternate_south_german
+	    religion = placeholder
+	    size = 4610
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 575
+	    culture = venetian
+	    religion = placeholder
+	    size = 575
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 7800
+	    culture = venetian
+	    religion = placeholder
+	    size = 7800
 	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 1550
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 1550
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 80075
+	    culture = venetian
+	    religion = placeholder
+	    size = 80075
 	}
 }
 
 4029 = {
     clergymen = {
         culture = alternate_south_german
-        religion = catholic
-        size = 150
+        religion = placeholder
+        size = 200
     }
-
     artisans = {
         culture = alternate_south_german
-        religion = catholic
-        size = 1500
+        religion = placeholder
+        size = 2000
     }
-
     farmers = {
         culture = alternate_south_german
-        religion = catholic
-        size = 14950
-    }
-
-    clergymen = {
-        culture = alternate_south_german
-        religion = catholic
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_south_german
-        religion = catholic
-        size = 500
-    }
-
-    farmers = {
-        culture = alternate_south_german
-        religion = catholic
-        size = 5400
+        religion = placeholder
+        size = 20350
     }
 }
 
 4030 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 425
+	    culture = venetian
+	    religion = placeholder
+	    size = 425
 	}
-
 	bureaucrats = {
-		culture = venetian
-		religion = catholic
-		size = 200
+	    culture = venetian
+	    religion = placeholder
+	    size = 200
 	}
-
 	officers = {
-		culture = venetian
-		religion = catholic
-		size = 100
+	    culture = venetian
+	    religion = placeholder
+	    size = 100
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 175
+	    culture = venetian
+	    religion = placeholder
+	    size = 175
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 10000
+	    culture = venetian
+	    religion = placeholder
+	    size = 13500
 	}
-	
-	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 3500
-	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 175
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 175
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 4375
+	    culture = venetian
+	    religion = placeholder
+	    size = 4375
 	}
-
 	clergymen = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 100
-	} 
-
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 100
+	}
 	craftsmen = {
-		culture = venetian
-		religion = catholic
-		size = 20000
+	    culture = venetian
+	    religion = placeholder
+	    size = 20000
 	}
-  
-  capitalists = {
-		culture = venetian
-		religion = catholic
-		size = 400
+	capitalists = {
+	    culture = venetian
+	    religion = placeholder
+	    size = 400
 	}
-  
-  clerks = {
-		culture = venetian
-		religion = catholic
-		size = 4000
+	clerks = {
+	    culture = venetian
+	    religion = placeholder
+	    size = 4000
 	}
-
 	craftsmen = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 10000
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 10000
 	}
-  
 	artisans = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 4500
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 4500
 	}
-
 	soldiers = {
-		culture = alternate_slovene
-		religion = catholic
-		size= 100
-
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 100
 	}
-
 	farmers = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 4300
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 4300
 	}
 }
 
 4031 = {
 	aristocrats = {
-		culture = venetian
-		religion = catholic
-		size = 700
+	    culture = venetian
+	    religion = placeholder
+	    size = 700
 	}
-
 	clergymen = {
-		culture = venetian
-		religion = catholic
-		size = 125
+	    culture = venetian
+	    religion = placeholder
+	    size = 125
 	}
-
 	artisans = {
-		culture = venetian
-		religion = catholic
-		size = 1250
+	    culture = venetian
+	    religion = placeholder
+	    size = 1250
 	}
-
 	soldiers = {
-		culture = venetian
-		religion = catholic
-		size= 1025
-
+	    culture = venetian
+	    religion = placeholder
+	    size = 1025
 	}
-
 	farmers = {
-		culture = venetian
-		religion = catholic
-		size = 28800
+	    culture = venetian
+	    religion = placeholder
+	    size = 28800
 	}
-
 	clergymen = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 300
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 300
 	}
-
 	artisans = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 1100
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 1100
 	}
-
 	soldiers = {
-		culture = alternate_slovene
-		religion = catholic
-		size= 325
-
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 325
 	}
-
 	farmers = {
-		culture = alternate_slovene
-		religion = catholic
-		size = 12375
+	    culture = alternate_slovene
+	    religion = placeholder
+	    size = 12375
 	}
 }
 
 4032 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2500
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 175
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 175
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 125
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 125
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1200
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1200
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 7500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 7500
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 104500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 104500
 	}
 }
 
 4033 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2650
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2650
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 225
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 225
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 150
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 150
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1225
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1225
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 6000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 6000
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 108750
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 108750
 	}
 }
 
 4034 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 900
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 900
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 400
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 400
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 36700
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 36700
 	}
 }
 
 4035 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2175
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2175
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 425
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 425
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 200
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 200
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1050
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1050
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 17500
 	}
-	
-	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 7500
-	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 80650
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 80650
 	}
 }
 
 4036 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 950
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 950
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 425
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 425
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 6500
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 6500
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 450
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 450
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 36575
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 36575
 	}
 }
 
 4037 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1300
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1300
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 625
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 625
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 5000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 5000
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 650
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 650
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 54425
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 54425
 	}
 }
 
 4038 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 3950
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 3950
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 925
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 925
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 425
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 425
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1800
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1800
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 19500
 	}
-	
-	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 9500
-	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 149900
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 149900
 	}
-
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 10
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 10
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 490
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 490
 	}
 }
 
 4039 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2100
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2100
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 850
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 850
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 18000
 	}
-	
-	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 8000
-	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 84600
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 84600
 	}
-
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 25
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 25
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 1225
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 1225
 	}
 }
 
 4041 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2100
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2100
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 975
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 975
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 6000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 6000
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 84925
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 84925
 	}
 }
 
 4042 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 1100
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 425
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 425
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 2250
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 2250
 	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 41225
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 41225
 	}
 }
 
 4040 = {
 	aristocrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 750
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 750
 	}
-
 	bureaucrats = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 70
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 70
 	}
-
 	officers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 30
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 30
 	}
-
 	clergymen = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 375
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 375
 	}
-
 	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 15500
 	}
-	
-	artisans = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 5500
-	}
-
 	soldiers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_north_italian
-		religion = catholic
-		size = 19275
+	    culture = alternate_north_italian
+	    religion = placeholder
+	    size = 19275
 	}
 }
 
 4043 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6750
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6750
 	}
-
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 725
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 725
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 350
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 350
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3425
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3425
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 18600
 	}
-	
-	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 8600
-	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 3000
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 230750
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 230750
 	}
-
 	clergymen = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 25
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 25
 	}
-
 	artisans = {
-		culture = alternate_ashkenazi
-		religion = jewish
-		size = 1375
+	    culture = alternate_ashkenazi
+	    religion = placeholder
+	    size = 1375
 	}
 }
 
 4044 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1100
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 500
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 2250
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2250
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1100
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 40150
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 40150
 	}
 }
 
 4045 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 2150
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2150
 	}
-
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 225
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 225
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 150
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 150
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 950
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 950
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 4500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 4500
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 94750
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 94750
 	}
 }
 
 4046 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1075
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1075
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 450
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 450
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 8000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 8000
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 450
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 450
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 35025
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 35025
 	}
 }
 
 4047 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3350
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3350
 	}
-
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 175
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 175
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 150
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 150
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1200
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1200
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6250
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6250
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 91875
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 91875
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 20000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 20000
 	}
 }
 
 4048 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6000
 	}
-
 	aristocrats = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 2200
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 2200
 	}
-  
-  	capitalists = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 75
-	} 
-  
-  	craftsmen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 33300
+	capitalists = {
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 75
 	}
-	
+	craftsmen = {
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 33300
+	}
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 825
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 825
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 625
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 625
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3375
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3375
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 10000
 	}
-	
 	artisans = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 10000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 10000
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 6000
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6000
 	}
-
 	soldiers = {
-		culture = alternate_catalan
-		religion = catholic
-		size= 6000
-
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 6000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 108925
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 108925
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 64000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 64000
 	}
 }
 
 4049 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3600
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3600
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1475
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1475
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 7000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 7000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 114175
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 114175
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 22000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 22000
 	}
 }
 
 2465 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 2750
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2750
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1100
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 5250
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 5250
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 81350
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 81350
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 17000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 17000
 	}
 }
 
 4050 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3500
 	}
-
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 475
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 475
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 375
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 375
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1350
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1350
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 7500
-	}
-
-	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 107800
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 7500
 	}
 	farmers = {
-		culture = alternate_albanian
-		religion = catholic
-		size = 4000
-	}	
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 107800
+	}
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 16000
+	    culture = alternate_albanian
+	    religion = placeholder
+	    size = 4000
+	}
+	farmers = {
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 16000
 	}
 }
 
 4051 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3750
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3750
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1450
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1450
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 7000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 7000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 104800
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 104800
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 24000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 24000
 	}
 }
 
 4052 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1800
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1800
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 700
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 700
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3500
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 49000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 49000
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 10000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 10000
 	}
-	
 	farmers = {
-		culture = alternate_albanian
-		religion = catholic
-		size = 4000
+	    culture = alternate_albanian
+	    religion = placeholder
+	    size = 4000
 	}
 }
 
 4053 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3500
 	}
-
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 475
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 475
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 375
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 375
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1450
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1450
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 7500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 7500
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 100700
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 100700
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 19000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 19000
 	}
-	
 	farmers = {
-		culture = alternate_albanian
-		religion = orthodox
-		size = 6000
+	    culture = alternate_albanian
+	    religion = placeholder
+	    size = 6000
 	}
-	
 	farmers = {
-		culture = alternate_greek
-		religion = orthodox
-		size = 2000
+	    culture = alternate_greek
+	    religion = placeholder
+	    size = 2000
 	}
 }
 
 4054 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 2200
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2200
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 875
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 875
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 4250
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 4250
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 1100
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1100
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 64125
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 64125
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 12000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 12000
 	}
-	
 	farmers = {
-		culture = alternate_albanian
-		religion = orthodox
-		size = 3550
+	    culture = alternate_albanian
+	    religion = placeholder
+	    size = 3550
 	}
 }
 
 4055 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 3750
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3750
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1475
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1475
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6500
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 2000
-
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 109325
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 109325
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 20000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 20000
 	}
 }
 
 4056 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 4000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 4000
 	}
-
 	aristocrats = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 1200
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 1200
 	}
-	
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 825
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 825
 	}
-
 	officers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 500
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1900
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1900
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 10000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 10000
 	}
-	
 	artisans = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 12000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 12000
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6000
 	}
-
 	soldiers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 6000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 6000
 	}
-	
 	craftsmen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 37575
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 37575
 	}
-	
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 100000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 100000
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 38550
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 38550
 	}
-	
 	farmers = {
-		culture = alternate_albanian
-		religion = orthodox
-		size = 4450
+	    culture = alternate_albanian
+	    religion = placeholder
+	    size = 4450
 	}
 }
 
 4057 = {
+	
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 2450
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 2450
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 900
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 900
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 8500
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 8500
 	}
-
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 20000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 20000
 	}
-	
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 53150
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 53150
 	}
-	
 	farmers = {
-		culture = alternate_albanian
-		religion = orthodox
-		size = 2000
+	    culture = alternate_albanian
+	    religion = placeholder
+	    size = 2000
 	}
-	
 }
 
 4058 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 5000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 5000
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 700
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 700
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 1400
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 1400
 	}
-
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 40000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 40000
 	}
-
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 108000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 108000
 	}
-	
 	farmers = {
-		culture = alternate_greek
-		religion = orthodox
-		size = 1000
+	    culture = alternate_greek
+	    religion = placeholder
+	    size = 1000
 	}
 }
 
 4059 = {
 	aristocrats = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 1750
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 1750
 	}
-
 	bureaucrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 175
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 175
 	}
-
 	officers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 150
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 150
 	}
-
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 850
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 850
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 8000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 8000
 	}
-
 	soldiers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size= 3000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 3000
 	}
-
 	soldiers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 3000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 3000
 	}
-	
 	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 35895
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 35895
 	}
-	
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 35000
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 35000
 	}
 }
 
 4060 = {
 	aristocrats = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 800
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 800
 	}
-
 	aristocrats = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 300
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 300
 	}
-	
 	clergymen = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 475
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 475
 	}
-
 	artisans = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 6500
-	} 
-  
-  capitalists = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 70
-	} 
-  
-  craftsmen = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 3000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 6500
 	}
-
-	farmers = {
-		culture = alternate_south_italian
-		religion = catholic
-		size = 21025
+	capitalists = {
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 70
 	}
-
+	craftsmen = {
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 3000
+	}
 	farmers = {
-		culture = alternate_catalan
-		religion = catholic
-		size = 22000
+	    culture = alternate_south_italian
+	    religion = placeholder
+	    size = 21025
+	}
+	farmers = {
+	    culture = alternate_catalan
+	    religion = placeholder
+	    size = 22000
 	}
 }
 
 1115 = {
     aristocrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 2354
     }
-
     bureaucrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 4708
     }
-
     officers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 381
     }
-
     clergymen = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 2206
     }
-
     artisans = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 11770
     }
-
     soldiers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 8827
     }
-
     labourers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 70620
     }
 }
@@ -4804,43 +4339,37 @@
 1113 = {
     aristocrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 2354
     }
-
     bureaucrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 4708
     }
-
     officers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 381
     }
-
     clergymen = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 2206
     }
-
     artisans = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 11770
     }
-
     soldiers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 8827
     }
-
     farmers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 70620
     }
 }
@@ -4848,43 +4377,37 @@
 1112 = {
     aristocrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 2354
     }
-
     bureaucrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 4708
     }
-
     officers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 381
     }
-
     clergymen = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 2206
     }
-
     artisans = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 11770
     }
-
     soldiers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 8827
     }
-
     farmers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 70620
     }
 }

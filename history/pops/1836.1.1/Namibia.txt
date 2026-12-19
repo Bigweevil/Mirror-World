@@ -148,123 +148,55 @@
 3050 = {
 	aristocrats = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
+		size = 175
+	}
+	clergymen = {
+		culture = alternate_boer
+		religion = placeholder
 		size = 100
 	}
-
-	clergymen = {
-		culture = alternate_boer
-		religion = animist
-		size = 50
-	}
-
 	artisans = {
 		culture = alternate_boer
-		religion = animist
-		size = 300
+		religion = placeholder
+		size = 550
 	}
-
 	soldiers = {
 		culture = alternate_boer
-		religion = animist
-		size = 75
+		religion = placeholder
+		size = 125
 	}
-
 	farmers = {
 		culture = alternate_boer
-		religion = animist
-		size = 5475
-	}
-
-	aristocrats = {
-		culture = alternate_boer
-		religion = animist
-		size = 75
-	}
-
-	clergymen = {
-		culture = alternate_boer
-		religion = animist
-		size = 50
-	}
-
-	artisans = {
-		culture = alternate_boer
-		religion = animist
-		size = 250
-	}
-
-	soldiers = {
-		culture = alternate_boer
-		religion = animist
-		size = 50
-	}
-
-	farmers = {
-		culture = alternate_boer
-		religion = animist
-		size = 4575
+		religion = placeholder
+		size = 10050
 	}
 }
 
 3051 = {
 	aristocrats = {
 		culture = alternate_boer
-		religion = animist
-		size = 50
+		religion = placeholder
+		size = 65
 	}
-
 	clergymen = {
 		culture = alternate_boer
-		religion = animist
-		size = 75
+		religion = placeholder
+		size = 100
 	}
-
 	artisans = {
 		culture = alternate_boer
-		religion = animist
-		size = 150
+		religion = placeholder
+		size = 200
 	}
-
 	soldiers = {
 		culture = alternate_boer
-		religion = animist
-		size = 25
+		religion = placeholder
+		size = 35
 	}
-
 	farmers = {
 		culture = alternate_boer
-		religion = animist
-		size = 2700
-	}
-
-	aristocrats = {
-		culture = alternate_boer
-		religion = animist
-		size = 15
-	}
-
-	clergymen = {
-		culture = alternate_boer
-		religion = animist
-		size = 25
-	}
-
-	artisans = {
-		culture = alternate_boer
-		religion = animist
-		size = 50
-	}
-
-	soldiers = {
-		culture = alternate_boer
-		religion = animist
-		size = 10
-	}
-
-	farmers = {
-		culture = alternate_boer
-		religion = animist
-		size = 900
+		religion = placeholder
+		size = 3600
 	}
 }

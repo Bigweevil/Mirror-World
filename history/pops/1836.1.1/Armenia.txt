@@ -313,281 +313,238 @@
 # two earths copies
 4366 = {
 	bureaucrats = {
-		culture = alternate_russian
-		religion = orthodox
-		size = 90
+	    culture = alternate_russian
+	    religion = placeholder
+	    size = 90
 	}
-
 	clergymen = {
-		culture = alternate_russian
-		religion = orthodox
-		size = 55
+	    culture = alternate_russian
+	    religion = placeholder
+	    size = 55
 	}
-
 	soldiers = {
-		culture = alternate_russian
-		religion = orthodox
-		size= 1000
+	    culture = alternate_russian
+	    religion = placeholder
+	    size = 1000
 	}
-
 	aristocrats = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 660
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 300
 	}
-
+	clergymen = {
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 250
+	}
+	artisans = {
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 780
+	}
+	soldiers = {
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 250
+	}
+	farmers = {
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 18050
+	}
+	aristocrats = {
+	    culture = alternate_kurdish
+	    religion = placeholder
+	    size = 140
+	}
+	clergymen = {
+	    culture = alternate_kurdish
+	    religion = placeholder
+	    size = 140
+	}
+	farmers = {
+	    culture = alternate_kurdish
+	    religion = placeholder
+	    size = 9650
+	}
+	aristocrats = {
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 660
+	}
 	bureaucrats = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 100
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 100
 	}
-
 	officers = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 65
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 65
 	}
-
 	clergymen = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 190
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 190
 	}
-
 	artisans = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 1750
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 1750
 	}
-
 	soldiers = {
-		culture = alternate_armenian
-		religion = coptic
-		size= 3000
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 3000
 	}
-
 	farmers = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 41850
-	}
-
-	aristocrats = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 300
-	}
-
-	clergymen = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 250
-	}
-
-	artisans = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 780
-	}
-
-	soldiers = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size= 250
-	}
-
-	farmers = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 18050
-	}
-
-	aristocrats = {
-		culture = alternate_kurdish
-		religion = sunni
-		size = 140
-	}
-
-	clergymen = {
-		culture = alternate_kurdish
-		religion = sunni
-		size = 140
-	}
-
-	farmers = {
-		culture = alternate_kurdish
-		religion = sunni
-		size = 9650
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 41850
 	}
 }
 
 4367 = {
 	aristocrats = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 360
+	    culture = alternate_georgian
+	    religion = placeholder
+	    size = 40
 	}
-
 	clergymen = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 230
+	    culture = alternate_georgian
+	    religion = placeholder
+	    size = 60
 	}
-
-	artisans = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 1000
-	}
-
 	soldiers = {
-		culture = alternate_armenian
-		religion = coptic
-		size= 350
+	    culture = alternate_georgian
+	    religion = placeholder
+	    size = 100
 	}
-
 	farmers = {
-		culture = alternate_armenian
-		religion = coptic
-		size =30750
+	    culture = alternate_georgian
+	    religion = placeholder
+	    size = 3225
 	}
-
 	aristocrats = {
-		culture = alternate_georgian
-		religion = orthodox
-		size = 40
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 360
 	}
-
 	clergymen = {
-		culture = alternate_georgian
-		religion = orthodox
-		size = 60
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 230
 	}
-
+	artisans = {
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 1000
+	}
 	soldiers = {
-		culture = alternate_georgian
-		religion = orthodox
-		size= 100
-
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 350
 	}
-
 	farmers = {
-		culture = alternate_georgian
-		religion = orthodox
-		size = 3225
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 30750
 	}
 }
 
 4368 = {
 	aristocrats = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 300
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 40
 	}
-
 	clergymen = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 160
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 55
 	}
-
-	artisans = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 700
-	}
-
 	soldiers = {
-		culture = alternate_armenian
-		religion = coptic
-		size= 350
-
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 80
 	}
-
 	farmers = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 25325
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 5275
 	}
-
 	aristocrats = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 40
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 300
 	}
-
 	clergymen = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 55
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 160
 	}
-
+	artisans = {
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 700
+	}
 	soldiers = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size= 80
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 350
 	}
-
 	farmers = {
-		culture = alternate_azerbaijani
-		religion = sunni
-		size = 5275
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 25325
 	}
 }
 
 4369 = {
+
 	aristocrats = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 450
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 150
 	}
-
 	clergymen = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 300
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 200
 	}
-
+	soldiers = {
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 300
+	}
+	farmers = {
+	    culture = alternate_azerbaijani
+	    religion = placeholder
+	    size = 12800
+	}
+	aristocrats = {
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 450
+	}
+	clergymen = {
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 300
+	}
 	artisans = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 1500
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 1500
 	}
-
 	soldiers = {
-		culture = alternate_armenian
-		religion = coptic
-		size= 250
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 250
 	}
-
 	farmers = {
-		culture = alternate_armenian
-		religion = coptic
-		size = 19250
+	    culture = alternate_armenian
+	    religion = placeholder
+	    size = 19250
 	}
-
-	aristocrats = {
-		culture = alternate_azerbaijani
-		religion = shiite
-		size = 150
-	}
-
-	clergymen = {
-		culture = alternate_azerbaijani
-		religion = shiite
-		size = 200
-	}
-
-	soldiers = {
-		culture = alternate_azerbaijani
-		religion = shiite
-		size= 300
-	}
-
-	farmers = {
-		culture = alternate_azerbaijani
-		religion = shiite
-		size = 12800
-	}
-
 }

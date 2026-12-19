@@ -1,7 +1,7 @@
 capital = 3362
 primary_culture = alternate_french_canadian
 culture = alternate_anglo_canadian
-religion = catholic
+religion = placeholder
 government = hms_government
 plurality = 0.0
 nationalvalue = nv_productivity

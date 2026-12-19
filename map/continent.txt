@@ -327,7 +327,23 @@ north_america = {
 		2231 2232 2233 2236  2238 2409 2555 2556 2592 2593 2594 2595 2596 2597 2598 2599 2630 2625 2626 2627 2628 2629
 		2631
 		# two earths copies
-		3298 3299 3300 3301 3302 3303 3304 3305 3306 3307 3308 3309 3310 3311 3312 3313 3314 3315 3316 3317
+		
+}
+	farm_rgo_size = 2.5
+	mine_rgo_size = 2.5
+}
+
+# Vanilla continent: never remove it, base-game events, decisions and triggers refer to it. (ModEditor will not delete it.)
+south_america = {
+	provinces = {
+		   2234 2235                 
+		           2270         
+		                     
+		                    
+		                      
+		                
+		# two earths copies
+		2575 2554 3298 3299 3300 3301 3302 3303 3304 3305 3306 3307 3308 3309 3310 3311 3312 3313 3314 3315 3316 3317
 		3318 3319 3320 3321 3322 3323 3324 3325 3326 3327 3328 3329 3330 3331 3332 3333 3334 3335 3336 3337
 		3338 3339 3340 3341 3342 3343 3344 3345 3346 3347 3348 3349 3350 3351 3352 3353 3354 3355 3356 3357
 		3358 3359 3360 3361 3362 3363 3364 3365 3366 3367 3368 3369 3370 3371 3372 3373 3374 3375 3376 3377
@@ -346,22 +362,6 @@ north_america = {
 		2647 2645 2644 2643 2642 2641 2640 2639 2638 2637 2634 2633 2624 2621 2620 2619 2618 2617 2616 2615
 		2607 2600 2590 2579 2578 2549 2541 2536 2526 2525 2446 2445 2403 2402 2401 2400 2399 2398 2386 2391
 		2390 2389 2388 2387 2385
-}
-	farm_rgo_size = 2.5
-	mine_rgo_size = 2.5
-}
-
-# Vanilla continent: never remove it, base-game events, decisions and triggers refer to it. (ModEditor will not delete it.)
-south_america = {
-	provinces = {
-		   2234 2235                 
-		           2270         
-		                     
-		                    
-		                      
-		                
-		# two earths copies
-		2575 2554
 }
 	farm_rgo_size = 2.5
 	mine_rgo_size = 2.5

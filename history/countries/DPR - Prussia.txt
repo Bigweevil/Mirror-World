@@ -1,7 +1,7 @@
 capital = 3846
 primary_culture = pomeranian
 culture = alternate_ashkenazi
-religion = protestant
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_diplomacy

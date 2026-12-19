@@ -1,6 +1,6 @@
 capital = 3651
 primary_culture = alternate_latvian
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

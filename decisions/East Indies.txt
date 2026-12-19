@@ -247,7 +247,6 @@ political_decisions = {
 			NOT = { has_country_flag = flores_sale }
 			OR = {
 				tag = POR
-				tag = PBA
 			}
 			OR = {
 				owns = 1439

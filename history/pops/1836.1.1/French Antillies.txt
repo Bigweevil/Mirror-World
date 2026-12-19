@@ -136,139 +136,117 @@
 2615 = {
     aristocrats = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 874
     }
-
     bureaucrats = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 207
     }
-
     clergymen = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 58
     }
-
     artisans = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 1050
     }
-
     soldiers = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 291
     }
-
     farmers = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 466
     }
-
     clergymen = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 125
     }
-
     artisans = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 1250
     }
-
     soldiers = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 250
     }
-
     farmers = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 3400
     }
-
     slaves = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 20000
     }
-
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 23
     }
-
     bureaucrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 4
     }
-
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 2
     }
-
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 27
     }
-
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 8
     }
-
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 12
     }
-
     aristocrats = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 22
     }
-
     bureaucrats = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 4
     }
-
     clergymen = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 1
     }
-
     artisans = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 26
     }
-
     soldiers = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 7
     }
-
     farmers = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 12
     }
 }
@@ -276,121 +254,102 @@
 2600 = {
     aristocrats = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 990
     }
-
     clergymen = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 58
     }
-
     artisans = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 1516
     }
-
     soldiers = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 349
     }
-
     farmers = {
         culture = alternate_french
-        religion = catholic
+        religion = placeholder
         size = 700
     }
-
     clergymen = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 150
     }
-
     artisans = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 1500
     }
-
     soldiers = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 300
     }
-
     farmers = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 3050
     }
-
     slaves = {
         culture = alternate_afro_antillean
-        religion = catholic
+        religion = placeholder
         size = 24000
     }
-
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 26
     }
-
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 2
     }
-
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 39
     }
-
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 9
     }
-
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 18
     }
-
     aristocrats = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 25
     }
-
     clergymen = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 1
     }
-
     artisans = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 38
     }
-
     soldiers = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 9
     }
-
     farmers = {
         culture = provencal
-        religion = catholic
+        religion = placeholder
         size = 17
     }
 }

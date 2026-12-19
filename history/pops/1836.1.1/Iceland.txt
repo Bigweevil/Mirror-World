@@ -30,26 +30,23 @@
 # two earths copies
 3549 = {
     bureaucrats = {
-        culture = scandinavian
-        religion = protestant
-        size = 27
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 27
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 297
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 297
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 825
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 825
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 14437
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 14437
     }
 }

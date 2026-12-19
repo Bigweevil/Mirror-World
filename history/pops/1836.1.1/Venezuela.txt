@@ -21,27 +21,27 @@
 2270 = {
     aristocrats = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 25
     }
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 70
     }
     artisans = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 400
     }
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 80
     }
     farmers = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 6925
     }
 }

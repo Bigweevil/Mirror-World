@@ -1,6 +1,6 @@
 capital = 4065
 primary_culture = alternate_croat
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

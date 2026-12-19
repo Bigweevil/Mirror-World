@@ -1,6 +1,6 @@
 capital = 3959
 primary_culture = alternate_romanian
-religion = orthodox
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

@@ -612,582 +612,406 @@
 # two earths copies
 4820 = {
     aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 25
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 25
     }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 50
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 50
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 100
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 100
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 25
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 25
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1800
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1800
     }
 }
 
 4823 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1100
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 550
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 2150
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1300
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 41000
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 8000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 8000
+    }
+    aristocrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1100
+    }
+    clergymen = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 550
+    }
+    artisans = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 2150
+    }
+    soldiers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1300
+    }
+    farmers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 41000
     }
 }
 
 4824 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 400
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 200
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 900
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 250
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 16250
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 4000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 4000
+    }
+    aristocrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 400
+    }
+    clergymen = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 200
+    }
+    artisans = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 900
+    }
+    soldiers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 250
+    }
+    farmers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 16250
     }
 }
 
 4825 = {
     aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 500
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 750
     }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 300
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 400
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 1350
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 2000
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 1000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1100
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 18350
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 27750
     }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 8000
-    }
-
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 250
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 100
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 650
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 100
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 9400
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 8000
     }
 }
 
 2460 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 650
-    }
-
-    bureaucrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 50
-    }
-
-    officers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 100
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 350
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1450
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1400
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 18000
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 14000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 14000
+    }
+    aristocrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 650
+    }
+    bureaucrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 50
+    }
+    officers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 100
+    }
+    clergymen = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 350
+    }
+    artisans = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1450
+    }
+    soldiers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1400
+    }
+    farmers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 18000
     }
 }
 
 4821 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 50
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 75
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 150
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 2700
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 1100
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1100
     }
-
     aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 50
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 100
     }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 75
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 150
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 150
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 300
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 25
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 50
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1700
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 4400
     }
 }
 
 4822 = {
     aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 350
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 500
     }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 540
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 742
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 950
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1350
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 200
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 275
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 17300
-    }
-
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 202
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 400
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 7275
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 24575
     }
 }
 
 4826 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1650
-    }
-
-    bureaucrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 75
-    }
-
-    officers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 900
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 3525
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1700
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 64000
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 15000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 15000
+    }
+    aristocrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1650
+    }
+    bureaucrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 75
+    }
+    officers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 150
+    }
+    clergymen = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 900
+    }
+    artisans = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 3525
+    }
+    soldiers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1700
+    }
+    farmers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 64000
     }
 }
 
 4827 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 975
-    }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 525
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 2175
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1325
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 34000
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 15000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 15000
+    }
+    aristocrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 975
+    }
+    clergymen = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 525
+    }
+    artisans = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 2175
+    }
+    soldiers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1325
+    }
+    farmers = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 34000
     }
 }
 
 4828 = {
-    aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 575
-    }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 300
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 350
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 1175
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1475
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 300
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 375
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = sunni
-        size = 21650
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 27225
     }
-
-    clergymen = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 50
-    }
-
-    artisans = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 300
-    }
-
-    soldiers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 5575
-    }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 5000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 5000
+    }
+    aristocrats = {
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 575
     }
 }
 
 4829 = {
     aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 1150
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1150
     }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 600
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 600
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 2400
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 2400
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 1100
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1100
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 40750
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 40750
     }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 14000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 14000
     }
 }
 
 4830 = {
     aristocrats = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 500
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 500
     }
-
     clergymen = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 250
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 250
     }
-
     artisans = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 1050
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 1050
     }
-
     soldiers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 275
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 275
     }
-
     farmers = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 19925
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 19925
     }
-
     slaves = {
-        culture = alternate_niger_congo_a
-        religion = animist
-        size = 4000
+    	culture = alternate_niger_congo_a
+    	religion = placeholder
+    	size = 4000
     }
 }

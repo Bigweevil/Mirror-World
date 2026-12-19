@@ -257,250 +257,140 @@
 # two earths copies
 3065 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 181
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 181
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 108
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 108
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 511
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 511
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 108
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 108
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 59332
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 59332
     }
 }
 
 3054 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 19
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 53
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 106
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 218
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 14
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 48
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 1316
-    }
-
-    aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
-    }
-
-    clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
-    }
-
-    artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 146
-    }
-
-    soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
-    }
-
-    farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 2634
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 3950
     }
 }
 
 3052 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 53
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 106
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 146
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 218
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 48
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 52634
-    }
-
-    aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 19
-    }
-
-    clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
-    }
-
-    artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
-    }
-
-    soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 14
-    }
-
-    farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 1316
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 53950
     }
 }
 
 2459 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 72
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 72
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 292
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 292
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 72
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 55342
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 55342
     }
 }
 
 3057 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 19
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 38
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 19
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 53
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 144
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 28
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 42
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 1316
-    }
-
-    aristocrats = {
-        culture = alternate_boer
-        religion = protestant
-        size = 19
-    }
-
-    clergymen = {
-        culture = alternate_boer
-        religion = protestant
-        size = 34
-    }
-
-    artisans = {
-        culture = alternate_boer
-        religion = protestant
-        size = 72
-    }
-
-    soldiers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 14
-    }
-
-    farmers = {
-        culture = alternate_boer
-        religion = protestant
-        size = 1316
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 2632
     }
 }

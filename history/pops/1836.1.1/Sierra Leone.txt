@@ -121,111 +121,29 @@
 
 # two earths copies
 4900 = {
-	artisans = {
-		culture = alternate_niger_congo_a
-		religion = protestant
-		size = 250
-	}
-
-	soldiers = {
-		culture = alternate_niger_congo_a
-		religion = protestant
-		size = 50
-	}
-
-	farmers = {
-		culture = alternate_niger_congo_a
-		religion = protestant
-		size = 4700
-	}
-
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 675
+		religion = placeholder
+		size = 1800
 	}
-
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 350
+		religion = placeholder
+		size = 950
 	}
-
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 1650
+		religion = placeholder
+		size = 4900
 	}
-
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 350
+		religion = placeholder
+		size = 1000
 	}
-
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 31975
-	}
-
-	aristocrats = {
-		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 875
-	}
-
-	clergymen = {
-		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 450
-	}
-
-	artisans = {
-		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 2300
-	}
-
-	soldiers = {
-		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 450
-	}
-
-	farmers = {
-		culture = alternate_niger_congo_a
-		religion = sunni
-		size = 42025
-	}
-
-	aristocrats = {
-		culture = alternate_niger_congo_a
-		religion = animist
-		size = 250
-	}
-
-	clergymen = {
-		culture = alternate_niger_congo_a
-		religion = animist
-		size = 150
-	}
-
-	artisans = {
-		culture = alternate_niger_congo_a
-		religion = animist
-		size = 700
-	}
-
-	soldiers = {
-		culture = alternate_niger_congo_a
-		religion = animist
-		size = 150
-	}
-
-	farmers = {
-		culture = alternate_niger_congo_a
-		religion = animist
-		size = 12750
+		religion = placeholder
+		size = 91450
 	}
 }

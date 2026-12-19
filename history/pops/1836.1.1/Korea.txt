@@ -856,49 +856,42 @@
 4656 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3750
 	}
-
 	bureaucrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 300
 	}
-
 	officers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 400
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1925
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 9500
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 172125
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -906,37 +899,32 @@
 4657 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3550
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1825
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 9000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 163625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -944,49 +932,42 @@
 4658 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1400
 	}
-
 	bureaucrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 150
 	}
-
 	officers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 200
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 750
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3500
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 700
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 63300
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -994,37 +975,32 @@
 4659 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1500
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 800
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 4000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1100
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 72600
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -1032,37 +1008,32 @@
 4660 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1150
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 625
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 600
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 54625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1070,55 +1041,42 @@
 4661 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5425
 	}
-
 	bureaucrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 675
 	}
-
 	officers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 625
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2800
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
-		size = 10000
+		religion = placeholder
+		size = 13750
 	}
-
-	artisans = {
-		culture = alternate_korean
-		religion = mahayana
-		size = 3750
-	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 248725
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 20000
 	}
 }
@@ -1126,37 +1084,32 @@
 4662 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1250
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 675
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3250
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 650
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 59150
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1164,37 +1117,32 @@
 4663 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1150
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 625
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 600
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 54625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1202,37 +1150,32 @@
 4664 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1550
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 825
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 4000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1100
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 72625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1240,37 +1183,32 @@
 4665 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2550
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1325
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 6500
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 117625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -1278,49 +1216,42 @@
 4666 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1700
 	}
-
 	bureaucrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 175
 	}
-
 	officers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 225
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 850
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 4250
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1100
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 76800
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -1328,37 +1259,32 @@
 4667 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1150
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 625
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 600
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 54625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1366,37 +1292,32 @@
 4668 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1250
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 675
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3250
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 650
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 59175
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1404,49 +1325,42 @@
 4669 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3400
 	}
-
 	bureaucrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 375
 	}
-
 	officers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 425
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1800
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 8750
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 158150
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -1454,37 +1368,32 @@
 4670 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1900
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1050
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1100
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 91050
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
 }
@@ -1492,37 +1401,32 @@
 4671 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2900
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1550
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 7500
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 136050
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -1530,49 +1434,42 @@
 4672 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3000
 	}
-
 	bureaucrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 300
 	}
-
 	officers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 350
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1500
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 7550
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 136300
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
@@ -1580,114 +1477,99 @@
 4673 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2550
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1325
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 6500
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 2000
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 117625
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }
 
 4674 = {
+
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1350
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 725
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 3500
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 700
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 63725
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 5000
 	}
-
 }
 
 1901 = {
 	aristocrats = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1500
 	}
-
 	clergymen = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 800
 	}
-
 	artisans = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 4000
 	}
-
 	soldiers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 1100
 	}
-
 	farmers = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 72600
 	}
-
 	slaves = {
 		culture = alternate_korean
-		religion = mahayana
+		religion = placeholder
 		size = 10000
 	}
 }

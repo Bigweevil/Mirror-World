@@ -1,7 +1,7 @@
 capital = 4370
 primary_culture = alternate_azerbaijani
 culture = alternate_turkish
-religion = sunni
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

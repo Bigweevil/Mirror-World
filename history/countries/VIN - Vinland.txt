@@ -1,6 +1,6 @@
 capital = 3362
 primary_culture = vinlander
-religion = protestant
+religion = placeholder
 government = democracy
 plurality = 0.0
 nationalvalue = nv_order

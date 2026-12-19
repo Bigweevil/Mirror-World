@@ -771,120 +771,103 @@
 
 # two earths copies
 3684 = {
+
+aristocrats = {
+    culture = alternate_dutch
+    religion = placeholder
+    size = 1427
+}
 clergymen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 165
-    }
-
-    craftsmen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 165
-    }
-
-    artisans = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 2145
-    }
-
-    aristocrats = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 1427
-    }
-
-    clergymen = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 1508
-    }
-
-    artisans = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 14043
-    }
-
-    clerks = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 518
-    }
-
-    craftsmen = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 26354
-    }
-
-    soldiers = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 1815
-    }
-
-    farmers = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 100050
-    }
-
-    clergymen = {
-        culture = burgundian
-        religion = catholic
-        size = 82
-    }
-
-    artisans = {
-        culture = burgundian
-        religion = catholic
-        size = 4825
-    }
-
-    soldiers = {
-        culture = burgundian
-        religion = catholic
-        size = 40
-    }
-
+    culture = alternate_dutch
+    religion = placeholder
+    size = 1508
+}
+artisans = {
+    culture = alternate_dutch
+    religion = placeholder
+    size = 14043
+}
+clerks = {
+    culture = alternate_dutch
+    religion = placeholder
+    size = 518
+}
+craftsmen = {
+    culture = alternate_dutch
+    religion = placeholder
+    size = 26354
+}
+soldiers = {
+    culture = alternate_dutch
+    religion = placeholder
+    size = 1815
+}
+farmers = {
+    culture = alternate_dutch
+    religion = placeholder
+    size = 100050
+}
+clergymen = {
+    culture = burgundian
+    religion = placeholder
+    size = 82
+}
+artisans = {
+    culture = burgundian
+    religion = placeholder
+    size = 4825
+}
+soldiers = {
+    culture = burgundian
+    religion = placeholder
+    size = 40
+}
+clergymen = {
+    culture = alternate_ashkenazi
+    religion = placeholder
+    size = 165
+}
+craftsmen = {
+    culture = alternate_ashkenazi
+    religion = placeholder
+    size = 165
+}
+artisans = {
+    culture = alternate_ashkenazi
+    religion = placeholder
+    size = 2145
+}
 }
 
 3685 = {
     aristocrats = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1991
     }
-
     clergymen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1947
     }
-
     craftsmen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 12136
     }
-
     artisans = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 15603
     }
-
     soldiers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1980
     }
-
     farmers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 165521
     }
 }
@@ -892,423 +875,349 @@ clergymen = {
 3686 = {
     aristocrats = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 3032
     }
-
     clergymen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 3032
     }
-
     artisans = {
         culture = alternate_dutch
-        religion = catholic
-        size = 17338
+        religion = placeholder
+        size = 22537
     }
-
-    artisans = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 5199
-    }
-
     clerks = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 345
     }
-
     craftsmen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 8668
     }
-
     soldiers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 2887
     }
-
     farmers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 255848
     }
-
     clergymen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 247
     }
-
     artisans = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 8085
     }
 }
 
 3687 = {
+ aristocrats = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 2598
+ }
+ officers = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 345
+ }
+ bureaucrats = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 6934
+ }
  clergymen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 165
-    }
-
-    clerks = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 165
-    }
-
-    craftsmen = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 825
-    }
-
-    artisans = {
-        culture = alternate_ashkenazi
-        religion = jewish
-        size = 2145
-    }
-
-    aristocrats = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 2598
-    }
-
-    officers = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 345
-    }
-
-    bureaucrats = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 6934
-    }
-
-    clergymen = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 2814
-    }
-
-    capitalists = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 83
-    }
-
-    clerks = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 3552
-    }
-
-    craftsmen = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 43001
-    }
-
-    artisans = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 12136
-    }
-
-    soldiers = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 4950
-    }
-
-    farmers = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 208120
-    }
-
-    aristocrats = {
-        culture = burgundian
-        religion = catholic
-        size = 495
-    }
-
-    officers = {
-        culture = burgundian
-        religion = catholic
-        size = 742
-    }
-
-    bureaucrats = {
-        culture = burgundian
-        religion = catholic
-        size = 13200
-    }
-
-    clergymen = {
-        culture = burgundian
-        religion = catholic
-        size = 412
-    }
-
-    capitalists = {
-        culture = burgundian
-        religion = catholic
-        size = 247
-    }
-
-    clerks = {
-        culture = burgundian
-        religion = catholic
-        size = 990
-    }
-
-    craftsmen = {
-        culture = burgundian
-        religion = catholic
-        size = 14850
-    }
-
-    artisans = {
-        culture = burgundian
-        religion = catholic
-        size = 13200
-    }
-
-    soldiers = {
-        culture = burgundian
-        religion = catholic
-        size = 1815
-    }
-
-    labourers = {
-        culture = burgundian
-        religion = catholic
-        size = 9322
-    }
+     culture = alternate_dutch
+     religion = placeholder
+     size = 2814
+ }
+ capitalists = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 83
+ }
+ clerks = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 3552
+ }
+ craftsmen = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 43001
+ }
+ artisans = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 12136
+ }
+ soldiers = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 4950
+ }
+ farmers = {
+     culture = alternate_dutch
+     religion = placeholder
+     size = 208120
+ }
+ aristocrats = {
+     culture = burgundian
+     religion = placeholder
+     size = 495
+ }
+ officers = {
+     culture = burgundian
+     religion = placeholder
+     size = 742
+ }
+ bureaucrats = {
+     culture = burgundian
+     religion = placeholder
+     size = 13200
+ }
+ clergymen = {
+     culture = burgundian
+     religion = placeholder
+     size = 412
+ }
+ capitalists = {
+     culture = burgundian
+     religion = placeholder
+     size = 247
+ }
+ clerks = {
+     culture = burgundian
+     religion = placeholder
+     size = 990
+ }
+ craftsmen = {
+     culture = burgundian
+     religion = placeholder
+     size = 14850
+ }
+ artisans = {
+     culture = burgundian
+     religion = placeholder
+     size = 13200
+ }
+ soldiers = {
+     culture = burgundian
+     religion = placeholder
+     size = 1815
+ }
+ labourers = {
+     culture = burgundian
+     religion = placeholder
+     size = 9322
+ }
+ clergymen = {
+     culture = alternate_ashkenazi
+     religion = placeholder
+     size = 165
+ }
+ clerks = {
+     culture = alternate_ashkenazi
+     religion = placeholder
+     size = 165
+ }
+ craftsmen = {
+     culture = alternate_ashkenazi
+     religion = placeholder
+     size = 825
+ }
+ artisans = {
+     culture = alternate_ashkenazi
+     religion = placeholder
+     size = 2145
+ }
 }
 
 3688 = {
     aristocrats = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1124
     }
-
     clergymen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1168
     }
-
     artisans = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 6067
     }
-
     craftsmen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 3467
     }
-
     soldiers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1815
     }
-
     farmers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 104340
     }
 }
 
 3689 = {
-    aristocrats = {
-        culture = burgundian
-        religion = catholic
-        size = 1275
-    }
-
-    officers = {
-        culture = burgundian
-        religion = catholic
-        size = 525
-    }
-
-    bureaucrats = {
-        culture = burgundian
-        religion = catholic
-        size = 10500
-    }
-
-    clergymen = {
-        culture = burgundian
-        religion = catholic
-        size = 1275
-    }
-
-    capitalists = {
-        culture = burgundian
-        religion = catholic
-        size = 225
-    }
-
-    clerks = {
-        culture = burgundian
-        religion = catholic
-        size = 600
-    }
-
-    craftsmen = {
-        culture = burgundian
-        religion = catholic
-        size = 17062
-    }
-
-    artisans = {
-        culture = burgundian
-        religion = catholic
-        size = 9000
-    }
-
-    soldiers = {
-        culture = burgundian
-        religion = catholic
-        size = 6487
-    }
-
-    labourers = {
-        culture = burgundian
-        religion = catholic
-        size = 84750
-    }
-
     clergymen = {
         culture = alternate_dutch
-        religion = catholic
-        size = 235
+        religion = placeholder
+        size = 352
     }
-
-    artisans = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 4254
-    }
-
-    clerks = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 156
-    }
-
-    craftsmen = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 509
-    }
-
-    labourers = {
-        culture = alternate_dutch
-        religion = catholic
-        size = 12333
-    }
-
-    clergymen = {
-        culture = alternate_dutch
-        religion = protestant
-        size = 117
-    }
-
     farmers = {
         culture = alternate_dutch
-        religion = protestant
+        religion = placeholder
         size = 5659
+    }
+    aristocrats = {
+        culture = burgundian
+        religion = placeholder
+        size = 1275
+    }
+    officers = {
+        culture = burgundian
+        religion = placeholder
+        size = 525
+    }
+    bureaucrats = {
+        culture = burgundian
+        religion = placeholder
+        size = 10500
+    }
+    clergymen = {
+        culture = burgundian
+        religion = placeholder
+        size = 1275
+    }
+    capitalists = {
+        culture = burgundian
+        religion = placeholder
+        size = 225
+    }
+    clerks = {
+        culture = burgundian
+        religion = placeholder
+        size = 600
+    }
+    craftsmen = {
+        culture = burgundian
+        religion = placeholder
+        size = 17062
+    }
+    artisans = {
+        culture = burgundian
+        religion = placeholder
+        size = 9000
+    }
+    soldiers = {
+        culture = burgundian
+        religion = placeholder
+        size = 6487
+    }
+    labourers = {
+        culture = burgundian
+        religion = placeholder
+        size = 84750
+    }
+    artisans = {
+        culture = alternate_dutch
+        religion = placeholder
+        size = 4254
+    }
+    clerks = {
+        culture = alternate_dutch
+        religion = placeholder
+        size = 156
+    }
+    craftsmen = {
+        culture = alternate_dutch
+        religion = placeholder
+        size = 509
+    }
+    labourers = {
+        culture = alternate_dutch
+        religion = placeholder
+        size = 12333
     }
 }
 
 3690 = {
     clergymen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 156
     }
-
     artisans = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 1732
     }
-
     craftsmen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 471
     }
-
     soldiers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 150
     }
-
     farmers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 13397
     }
-
     aristocrats = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1050
     }
-
     clergymen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 937
     }
-
     clerks = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 900
     }
-
     craftsmen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 18000
     }
-
     artisans = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 3750
     }
-
     soldiers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1650
     }
-
     farmers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 83362
     }
 }
@@ -1316,79 +1225,67 @@ clergymen = {
 3691 = {
     clergymen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 156
     }
-
     artisans = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 2362
     }
-
     clerks = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 156
     }
-
     craftsmen = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 630
     }
-
     soldiers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 187
     }
-
     farmers = {
         culture = alternate_dutch
-        religion = catholic
+        religion = placeholder
         size = 15407
     }
-
     aristocrats = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1350
     }
-
     clergymen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1312
     }
-
     clerks = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 900
     }
-
     craftsmen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 21450
     }
-
     artisans = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 4500
     }
-
     soldiers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1650
     }
-
     farmers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 99487
     }
 }
@@ -1396,143 +1293,123 @@ clergymen = {
 3692 = {
     aristocrats = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 775
     }
-
     clergymen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 775
     }
-
     clerks = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 600
     }
-
     craftsmen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 10500
     }
-
     artisans = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 3000
     }
-
     soldiers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1650
     }
-
     farmers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 63750
     }
 }
 
 3693 = {
-    aristocrats = {
-        culture = burgundian
-        religion = catholic
-        size = 325
-    }
-
-    clergymen = {
-        culture = burgundian
-        religion = catholic
-        size = 407
-    }
-
-    artisans = {
-        culture = burgundian
-        religion = catholic
-        size = 1800
-    }
-
-    clerks = {
-        culture = burgundian
-        religion = catholic
-        size = 300
-    }
-
-    craftsmen = {
-        culture = burgundian
-        religion = catholic
-        size = 3000
-    }
-
-    soldiers = {
-        culture = burgundian
-        religion = catholic
-        size = 1650
-    }
-
-    farmers = {
-        culture = burgundian
-        religion = catholic
-        size = 33112
-    }
-
     clergymen = {
         culture = rheinish
-        religion = protestant
+        religion = placeholder
         size = 112
     }
-
     artisans = {
         culture = rheinish
-        religion = protestant
+        religion = placeholder
         size = 525
     }
-
     soldiers = {
         culture = rheinish
-        religion = protestant
+        religion = placeholder
         size = 150
     }
-
     farmers = {
         culture = rheinish
-        religion = protestant
+        religion = placeholder
         size = 12712
+    }
+    aristocrats = {
+        culture = burgundian
+        religion = placeholder
+        size = 325
+    }
+    clergymen = {
+        culture = burgundian
+        religion = placeholder
+        size = 407
+    }
+    artisans = {
+        culture = burgundian
+        religion = placeholder
+        size = 1800
+    }
+    clerks = {
+        culture = burgundian
+        religion = placeholder
+        size = 300
+    }
+    craftsmen = {
+        culture = burgundian
+        religion = placeholder
+        size = 3000
+    }
+    soldiers = {
+        culture = burgundian
+        religion = placeholder
+        size = 1650
+    }
+    farmers = {
+        culture = burgundian
+        religion = placeholder
+        size = 33112
     }
 }
 
 3695 = {
     aristocrats = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 675
     }
-
     clergymen = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 637
     }
-
     artisans = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 3000
     }
-
     soldiers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 1650
     }
-
     farmers = {
         culture = burgundian
-        religion = catholic
+        religion = placeholder
         size = 58687
     }
 }

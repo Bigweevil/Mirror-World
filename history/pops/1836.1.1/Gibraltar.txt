@@ -67,39 +67,33 @@
 # two earths copies
 3814 = {
 	officers = {
-		culture = alternate_spanish
-		religion = catholic
-		size = 15
+	    culture = alternate_spanish
+	    religion = placeholder
+	    size = 15
 	}
-
 	bureaucrats = {
-		culture = alternate_spanish
-		religion = catholic
-		size = 55
+	    culture = alternate_spanish
+	    religion = placeholder
+	    size = 55
 	}
-
 	clergymen = {
-		culture = alternate_spanish
-		religion = catholic
-		size = 105
+	    culture = alternate_spanish
+	    religion = placeholder
+	    size = 105
 	}
-
 	soldiers = {
-		culture = alternate_spanish
-		religion = catholic
-		size= 350
-
+	    culture = alternate_spanish
+	    religion = placeholder
+	    size = 350
 	}
-
 	artisans = {
-		culture = alternate_spanish
-		religion = catholic
-		size = 4135
+	    culture = alternate_spanish
+	    religion = placeholder
+	    size = 4135
 	}
-
 	farmers = {
-		culture = alternate_spanish
-		religion = catholic
-		size = 3200
+	    culture = alternate_spanish
+	    religion = placeholder
+	    size = 3200
 	}
 }

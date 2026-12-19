@@ -2341,2351 +2341,1658 @@
 # two earths copies
 3563 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 2400
+	    culture = scottish
+	    religion = placeholder
+	    size = 2400
 	}
-
 	bureaucrats = {
-		culture = scottish
-		religion = protestant
-		size = 1200
+	    culture = scottish
+	    religion = placeholder
+	    size = 1200
 	}
-	
 	officers = {
-		culture = scottish
-		religion = protestant
-		size = 500
+	    culture = scottish
+	    religion = placeholder
+	    size = 500
 	}
-
 	capitalists = {
-		culture = scottish
-		religion = protestant
-		size = 100
+	    culture = scottish
+	    religion = placeholder
+	    size = 100
 	}
-	
 	clergymen = {
-		culture = scottish
-		religion = protestant
-		size = 1100
+	    culture = scottish
+	    religion = placeholder
+	    size = 1100
 	}
-	
 	soldiers = {
-		culture = scottish
-		religion = protestant
-		size = 3000
+	    culture = scottish
+	    religion = placeholder
+	    size = 6000
 	}
-
-	soldiers = {
-		culture = scottish
-		religion = protestant
-		size = 3000
-	}
-	
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 10000
+	    culture = scottish
+	    religion = placeholder
+	    size = 15200
 	}
-
-	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 5200
-	}
-	
 	craftsmen = {
-		culture = scottish
-		religion = protestant
-		size = 8700
+	    culture = scottish
+	    religion = placeholder
+	    size = 8700
 	}
-	
 	labourers = {
-		culture = scottish
-		religion = protestant
-		size = 67000
+	    culture = scottish
+	    religion = placeholder
+	    size = 67000
 	}
-	
 	aristocrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 400
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 400
 	}
-	
 	officers = {
-		culture = scandinavian
-		religion = protestant
-		size = 200
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 200
 	}
-	
 	bureaucrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 300
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 300
 	}
-	
 	capitalists = {
-		culture = scandinavian
-		religion = protestant
-		size = 100
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 100
 	}
-	
 	clergymen = {
-		culture = scandinavian
-		religion = protestant
-		size = 870
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 870
 	}
-	
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 8100
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 8100
 	}
-	
 	craftsmen = {
-		culture = scandinavian
-		religion = protestant
-		size = 5600
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 5600
 	}
-	
 	soldiers = {
-		culture = scandinavian
-		religion = protestant
-		size = 1500
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 1500
 	}
-	
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 8100
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 8100
 	}
 }
 
 3564 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 500
+	    culture = scottish
+	    religion = placeholder
+	    size = 500
 	}
-
 	clergymen = {
-		culture = scottish
-		religion = protestant
-		size = 650
+	    culture = scottish
+	    religion = placeholder
+	    size = 650
 	}
-
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 4000
+	    culture = scottish
+	    religion = placeholder
+	    size = 4000
 	}
-
 	farmers = {
-		culture = scottish
-		religion = protestant
-		size = 84550
+	    culture = scottish
+	    religion = placeholder
+	    size = 84550
 	}
-	
 	aristocrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 300
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 300
 	}
-	
 	clergymen = {
-		culture = scandinavian
-		religion = protestant
-		size = 450
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 450
 	}
-	
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 3500
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 3500
 	}
-	
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 8800
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 8800
 	}
 }
 
 3565 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 300
+	    culture = scottish
+	    religion = placeholder
+	    size = 300
 	}
-
 	bureaucrats = {
-		culture = scottish
-		religion = protestant
-		size = 1100
+	    culture = scottish
+	    religion = placeholder
+	    size = 1100
 	}
-
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 8000
+	    culture = scottish
+	    religion = placeholder
+	    size = 8000
 	}
-
 	farmers = {
-		culture = scottish
-		religion = protestant
-		size = 80200
+	    culture = scottish
+	    religion = placeholder
+	    size = 80200
 	}
-
 	aristocrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 300
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 300
 	}
-	
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 4500
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 4500
 	}
-	
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 6700
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 6700
 	}
 }
 
 3566 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 1100
+	    culture = scottish
+	    religion = placeholder
+	    size = 1100
 	}
-
 	officers = {
-		culture = scottish
-		religion = protestant
-		size = 1200
+	    culture = scottish
+	    religion = placeholder
+	    size = 1200
 	}
-
 	clergymen = {
-		culture = scottish
-		religion = protestant
-		size = 1375
+	    culture = scottish
+	    religion = placeholder
+	    size = 1375
 	}
-
 	capitalists = {
-		culture = scottish
-		religion = protestant
-		size = 550
+	    culture = scottish
+	    religion = placeholder
+	    size = 550
 	}
-
 	bureaucrats = {
-		culture = scottish
-		religion = protestant
-		size = 2100
+	    culture = scottish
+	    religion = placeholder
+	    size = 2100
 	}
-
 	clerks = {
-		culture = scottish
-		religion = protestant
-		size = 400
+	    culture = scottish
+	    religion = placeholder
+	    size = 400
 	}
-
 	craftsmen = {
-		culture = scottish
-		religion = protestant
-		size = 14000
+	    culture = scottish
+	    religion = placeholder
+	    size = 14000
 	}
-
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 10000
+	    culture = scottish
+	    religion = placeholder
+	    size = 17600
 	}
-	
-	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 7600
-	}
-
 	soldiers = {
-		culture = scottish
-		religion = protestant
-		size = 3000
-
+	    culture = scottish
+	    religion = placeholder
+	    size = 9000
 	}
-
-	soldiers = {
-		culture = scottish
-		religion = protestant
-		size = 3000
-	}
-	
-	soldiers = {
-		culture = scottish
-		religion = protestant
-		size = 3000
-	}
-	
 	farmers = {
-		culture = scottish
-		religion = protestant
-		size = 95175
+	    culture = scottish
+	    religion = placeholder
+	    size = 95175
 	}
-
 	aristocrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 1300
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 1300
 	}
-
 	clergymen = {
-		culture = scandinavian
-		religion = protestant
-		size = 800
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 800
 	}
-
 	craftsmen = {
-		culture = scandinavian
-		religion = protestant
-		size = 1500
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 1500
 	}
-
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 5000
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 5000
 	}
-
 	soldiers = {
-		culture = scandinavian
-		religion = protestant
-		size = 3000
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 3000
 	}
-	
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 38400
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 38400
 	}
-
 	artisans = {
-		culture = alternate_finnish
-		religion = protestant
-		size = 3100
+	    culture = alternate_finnish
+	    religion = placeholder
+	    size = 3100
 	}
-	
 	farmers = {
-		culture = alternate_finnish
-		religion = protestant
-		size = 11600
+	    culture = alternate_finnish
+	    religion = placeholder
+	    size = 11600
 	}
 }
 
 3567 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 700
+	    culture = scottish
+	    religion = placeholder
+	    size = 700
 	}
-
 	clergymen = {
-		culture = scottish
-		religion = protestant
-		size = 500
+	    culture = scottish
+	    religion = placeholder
+	    size = 500
 	}
-
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 6500
+	    culture = scottish
+	    religion = placeholder
+	    size = 6500
 	}
-
 	farmers = {
-		culture = scottish
-		religion = protestant
-		size = 79100
+	    culture = scottish
+	    religion = placeholder
+	    size = 79100
 	}
-
 	aristocrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 320
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 320
 	}
-	
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 4100
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 4100
 	}
-	
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 11300
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 11300
 	}
 }
 
 3568 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 800
+	    culture = scottish
+	    religion = placeholder
+	    size = 800
 	}
-
 	clergymen = {
-		culture = scottish
-		religion = protestant
-		size = 1500
+	    culture = scottish
+	    religion = placeholder
+	    size = 1500
 	}
-
 	clerks = {
-		culture = scottish
-		religion = protestant
-		size = 10850
+	    culture = scottish
+	    religion = placeholder
+	    size = 10850
 	}
-
 	craftsmen = {
-		culture = scottish
-		religion = protestant
-		size = 50000
+	    culture = scottish
+	    religion = placeholder
+	    size = 50000
 	}
-
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 10000
+	    culture = scottish
+	    religion = placeholder
+	    size = 12000
 	}
-	
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 10000
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 10000
 	}
-	
-	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 2000
-	}
-
 	farmers = {
-		culture = scottish
-		religion = protestant
-		size = 53150
+	    culture = scottish
+	    religion = placeholder
+	    size = 53150
 	}
-
 	clergymen = {
-		culture = scandinavian
-		religion = protestant
-		size = 100
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 100
 	}
-
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 19900
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 19900
 	}
-
 	craftsmen = {
-		culture = alternate_finnish
-		religion = protestant
-		size = 10000
+	    culture = alternate_finnish
+	    religion = placeholder
+	    size = 10000
 	}
 }
 
 3569 = {
 	aristocrats = {
-		culture = scottish
-		religion = protestant
-		size = 800
+	    culture = scottish
+	    religion = placeholder
+	    size = 800
 	}
-
 	clergymen = {
-		culture = scottish
-		religion = protestant
-		size = 1100
+	    culture = scottish
+	    religion = placeholder
+	    size = 1100
 	}
-
 	artisans = {
-		culture = scottish
-		religion = protestant
-		size = 8000
+	    culture = scottish
+	    religion = placeholder
+	    size = 8000
 	}
-
 	farmers = {
-		culture = scottish
-		religion = protestant
-		size = 59800
+	    culture = scottish
+	    religion = placeholder
+	    size = 59800
 	}
-
 	aristocrats = {
-		culture = scandinavian
-		religion = protestant
-		size = 670
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 670
 	}
-	
 	clergymen = {
-		culture = scandinavian
-		religion = protestant
-		size = 300
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 300
 	}
-	
 	artisans = {
-		culture = scandinavian
-		religion = protestant
-		size = 4500
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 4500
 	}
-	
 	farmers = {
-		culture = scandinavian
-		religion = protestant
-		size = 20000
+	    culture = scandinavian
+	    religion = placeholder
+	    size = 20000
 	}
-
 	clergymen = {
-		culture = english
-		religion = protestant
-		size = 300
+	    culture = english
+	    religion = placeholder
+	    size = 300
 	}
-	
 	artisans = {
-		culture = english
-		religion = protestant
-		size = 3200
+	    culture = english
+	    religion = placeholder
+	    size = 3200
 	}
-	
 	farmers = {
-		culture = english
-		religion = protestant
-		size = 7000
+	    culture = english
+	    religion = placeholder
+	    size = 7000
 	}
 }
 
 3570 = {
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	capitalists = {
-		culture = english
-		religion = catholic
-		size = 100
+	    culture = english
+	    religion = placeholder
+	    size = 100
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 1025
+	    culture = anglois
+	    religion = placeholder
+	    size = 1025
 	}
-
 	officers = {
-		culture = welsh
-		religion = catholic
-		size = 350
+	    culture = welsh
+	    religion = placeholder
+	    size = 350
 	}
-
 	clergymen = {
-		culture = welsh
-		religion = catholic
-		size = 375
+	    culture = welsh
+	    religion = placeholder
+	    size = 375
 	}
-
 	clerks = {
-		culture = anglois
-		religion = catholic
-		size = 350
+	    culture = anglois
+	    religion = placeholder
+	    size = 350
 	}
-
 	craftsmen = {
-		culture = welsh
-		religion = catholic
-		size = 4100
+	    culture = welsh
+	    religion = placeholder
+	    size = 4100
 	}
-
 	artisans = {
-		culture = welsh
-		religion = catholic
-		size = 6300
+	    culture = welsh
+	    religion = placeholder
+	    size = 6300
 	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
+	    culture = anglois
+	    religion = placeholder
+	    size = 3000
 	}
-
 	soldiers = {
-		culture = welsh
-		religion = catholic
-		size = 1500
+	    culture = welsh
+	    religion = placeholder
+	    size = 1500
 	}
-	
 	labourers = {
-		culture = welsh
-		religion = catholic
-		size = 88000
+	    culture = welsh
+	    religion = placeholder
+	    size = 88000
 	}
-	
-	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 250
-	}
-	
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 200
+	    culture = anglois
+	    religion = placeholder
+	    size = 200
 	}
-	
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 8000
+	    culture = anglois
+	    religion = placeholder
+	    size = 8000
 	}
 }
 
 3571 = {
 	aristocrats = {
-		culture = welsh
-		religion = catholic
-		size = 250
+	    culture = welsh
+	    religion = placeholder
+	    size = 250
 	}
-
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 600
+	    culture = anglois
+	    religion = placeholder
+	    size = 600
 	}
-	
 	clergymen = {
-		culture = welsh
-		religion = catholic
-		size = 125
+	    culture = welsh
+	    religion = placeholder
+	    size = 125
 	}
-
 	artisans = {
-		culture = welsh
-		religion = catholic
-		size = 2000
+	    culture = welsh
+	    religion = placeholder
+	    size = 2000
 	}
-
 	farmers = {
-		culture = welsh
-		religion = catholic
-		size = 30625
+	    culture = welsh
+	    religion = placeholder
+	    size = 30625
 	}
-	
 	farmers = {
-		culture = anglois
-		religion = catholic
-		size = 8000
+	    culture = anglois
+	    religion = placeholder
+	    size = 8000
 	}
 }
 
 3572 = {
 	aristocrats = {
-		culture = welsh
-		religion = catholic
-		size = 450
+	    culture = welsh
+	    religion = placeholder
+	    size = 450
 	}
-
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 540
+	    culture = anglois
+	    religion = placeholder
+	    size = 540
 	}
-	
 	clergymen = {
-		culture = welsh
-		religion = catholic
-		size = 250
+	    culture = welsh
+	    religion = placeholder
+	    size = 250
 	}
-
 	artisans = {
-		culture = welsh
-		religion = catholic
-		size = 2250
+	    culture = welsh
+	    religion = placeholder
+	    size = 2250
 	}
-
 	farmers = {
-		culture = welsh
-		religion = catholic
-		size = 42250
+	    culture = welsh
+	    religion = placeholder
+	    size = 42250
 	}
 }
 
 3573 = {
+
 	aristocrats = {
-		culture = welsh
-		religion = catholic
-		size = 250
+	    culture = welsh
+	    religion = placeholder
+	    size = 250
 	}
-
 	clergymen = {
-		culture = welsh
-		religion = catholic
-		size = 250
+	    culture = welsh
+	    religion = placeholder
+	    size = 250
 	}
-
 	clerks = {
-		culture = welsh
-		religion = catholic
-		size = 150
+	    culture = welsh
+	    religion = placeholder
+	    size = 150
 	}
-
 	craftsmen = {
-		culture = welsh
-		religion = catholic
-		size = 3000
+	    culture = welsh
+	    religion = placeholder
+	    size = 3000
 	}
-
 	artisans = {
-		culture = welsh
-		religion = catholic
-		size = 3100
+	    culture = welsh
+	    religion = placeholder
+	    size = 3100
 	}
-
 	farmers = {
-		culture = welsh
-		religion = catholic
-		size = 52500
+	    culture = welsh
+	    religion = placeholder
+	    size = 52500
 	}
-
 }
 
 3574 = {
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1400
 	}
-
-	aristocrats = {
-		culture = english
-		religion = protestant
-		size = 300
-	}
-	
 	officers = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 600
 	}
-
-	officers = {
-		culture = english
-		religion = protestant
-		size = 100
+	clergymen = {
+	    culture = english
+	    religion = placeholder
+	    size = 1300
 	}
-	
+	craftsmen = {
+	    culture = english
+	    religion = placeholder
+	    size = 30000
+	}
+	artisans = {
+	    culture = english
+	    religion = placeholder
+	    size = 32500
+	}
+	soldiers = {
+	    culture = english
+	    religion = placeholder
+	    size = 7500
+	}
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 178850
+	}
 	bureaucrats = {
-		culture = english
-		religion = catholic
-		size = 1550
+	    culture = english
+	    religion = placeholder
+	    size = 1550
 	}
-
-	clergymen = {
-		culture = english
-		religion = catholic
-		size = 1100
-	}
-
-	clergymen = {
-		culture = english
-		religion = protestant
-		size = 200
-	}
-	
 	capitalists = {
-		culture = english
-		religion = catholic
-		size = 1250
+	    culture = english
+	    religion = placeholder
+	    size = 1250
 	}
-
 	clerks = {
-		culture = english
-		religion = catholic
-		size = 1750
-	}
-
-	craftsmen = {
-		culture = english
-		religion = catholic
-		size = 24000
-	}
-
-	craftsmen = {
-		culture = english
-		religion = protestant
-		size = 6000
-	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = english
-		religion = protestant
-		size = 22500
-	}
-
-	soldiers = {
-		culture = english
-		religion = catholic
-		size = 6000
-	}
-	
-	soldiers = {
-		culture = english
-		religion = protestant
-		size = 1500
-	}
-	
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 131080
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 47770
+	    culture = english
+	    religion = placeholder
+	    size = 1750
 	}
 }
 
 3575 = {
-	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 1500
-	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 2100
+	    culture = english
+	    religion = placeholder
+	    size = 2400
 	}
-
-	clergymen = {
-		culture = english
-		religion = protestant
-		size = 300
-	}
-	
-	clerks = {
-		culture = english
-		religion = catholic
-		size = 1150
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 66000
-	}
-
 	craftsmen = {
-		culture = english
-		religion = protestant
-		size = 16500
+	    culture = english
+	    religion = placeholder
+	    size = 16500
 	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 500
-	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 52280
+	    culture = english
+	    religion = placeholder
+	    size = 131350
 	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 13070
+	aristocrats = {
+	    culture = english
+	    religion = placeholder
+	    size = 1500
+	}
+	clerks = {
+	    culture = english
+	    religion = placeholder
+	    size = 1150
+	}
+	artisans = {
+	    culture = english
+	    religion = placeholder
+	    size = 10500
 	}
 }
 
 3576 = {
-	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 250
+	farmers = {
+	    culture = english
+	    religion = placeholder
+	    size = 61400
 	}
-
+	aristocrats = {
+	    culture = english
+	    religion = placeholder
+	    size = 250
+	}
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 250
+	    culture = english
+	    religion = placeholder
+	    size = 250
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 4000
+	    culture = english
+	    religion = placeholder
+	    size = 4000
 	}
-
-	farmers = {
-		culture = english
-		religion = catholic
-		size = 46000
-	}
-	
-	farmers = {
-		culture = english
-		religion = protestant
-		size = 15400
-	}
-	
 	aristocrats = {
-		culture = scottish
-		religion = catholic
-		size = 430
+	    culture = scottish
+	    religion = placeholder
+	    size = 430
 	}
-	
 	artisans = {
-		culture = scottish
-		religion = catholic
-		size = 3200
+	    culture = scottish
+	    religion = placeholder
+	    size = 3200
 	}
-	
 	farmers = {
-		culture = scottish
-		religion = catholic
-		size = 4600
+	    culture = scottish
+	    religion = placeholder
+	    size = 4600
 	}
 }
 
 3577 = {
-	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 1100
+	artisans = {
+	    culture = english
+	    religion = placeholder
+	    size = 15900
 	}
-
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 127250
+	}
+	aristocrats = {
+	    culture = english
+	    religion = placeholder
+	    size = 1100
+	}
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 750
+	    culture = english
+	    religion = placeholder
+	    size = 750
 	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 30000
-	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = english
-		religion = protestant
-		size = 5900
-	}
-	
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 64850
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 32400
-	}
-	
 	aristocrats = {
-		culture = scottish
-		religion = catholic
-		size = 200
+	    culture = scottish
+	    religion = placeholder
+	    size = 200
 	}
-	
 	artisans = {
-		culture = scottish
-		religion = catholic
-		size = 2000
+	    culture = scottish
+	    religion = placeholder
+	    size = 2000
 	}
-	
 	farmers = {
-		culture = scottish
-		religion = catholic
-		size = 20600
+	    culture = scottish
+	    religion = placeholder
+	    size = 20600
 	}
 }
 
 3578 = {
+	clergymen = {
+	    culture = english
+	    religion = placeholder
+	    size = 1950
+	}
+	artisans = {
+	    culture = english
+	    religion = placeholder
+	    size = 33400
+	}
+	soldiers = {
+	    culture = english
+	    religion = placeholder
+	    size = 7500
+	}
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 164950
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	officers = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 500
 	}
-	
 	bureaucrats = {
-		culture = english
-		religion = catholic
-		size = 1200
+	    culture = english
+	    religion = placeholder
+	    size = 1200
 	}
-	
 	capitalists = {
-		culture = english
-		religion = catholic
-		size = 400
+	    culture = english
+	    religion = placeholder
+	    size = 400
 	}
-	
-	clergymen = {
-		culture = english
-		religion = catholic
-		size = 1750
-	}
-
 	craftsmen = {
-		culture = english
-		religion = catholic
-		size = 30000
-	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 30000
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 111950
-	}
-	
-	clergymen = {
-		culture = english
-		religion = protestant
-		size = 200
-	}
-	
-	artisans = {
-		culture = english
-		religion = protestant
-		size = 3400
-	}
-	
-	soldiers = {
-		culture = english
-		religion = catholic
-		size = 6000
-	}
-	
-	soldiers = {
-		culture = english
-		religion = protestant
-		size = 1500
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 53000
+	    culture = english
+	    religion = placeholder
+	    size = 30000
 	}
 }
 
 3579 = {
+	clergymen = {
+	    culture = english
+	    religion = placeholder
+	    size = 775
+	}
+	artisans = {
+	    culture = english
+	    religion = placeholder
+	    size = 12850
+	}
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 92625
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 750
-	}
-
-	clergymen = {
-		culture = english
-		religion = catholic
-		size = 625
-	}
-
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 750
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 70625
-	}
-	
-	clergymen = {
-		culture = english
-		religion = protestant
-		size = 150
-	}
-	
-	artisans = {
-		culture = english
-		religion = protestant
-		size = 2100
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 22000
+	    culture = english
+	    religion = placeholder
+	    size = 750
 	}
 }
 
 3580 = {
+	clergymen = {
+	    culture = english
+	    religion = placeholder
+	    size = 1175
+	}
+	artisans = {
+	    culture = english
+	    religion = placeholder
+	    size = 15250
+	}
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 127825
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 2050
+	    culture = english
+	    religion = placeholder
+	    size = 2050
 	}
-
 	officers = {
-		culture = english
-		religion = catholic
-		size = 1250
+	    culture = english
+	    religion = placeholder
+	    size = 2350
 	}
-
 	bureaucrats = {
-		culture = english
-		religion = catholic
-		size = 2150
-	}
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 25000
-	}
-	
-	officers = {
-		culture = english
-		religion = catholic
-		size = 1100
-	}
-
-	clergymen = {
-		culture = english
-		religion = catholic
-		size = 875
-	}
-
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 750
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 70825
-	}
-	
-	clergymen = {
-		culture = english
-		religion = protestant
-		size = 300
-	}
-	
-	artisans = {
-		culture = english
-		religion = protestant
-		size = 4500
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 32000
+	    culture = english
+	    religion = placeholder
+	    size = 2150
 	}
 }
 
 3581 = {
+	soldiers = {
+	    culture = english
+	    religion = placeholder
+	    size = 7500
+	}
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 168900
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	officers = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 500
 	}
-
 	bureaucrats = {
-		culture = english
-		religion = catholic
-		size = 2525
+	    culture = english
+	    religion = placeholder
+	    size = 2525
 	}
-
 	capitalists = {
-		culture = english
-		religion = catholic
-		size = 350
+	    culture = english
+	    religion = placeholder
+	    size = 350
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 1625
+	    culture = english
+	    religion = placeholder
+	    size = 1625
 	}
-
 	clerks = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	craftsmen = {
-		culture = english
-		religion = catholic
-		size = 16000
+	    culture = english
+	    religion = placeholder
+	    size = 16000
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 30000
+	    culture = english
+	    religion = placeholder
+	    size = 32000
 	}
-	
-	artisans = {
-		culture = english
-		religion = catholic
-		size = 2000
-	}
-
-	soldiers = {
-		culture = english
-		religion = catholic
-		size = 6000
-	}
-	
-	soldiers = {
-		culture = english
-		religion = protestant
-		size = 1500
-	}
-	
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 118900
-	}
-
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 50000
-	}
-	
 	farmers = {
-		culture = welsh
-		religion = catholic
-		size = 3000
+	    culture = welsh
+	    religion = placeholder
+	    size = 3000
 	}
 }
 
 3582 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 82625
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 750
+	    culture = english
+	    religion = placeholder
+	    size = 750
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 625
+	    culture = english
+	    religion = placeholder
+	    size = 625
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 5000
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 60625
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 22000
+	    culture = english
+	    religion = placeholder
+	    size = 5000
 	}
 }
 
 3583 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 28000
+	}
 	aristocrats = {
-		culture = welsh
-		religion = catholic
-		size = 500
+	    culture = welsh
+	    religion = placeholder
+	    size = 500
 	}
-
 	clergymen = {
-		culture = welsh
-		religion = catholic
-		size = 375
+	    culture = welsh
+	    religion = placeholder
+	    size = 375
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 4250
+	    culture = english
+	    religion = placeholder
+	    size = 4250
 	}
-
 	labourers = {
-		culture = welsh
-		religion = catholic
-		size = 40875
-	}
-	
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 18000
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
+	    culture = welsh
+	    religion = placeholder
+	    size = 40875
 	}
 }
 
 3584 = {
+
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 75000
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 500
 	}
-
 	clerks = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	craftsmen = {
-		culture = english
-		religion = catholic
-		size = 3500
+	    culture = english
+	    religion = placeholder
+	    size = 3500
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 3000
+	    culture = english
+	    religion = placeholder
+	    size = 3000
 	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 60000
+	    culture = anglois
+	    religion = placeholder
+	    size = 20000
 	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 15000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 20000
-	}
-
 }
 
 3585 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 99700
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 750
+	    culture = english
+	    religion = placeholder
+	    size = 750
 	}
-
 	officers = {
-		culture = english
-		religion = catholic
-		size = 1100
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	bureaucrats = {
-		culture = english
-		religion = catholic
-		size = 750
+	    culture = english
+	    religion = placeholder
+	    size = 750
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 500
 	}
-
 	capitalists = {
-		culture = english
-		religion = catholic
-		size = 100
+	    culture = english
+	    religion = placeholder
+	    size = 100
 	}
-
 	clerks = {
-		culture = english
-		religion = catholic
-		size = 200
+	    culture = english
+	    religion = placeholder
+	    size = 200
 	}
-
 	craftsmen = {
-		culture = english
-		religion = catholic
-		size = 5000
+	    culture = english
+	    religion = placeholder
+	    size = 5000
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 3000
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 80700
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 19000
+	    culture = english
+	    religion = placeholder
+	    size = 3000
 	}
 }
 
 3586 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 70375
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 250
+	    culture = english
+	    religion = placeholder
+	    size = 250
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 375
+	    culture = english
+	    religion = placeholder
+	    size = 375
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 6000
+	    culture = english
+	    religion = placeholder
+	    size = 6000
 	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 55375
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 15000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 20000
+	    culture = anglois
+	    religion = placeholder
+	    size = 20000
 	}
 }
 
 3587 = {
+
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 65500
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 500
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 500
+	    culture = english
+	    religion = placeholder
+	    size = 500
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 6500
+	    culture = english
+	    religion = placeholder
+	    size = 6500
 	}
-
 	soldiers = {
-		culture = english
-		religion = catholic
-		size= 1100
-
+	    culture = english
+	    religion = placeholder
+	    size = 1100
 	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 55500
+	    culture = anglois
+	    religion = placeholder
+	    size = 10000
 	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 10000
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
-	}
-
 }
 
 3588 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 40500
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	officers = {
-		culture = anglois
-		religion = catholic
-		size = 250
+	    culture = anglois
+	    religion = placeholder
+	    size = 250
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 1750
+	    culture = anglois
+	    religion = placeholder
+	    size = 1750
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 5500
+	    culture = english
+	    religion = placeholder
+	    size = 5500
 	}
-
 	soldiers = {
-		culture = english
-		religion = catholic
-		size = 3000
+	    culture = english
+	    religion = placeholder
+	    size = 3000
 	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
+	    culture = anglois
+	    religion = placeholder
+	    size = 3000
 	}
-	
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 30500
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 28000
+	    culture = anglois
+	    religion = placeholder
+	    size = 28000
 	}
 }
 
 3589 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 96500
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 1500
+	    culture = anglois
+	    religion = placeholder
+	    size = 1500
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 1100
+	    culture = anglois
+	    religion = placeholder
+	    size = 1100
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 8500
+	    culture = english
+	    religion = placeholder
+	    size = 8500
 	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 76500
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 20000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 60000
+	    culture = anglois
+	    religion = placeholder
+	    size = 60000
 	}
 }
 
 3590 = {
+
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 32125
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 375
+	    culture = anglois
+	    religion = placeholder
+	    size = 375
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 7500
+	    culture = english
+	    religion = placeholder
+	    size = 7500
 	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 22125
+	    culture = anglois
+	    religion = placeholder
+	    size = 27000
 	}
-
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 27000
-	}
-
 }
 
 3591 = {
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 750
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	officers = {
-		culture = anglois
-		religion = catholic
-		size = 250
+	    culture = anglois
+	    religion = placeholder
+	    size = 250
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 1075
+	    culture = anglois
+	    religion = placeholder
+	    size = 1075
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 1500
+	    culture = anglois
+	    religion = placeholder
+	    size = 1500
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 6000
+	    culture = anglois
+	    religion = placeholder
+	    size = 6000
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 66625
+	    culture = anglois
+	    religion = placeholder
+	    size = 66625
 	}
 }
 
 3592 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 41750
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 750
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 1500
+	    culture = anglois
+	    religion = placeholder
+	    size = 1500
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 4000
+	    culture = english
+	    religion = placeholder
+	    size = 4000
 	}
-
 	labourers = {
-		culture = english
-		religion = catholic
-		size = 31750
-	}
-
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 30000
+	    culture = anglois
+	    religion = placeholder
+	    size = 30000
 	}
 }
 
 3593 = {
+	farmers = {
+	    culture = english
+	    religion = placeholder
+	    size = 33000
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	officers = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 1550
+	    culture = anglois
+	    religion = placeholder
+	    size = 1550
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 1625
+	    culture = anglois
+	    religion = placeholder
+	    size = 1625
 	}
-
 	capitalists = {
-		culture = anglois
-		religion = catholic
-		size = 250
+	    culture = anglois
+	    religion = placeholder
+	    size = 250
 	}
-
 	clerks = {
-		culture = anglois
-		religion = catholic
-		size = 600
+	    culture = anglois
+	    religion = placeholder
+	    size = 600
 	}
-
 	craftsmen = {
-		culture = anglois
-		religion = catholic
-		size = 12000
+	    culture = anglois
+	    religion = placeholder
+	    size = 12000
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 9000
+	    culture = anglois
+	    religion = placeholder
+	    size = 9000
 	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
+	    culture = anglois
+	    religion = placeholder
+	    size = 3000
 	}
-
 	soldiers = {
-		culture = english
-		religion = catholic
-		size = 3000
+	    culture = english
+	    religion = placeholder
+	    size = 3000
 	}
-	
 	labourers = {
-		culture = welsh
-		religion = catholic
-		size = 20000
+	    culture = welsh
+	    religion = placeholder
+	    size = 20000
 	}
-	
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 12275
-	}
-
-	farmers = {
-		culture = english
-		religion = protestant
-		size = 10000
-	}
-	
-	farmers = {
-		culture = english
-		religion = catholic
-		size = 23000
+	    culture = anglois
+	    religion = placeholder
+	    size = 12275
 	}
 }
 
 3594 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 40000
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 1100
+	    culture = anglois
+	    religion = placeholder
+	    size = 1100
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 625
+	    culture = anglois
+	    religion = placeholder
+	    size = 625
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 5000
+	    culture = anglois
+	    religion = placeholder
+	    size = 5000
 	}
-
 	craftsmen = {
-		culture = anglois
-		religion = catholic
-		size = 12000
+	    culture = anglois
+	    religion = placeholder
+	    size = 12000
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 42375
-	}
-	
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 30000
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
+	    culture = anglois
+	    religion = placeholder
+	    size = 42375
 	}
 }
 
 3595 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 33000
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 1750
+	    culture = anglois
+	    religion = placeholder
+	    size = 1750
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 1625
+	    culture = anglois
+	    religion = placeholder
+	    size = 1625
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 5000
+	    culture = anglois
+	    religion = placeholder
+	    size = 5000
 	}
-
 	craftsmen = {
-		culture = anglois
-		religion = catholic
-		size = 12000
+	    culture = anglois
+	    religion = placeholder
+	    size = 12000
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 37625
-	}
-	
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 23000
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 10000
+	    culture = anglois
+	    religion = placeholder
+	    size = 37625
 	}
 }
 
 3596 = {
+
+	farmers = {
+	    culture = english
+	    religion = placeholder
+	    size = 51100
+	}
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 1500
+	    culture = anglois
+	    religion = placeholder
+	    size = 1500
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 1250
+	    culture = anglois
+	    religion = placeholder
+	    size = 1250
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 5500
+	    culture = anglois
+	    religion = placeholder
+	    size = 5500
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 56250
+	    culture = anglois
+	    religion = placeholder
+	    size = 56250
 	}
-
 	farmers = {
-		culture = english
-		religion = catholic
-		size = 31100
+	    culture = welsh
+	    religion = placeholder
+	    size = 81100
 	}
-
-	farmers = {
-		culture = english
-		religion = protestant
-		size = 20000
-	}
-	
-	farmers = {
-		culture = welsh
-		religion = catholic
-		size = 81100
-	}
-
 }
 
 3597 = {
+
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 5500
+	    culture = anglois
+	    religion = placeholder
+	    size = 5500
 	}
-
 	officers = {
-		culture = anglois
-		religion = catholic
-		size = 2500
+	    culture = anglois
+	    religion = placeholder
+	    size = 2500
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 18000
+	    culture = anglois
+	    religion = placeholder
+	    size = 18000
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 18250
+	    culture = anglois
+	    religion = placeholder
+	    size = 18250
 	}
-
 	capitalists = {
-		culture = anglois
-		religion = catholic
-		size = 2500
+	    culture = anglois
+	    religion = placeholder
+	    size = 2500
 	}
-
 	clerks = {
-		culture = anglois
-		religion = catholic
-		size = 12000
+	    culture = anglois
+	    religion = placeholder
+	    size = 12100
 	}
-
 	craftsmen = {
-		culture = anglois
-		religion = catholic
-		size = 70000
+	    culture = anglois
+	    religion = placeholder
+	    size = 71500
 	}
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 46000
+	    culture = anglois
+	    religion = placeholder
+	    size = 174250
 	}
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 10000
+	    culture = anglois
+	    religion = placeholder
+	    size = 62900
 	}
-	
-	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 9500
-	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
+	    culture = anglois
+	    religion = placeholder
+	    size = 21000
 	}
-
-	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
-	}
-
-	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
-	}
-
-	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
-	}
-
-	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
-	}
-	
-	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
-	}
-	
-	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 3000
-	}
-	
-	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 128250
-	}
-
-	clerks = {
-		culture = anglois
-		religion = jewish
-		size = 100
-	}
-
 	craftsmen = {
-		culture = anglois
-		religion = jewish
-		size = 1500
+	    culture = alternate_irish
+	    religion = placeholder
+	    size = 4000
 	}
-
 	artisans = {
-		culture = anglois
-		religion = jewish
-		size = 3400
+	    culture = alternate_irish
+	    religion = placeholder
+	    size = 12000
 	}
-
-	craftsmen = {
-		culture = alternate_irish
-		religion = catholic
-		size = 4000
-	}
-
-	artisans = {
-		culture = alternate_irish
-		religion = catholic
-		size = 10000
-	}
-	
-	artisans = {
-		culture = alternate_irish
-		religion = catholic
-		size = 2000
-	}
-
 }
 
 3598 = {
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 750
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 625
+	    culture = anglois
+	    religion = placeholder
+	    size = 625
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 4000
+	    culture = anglois
+	    religion = placeholder
+	    size = 4000
 	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size= 1100
-
+	    culture = anglois
+	    religion = placeholder
+	    size = 1100
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 90625
+	    culture = anglois
+	    religion = placeholder
+	    size = 90625
 	}
-
 	artisans = {
-		culture = alternate_irish
-		religion = catholic
-		size = 1100
+	    culture = alternate_irish
+	    religion = placeholder
+	    size = 1100
 	}
 }
 
 3599 = {
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 750
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 10000
+	    culture = anglois
+	    religion = placeholder
+	    size = 11250
 	}
-	
-	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 1250
-	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size= 1100
-
+	    culture = anglois
+	    religion = placeholder
+	    size = 1100
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 87500
+	    culture = anglois
+	    religion = placeholder
+	    size = 87500
 	}
 }
 
 3600 = {
+
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 750
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	officers = {
-		culture = anglois
-		religion = catholic
-		size = 1100
+	    culture = anglois
+	    religion = placeholder
+	    size = 1100
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 750
+	    culture = anglois
+	    religion = placeholder
+	    size = 750
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 500
+	    culture = anglois
+	    religion = placeholder
+	    size = 500
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 6000
+	    culture = anglois
+	    religion = placeholder
+	    size = 6000
 	}
-
 	labourers = {
-		culture = anglois
-		religion = catholic
-		size = 73000
+	    culture = anglois
+	    religion = placeholder
+	    size = 73000
 	}
-
 }
 
 3601 = {
+	labourers = {
+	    culture = english
+	    religion = placeholder
+	    size = 7600
+	}
 	aristocrats = {
-		culture = english
-		religion = catholic
-		size = 100
+	    culture = english
+	    religion = placeholder
+	    size = 100
 	}
-
 	bureaucrats = {
-		culture = english
-		religion = catholic
-		size = 25
+	    culture = english
+	    religion = placeholder
+	    size = 25
 	}
-
 	clergymen = {
-		culture = english
-		religion = catholic
-		size = 125
+	    culture = english
+	    religion = placeholder
+	    size = 125
 	}
-
 	artisans = {
-		culture = english
-		religion = catholic
-		size = 3250
-	}
-
-	labourers = {
-		culture = english
-		religion = catholic
-		size = 5600
-	}
-	
-	labourers = {
-		culture = english
-		religion = protestant
-		size = 2000
+	    culture = english
+	    religion = placeholder
+	    size = 3250
 	}
 }
 
 3716 = {
+
 	aristocrats = {
-		culture = anglois
-		religion = catholic
-		size = 100
+	    culture = anglois
+	    religion = placeholder
+	    size = 100
 	}
-
 	bureaucrats = {
-		culture = anglois
-		religion = catholic
-		size = 50
+	    culture = anglois
+	    religion = placeholder
+	    size = 50
 	}
-
 	clergymen = {
-		culture = anglois
-		religion = catholic
-		size = 125
+	    culture = anglois
+	    religion = placeholder
+	    size = 125
 	}
-
 	artisans = {
-		culture = anglois
-		religion = catholic
-		size = 3400
+	    culture = anglois
+	    religion = placeholder
+	    size = 3400
 	}
-
 	soldiers = {
-		culture = anglois
-		religion = catholic
-		size = 250
+	    culture = anglois
+	    religion = placeholder
+	    size = 250
 	}
-
 	farmers = {
-		culture = anglois
-		religion = catholic
-		size = 14075
+	    culture = anglois
+	    religion = placeholder
+	    size = 14075
 	}
-
 }

@@ -1,6 +1,6 @@
 capital = 1923
 primary_culture = alternate_polar_bears
-religion = animist
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

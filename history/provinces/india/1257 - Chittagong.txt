@@ -1,7 +1,6 @@
 owner = DBG
 controller = DBG
 add_core = HND
-add_core = DEB
 add_core = DBG
 trade_goods = grain
 life_rating = 30

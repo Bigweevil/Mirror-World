@@ -1,6 +1,6 @@
 capital = 1887
 primary_culture = alternate_platinean
-religion = catholic
+religion = placeholder
 government = democracy
 plurality = 25.0
 nationalvalue = nv_productivity

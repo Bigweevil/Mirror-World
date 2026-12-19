@@ -1,7 +1,7 @@
 capital = 3722
 primary_culture = provencal
 culture = alternate_north_italian
-religion = catholic
+religion = placeholder
 government = absolute_monarchy
 plurality = 25.0
 nationalvalue = nv_equality

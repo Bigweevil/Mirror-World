@@ -223,218 +223,187 @@
 # two earths copies
 2619 = {
     aristocrats = {
-        culture = burgundian
-        religion = protestant
-        size = 50
+    	culture = burgundian
+    	religion = placeholder
+    	size = 50
     }
-
     bureaucrats = {
-        culture = burgundian
-        religion = protestant
-        size = 30
+    	culture = burgundian
+    	religion = placeholder
+    	size = 30
     }
-
     clergymen = {
-        culture = burgundian
-        religion = protestant
-        size = 10
+    	culture = burgundian
+    	religion = placeholder
+    	size = 10
     }
-
     artisans = {
-        culture = burgundian
-        religion = protestant
-        size = 200
+    	culture = burgundian
+    	religion = placeholder
+    	size = 200
     }
-
     soldiers = {
-        culture = burgundian
-        religion = protestant
-        size = 10
+    	culture = burgundian
+    	religion = placeholder
+    	size = 10
     }
-
     farmers = {
-        culture = burgundian
-        religion = protestant
-        size = 200
+    	culture = burgundian
+    	religion = placeholder
+    	size = 200
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 75
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 75
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 150
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 150
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 50
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 50
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 5470
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 5470
     }
 }
 
 2618 = {
     aristocrats = {
-        culture = scandinavian
-        religion = protestant
-        size = 10
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 10
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 13
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 13
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 30
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 30
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 30
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 30
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 40
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 40
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 45
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 45
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 10
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 10
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 1380
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 1380
     }
 }
 
 2617 = {
     aristocrats = {
-        culture = scandinavian
-        religion = protestant
-        size = 10
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 10
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = protestant
-        size = 27
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 27
     }
-
     artisans = {
-        culture = scandinavian
-        religion = protestant
-        size = 40
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 40
     }
-
     farmers = {
-        culture = scandinavian
-        religion = protestant
-        size = 40
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 40
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 40
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 40
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 35
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 35
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 10
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 10
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 1040
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 1040
     }
 }
 
 2616 = {
     aristocrats = {
-        culture = burgundian
-        religion = protestant
-        size = 75
+    	culture = burgundian
+    	religion = placeholder
+    	size = 75
     }
-
     clergymen = {
-        culture = burgundian
-        religion = protestant
-        size = 15
+    	culture = burgundian
+    	religion = placeholder
+    	size = 15
     }
-
     artisans = {
-        culture = burgundian
-        religion = protestant
-        size = 225
+    	culture = burgundian
+    	religion = placeholder
+    	size = 225
     }
-
     soldiers = {
-        culture = burgundian
-        religion = protestant
-        size = 50
+    	culture = burgundian
+    	religion = placeholder
+    	size = 50
     }
-
     farmers = {
-        culture = burgundian
-        religion = protestant
-        size = 260
+    	culture = burgundian
+    	religion = placeholder
+    	size = 260
     }
-
     clergymen = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 75
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 75
     }
-
     artisans = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 150
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 150
     }
-
     soldiers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 75
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 75
     }
-
     farmers = {
-        culture = alternate_afro_caribbean
-        religion = protestant
-        size = 5900
+    	culture = alternate_afro_caribbean
+    	religion = placeholder
+    	size = 5900
     }
 }

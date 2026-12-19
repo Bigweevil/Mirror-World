@@ -68,61 +68,52 @@
 3500 = {
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 18
     }
-
     artisans = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 125
     }
-
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 67
     }
-
     farmers = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 1387
     }
-
     aristocrats = {
         culture = plantagenian
-        religion = protestant
+        religion = placeholder
         size = 31
     }
-
     bureaucrats = {
         culture = plantagenian
-        religion = protestant
+        religion = placeholder
         size = 31
     }
-
     clergymen = {
         culture = plantagenian
-        religion = protestant
+        religion = placeholder
         size = 31
     }
-
     artisans = {
         culture = plantagenian
-        religion = protestant
+        religion = placeholder
         size = 187
     }
-
     soldiers = {
         culture = plantagenian
-        religion = protestant
+        religion = placeholder
         size = 67
     }
-
     farmers = {
         culture = plantagenian
-        religion = protestant
+        religion = placeholder
         size = 975
     }
 }

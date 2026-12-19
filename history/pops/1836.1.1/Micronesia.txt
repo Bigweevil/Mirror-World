@@ -132,8 +132,8 @@
 
 4691 = {
     farmers = {
-        culture = alternate_micronesian
-        religion = animist
-        size = 11
+    	culture = alternate_micronesian
+    	religion = placeholder
+    	size = 11
     }
 }

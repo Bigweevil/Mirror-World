@@ -1,7 +1,7 @@
 capital = 4519
 primary_culture = alternate_mongol
 culture = alternate_tatar
-religion = gelugpa
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

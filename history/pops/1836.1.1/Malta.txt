@@ -62,55 +62,32 @@
 4147 = {
     bureaucrats = {
         culture = alternate_south_italian
-        religion = protestant
-        size = 267
+        religion = placeholder
+        size = 320
     }
-
     soldiers = {
         culture = alternate_south_italian
-        religion = protestant
-        size = 802
+        religion = placeholder
+        size = 1347
     }
-
     artisans = {
         culture = alternate_south_italian
-        religion = protestant
-        size = 160
+        religion = placeholder
+        size = 8720
     }
-
     aristocrats = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 214
     }
-
-    bureaucrats = {
-        culture = alternate_south_italian
-        religion = catholic
-        size = 53
-    }
-
     clergymen = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 294
     }
-
-    artisans = {
-        culture = alternate_south_italian
-        religion = catholic
-        size = 8560
-    }
-
-    soldiers = {
-        culture = alternate_south_italian
-        religion = catholic
-        size = 545
-    }
-
     farmers = {
         culture = alternate_south_italian
-        religion = catholic
+        religion = placeholder
         size = 21908
     }
 }

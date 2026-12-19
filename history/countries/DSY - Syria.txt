@@ -1,7 +1,7 @@
 capital = 4195
 primary_culture = alternate_mashriqi
 culture = alternate_bedouin
-religion = sunni
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

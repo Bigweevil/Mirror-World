@@ -283,147 +283,123 @@
 
 # two earths copies
 4201 = {
-	aristocrats = {
-		culture = alternate_mashriqi
-		religion = sunni
-		size = 245
-	}
-
-	clergymen = {
-		culture = alternate_mashriqi
-		religion = sunni
-		size = 100
-	}
-
-	artisans = {
-		culture = alternate_mashriqi
-		religion = sunni
-		size = 550
-	}
-
-	soldiers = {
-		culture = alternate_mashriqi
-		religion = sunni
-		size= 150
-
-	}
-
-	farmers = {
-		culture = alternate_mashriqi
-		religion = sunni
-		size = 6875
-	}
-
-	aristocrats = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 50
-	}
-
-	clergymen = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 75
-	}
-
-	artisans = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 175
-	}
-
-	soldiers = {
-		culture = alternate_bedouin
-		religion = sunni
-		size= 25
-
-	}
-
-	farmers = {
-		culture = alternate_bedouin
-		religion = sunni
-		size = 1575
-	}
-
+	
 	clergymen = {
 		culture = druze
-		religion = druze
+		religion = placeholder
 		size = 75
 	}
-
 	artisans = {
 		culture = druze
-		religion = druze
+		religion = placeholder
 		size = 1000
 	}
-
-	farmers = {
-		culture = alternate_north_caucasian
-		religion = sunni
+	aristocrats = {
+		culture = alternate_mashriqi
+		religion = placeholder
+		size = 245
+	}
+	clergymen = {
+		culture = alternate_mashriqi
+		religion = placeholder
 		size = 100
 	}
-	
+	artisans = {
+		culture = alternate_mashriqi
+		religion = placeholder
+		size = 550
+	}
+	soldiers = {
+		culture = alternate_mashriqi
+		religion = placeholder
+		size = 150
+	}
+	farmers = {
+		culture = alternate_mashriqi
+		religion = placeholder
+		size = 6875
+	}
+	aristocrats = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 50
+	}
+	clergymen = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 75
+	}
+	artisans = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 175
+	}
+	soldiers = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 25
+	}
+	farmers = {
+		culture = alternate_bedouin
+		religion = placeholder
+		size = 1575
+	}
+	farmers = {
+		culture = alternate_north_caucasian
+		religion = placeholder
+		size = 100
+	}
 }
 
 4202 = {
 	aristocrats = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 85
 	}
-
 	clergymen = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 140
 	}
-
 	artisans = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 375
 	}
-
 	soldiers = {
 		culture = alternate_mashriqi
-		religion = sunni
-		size= 100
+		religion = placeholder
+		size = 100
 	}
-
 	farmers = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 8465
 	}
-
 	aristocrats = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 15
 	}
-
 	clergymen = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 15
 	}
-
 	artisans = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 35
 	}
-
 	soldiers = {
 		culture = alternate_bedouin
-		religion = sunni
-		size= 25
-
+		religion = placeholder
+		size = 25
 	}
-
 	farmers = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 910
 	}
 }
@@ -431,65 +407,55 @@
 4203 = {
 	aristocrats = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
-
 	clergymen = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
-
 	artisans = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 125
 	}
-
 	soldiers = {
 		culture = alternate_bedouin
-		religion = sunni
-		size= 125
+		religion = placeholder
+		size = 125
 	}
-
 	farmers = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 2725
 	}
 }
 
 4204 = {
-
 	aristocrats = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
-
 	clergymen = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 75
 	}
-
 	artisans = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 150
 	}
-
 	soldiers = {
 		culture = alternate_bedouin
-		religion = sunni
-		size= 50
-
+		religion = placeholder
+		size = 50
 	}
-
 	farmers = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 2675
 	}
 }
@@ -497,57 +463,47 @@
 4215 = {
 	clergymen = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 40
 	}
-
 	artisans = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 100
 	}
-
 	soldiers = {
 		culture = alternate_mashriqi
-		religion = sunni
-		size= 45
-
+		religion = placeholder
+		size = 45
 	}
-
 	farmers = {
 		culture = alternate_mashriqi
-		religion = sunni
+		religion = placeholder
 		size = 2900
 	}
-
 	aristocrats = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
-
 	clergymen = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
-
 	artisans = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 150
 	}
-
 	soldiers = {
 		culture = alternate_bedouin
-		religion = sunni
-		size= 25
-
+		religion = placeholder
+		size = 25
 	}
-
 	farmers = {
 		culture = alternate_bedouin
-		religion = sunni
+		religion = placeholder
 		size = 2775
 	}
 }

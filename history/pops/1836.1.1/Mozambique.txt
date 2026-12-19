@@ -1326,1312 +1326,631 @@
 # two earths copies
 3216 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = animist
-        size = 400
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 650
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = animist
-        size = 945
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 1552
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = animist
-        size = 1600
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 3350
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = animist
-        size = 400
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 650
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = animist
-        size = 28250
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 37775
     }
-
     slaves = {
-        culture = alternate_boer
-        religion = animist
-        size = 5000
-    }
-
-    aristocrats = {
-        culture = alternate_boer
-        religion = animist
-        size = 250
-    }
-
-    clergymen = {
-        culture = alternate_boer
-        religion = animist
-        size = 607
-    }
-
-    artisans = {
-        culture = alternate_boer
-        religion = animist
-        size = 1750
-    }
-
-    soldiers = {
-        culture = alternate_boer
-        religion = animist
-        size = 250
-    }
-
-    farmers = {
-        culture = alternate_boer
-        religion = animist
-        size = 9525
-    }
-
-    slaves = {
-        culture = alternate_boer
-        religion = animist
-        size = 13000
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 18000
     }
 }
 
 3215 = {
     aristocrats = {
-        culture = alternate_boer
-        religion = animist
-        size = 400
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 700
     }
-
     clergymen = {
-        culture = alternate_boer
-        religion = animist
-        size = 945
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 1957
     }
-
     artisans = {
-        culture = alternate_boer
-        religion = animist
-        size = 1600
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 3450
     }
-
     soldiers = {
-        culture = alternate_boer
-        religion = animist
-        size = 400
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 800
     }
-
     farmers = {
-        culture = alternate_boer
-        religion = animist
-        size = 23250
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 42325
     }
-
     slaves = {
-        culture = alternate_boer
-        religion = animist
-        size = 5000
-    }
-
-    aristocrats = {
-        culture = alternate_boer
-        religion = animist
-        size = 300
-    }
-
-    clergymen = {
-        culture = alternate_boer
-        religion = animist
-        size = 1012
-    }
-
-    artisans = {
-        culture = alternate_boer
-        religion = animist
-        size = 1850
-    }
-
-    soldiers = {
-        culture = alternate_boer
-        religion = animist
-        size = 400
-    }
-
-    farmers = {
-        culture = alternate_boer
-        religion = animist
-        size = 19075
-    }
-
-    slaves = {
-        culture = alternate_boer
-        religion = animist
-        size = 16000
+    	culture = alternate_boer
+    	religion = placeholder
+    	size = 21000
     }
 }
 
 3214 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 337
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1147
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 600
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2000
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 550
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 8975
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 27575
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2000
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 300
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 810
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1400
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 400
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 18600
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 11000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 13000
     }
 }
 
 3213 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 50
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 500
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 875
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 200
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2000
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 50
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 3650
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 43025
     }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 350
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 375
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1800
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 400
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 39375
-    }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 22700
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 22700
     }
 }
 
 3212 = {
     aristocrats = {
-        culture = scandinavian
-        religion = catholic
-        size = 200
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = catholic
-        size = 162
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1012
     }
-
+    artisans = {
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2775
+    }
+    soldiers = {
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
+    }
+    farmers = {
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 22550
+    }
+    slaves = {
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 11500
+    }
+    aristocrats = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 200
+    }
+    clergymen = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 162
+    }
     bureaucrats = {
-        culture = scandinavian
-        religion = catholic
-        size = 90
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 90
     }
-
     artisans = {
-        culture = scandinavian
-        religion = catholic
-        size = 1100
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 1100
     }
-
     soldiers = {
-        culture = scandinavian
-        religion = catholic
-        size = 156
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 405
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 700
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 5850
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 8000
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 250
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 540
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1100
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 250
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 16700
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 3500
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 67
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 975
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 156
     }
 }
 
 3199 = {
     aristocrats = {
-        culture = scandinavian
-        religion = catholic
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 225
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = catholic
-        size = 67
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 606
     }
-
     artisans = {
-        culture = scandinavian
-        religion = catholic
-        size = 325
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1975
     }
-
     soldiers = {
-        culture = scandinavian
-        religion = catholic
-        size = 52
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 225
     }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 337
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 650
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 9925
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 11350
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 7000
     }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 67
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 975
-    }
-
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 75
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 100
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 202
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 67
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 350
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 325
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1425
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 5000
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 52
     }
 }
 
 3204 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 250
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 337
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 741
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 500
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1250
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 325
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 7125
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 18400
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 3000
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 75
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 202
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 400
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 4850
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2500
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 75
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 202
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 350
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 75
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 6425
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 5500
     }
 }
 
 3203 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 450
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 400
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2000
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 450
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 27700
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 27700
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 10000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 10000
     }
 }
 
 3202 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 280
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 285
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 500
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1300
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 300
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 7100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 18735
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2100
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 125
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 650
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 8925
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 3000
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 30
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 60
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 50
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2710
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 5100
     }
 }
 
 3201 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 375
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 270
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1012
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 400
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2600
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 5800
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 23750
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2500
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 125
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 270
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 525
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 10100
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 405
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 700
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 7850
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 6000
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 67
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 975
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 8500
     }
 }
 
 3200 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 350
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 350
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 375
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 375
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1750
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1750
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 350
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 350
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 21275
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 21275
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 10000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 10000
     }
 }
 
 3198 = {
     aristocrats = {
-        culture = scandinavian
-        religion = catholic
-        size = 275
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 200
     }
-
     clergymen = {
-        culture = scandinavian
-        religion = catholic
-        size = 135
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 540
     }
-
-    bureaucrats = {
-        culture = scandinavian
-        religion = catholic
-        size = 25
-    }
-
     artisans = {
-        culture = scandinavian
-        religion = catholic
-        size = 600
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1050
     }
-
     soldiers = {
-        culture = scandinavian
-        religion = catholic
-        size = 52
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 250
     }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 200
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 540
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1050
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 250
-    }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 13300
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 13300
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 6000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 6000
+    }
+    aristocrats = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 275
+    }
+    clergymen = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 135
+    }
+    bureaucrats = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 25
+    }
+    artisans = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 600
+    }
+    soldiers = {
+    	culture = scandinavian
+    	religion = placeholder
+    	size = 52
     }
 }
 
 3197 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 250
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 270
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 877
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 700
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 4375
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 200
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 4900
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 17650
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 9000
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 150
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 405
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 750
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 200
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 12750
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 202
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 2925
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 9000
     }
 }
 
 3195 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 500
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 500
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1350
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1485
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2500
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 4450
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 500
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 500
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 36000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 36000
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 10000
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 135
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = sunni
-        size = 1950
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 10000
     }
 }
 
 3194 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 250
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 250
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1250
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2150
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 300
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 500
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 21950
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 32450
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1100
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 200
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 200
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 900
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 200
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 10500
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 7000
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 8000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 16100
     }
 }
 
 3156 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 250
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 275
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 675
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 810
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 1250
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 1400
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 300
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 325
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 18450
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 19200
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 3500
-    }
-
-    aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 25
-    }
-
-    clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 135
-    }
-
-    artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 150
-    }
-
-    soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 25
-    }
-
-    farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 750
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 5500
     }
 }
 
 2456 = {
     aristocrats = {
-        culture = alternate_bantu
-        religion = animist
-        size = 450
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     clergymen = {
-        culture = alternate_bantu
-        religion = animist
-        size = 400
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 400
     }
-
     artisans = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2100
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 2100
     }
-
     soldiers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 450
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 450
     }
-
     farmers = {
-        culture = alternate_bantu
-        religion = animist
-        size = 35600
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 35600
     }
-
     slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 2000
-    }
-
-    slaves = {
-        culture = alternate_bantu
-        religion = animist
-        size = 15000
+    	culture = alternate_bantu
+    	religion = placeholder
+    	size = 17000
     }
 }

@@ -1,7 +1,7 @@
 capital = 1224
 primary_culture = alternate_indo_aryan
 culture = alternate_tibetan
-religion = hindu
+religion = placeholder
 government = absolute_monarchy
 plurality = 0.0
 nationalvalue = nv_order

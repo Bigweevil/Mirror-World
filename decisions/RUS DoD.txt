@@ -69,10 +69,10 @@ political_decisions = {
 		
 		effect = { 
 			set_country_flag = panslavic_focus
-        		RUS_958 = {add_core = DRU}
-			RUS_962 = {add_core = DRU}
-			RUS_718 = {add_core = DRU}
-			RUS_948 = {add_core = DRU}
+        		RUS_958_c2 = {add_core = DRU}
+			RUS_962_c2 = {add_core = DRU}
+			RUS_718_c2 = {add_core = DRU}
+			RUS_948_c2 = {add_core = DRU}
 			}
 		}
 
@@ -111,7 +111,7 @@ political_decisions = {
 			set_country_flag = southern_focus
         		DCR = { all_core = { add_core = THIS } }
 			ASK = { all_core = { add_core = THIS } }
-        		RUS_1090 = { add_core = DRU } #Georgia proper
+        		RUS_1090_c2 = { add_core = DRU } #Georgia proper
 			}
 		}
 
@@ -125,8 +125,8 @@ political_decisions = {
 
 		#Must control all of Estonia and Karelia
 		allow = {
-			RUS_339 = { owned_by = THIS }
-			RUS_349 = { owned_by = THIS }
+			RUS_339_c2 = { owned_by = THIS }
+			RUS_349_c2 = { owned_by = THIS }
 		}
 
 		effect = {
@@ -157,9 +157,9 @@ political_decisions = {
 
 		#Must control Crimea, Luhansk, and Rostov regions
 		allow = {
-			RUS_964 = { owned_by = THIS }
-			RUS_999 = { owned_by = THIS }
-			RUS_1048 = { owned_by = THIS }
+			RUS_964_c2 = { owned_by = THIS }
+			RUS_999_c2 = { owned_by = THIS }
+			RUS_1048_c2 = { owned_by = THIS }
 		}
 		effect = {
 			prestige = 10

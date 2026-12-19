@@ -29,62 +29,56 @@ country_event = {
 			country_event = { id=19300 days=0 }
 		}
 	}
-	
+
 	option = {
-		name = "Gran Columbia"
-		GCO = {
-			country_event = { id=19300 days=0 }
-		}
-	}
-	
-	option = {
-		name = "Columbia"
+		name = "Colombia"
 		CLM = {
 			country_event = { id=19300 days=0 }
 		}
 	}
 	
 	option = {
-		name = "Bolivia"
-		BOL = {
+		name = "Gran Colombia"
+		DLM = {
 			country_event = { id=19300 days=0 }
 		}
 	}
 	
 	option = {
-		name = "Peru"
-		PEU = {
+		name = "Xifang"
+		DNG = {
+			country_event = { id=19300 days=0 }
+		}
+	}
+
+	option = {
+		name = "Plantagenia"
+		PLA = {
+			country_event = { id=19300 days=0 }
+		}
+	}
+
+	option = {
+		name = "Belgian Confederacy"
+		NBG = {
+			country_event = { id=19300 days=0 }
+		}
+	}
+
+	option = {
+		name = "Vinland"
+		VIN = {
+			country_event = { id=19300 days=0 }
+		}
+	}
+
+	option = {
+		name = "Arcadia"
+		ARC = {
 			country_event = { id=19300 days=0 }
 		}
 	}
 	
-	option = {
-		name = "Andine Federation"
-		PBC = {
-			country_event = { id=19300 days=0 }
-		}
-	}
-	
-	option = {
-		name = "Brazil"
-		BRZ = {
-			country_event = { id=19300 days=0 }
-		}
-	}
-	
-	option = {
-		name = "Portugal-Brazil"
-		PBA = {
-			country_event = { id=19300 days=0 }
-		}
-	}
-	
-	option = {
-		name = "Argentina"
-		ARG = {
-			country_event = { id=19300 days=0 }
-		}
-	}
 	
 	option = {
 		name = "Nevermind."
