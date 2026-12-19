@@ -630,133 +630,133 @@
 3551 = {
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 1182
     }
 
     officers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 268
     }
 
     bureaucrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 2154
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 537
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 1344
     }
 
     artisans = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 2150
     }
 
     farmers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 94483
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 268
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 5913
     }
 
     labourers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 27148
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 44
     }
 
     officers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 10
     }
 
     bureaucrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 79
     }
 
     clergymen = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 20
     }
 
     soldiers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 50
     }
 
     artisans = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 80
     }
 
     farmers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 3515
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 10
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 220
     }
 
     labourers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 1010
     }
 }
@@ -764,109 +764,109 @@
 3552 = {
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 403
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     labourers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 50131
     }
 
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 537
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 268
     }
 
     artisans = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 5376
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 1182
     }
 
     farmers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 80908
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 15
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     labourers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 1865
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 20
     }
 
     clergymen = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 10
     }
 
     artisans = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 200
     }
 
     soldiers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 44
     }
 
     farmers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 3010
     }
 }
@@ -874,109 +874,109 @@
 3553 = {
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 268
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 268
     }
 
     artisans = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 2688
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 1182
     }
 
     labourers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 46233
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 268
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 268
     }
 
     labourers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 22041
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 10
     }
 
     clergymen = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 10
     }
 
     artisans = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 100
     }
 
     soldiers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 44
     }
 
     labourers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 1720
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 10
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 10
     }
 
     labourers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 820
     }
 }
@@ -984,109 +984,109 @@
 3554 = {
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 268
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 268
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 4032
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     labourers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 111014
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 53
     }
 
     artisans = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 2419
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 134
     }
 
     farmers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 17821
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 10
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 10
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 150
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     labourers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 4130
     }
 
     clergymen = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 2
     }
 
     artisans = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 90
     }
 
     soldiers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 5
     }
 
     farmers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 663
     }
 }
@@ -1094,61 +1094,61 @@
 3555 = {
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1344
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 7526
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 136281
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 50
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 280
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 5070
     }
 }
@@ -1156,85 +1156,85 @@
 3556 = {
     bureaucrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 957
     }
 
     bureaucrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 478
     }
 
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1182
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 2150
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10214
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 2688
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 189504
     }
 
     bureaucrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 35
     }
 
     bureaucrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 17
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 44
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 80
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 380
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 100
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 7050
     }
 }
@@ -1242,169 +1242,169 @@
 3557 = {
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 645
     }
 
     bureaucrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 3830
     }
 
     officers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 2150
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 202513
     }
 
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 967
     }
 
     bureaucrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 1436
     }
 
     officers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 268
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 537
     }
 
     farmers = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 5644
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 24
     }
 
     bureaucrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 142
     }
 
     officers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 80
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 7534
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 36
     }
 
     bureaucrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 53
     }
 
     officers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 10
     }
 
     soldiers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 20
     }
 
     farmers = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 210
     }
 }
@@ -1412,73 +1412,73 @@
 3558 = {
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1182
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 4300
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 200524
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 44
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 160
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 7460
     }
 }
@@ -1486,61 +1486,61 @@
 3559 = {
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 806
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 7526
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1182
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 134131
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 30
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 280
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 44
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 4990
     }
 }
@@ -1548,169 +1548,169 @@
 3560 = {
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 752
     }
 
     bureaucrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 1197
     }
 
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 322
     }
 
     bureaucrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 3830
     }
 
     officers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 537
     }
 
     clergymen = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 2419
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 2688
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 10752
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 2150
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 165984
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 28
     }
 
     bureaucrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 43
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 12
     }
 
     bureaucrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 142
     }
 
     officers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     clergymen = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 90
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 100
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 80
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 6175
     }
 }
@@ -1718,61 +1718,61 @@
 3561 = {
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 376
     }
 
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 161
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 6988
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1612
     }
 
     farmers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 133862
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 14
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 6
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 260
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 60
     }
 
     farmers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 4980
     }
 }
@@ -1780,61 +1780,61 @@
 3562 = {
     aristocrats = {
         culture = alternate_irish
-        religion = protestant
+        religion = placeholder
         size = 376
     }
 
     aristocrats = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 161
     }
 
     artisans = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 5913
     }
 
     soldiers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 1182
     }
 
     labourers = {
         culture = alternate_irish
-        religion = catholic
+        religion = placeholder
         size = 111820
     }
 
     aristocrats = {
         culture = anglois
-        religion = protestant
+        religion = placeholder
         size = 14
     }
 
     aristocrats = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 6
     }
 
     artisans = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 220
     }
 
     soldiers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 44
     }
 
     labourers = {
         culture = anglois
-        religion = catholic
+        religion = placeholder
         size = 4160
     }
 }

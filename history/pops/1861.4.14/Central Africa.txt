@@ -11,61 +11,61 @@
 1969 = {
 	aristocrats = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	clergymen = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	soldiers = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	farmers = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 5639.25
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 257.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 4712.25
 	}
 }

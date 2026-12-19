@@ -101,31 +101,31 @@
 2535 = {
     aristocrats = {
         culture = alternate_micronesian
-        religion = animist
+        religion = placeholder
         size = 25
     }
 
     clergymen = {
         culture = alternate_micronesian
-        religion = animist
+        religion = placeholder
         size = 50
     }
 
     artisans = {
         culture = alternate_micronesian
-        religion = animist
+        religion = placeholder
         size = 100
     }
 
     soldiers = {
         culture = alternate_micronesian
-        religion = animist
+        religion = placeholder
         size = 25
     }
 
     farmers = {
         culture = alternate_micronesian
-        religion = animist
+        religion = placeholder
         size = 1800
     }
 }
@@ -133,7 +133,7 @@
 4691 = {
     farmers = {
         culture = alternate_micronesian
-        religion = animist
+        religion = placeholder
         size = 11
     }
 }

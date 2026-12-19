@@ -148,61 +148,61 @@
 3050 = {
 	aristocrats = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	clergymen = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 300
 	}
 
 	soldiers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 75
 	}
 
 	farmers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 5475
 	}
 
 	aristocrats = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 75
 	}
 
 	clergymen = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 
 	soldiers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	farmers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 4575
 	}
 }
@@ -210,61 +210,61 @@
 3051 = {
 	aristocrats = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	clergymen = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 75
 	}
 
 	artisans = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 150
 	}
 
 	soldiers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 2700
 	}
 
 	aristocrats = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	clergymen = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 10
 	}
 
 	farmers = {
 		culture = alternate_boer
-		religion = animist
+		religion = placeholder
 		size = 900
 	}
 }

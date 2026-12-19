@@ -5,151 +5,151 @@
 2468 = {
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 230
 	}
 
 	capitalists = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 75
 	}
 
 	bureaucrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 825
 	}
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 90
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 400
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	clerks = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 300
 	}
 
 	craftsmen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 7000
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1250
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 15775
 	}
 
 	clergymen = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 145
 	}
 
 	clerks = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	craftsmen = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 1100
 	}
 
 	artisans = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 2480
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	clerks = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	craftsmen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 2000
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 4045
 	}
 
 	farmers = {
 		culture = french
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 425
 	}
 
 	farmers = {
 		culture = yankee
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = ashkenazi 
-		religion = jewish
+		religion = placeholder
 		size = 290
 	}
 
@@ -159,85 +159,85 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 135
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 250
 	}
 
 	craftsmen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 500
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 8955
 	}
 
 	craftsmen = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 1020
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	craftsmen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 300
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 1445
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 260
 	}
 
 	clerks = {
 		culture = ashkenazi
-		religion = jewish
+		religion = placeholder
 		size = 25
 	}
 
@@ -246,54 +246,54 @@
 2470 = {
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 85
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 170
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 3330
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 520
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 685
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 205
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 115
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 500
 	}
 }
@@ -302,79 +302,79 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 60
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 150
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 150
 	}
 
 	craftsmen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 300
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 4660
 	}
 
 	craftsmen = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 1455
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 1410
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 120
 	}
 
 	clerks = {
 		culture = ashkenazi
-		religion = jewish
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 420
 	}
 }
@@ -383,91 +383,91 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 130
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	craftsmen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 300
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 3800
 	}
 
 	craftsmen = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 755
 	}
 
 	craftsmen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 1085
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = north_german
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = yankee
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	clerks = {
 		culture = ashkenazi
-		religion = jewish
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 460
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 }
@@ -476,91 +476,91 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 120
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 125
 	}
 
 	craftsmen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 300
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5835
 	}
 
 	craftsmen = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 1690
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	craftsmen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 1475
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 110
 	}
 
 	clerks = {
 		culture = ashkenazi
-		religion = jewish
+		religion = placeholder
 		size = 20
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 1965
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 }
@@ -569,55 +569,55 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 80
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 2040
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 345
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 450
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 115
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 165
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 750
 	}
 }
@@ -625,43 +625,43 @@
 2475 = {
 	aristocrats = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 20
 	}
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 35
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 45
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 115
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 2035
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 15
 	}
 }
@@ -671,37 +671,37 @@
 2482 = {
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 225
 	}
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 45
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 340
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1125
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1125
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 19640
 	}
 
@@ -714,175 +714,175 @@
 2476 = {
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 395
 	}
 
 	bureaucrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1420
 	}
 
 	capitalists = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 155
 	}
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 155
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1100
 	}
 
 	clerks = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 800
 	}
 
 	craftsmen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 7000
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5050
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1500
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 32055
 	}
 
 	artisans = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 2305
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 500
 	}
 
 	craftsmen = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 2000
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 9545
 	}
 
 	farmers = {
 		culture = french 
-		religion = catholic
+		religion = placeholder
 		size = 110
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 145
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 640
 	}
 
 	farmers = {
 		culture = yankee
-		religion = protestant
+		religion = placeholder
 		size = 240
 	}
 
 	farmers = {
 		culture = polish
-		religion = catholic
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = north_italian
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = swedish
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = hungarian
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = ashkenazi 
-		religion = jewish
+		religion = placeholder
 		size = 100
 	}
 
 	clerks = {
 		culture = ashkenazi 
-		religion = jewish
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = ashkenazi 
-		religion = jewish
+		religion = placeholder
 		size = 250
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 730
 	}
 }
@@ -893,73 +893,73 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 380
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 7195
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 480
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 1660
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 185
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 270
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 }
@@ -967,147 +967,147 @@
 2478 = {
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 560
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 2000
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 500
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 25620
 	}
 
 	artisans = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 1080
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 205
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 4800
 	}
 
 	farmers = {
 		culture = french 
-		religion = catholic
+		religion = placeholder
 		size = 125
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 1080
 	}
 
 	farmers = {
 		culture = yankee
-		religion = protestant
+		religion = placeholder
 		size = 225
 	}
 
 	farmers = {
 		culture = north_italian
-		religion = catholic
+		religion = placeholder
 		size = 105
 	}
 
 	farmers = {
 		culture = swiss
-		religion = catholic
+		religion = placeholder
 		size = 105
 	}
 
 	farmers = {
 		culture = polish
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 
 	farmers = {
 		culture = norwegian
-		religion = protestant
+		religion = placeholder
 		size = 300
 	}
 
 
 	farmers = {
 		culture = danish
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = greek
-		religion = orthodox
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = ashkenazi 
-		religion = jewish
+		religion = placeholder
 		size = 150
 	}
 
 	artisans = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 3810
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 }
@@ -1115,49 +1115,49 @@
 2479 = {
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 30
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 15
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1120
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 145
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 225
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 }
@@ -1166,79 +1166,79 @@
 2480 = {
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 125
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 165
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5035
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 185
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 1420
 	}
 
 	farmers = {
 		culture = french 
-		religion = catholic
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 215
 	}
 
 	farmers = {
 		culture = yankee
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = polish
-		religion = catholic
+		religion = placeholder
 		size = 135
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 1140
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 }
@@ -1247,79 +1247,79 @@
 2481 = {
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 105
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 175
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 50
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 4445
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 215
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 1060
 	}
 
 	farmers = {
 		culture = french 
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = yankee
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = norwegian
-		religion = protestant
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 120
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 200
 	}
 }
@@ -1330,55 +1330,55 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 25
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 350
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1085
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1200
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 14870
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 300
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 4465
 	}
 
 	artisans = {
 		culture = ashkenazi
-		religion = jewish
+		religion = placeholder
 		size = 100
 	}
 
@@ -1390,79 +1390,79 @@
 2483 = {
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 45
 	}
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 15
 	}
 
 	bureaucrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 155
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 60
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 205
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1425
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 300
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 330
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 985
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 135
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 
@@ -1472,43 +1472,43 @@
 2484 = {
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 35
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 985
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1975
 	}
 }
@@ -1516,31 +1516,31 @@
 2485 = {
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 250
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1775
 	}
 }
@@ -1549,61 +1549,61 @@
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 45
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1160
 	}
 
 	farmers = {
 		culture = british
-		religion = catholic
+		religion = placeholder
 		size = 135
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 300
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1125
 	}
 
@@ -1612,31 +1612,31 @@
 2487 = {
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20
 	}
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 2360
 	}
 }
@@ -1644,25 +1644,25 @@
 2488 = {
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 2325
 	}
 }
@@ -1671,25 +1671,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1160
 	}
 }
@@ -1698,31 +1698,31 @@
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 260
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1200
 	}
 
@@ -1732,25 +1732,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 40
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1835
 	}
 }
@@ -1762,91 +1762,91 @@
 
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 85
 	}
 
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 45
 	}
 
 	capitalists = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 15
 	}
 
 	bureaucrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 260
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 335
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1200
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1200
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20485
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 120
 	}
 
 	farmers = {
 		culture = north_german
-		religion = protestant
+		religion = placeholder
 		size = 2130
 	}
 
 	clergymen = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	artisans = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 2575
 	}
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 }
@@ -1855,24 +1855,24 @@
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 285
 	}
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 }
@@ -1881,42 +1881,42 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 45
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1300
 	}
 
 	farmers = {
 		culture = irish 
-		religion = catholic
+		religion = placeholder
 		size = 135
 	}
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 210
 	}
 }
@@ -1925,36 +1925,36 @@
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 5
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 20
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 35
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 1025
 	}
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 205
 	}
 }
@@ -1963,31 +1963,31 @@
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 280
 	}
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 20
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 550
 	}
 }
@@ -1996,25 +1996,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 695
 	}
 
@@ -2027,61 +2027,61 @@
 
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 30
 	}
 
 	bureaucrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 80
 	}
 
 	officers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 15
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 80
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 180
 	}
 
 	soldiers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 2415
 	}
 
 	farmers = {
 		culture = irish
-		religion = catholic
+		religion = placeholder
 		size = 830
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1450
 	}
 }
@@ -2090,31 +2090,31 @@
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 15
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 205
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1195
 	}
 
@@ -2124,25 +2124,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1600
 	}
 }
@@ -2151,25 +2151,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 910
 	}
 }
@@ -2178,25 +2178,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1600
 	}
 }
@@ -2205,25 +2205,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 10
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 10
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 455
 	}
 }
@@ -2232,25 +2232,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 35
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 635
 	}
 }
@@ -2259,25 +2259,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 20
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 20
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 910
 	}
 
@@ -2287,19 +2287,19 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 10
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 465
 	}
 }
@@ -2308,19 +2308,19 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 10
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 465
 	}
 }
@@ -2329,19 +2329,19 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 735
 	}
 }
@@ -2351,31 +2351,31 @@
 2505 = {
 	aristocrats = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 40
 	}
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 60
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 150
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 5600
 	}
 }
@@ -2384,25 +2384,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 35
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 150
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 2840
 	}
 }
@@ -2411,25 +2411,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1425
 	}
 
@@ -2439,25 +2439,25 @@
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	soldiers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = aborigine
-		religion = animist
+		religion = placeholder
 		size = 1425
 	}
 

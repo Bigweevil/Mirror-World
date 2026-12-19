@@ -119,55 +119,55 @@
 2640 = {
     aristocrats = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 300
     }
 
     clergymen = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 337
     }
 
     artisans = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 350
     }
 
     soldiers = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 6150
     }
 
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 135
     }
 
     artisans = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 500
     }
 
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 100
     }
 
     farmers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 9350
     }
 }
@@ -175,55 +175,55 @@
 2638 = {
     aristocrats = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 250
     }
 
     clergymen = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 270
     }
 
     artisans = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 400
     }
 
     soldiers = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = vinlander
-        religion = catholic
+        religion = placeholder
         size = 7175
     }
 
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 135
     }
 
     artisans = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 300
     }
 
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 5575
     }
 }

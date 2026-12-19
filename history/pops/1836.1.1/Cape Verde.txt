@@ -75,67 +75,67 @@
 4895 = {
     aristocrats = {
         culture = scandinavian
-        religion = catholic
+        religion = placeholder
         size = 100
     }
 
     clergymen = {
         culture = scandinavian
-        religion = catholic
+        religion = placeholder
         size = 135
     }
 
     bureaucrats = {
         culture = scandinavian
-        religion = catholic
+        religion = placeholder
         size = 25
     }
 
     artisans = {
         culture = scandinavian
-        religion = catholic
+        religion = placeholder
         size = 250
     }
 
     soldiers = {
         culture = scandinavian
-        religion = catholic
+        religion = placeholder
         size = 25
     }
 
     farmers = {
         culture = scandinavian
-        religion = catholic
+        religion = placeholder
         size = 100
     }
 
     clergymen = {
         culture = alternate_afro_asiatic
-        religion = catholic
+        religion = placeholder
         size = 405
     }
 
     artisans = {
         culture = alternate_afro_asiatic
-        religion = catholic
+        religion = placeholder
         size = 700
     }
 
     soldiers = {
         culture = alternate_afro_asiatic
-        religion = catholic
+        religion = placeholder
         size = 150
     }
 
     farmers = {
         culture = alternate_afro_asiatic
-        religion = catholic
+        religion = placeholder
         size = 13500
     }
 
     slaves = {
         culture = alternate_afro_asiatic
-        religion = catholic
+        religion = placeholder
         size = 4000
     }
 }

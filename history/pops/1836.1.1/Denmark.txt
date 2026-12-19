@@ -432,25 +432,25 @@
 3550 = {
     bureaucrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 24
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 332
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 227
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 2598
     }
 }
@@ -458,49 +458,49 @@
 3663 = {
     aristocrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 825
     }
 
     craftsmen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 7145
     }
 
     bureaucrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 577
     }
 
     officers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 330
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 1668
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 5362
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 12069
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 83035
     }
 }
@@ -508,31 +508,31 @@
 3664 = {
     aristocrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 357
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 963
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 3300
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 861
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 49500
     }
 }
@@ -540,31 +540,31 @@
 3665 = {
     aristocrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 412
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 1112
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 1815
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 861
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 39600
     }
 }
@@ -572,31 +572,31 @@
 2524 = {
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 1815
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 553
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 430
     }
 
     aristocrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 412
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 23760
     }
 }
@@ -604,73 +604,73 @@
 3667 = {
     bureaucrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 165
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 553
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 2475
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 430
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 23140
     }
 
     aristocrats = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 1315
     }
 
     bureaucrats = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 202
     }
 
     officers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 303
     }
 
     clergymen = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 1363
     }
 
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 5062
     }
 
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 1052
     }
 
     farmers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 78670
     }
 }
@@ -678,55 +678,55 @@
 3668 = {
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 553
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 1815
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 430
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 27430
     }
 
     aristocrats = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 202
     }
 
     clergymen = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 270
     }
 
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 505
     }
 
     soldiers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 102
     }
 
     farmers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 13263
     }
 }
@@ -734,73 +734,73 @@
 3669 = {
     aristocrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 2062
     }
 
     craftsmen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 75290
     }
 
     bureaucrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 825
     }
 
     officers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 825
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 3339
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 16500
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 16500
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 9900
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 17242
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 94050
     }
 
     artisans = {
         culture = alternate_ashkenazi
-        religion = jewish
+        religion = placeholder
         size = 1650
     }
 
     artisans = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 2227
     }
 }
@@ -808,31 +808,31 @@
 3670 = {
     aristocrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 825
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 1112
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 4950
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 12069
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 68062
     }
 }
@@ -840,25 +840,25 @@
 3671 = {
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 221
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 660
     }
 
     soldiers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 85
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 5775
     }
 }

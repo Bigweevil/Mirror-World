@@ -8,67 +8,67 @@
 1984 = {
 	aristocrats = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	clergymen = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 206.0
 	}
 
 	soldiers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	farmers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 643.75
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 824.0
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 412.0
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 1699.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 437.75
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 31646.75
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 11330.0
 	}
 }
@@ -78,67 +78,67 @@
 1986 = {
 	aristocrats = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	clergymen = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 154.5
 	}
 
 	artisans = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 669.5
 	}
 
 	soldiers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 180.25
 	}
 
 	farmers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 8986.75
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 618.0
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 1596.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 334.75
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 29071.75
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 6180.0
 	}
 }
@@ -148,79 +148,79 @@
 1987 = {
 	aristocrats = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 2008.5
 	}
 
 	bureaucrats = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 20.6
 	}
 
 	officers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 82.4
 	}
 
 	clergymen = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 1004.25
 	}
 
 	artisans = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 4042.75
 	}
 
 	soldiers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 1030.0
 	}
 
 	farmers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 83481.5
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 257.5
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 669.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 12205.5
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 9270.0
 	}
 }
@@ -229,67 +229,67 @@
 1988 = {
 	aristocrats = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	clergymen = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 180.25
 	}
 
 	artisans = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 695.25
 	}
 
 	soldiers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 180.25
 	}
 
 	farmers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 9965.25
 	}
 
 	aristocrats = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 180.25
 	}
 
 	clergymen = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	artisans = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 515.0
 	}
 
 	soldiers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	farmers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 9398.75
 	}
 
 	slaves = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 6180.0
 	}
 }
@@ -298,67 +298,67 @@
 1989 = {
 	aristocrats = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 1030.0
 	}
 
 	clergymen = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 515.0
 	}
 
 	artisans = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 2111.5
 	}
 
 	soldiers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 540.75
 	}
 
 	farmers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 34942.75
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 360.5
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 206.0
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 978.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 206.0
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 17716.0
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 13390.0
 	}
 }
@@ -368,67 +368,67 @@
 1990 = {
 	aristocrats = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 231.75
 	}
 
 	clergymen = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	artisans = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 540.75
 	}
 
 	soldiers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	farmers = {
 		culture = luba
-		religion = animist
+		religion = placeholder
 		size = 8240.0
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 257.5
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 669.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 12205.5
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 4120.0
 	}
 }
@@ -436,37 +436,37 @@
 1991 = {
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 386.25
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 206.0
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 798.25
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 206.0
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 13853.5
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 4120.0
 	}
 }
@@ -484,67 +484,67 @@
 1997 = {
 	aristocrats = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 180.25
 	}
 
 	clergymen = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	artisans = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 386.25
 	}
 
 	soldiers = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	farmers = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 6437.5
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 180.25
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 515.0
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 9398.75
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 2060.0
 	}
 }
@@ -552,31 +552,31 @@
 1998 = {
 	aristocrats = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 540.75
 	}
 
 	clergymen = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 283.25
 	}
 
 	artisans = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 1390.5
 	}
 
 	soldiers = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 283.25
 	}
 
 	farmers = {
 		culture = azande
-		religion = animist
+		religion = placeholder
 		size = 25312.25
 	}
 

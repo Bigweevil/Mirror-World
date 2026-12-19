@@ -133,61 +133,61 @@
 2984 = {
     clergymen = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 25
     }
 
     artisans = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     soldiers = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 10
     }
 
     farmers = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 400
     }
 
     aristocrats = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 15
     }
 
     clergymen = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 25
     }
 
     artisans = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 50
     }
 
     soldiers = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 10
     }
 
     farmers = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 900
     }
 
     slaves = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 500
     }
 }
@@ -195,61 +195,61 @@
 2920 = {
     clergymen = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 67
     }
 
     artisans = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     soldiers = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 10
     }
 
     farmers = {
         culture = alternate_melanesian
-        religion = sunni
+        religion = placeholder
         size = 400
     }
 
     aristocrats = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 15
     }
 
     clergymen = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 67
     }
 
     artisans = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 50
     }
 
     soldiers = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 10
     }
 
     farmers = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 900
     }
 
     slaves = {
         culture = alternate_melanesian
-        religion = animist
+        religion = placeholder
         size = 500
     }
 }

@@ -94,49 +94,49 @@
 2663 = {
     aristocrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 3027
         militancy = 9
     }
 
     bureaucrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 318
         militancy = 9
     }
 
     officers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 265
         militancy = 9
     }
 
     clergymen = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 1381
         militancy = 9
     }
 
     artisans = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 6906
         militancy = 9
     }
 
     soldiers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 2471
         militancy = 9
     }
 
     farmers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 123993
         militancy = 9
     }
@@ -145,35 +145,35 @@
 2662 = {
     aristocrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 2018
         militancy = 9
     }
 
     clergymen = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 956
         militancy = 9
     }
 
     artisans = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 4675
         militancy = 9
     }
 
     soldiers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 1009
         militancy = 9
     }
 
     farmers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 84893
         militancy = 9
     }

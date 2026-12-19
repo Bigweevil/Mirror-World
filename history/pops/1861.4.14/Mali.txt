@@ -11,67 +11,67 @@
 1795 = {
 	aristocrats = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	clergymen = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	soldiers = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 25.75
 	}
 
 	farmers = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 1776.75
 	}
 
 	aristocrats = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 412.0
 	}
 
 	clergymen = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 231.75
 	}
 
 	artisans = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 901.25
 	}
 
 	soldiers = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 231.75
 	}
 
 	farmers = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 17793.25
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 4120.0
 	}
 }
@@ -79,67 +79,67 @@
 1796 = {
 	aristocrats = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 231.75
 	}
 
 	clergymen = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 128.75
 	}
 
 	artisans = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 540.75
 	}
 
 	soldiers = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 128.75
 	}
 
 	farmers = {
 		culture = fulbe
-		religion = sunni
+		religion = placeholder
 		size = 8240.0
 	}
 
 	aristocrats = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	clergymen = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	soldiers = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	farmers = {
 		culture = bambara
-		religion = animist
+		religion = placeholder
 		size = 4557.75
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 6180.0
 	}
 }
@@ -161,37 +161,37 @@
 1806 = {
 	aristocrats = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	clergymen = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 103.0
 	}
 
 	soldiers = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	farmers = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 1339.0
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 515.0
 	}
 }
@@ -199,37 +199,37 @@
 1807 = {
 	aristocrats = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	clergymen = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 206.0
 	}
 
 	soldiers = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	farmers = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 2703.75
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 1030.0
 	}
 }
@@ -237,37 +237,37 @@
 2609 = {
 	aristocrats = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	clergymen = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 154.5
 	}
 
 	soldiers = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	farmers = {
 		culture = tuareg
-		religion = sunni
+		religion = placeholder
 		size = 2266.0
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 515.0
 	}
 

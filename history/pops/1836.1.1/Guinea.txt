@@ -135,37 +135,37 @@
 4898 = {
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 450
 	}
 
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 950
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 19100
 	}
 
 	slaves = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 3000
 	}
 }
@@ -173,79 +173,79 @@
 4899 = {
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 500
 	}
 
 	bureaucrats = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	officers = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 250
 	}
 
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 1050
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 275
 	}
 
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = sunni
+		religion = placeholder
 		size = 19825
 	}
 
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1200
 	}
 
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 650
 	}
 
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 3200
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 650
 	}
 
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 58300
 	}
 
 	slaves = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 4000
 	}
 }

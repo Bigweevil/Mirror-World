@@ -96,43 +96,43 @@
 3290 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2450
 	}
 
 	bureaucrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	officers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 125
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1750
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 6200
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1250
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 113200
 	}
 }
@@ -140,43 +140,43 @@
 3251 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2175
 	}
 
 	bureaucrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	officers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 110
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1125
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 5600
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1125
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 101850
 	}
 

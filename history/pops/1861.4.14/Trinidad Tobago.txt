@@ -4,49 +4,49 @@
 2238 = {
 	aristocrats = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 10
 	}
 
 	artisans = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 40
 	}
 
 	farmers = {
 		culture = british
-		religion = protestant
+		religion = placeholder
 		size = 60
 	}
 
 	clergymen = {
 		culture = afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 150
 	}
 
 	soldiers = {
 		culture = afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 100
 	}
 
 	farmers = {
 		culture = afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 3430
 	}
 

@@ -131,61 +131,61 @@
 4810 = {
 	aristocrats = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 900
 	}
 
 	aristocrats = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
 
 	clergymen = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 1800
 	}
 }
@@ -193,61 +193,61 @@
 4811 = {
 	aristocrats = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 900
 	}
 
 	aristocrats = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	soldiers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = alternate_afro_asiatic
-		religion = sunni
+		religion = placeholder
 		size = 900
 	}
 

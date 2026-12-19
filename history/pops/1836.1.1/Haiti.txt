@@ -83,43 +83,43 @@
 2641 = {
     aristocrats = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 825
     }
 
     bureaucrats = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 150
     }
 
     officers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 150
     }
 
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 2092
     }
 
     artisans = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 3900
     }
 
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 4000
     }
 
     farmers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 68300
     }
 }
@@ -127,31 +127,31 @@
 2639 = {
     aristocrats = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 550
     }
 
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 1282
     }
 
     artisans = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 2550
     }
 
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 1100
     }
 
     farmers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 46425
     }
 }

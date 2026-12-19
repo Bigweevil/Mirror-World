@@ -6,31 +6,31 @@
 2250 = {
 	aristocrats = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 625
 	}
 
 	clergymen = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 550
 	}
 
 	artisans = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 3075
 	}
 
 	soldiers = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 3500
 	}
 
 	farmers = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 49000
 	}
 }
@@ -50,61 +50,61 @@
 2260 = {
 	aristocrats = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 75
 	}
 
 	clergymen = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 75
 	}
 
 	artisans = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 150
 	}
 
 	soldiers = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = north_andean
-		religion = catholic
+		religion = placeholder
 		size = 2675
 	}
 
 	aristocrats = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	clergymen = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 300
 	}
 
 	soldiers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 75
 	}
 
 	farmers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 5475
 	}
 }

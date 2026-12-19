@@ -90,43 +90,43 @@
 2575 = {
     bureaucrats = {
         culture = alternate_dutch
-        religion = protestant
+        religion = placeholder
         size = 25
     }
 
     soldiers = {
         culture = alternate_dutch
-        religion = protestant
+        religion = placeholder
         size = 25
     }
 
     artisans = {
         culture = alternate_dutch
-        religion = protestant
+        religion = placeholder
         size = 71
     }
 
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 20
     }
 
     artisans = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 150
     }
 
     soldiers = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 30
     }
 
     slaves = {
         culture = alternate_afro_caribbean
-        religion = catholic
+        religion = placeholder
         size = 2800
     }
 }
@@ -134,19 +134,19 @@
 2554 = {
     clergymen = {
         culture = granadan
-        religion = catholic
+        religion = placeholder
         size = 58
     }
 
     artisans = {
         culture = granadan
-        religion = catholic
+        religion = placeholder
         size = 58
     }
 
     slaves = {
         culture = granadan
-        religion = catholic
+        religion = placeholder
         size = 1340
     }
 }
@@ -154,19 +154,19 @@
 2549 = {
     clergymen = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 25
     }
 
     artisans = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 55
     }
 
     slaves = {
         culture = alternate_afro_caribbean
-        religion = protestant
+        religion = placeholder
         size = 1120
     }
 }

@@ -291,133 +291,133 @@
 4487 = {
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1900
     }
 
     bureaucrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     officers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 190
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1069
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 5225
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 3800
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 93124
     }
 
     slaves = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1900
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 71
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 1187
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 2541
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 100
     }
 
     bureaucrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     officers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 10
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 56
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 275
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 200
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 4901
     }
 
     slaves = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 100
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 4
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 63
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 134
     }
 }
@@ -425,97 +425,97 @@
 4490 = {
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 689
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 356
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1662
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1045
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 32442
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 24
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 475
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 1401
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 36
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 19
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 88
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 55
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1708
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 1
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 25
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 74
     }
 }
@@ -523,121 +523,121 @@
 4491 = {
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 285
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 166
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 855
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 166
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 15627
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 47
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 47
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 119
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 24
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 2612
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 15
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 9
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 45
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 9
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 823
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 3
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 3
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 6
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 1
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = animist
+        religion = placeholder
         size = 138
     }
 }
@@ -645,205 +645,205 @@
 4489 = {
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 24
     }
 
     bureaucrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 47
     }
 
     officers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 71
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 24
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 47
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 47
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 689
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 712
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 380
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1900
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 404
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 37454
     }
 
     slaves = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1045
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 47
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 712
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 47
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 2042
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1
     }
 
     bureaucrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 3
     }
 
     officers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 4
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 3
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 3
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 36
     }
 
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 38
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 20
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 100
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 21
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 1971
     }
 
     slaves = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 55
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 3
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 38
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 3
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = mahayana
+        religion = placeholder
         size = 108
     }
 }

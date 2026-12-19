@@ -50,43 +50,43 @@
 2620 = {
 	aristocrats = {
 		culture = alternate_afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 200
 	}
 
 	bureaucrats = {
 		culture = alternate_afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = alternate_afro_caribbean
-		religion = protestant
+		religion = placeholder
 		size = 375
 	}
 
 	farmers = {
 		culture = alternate_danish
-		religion = protestant
+		religion = placeholder
 		size = 400
 	}
 
 	artisans = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 3350
 	}
 
 	slaves = {
 		culture = alternate_afro_caribbean
-		religion = catholic
+		religion = placeholder
 		size = 6500
 	}
 

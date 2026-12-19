@@ -361,145 +361,145 @@
 4479 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 760
     }
 
     bureaucrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 71
     }
 
     officers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 95
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 404
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 2042
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 1045
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 36043
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 285
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 142
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 760
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 166
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 14796
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 40
     }
 
     bureaucrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 4
     }
 
     officers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 5
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 21
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 108
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 55
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 1897
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 15
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 8
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 40
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 9
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 779
     }
 }
@@ -507,121 +507,121 @@
 4480 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 237
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 712
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 13015
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 119
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 71
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 332
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 71
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 6056
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 13
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 38
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 685
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 6
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 4
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 18
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 4
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 319
     }
 }
@@ -629,121 +629,121 @@
 4484 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 237
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 712
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 13015
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 95
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 47
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 237
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 47
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 4322
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 13
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 38
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 685
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 5
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 3
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 13
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 3
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 228
     }
 }
@@ -751,121 +751,121 @@
 4485 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 427
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 237
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 1140
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 1045
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 20041
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 309
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 166
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 855
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 166
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 15604
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 23
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 13
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 60
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 55
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 1055
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 16
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 9
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 45
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 9
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = animist
+        religion = placeholder
         size = 821
     }
 }
@@ -873,121 +873,121 @@
 4483 = {
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 71
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 380
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 71
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 7885
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 119
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 71
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 332
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 71
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 6056
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 4
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 20
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 4
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 415
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 6
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 4
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 18
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 4
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 319
     }
 }
@@ -995,61 +995,61 @@
 4486 = {
     aristocrats = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 261
     }
 
     clergymen = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 142
     }
 
     artisans = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 712
     }
 
     soldiers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 119
     }
 
     farmers = {
         culture = alternate_khmer
-        religion = theravada
+        religion = placeholder
         size = 13015
     }
 
     aristocrats = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 14
     }
 
     clergymen = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 8
     }
 
     artisans = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 38
     }
 
     soldiers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 6
     }
 
     farmers = {
         culture = alternate_vietnamese
-        religion = theravada
+        religion = placeholder
         size = 685
     }
 }

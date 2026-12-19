@@ -638,76 +638,76 @@
 4902 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 275
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 180
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 730
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 550
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 16875
 	}
 
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2290
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1465
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 6050
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 3000
 
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1675
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 132660
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 50300
 	}
 }
@@ -715,69 +715,69 @@
 4903 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1100
 	}
 	
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 550
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2380
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1925
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 41990
 	}
 
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2200
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1100
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 5680
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1575
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 108490
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 27000
 	}
 }
@@ -785,94 +785,94 @@
 4904 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 7150
 	}
 
 	bureaucrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 75
 	}
 
 	officers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 290
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 3575
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 10000
 	}
 	
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 4390
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 3000
 
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1030
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 297180
 	}
 
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 920
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 460
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2380
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1375
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 43450
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 33000
 	}
 }
@@ -880,69 +880,69 @@
 4905 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1100
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 640
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2475
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1925
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 35475
 	}
 
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 640
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 370
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1830
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1100
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 33460
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 22000
 	}
 }
@@ -950,69 +950,69 @@
 4906 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 4030
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1830
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 7520
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2775
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 124390
 	}
 
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1280
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 730
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 3480
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2200
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 63070
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 47670
 	}
 }
@@ -1020,69 +1020,69 @@
 4907 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 825
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 460
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1925
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1375
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 39330
 	}
 
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 920
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 460
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2380
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1375
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 53450
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 19670
 	}
 }
@@ -1090,38 +1090,38 @@
 4908 = {
 	aristocrats = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 1375
 	}
 
 	clergymen = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 730
 	}
 
 	artisans = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2840
 	}
 
 	soldiers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 2200
 
 	}
 
 	farmers = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 59320
 	}
 
 	slaves = {
 		culture = alternate_bantu
-		religion = animist
+		religion = placeholder
 		size = 19670
 	}
 }
@@ -1129,69 +1129,69 @@
 4909 = {
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 640
 	}
 
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 370
 	}
 
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1375
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1100
 
 	}
 
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 32920
 	}
 
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 640
 	}
 
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 370
 	}
 
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1830
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1100
 
 	}
 
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 40460
 	}
 
 	slaves = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 10330
 	}
 }
@@ -1199,39 +1199,39 @@
 4910 = {
 	aristocrats = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1925
 	}
 
 	clergymen = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 1100
 	}
 
 	artisans = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 4950
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 3000
 
 	}
 
 	soldiers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 25
 
 	}
 
 	farmers = {
 		culture = alternate_niger_congo_a
-		religion = animist
+		religion = placeholder
 		size = 90110
 	}
 

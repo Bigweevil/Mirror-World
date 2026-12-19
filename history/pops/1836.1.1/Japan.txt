@@ -2855,73 +2855,73 @@
 4675 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2501
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 749
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 574
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1474
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7555
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1593
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 113337
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 799
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 399
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2450
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 531
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 36960
     }
 }
@@ -2929,61 +2929,61 @@
 4676 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1849
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 947
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4803
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1218
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 87509
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -2991,61 +2991,61 @@
 4677 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2002
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1024
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 5104
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1281
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 92940
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 499
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 247
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1299
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 343
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 23696
     }
 }
@@ -3053,61 +3053,61 @@
 4678 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2074
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1073
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 5352
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1343
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 97519
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -3115,91 +3115,91 @@
 4679 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 99
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 23
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 99
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 499
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 125
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 9181
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 99
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 499
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 125
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 9307
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 749
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 422
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 312
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 37109
     }
 }
@@ -3207,79 +3207,79 @@
 4680 = {
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 49
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 247
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 62
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4652
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 49
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 247
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 62
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 4652
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 799
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 574
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 2002
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 437
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 46319
     }
 }
@@ -3287,79 +3287,79 @@
 4681 = {
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 72
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 399
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 93
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7429
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 72
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 399
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 93
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 7429
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 1248
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 749
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 3003
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 812
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = animist
+        religion = placeholder
         size = 68415
     }
 }
@@ -3367,73 +3367,73 @@
 4682 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3726
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 422
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 473
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1873
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 9356
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2343
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 169442
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1225
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 624
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 3102
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 781
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 56478
     }
 }
@@ -3441,61 +3441,61 @@
 4683 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1299
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 648
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3301
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 843
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 60132
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -3503,61 +3503,61 @@
 4684 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 473
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 247
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1248
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 312
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 22794
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 273
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 148
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 749
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 187
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 13686
     }
 }
@@ -3565,61 +3565,61 @@
 4685 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1199
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 599
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3052
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 781
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 55580
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 525
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 273
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1348
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 343
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 24598
     }
 }
@@ -3627,157 +3627,157 @@
 4686 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 6505
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2200
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1274
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3375
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3003
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3843
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 167741
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1449
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 749
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 7007
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 875
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 39138
     }
 }
@@ -3785,61 +3785,61 @@
 4687 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3151
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1600
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7954
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2000
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 144844
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 723
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 372
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1899
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 500
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 34633
     }
 }
@@ -3847,61 +3847,61 @@
 4688 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2125
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1124
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 9857
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1406
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 98771
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 499
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2650
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 26250
     }
 }
@@ -3909,67 +3909,67 @@
 4689 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4652
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2650
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1701
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2937
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 213460
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1124
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 574
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2751
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 687
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 50050
     }
 }
@@ -3977,61 +3977,61 @@
 4690 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2300
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1173
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 5853
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1468
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 106505
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 574
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 298
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -4039,85 +4039,85 @@
 4692 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 6006
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3551
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 6006
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4468
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 362362
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 499
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 298
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 4004
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 29327
     }
 }
@@ -4125,61 +4125,61 @@
 4693 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3703
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1849
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 9307
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2343
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 169442
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1549
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 823
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 4004
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1000
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 72895
     }
 }
@@ -4187,85 +4187,85 @@
 4694 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7806
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2450
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1701
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3901
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 50000
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7007
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4875
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 312559
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1449
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 723
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 7007
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 906
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 62062
     }
 }
@@ -4273,67 +4273,67 @@
 4695 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4127
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2074
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 399
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2625
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 189487
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1750
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 898
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 4503
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1125
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 82028
     }
 }
@@ -4341,61 +4341,61 @@
 4696 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3901
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1948
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 9808
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2468
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 178550
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1649
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 848
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 4202
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1062
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 76524
     }
 }
@@ -4403,73 +4403,73 @@
 4697 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3175
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 772
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 898
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1500
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7555
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1906
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 142065
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 898
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 473
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2249
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 562
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 40964
     }
 }
@@ -4477,61 +4477,61 @@
 4698 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3602
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1849
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 9157
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2312
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 166714
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1299
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 749
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 3502
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 875
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 63812
     }
 }
@@ -4539,61 +4539,61 @@
 4699 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2501
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1274
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 6353
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1593
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 115714
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 749
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 372
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1899
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 468
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 34633
     }
 }
@@ -4601,61 +4601,61 @@
 4700 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1248
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 673
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3250
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 812
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 59231
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -4663,61 +4663,61 @@
 4701 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2900
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1948
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7305
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1843
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 133505
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 898
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 448
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2249
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 562
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 40987
     }
 }
@@ -4725,61 +4725,61 @@
 4702 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 823
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 422
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2101
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 37685
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 347
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 172
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 898
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 218
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 16415
     }
 }
@@ -4787,61 +4787,61 @@
 4703 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1500
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 749
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3802
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 68966
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 624
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1600
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 406
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 29253
     }
 }
@@ -4849,73 +4849,73 @@
 4704 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2424
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 224
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 323
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1225
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 6105
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1531
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 110635
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1024
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 525
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2601
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 656
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 47370
     }
 }
@@ -4923,73 +4923,73 @@
 4705 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2325
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 574
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 823
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1173
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 5853
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1468
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 105177
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 749
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 422
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2002
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 500
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 36458
     }
 }
@@ -4997,61 +4997,61 @@
 4706 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2025
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1024
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 5153
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1312
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 93842
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 848
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 448
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2200
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 562
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 40089
     }
 }
@@ -5059,61 +5059,61 @@
 4707 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1100
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 548
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2801
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 718
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 51024
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 448
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 224
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1149
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 281
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 20967
     }
 }
@@ -5121,61 +5121,61 @@
 4708 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1348
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 700
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3451
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 875
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 63862
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 298
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1449
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 26425
     }
 }
@@ -5183,61 +5183,61 @@
 4709 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1248
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 749
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3151
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 812
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 57456
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -5245,61 +5245,61 @@
 4710 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1948
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1100
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4902
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 89237
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 548
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 323
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1500
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 27350
     }
 }
@@ -5307,61 +5307,61 @@
 4711 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1274
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 648
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3250
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 812
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 59231
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 749
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 372
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1899
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 468
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 34633
     }
 }
@@ -5369,79 +5369,79 @@
 4712 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 5177
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 723
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 749
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2626
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 7007
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3250
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 230353
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2150
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1124
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 7007
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1375
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 98722
     }
 }
@@ -5449,61 +5449,61 @@
 4713 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1348
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 700
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 3451
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 875
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 62861
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 772
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 399
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 2002
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 500
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 36458
     }
 }
@@ -5511,67 +5511,67 @@
 4714 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 4652
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2374
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 10010
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1750
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2937
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 214085
     }
 
     aristocrats = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1750
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 898
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 4452
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 1125
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = shinto
+        religion = placeholder
         size = 81081
     }
 }
@@ -5579,73 +5579,73 @@
 4715 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 848
     }
 
     bureaucrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 43
     }
 
     officers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 72
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 448
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 2200
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 562
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 39967
     }
 
     bureaucrats = {
         culture = alternate_nanfaren
-        religion = mahayana
+        religion = placeholder
         size = 2
     }
 
     clergymen = {
         culture = alternate_nanfaren
-        religion = mahayana
+        religion = placeholder
         size = 72
     }
 
     artisans = {
         culture = alternate_nanfaren
-        religion = mahayana
+        religion = placeholder
         size = 198
     }
 
     soldiers = {
         culture = alternate_nanfaren
-        religion = mahayana
+        religion = placeholder
         size = 62
     }
 
     farmers = {
         culture = alternate_nanfaren
-        religion = mahayana
+        religion = placeholder
         size = 3670
     }
 }
@@ -5653,31 +5653,31 @@
 4716 = {
     aristocrats = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 372
     }
 
     clergymen = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 198
     }
 
     artisans = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 1100
     }
 
     soldiers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 250
     }
 
     farmers = {
         culture = alternate_japanese
-        religion = mahayana
+        religion = placeholder
         size = 18242
     }
 }

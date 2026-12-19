@@ -68,38 +68,38 @@
 3814 = {
 	officers = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 15
 	}
 
 	bureaucrats = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 55
 	}
 
 	clergymen = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 105
 	}
 
 	soldiers = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size= 350
 
 	}
 
 	artisans = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 4135
 	}
 
 	farmers = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 3200
 	}
 }

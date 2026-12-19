@@ -3,31 +3,31 @@
 2534 = {
 	aristocrats = {
 		culture = melanesian
-		religion = animist
+		religion = placeholder
 		size = 225
 	}
 
 	clergymen = {
 		culture = melanesian
-		religion = animist
+		religion = placeholder
 		size = 125
 	}
 
 	artisans = {
 		culture = melanesian
-		religion = animist
+		religion = placeholder
 		size = 600
 	}
 
 	soldiers = {
 		culture = melanesian
-		religion = animist
+		religion = placeholder
 		size = 125
 	}
 
 	farmers = {
 		culture = melanesian
-		religion = animist
+		religion = placeholder
 		size = 10925
 	}
 }

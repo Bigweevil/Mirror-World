@@ -13,7 +13,7 @@
 1124 = {
     farmers = {
         culture = rheinish 
-        religion = catholic
+        religion = placeholder
         size = 5950
     }
 }

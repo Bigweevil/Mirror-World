@@ -31,25 +31,25 @@
 3549 = {
     bureaucrats = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 27
     }
 
     clergymen = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 297
     }
 
     artisans = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 825
     }
 
     farmers = {
         culture = scandinavian
-        religion = protestant
+        religion = placeholder
         size = 14437
     }
 }

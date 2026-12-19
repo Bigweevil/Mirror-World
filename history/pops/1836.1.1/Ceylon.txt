@@ -47,31 +47,31 @@
 4468 = {
     aristocrats = {
         culture = alternate_dravidian
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     clergymen = {
         culture = alternate_dravidian
-        religion = sunni
+        religion = placeholder
         size = 135
     }
 
     artisans = {
         culture = alternate_dravidian
-        religion = sunni
+        religion = placeholder
         size = 500
     }
 
     soldiers = {
         culture = alternate_dravidian
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = alternate_dravidian
-        religion = sunni
+        religion = placeholder
         size = 5325
     }
 }

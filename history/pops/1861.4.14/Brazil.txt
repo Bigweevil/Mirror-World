@@ -8,31 +8,31 @@
 2404 = {
 	aristocrats = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	clergymen = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	artisans = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 65
 	}
 
 	soldiers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 20
 	}
 
 	farmers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 1145
 	}
 }
@@ -40,38 +40,38 @@
 2405 = {
 	aristocrats = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 65
 	}
 
 	clergymen = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 95
 	}
 
 	artisans = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 190
 	}
 
 	soldiers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 35
 	}
 
 	farmers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 3390
 	}
 }
 #Tabatinga (5100/1275 POPS)
 #Oriximina (10200/2550 POPS)
 #Forte Sao Joaquim (5100/1275 POPS) #now Roraima state Brazil
-#Pará Region (278700)
+#Parï¿½ Region (278700)
 #Belem (130700/32675 POPS)
 #Santarem (43600/10900 POPS)
 #Obidos (17400/4350 POPS)
@@ -86,11 +86,11 @@
 #Corumba (12400/3100 POPS)
 #Paraguay Region (20000) #see Paraguay.txt & Argentina.txt for balance of region
 #Igautemi (31000/7750 POPS) #now part of Brazil
-#Goiás Region (140000)
+#Goiï¿½s Region (140000)
 #Vila Boa (96200/24050 POPS)
 #Aganja (17500/4375 POPS)
 #Palmas (26300/6575 POPS)
-#Maranhão Region (374700)
+#Maranhï¿½o Region (374700)
 #Sao Luis (288400/72100 POPS)
 #Chapada (86300/21575 POPS)
 
@@ -100,7 +100,7 @@
 #Oieras (43200/10800 POPS)
 #Paraiba Region (179600)
 #Paraiba (179600/44900 POPS)
-#Ceará Region (467600)
+#Cearï¿½ Region (467600)
 #Fortaleza (362600/90650 POPS)
 #Crato (105000/26250 POPS)
 #Rio Grande do Norte Region (185000)
@@ -128,9 +128,9 @@
 #Rio de Janeiro Region (1325000)
 #Rio de Janeiro (1081600/270400 POPS)
 #Campos (243400/60850 POPS)
-#Espírito Santo Region (175600)
+#Espï¿½rito Santo Region (175600)
 #Vitoria (175600/43900 POPS)
-#São Paulo Region (700000)
+#Sï¿½o Paulo Region (700000)
 #Sorocaba (9700/2425 POPS)
 #Sao Paulo (303800/75950 POPS)
 #Santos (159200/39800 POPS)
@@ -138,7 +138,7 @@
 #Assis (62800/15700 POPS)
 #Iguape (77500/19375 POPS)
 #Araraquara (9700/2425 POPS)
-#Paraná Region (296200)
+#Paranï¿½ Region (296200)
 #Curitiba (179000/44750 POPS)
 #Garapuava (42400/10600 POPS)
 #Castro (74800/18700 POPS)
@@ -163,55 +163,55 @@
 2550 = {
 	clergymen = {
 		culture = brazilian
-		religion = catholic
+		religion = placeholder
 		size = 30
 	}
 
 	artisans = {
 		culture = brazilian
-		religion = catholic
+		religion = placeholder
 		size = 65
 	}
 
 	soldiers = {
 		culture = brazilian
-		religion = catholic
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = brazilian
-		religion = catholic
+		religion = placeholder
 		size = 1140
 	}
 
 	aristocrats = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 60
 	}
 
 	clergymen = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 95
 	}
 
 	artisans = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 190
 	}
 
 	soldiers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 30
 	}
 
 	farmers = {
 		culture = amazonian
-		religion = animist
+		religion = placeholder
 		size = 3400
 	}
 }

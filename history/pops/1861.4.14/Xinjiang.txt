@@ -3,103 +3,103 @@
 1594 = {
 	aristocrats = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 1100
 	}
 
 	bureaucrats = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 500
 	}
 
 	officers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 350
 	}
 
 	clergymen = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 600
 	}
 
 	artisans = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 5475
 	}
 
 	soldiers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 2500
 	}
 
 	farmers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 47500
 	}
 
 	aristocrats = {
 		culture = kirgiz
-		religion = animist
+		religion = placeholder
 		size = 225
 	}
 
 	clergymen = {
 		culture = kirgiz
-		religion = animist
+		religion = placeholder
 		size = 125
 	}
 
 	artisans = {
 		culture = kirgiz
-		religion = animist
+		religion = placeholder
 		size = 650
 	}
 
 	soldiers = {
 		culture = kirgiz
-		religion = animist
+		religion = placeholder
 		size = 250
 	}
 
 	farmers = {
 		culture = kirgiz
-		religion = animist
+		religion = placeholder
 		size = 11750
 	}
 
 	clergymen = {
 		culture = tajik
-		religion = sunni
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = tajik
-		religion = sunni
+		religion = placeholder
 		size = 650
 	}
 
 	farmers = {
 		culture = tajik
-		religion = sunni
+		religion = placeholder
 		size = 1500
 	}
 
 	clergymen = {
 		culture = uzbek
-		religion = sunni
+		religion = placeholder
 		size = 25
 	}
 
 	artisans = {
 		culture = uzbek
-		religion = sunni
+		religion = placeholder
 		size = 975
 	}
 }
@@ -109,31 +109,31 @@
 1597 = {
 	aristocrats = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 950
 	}
 
 	clergymen = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 525
 	}
 
 	artisans = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 3625
 	}
 
 	soldiers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 1500
 	}
 
 	farmers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 46500
 	}
 }
@@ -141,31 +141,31 @@
 1598 = {
 	aristocrats = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 425
 	}
 
 	clergymen = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 250
 	}
 
 	artisans = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 1650
 	}
 
 	soldiers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 1100
 	}
 
 	farmers = {
 		culture = uighur
-		religion = sunni
+		religion = placeholder
 		size = 21000
 	}
 }

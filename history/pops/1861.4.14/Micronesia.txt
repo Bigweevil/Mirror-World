@@ -5,31 +5,31 @@
 2518 = {
 	aristocrats = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	clergymen = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 50
 	}
 
 	artisans = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 100
 	}
 
 	soldiers = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 25
 	}
 
 	farmers = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 1800
 	}
 }
@@ -39,31 +39,31 @@
 610 = {
 	aristocrats = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 10
 	}
 
 	clergymen = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 
 	artisans = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 35
 	}
 
 	soldiers = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 5
 	}
 
 	farmers = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 600
 	}
 }
@@ -72,7 +72,7 @@
 1654 = {
 	farmers = {
 		culture = micronesian
-		religion = animist
+		religion = placeholder
 		size = 15
 	}
 }

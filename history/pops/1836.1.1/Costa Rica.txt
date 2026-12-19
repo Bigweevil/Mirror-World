@@ -131,49 +131,49 @@
 2652 = {
     aristocrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 637
         militancy = 9
     }
 
     bureaucrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 106
         militancy = 9
     }
 
     officers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 52
         militancy = 9
     }
 
     clergymen = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 265
         militancy = 9
     }
 
     artisans = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 1381
         militancy = 9
     }
 
     soldiers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 276
         militancy = 9
     }
 
     farmers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 24915
         militancy = 9
     }
@@ -182,35 +182,35 @@
 2651 = {
     aristocrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 318
         militancy = 9
     }
 
     clergymen = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 106
         militancy = 9
     }
 
     artisans = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 531
         militancy = 9
     }
 
     soldiers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 109
         militancy = 9
     }
 
     farmers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 9562
         militancy = 9
     }
@@ -219,35 +219,35 @@
 2650 = {
     aristocrats = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 158
         militancy = 9
     }
 
     clergymen = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 106
         militancy = 9
     }
 
     artisans = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 318
         militancy = 9
     }
 
     soldiers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 51
         militancy = 9
     }
 
     farmers = {
         culture = alternate_central_american
-        religion = catholic
+        religion = placeholder
         size = 5737
         militancy = 9
     }

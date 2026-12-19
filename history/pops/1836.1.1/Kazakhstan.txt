@@ -731,121 +731,121 @@
 4430 = {
     bureaucrats = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 75
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 11
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 26
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 11
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 499
     }
 
     aristocrats = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 56
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 56
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 150
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 19
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 2719
     }
 
     bureaucrats = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 25
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 4
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 9
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 4
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 166
     }
 
     aristocrats = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 19
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 19
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 6
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 906
     }
 }
@@ -853,31 +853,31 @@
 4431 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 250
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 4575
     }
 }
@@ -885,109 +885,109 @@
 2395 = {
     clergymen = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 22
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 34
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 19
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 862
     }
 
     aristocrats = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 19
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 19
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 19
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 1369
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 8
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 11
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 6
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = orthodox
+        religion = placeholder
         size = 288
     }
 
     aristocrats = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 6
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 6
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 25
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 6
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = sunni
+        religion = placeholder
         size = 456
     }
 }
@@ -995,31 +995,31 @@
 2394 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 250
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 4575
     }
 }
@@ -1027,31 +1027,31 @@
 4429 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 231
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 128
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 669
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 58
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 13256
     }
 }
@@ -1059,31 +1059,31 @@
 4432 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 360
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 205
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 1132
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 93
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 18790
     }
 }
@@ -1091,31 +1091,31 @@
 2393 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 334
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 180
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 875
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 81
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 15933
     }
 }
@@ -1123,61 +1123,61 @@
 4436 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 257
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 128
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 720
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 70
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 13153
     }
 
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 257
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 128
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 617
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 58
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 12252
     }
 }
@@ -1185,31 +1185,31 @@
 4437 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 150
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 350
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 7350
     }
 }
@@ -1217,31 +1217,31 @@
 2370 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 100
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 50
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 350
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 6425
     }
 }
@@ -1249,61 +1249,61 @@
 4440 = {
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 257
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 128
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 772
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 70
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 14131
     }
 
     aristocrats = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 566
     }
 
     clergymen = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 257
     }
 
     artisans = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 1544
     }
 
     soldiers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 117
     }
 
     farmers = {
         culture = alternate_turkic
-        religion = sunni
+        religion = placeholder
         size = 28262
     }
 }

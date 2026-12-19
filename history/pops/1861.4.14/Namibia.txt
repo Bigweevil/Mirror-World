@@ -7,61 +7,61 @@
 2082 = {
 	aristocrats = {
 		culture = herero
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	clergymen = {
 		culture = herero
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = herero
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	soldiers = {
 		culture = herero
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	farmers = {
 		culture = herero
-		religion = animist
+		religion = placeholder
 		size = 5639.25
 	}
 
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 257.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 4712.25
 	}
 }
@@ -71,61 +71,61 @@
 2081 = {
 	aristocrats = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	clergymen = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 154.5
 	}
 
 	soldiers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 25.75
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = placeholder
 		size = 2781.0
 	}
 
 	aristocrats = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 15.450000000000001
 	}
 
 	clergymen = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 25.75
 	}
 
 	artisans = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	soldiers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 10.3
 	}
 
 	farmers = {
 		culture = lunda
-		religion = animist
+		religion = placeholder
 		size = 927.0
 	}
 }

@@ -272,97 +272,97 @@
 2645 = {
 	aristocrats = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 350
 	}
 
 	bureaucrats = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 300
 	}
 
 	clergymen = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 325
 	}
 
 	artisans = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 4325
 	}
 
 	soldiers = {
 		culture = alternate_spanish
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	aristocrats = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 650
 	}
 
 	bureaucrats = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 50
 	}
 
 	clergymen = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 175
 	}
 
 	artisans = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 10000
 	}
 
 	artisans = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 4000
 	}
 
 	soldiers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 1100
 	}
 
 	farmers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 28625
 	}
 
 	artisans = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 6000
 	}
 
 	soldiers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 500
 	}
 
 	farmers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 2500
 	}
 
 	slaves = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 38000
 	}
 }
@@ -370,55 +370,55 @@
 2644 = {
 	aristocrats = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 600
 	}
 
 	clergymen = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 375
 	}
 
 	artisans = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 1200
 	}
 
 	soldiers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 250
 	}
 
 	farmers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 21575
 	}
 
 	artisans = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 2000
 	}
 
 	soldiers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 11850
 	}
 
 	slaves = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 25000
 	}
 }
@@ -426,55 +426,55 @@
 2643 = {
 	aristocrats = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 450
 	}
 
 	clergymen = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 400
 	}
 
 	artisans = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 3500
 	}
 
 	soldiers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 8500
 	}
 
 	artisans = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 1500
 	}
 
 	soldiers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 300
 	}
 
 	farmers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 2200
 	}
 
 	slaves = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 25000
 	}
 }
@@ -482,55 +482,55 @@
 2642 = {
 	aristocrats = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	clergymen = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 175
 	}
 
 	artisans = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 3500
 	}
 
 	soldiers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 150
 	}
 
 	farmers = {
 		culture = alternate_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 8975
 	}
 
 	artisans = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 1500
 	}
 
 	soldiers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 200
 	}
 
 	farmers = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 3300
 	}
 
 	slaves = {
 		culture = alternate_afro_caribeno
-		religion = catholic
+		religion = placeholder
 		size = 14000
 	}
 

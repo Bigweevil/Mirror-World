@@ -38,31 +38,31 @@
 2664 = {
     artisans = {
         culture = alternate_british
-        religion = protestant
+        religion = placeholder
         size = 25
     }
 
     clergymen = {
         culture = alternate_central_american
-        religion = protestant
+        religion = placeholder
         size = 18
     }
 
     artisans = {
         culture = alternate_central_american
-        religion = protestant
+        religion = placeholder
         size = 125
     }
 
     soldiers = {
         culture = alternate_central_american
-        religion = protestant
+        religion = placeholder
         size = 10
     }
 
     farmers = {
         culture = alternate_central_american
-        religion = protestant
+        religion = placeholder
         size = 2062
     }
 }

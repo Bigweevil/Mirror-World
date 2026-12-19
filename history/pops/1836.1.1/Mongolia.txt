@@ -350,61 +350,61 @@
 
     bureaucrats = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 28
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 16
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 93
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 23
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 772
     }
 
     bureaucrats = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 28
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 17
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 93
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 23
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = mahayana
+        religion = placeholder
         size = 772
     }
 }
@@ -474,31 +474,31 @@
 
     aristocrats = {
         culture = alternate_mongol
-        religion = animist
+        religion = placeholder
         size = 46
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = animist
+        religion = placeholder
         size = 46
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = animist
+        religion = placeholder
         size = 117
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = animist
+        religion = placeholder
         size = 23
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = animist
+        religion = placeholder
         size = 2574
     }
 }

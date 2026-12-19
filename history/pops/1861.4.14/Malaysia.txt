@@ -9,61 +9,61 @@
 1385 = {
 	aristocrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 257.5
 	}
 
 	bureaucrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 128.75
 	}
 
 	officers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 77.25
 	}
 
 	clergymen = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 257.5
 	}
 
 	artisans = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 1287.5
 	}
 
 	soldiers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 1230.0
 	}
 
 	farmers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 25711.5
 	}
 
 	clergymen = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 1493.5
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 515.0
 	}
 }
@@ -79,43 +79,43 @@
 1393 = {
 	aristocrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 77.25
 	}
 
 	bureaucrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	officers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	clergymen = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 309.0
 	}
 
 	soldiers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 1077.25
 	}
 
 	farmers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 10587.75
 	}
 }
@@ -123,79 +123,79 @@
 1394 = {
 	aristocrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 103.0
 	}
 
 	clergymen = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 103.0
 	}
 
 	artisans = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 515.0
 	}
 
 	soldiers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 330.0
 	}
 
 	farmers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 8549.0
 	}
 
 	aristocrats = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 128.75
 	}
 
 	clergymen = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	artisans = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 540.75
 	}
 
 	soldiers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 1128.75
 	}
 
 	farmers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 10428.75
 	}
 
 	clergymen = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 25.75
 	}
 
 	artisans = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 489.25
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 515.0
 	}
 }
@@ -203,61 +203,61 @@
 1395 = {
 	aristocrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	clergymen = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 154.5
 	}
 
 	soldiers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	farmers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 3806.75
 	}
 
 	aristocrats = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	clergymen = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 360.5
 	}
 
 	soldiers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 103.0
 	}
 
 	farmers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 8596.25
 	}
 }
@@ -265,79 +265,79 @@
 1396 = {
 	aristocrats = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	clergymen = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 257.5
 	}
 
 	soldiers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	farmers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 5742.25
 	}
 
 	aristocrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 77.25
 	}
 
 	clergymen = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 360.5
 	}
 
 	soldiers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 1177.25
 	}
 
 	farmers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 8617.75
 	}
 
 	clergymen = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 25.75
 	}
 
 	artisans = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 515.0
 	}
 
 	farmers = {
 		culture = yue
-		religion = mahayana
+		religion = placeholder
 		size = 489.25
 	}
 }
@@ -346,61 +346,61 @@
 1397 = {
 	aristocrats = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	clergymen = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	artisans = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 309.0
 	}
 
 	soldiers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 77.25
 	}
 
 	farmers = {
 		culture = asian_minor
-		religion = animist
+		religion = placeholder
 		size = 6669.25
 	}
 
 	aristocrats = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	clergymen = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 154.5
 	}
 
 	soldiers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 25.75
 	}
 
 	farmers = {
 		culture = malay
-		religion = sunni
+		religion = placeholder
 		size = 2832.5
 	}
 
