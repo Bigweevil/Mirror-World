@@ -700,31 +700,31 @@
 
 	aristocrats = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 103.0
 	}
 
 	clergymen = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 51.5
 	}
 
 	artisans = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 257.5
 	}
 
 	soldiers = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 51.5
 	}
 
 	farmers = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 4686.5
 	}
 }
@@ -4164,31 +4164,31 @@
 
 	aristocrats = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 669.5
 	}
 
 	clergymen = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 283.25
 	}
 
 	artisans = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 1493.5
 	}
 
 	soldiers = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 309.0
 	}
 
 	farmers = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 27114.75
 	}
 }
@@ -4570,31 +4570,31 @@
 
 	aristocrats = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 15.450000000000001
 	}
 
 	clergymen = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 25.75
 	}
 
 	artisans = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 51.5
 	}
 
 	soldiers = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 10.3
 	}
 
 	farmers = {
 		culture = mongol
-		religion = gelugpa
+		religion = placeholder
 		size = 927.0
 	}
 }

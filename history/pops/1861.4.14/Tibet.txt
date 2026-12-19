@@ -5,31 +5,31 @@
 1589 = {
 	aristocrats = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 1600
 	}
 
 	clergymen = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 1100
 	}
 
 	artisans = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 7100
 	}
 
 	soldiers = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 5000
 	}
 
 	farmers = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 95000
 	}
 
@@ -62,31 +62,31 @@
 1591 = {
 	aristocrats = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 375
 	}
 
 	clergymen = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 275
 	}
 
 	artisans = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 1850
 	}
 
 	soldiers = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 1500
 	}
 
 	farmers = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 22000
 	}
 }
@@ -94,31 +94,31 @@
 1592 = {
 	aristocrats = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 1500
 	}
 
 	clergymen = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 1050
 	}
 
 	artisans = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 6700
 	}
 
 	soldiers = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 2500
 	}
 
 	farmers = {
 		culture = tibetan
-		religion = gelugpa
+		religion = placeholder
 		size = 92500
 	}
 }

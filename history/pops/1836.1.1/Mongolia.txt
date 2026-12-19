@@ -308,43 +308,43 @@
 4519 = {
     aristocrats = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 1731
     }
 
     bureaucrats = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 70
     }
 
     officers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 304
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 3744
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 4212
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 842
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 78951
     }
 
@@ -412,31 +412,31 @@
 4520 = {
     aristocrats = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 982
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 514
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 2480
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 514
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 45115
     }
 }
@@ -444,31 +444,31 @@
 4521 = {
     aristocrats = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 772
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 397
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 1918
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 397
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 34889
     }
 
@@ -506,31 +506,31 @@
 4522 = {
     aristocrats = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 1044
     }
 
     clergymen = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 562
     }
 
     artisans = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 2815
     }
 
     soldiers = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 2046
     }
 
     farmers = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 51318
     }
 }
@@ -538,31 +538,31 @@
 2646 = {
     aristocrats = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 327
     }
 
     clergymen = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 163
     }
 
     artisans = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 819
     }
 
     soldiers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 163
     }
 
     farmers = {
         culture = alternate_mongol
-        religion = gelugpa
+        religion = placeholder
         size = 15163
     }
 }
@@ -570,31 +570,31 @@
 2397 = {
     aristocrats = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 1205
     }
 
     clergymen = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 602
     }
 
     artisans = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 2412
     }
 
     soldiers = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 6870
     }
 
     farmers = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 212305
     }
 }
@@ -602,31 +602,31 @@
 2381 = {
     aristocrats = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 643
     }
 
     clergymen = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 321
     }
 
     artisans = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 1687
     }
 
     soldiers = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 5213
     }
 
     farmers = {
         culture = oirat
-        religion = gelugpa
+        religion = placeholder
         size = 50948
     }
 }

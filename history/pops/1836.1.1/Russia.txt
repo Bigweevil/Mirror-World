@@ -7050,31 +7050,31 @@
 
     aristocrats = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 75
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 37
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 187
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 37
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 3412
     }
 
@@ -7140,31 +7140,31 @@
 
     aristocrats = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 25
     }
 
     clergymen = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 13
     }
 
     artisans = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 63
     }
 
     soldiers = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 13
     }
 
     farmers = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 1138
     }
 }
@@ -11042,31 +11042,31 @@
 
     aristocrats = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 487
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 206
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 1087
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 225
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 19744
     }
 
@@ -11096,31 +11096,31 @@
 
     aristocrats = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 163
     }
 
     clergymen = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 69
     }
 
     artisans = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 363
     }
 
     soldiers = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 75
     }
 
     farmers = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 6581
     }
 }
@@ -11714,31 +11714,31 @@
 
     aristocrats = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 11
     }
 
     clergymen = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 19
     }
 
     artisans = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 37
     }
 
     soldiers = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 7
     }
 
     farmers = {
         culture = alternate_tatar
-        religion = gelugpa
+        religion = placeholder
         size = 675
     }
 
@@ -11810,31 +11810,31 @@
 
     aristocrats = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 4
     }
 
     clergymen = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 6
     }
 
     artisans = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 13
     }
 
     soldiers = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 3
     }
 
     farmers = {
         culture = alternate_russian
-        religion = gelugpa
+        religion = placeholder
         size = 225
     }
 }
