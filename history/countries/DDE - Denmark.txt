@@ -1,6 +1,5 @@
 capital = 3669
-primary_culture = alternate_danish
-culture = alternate_icelandic
+primary_culture = scandinavian
 religion = placeholder
 government = absolute_monarchy
 plurality = 0.0

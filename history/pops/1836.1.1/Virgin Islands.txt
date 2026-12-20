@@ -65,7 +65,7 @@
 		size = 525
 	}
 	farmers = {
-		culture = alternate_danish
+		culture = scandinavian
 		religion = placeholder
 		size = 400
 	}

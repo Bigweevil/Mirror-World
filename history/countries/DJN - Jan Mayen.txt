@@ -1,7 +1,5 @@
 capital = 1128
-primary_culture = alternate_norwegian
-culture = alternate_swedish
-culture = alternate_polar_bears
+primary_culture = scandinavian
 religion = placeholder
 government = hms_government
 plurality = 0.0

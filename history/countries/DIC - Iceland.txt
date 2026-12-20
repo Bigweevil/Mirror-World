@@ -1,5 +1,5 @@
 capital = 3549
-primary_culture = alternate_icelandic
+primary_culture = scandinavian
 religion = placeholder
 government = democracy
 plurality = 0.0
