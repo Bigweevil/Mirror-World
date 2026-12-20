@@ -1,6 +1,5 @@
 capital = 3640
 primary_culture = alternate_finnish
-culture = alternate_swedish
 culture = alternate_sami
 religion = placeholder
 government = hms_government

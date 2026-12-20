@@ -29,8 +29,10 @@ political_decisions = {
 		}
 		effect = {
 			set_country_flag = prussian_coastline
-			PRU_600 = {add_core = THIS}
-			PRU_690 = {add_core = THIS}
+			PRU_690_c2 = {add_core = THIS}
+			3984 = {add_core = THIS}
+			3985 = {add_core = THIS}
+			3986 = {add_core = THIS}
 			badboy = 8
 		}
 	}
@@ -181,8 +183,8 @@ political_decisions = {
 					}			
 		}
 		effect = {
-			RUS_360 = {add_core = DSC}
-			RUS_994 = {add_core = DSC}
+			RUS_360_c2 = {add_core = DSC}
+			RUS_994_c2 = {add_core = DSC}
 			add_accepted_culture = alternate_lithuanian
 			set_country_flag = baltic_empire
 		}
