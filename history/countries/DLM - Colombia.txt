@@ -1,4 +1,4 @@
-capital = 3432
+capital = 2692
 primary_culture = alternate_mexican
 culture = lusitanian
 religion = placeholder

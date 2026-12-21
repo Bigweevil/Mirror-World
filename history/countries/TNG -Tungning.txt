@@ -1,4 +1,4 @@
-capital = 4535
+capital = 2517
 primary_culture = alternate_filipino
 culture = alternate_beifaren
 culture = alternate_nanfaren
