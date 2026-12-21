@@ -105,24 +105,42 @@ political_decisions = {
 		}
 		effect = {
 			set_country_flag = conquest_of_jungle
-			1894 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			2550 = {secede_province = AZL}
-			3185 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			2404 = {secede_province = AZL}
-			2405 = {secede_province = AZL}
-			2812 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			1894 = {secede_province = AZL}
-			1946 = {secede_province = AZL}
-			1946 = {secede_province = AZL}
-			3185 = {secede_province = AZL}
-			1946 = {secede_province = AZL}
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 2550
+
+			# [MW fix] removed: effect on sea province 3185
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 2404
+
+			# [MW fix] removed: effect on sea province 2405
+
+			# [MW fix] removed: effect on sea province 2812
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1894
+
+			# [MW fix] removed: effect on sea province 1946
+
+			# [MW fix] removed: effect on sea province 1946
+
+			# [MW fix] removed: effect on sea province 3185
+
+			# [MW fix] removed: effect on sea province 1946
+
 		}
 	}
 

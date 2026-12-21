@@ -1,4 +1,4 @@
-capital = 4127
+capital = 4099
 primary_culture = alternate_greek
 culture = alternate_bulgarian
 religion = placeholder

@@ -1,4 +1,4 @@
-capital = 3722
+capital = 3764
 primary_culture = provencal
 culture = alternate_north_italian
 religion = placeholder

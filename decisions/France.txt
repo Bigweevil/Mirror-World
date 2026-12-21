@@ -182,9 +182,8 @@ political_decisions = {
 		}
 		
 		effect = {
-			1894 = {
-				change_province_name = "Brazzaville"
-			}
+			# [MW fix] removed: effect on sea province 1894
+
 			prestige = 5
 			set_global_flag = brazzaville_formed
 		}
@@ -355,10 +354,8 @@ political_decisions = {
 		
 		effect = {
 			prestige = 3
-			3185 = { 
-				secede_province = FRA
-				life_rating = 20
-			}
+			# [MW fix] removed: effect on sea province 3185
+
 			add_country_modifier = {
 				name = penal_colonies
 				duration = -1

@@ -16,9 +16,8 @@ political_decisions = {
 			money = -50000
 			prestige = 10
 			activate_technology = point_defense_system
-			1887 = {
-				fort = 2
-			}
+			# [MW fix] removed: effect on sea province 1887
+
 			set_country_flag = built_gibraltar_of_paraguay
 		}
 	}

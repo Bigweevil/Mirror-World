@@ -1313,9 +1313,8 @@ political_decisions = {
 			1058 = {
 				change_province_name = "Sverdlovsk"
 			}
-			2811 = {
-				change_province_name = "Anadyr"
-			}
+			# [MW fix] removed: effect on sea province 2811
+
 			prestige = 20
 			set_country_flag = soviet_cities
 		}
@@ -1364,9 +1363,8 @@ political_decisions = {
 			1058 = {
 				change_province_name = "Ekaterinburg"
 			}
-			2811 = {
-				change_province_name = "Novo Mariinsk"
-			}
+			# [MW fix] removed: effect on sea province 2811
+
 			clr_country_flag = soviet_cities
 			set_country_flag = the_old_names_are_back
 		}
@@ -1690,9 +1688,8 @@ political_decisions = {
 		effect = {
 			prestige = 5
 			set_country_flag = palmyra_annexed
-			3178 = {
-				secede_province = HAW
-			}
+			# [MW fix] removed: effect on sea province 3178
+
 		}
 		ai_will_do = {
 			factor = 1

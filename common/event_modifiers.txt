@@ -1357,3 +1357,38 @@ plc_march_supply = {
     supply_limit = 10
     icon = 17
 }
+
+# [MW fix] timer modifiers used by events/ACW.txt (no effects)
+slave_pressure_delay = {
+	icon = 1
+}
+slave_pressure_var0 = {
+	icon = 1
+}
+slave_pressure_var1 = {
+	icon = 1
+}
+slave_pressure_var2 = {
+	icon = 1
+}
+slave_pressure_var3 = {
+	icon = 1
+}
+slave_pressure_var4 = {
+	icon = 1
+}
+slave_pressure_var5 = {
+	icon = 1
+}
+slave_pressure_var6 = {
+	icon = 1
+}
+slave_pressure_var7 = {
+	icon = 1
+}
+slave_pressure_var8 = {
+	icon = 1
+}
+slave_pressure_var9 = {
+	icon = 1
+}

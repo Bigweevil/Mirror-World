@@ -23,12 +23,8 @@ country_event = {
 	
 	option = {
 		name = "EVTOPTA21500"
-		3187 = {
-			any_pop = {
-				#reduce_pop = 0.90
-			}
-			life_rating = -10
-		}
+		# [MW fix] removed: effect on sea province 3187
+
 	}
 }
 

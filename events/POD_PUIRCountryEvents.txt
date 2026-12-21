@@ -121,7 +121,8 @@ country_event = {
 			THIS = { diplomatic_influence = { who = FROM value = 100 } }
 		}
 		relation = { who = FROM value = 50 }
-		1887 = { secede_province = THIS }
+		# [MW fix] removed: effect on sea province 1887
+
 		random_country = {
 			limit = {
 				tag = ATJ
@@ -162,7 +163,8 @@ country_event = {
 		diplomatic_influence = { who = FROM value = -100 }
 		relation = { who = FROM value = -50 }
 		leave_alliance = FROM
-		1887 = { add_core = THIS }
+		# [MW fix] removed: effect on sea province 1887
+
 		casus_belli = {
 			target = FROM
 			type = humiliate

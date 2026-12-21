@@ -1,4 +1,4 @@
-capital = 4452
+capital = 4439
 primary_culture = alternate_aryan
 culture = alternate_turkic
 religion = placeholder

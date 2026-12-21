@@ -5263,7 +5263,7 @@
 3830 = {
     farmers = {
         culture = pomeranian
-        religion = protestant
+        religion = placeholder
         size = 540
     }
 }

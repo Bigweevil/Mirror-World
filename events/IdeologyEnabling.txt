@@ -1,0 +1,2 @@
+# [MW fix] Intentionally empty. Overrides the vanilla Heart of Darkness IdeologyEnabling.txt,
+# whose event IDs all collide with "IdeologyEnabling DoD.txt" in this mod.

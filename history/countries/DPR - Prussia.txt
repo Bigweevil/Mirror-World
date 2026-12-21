@@ -1,4 +1,4 @@
-capital = 3846
+capital = 3989
 primary_culture = pomeranian
 culture = alternate_ashkenazi
 religion = placeholder

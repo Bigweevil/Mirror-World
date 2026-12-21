@@ -23,7 +23,7 @@ country_event = {				#stolen from Victoria Universalis (this entire thing)
 	}
 }
 
-		country_event = { id = 91307 days = 0 }
+# [MW fix] removed stray top-level duplicate of event 91307
 
 country_event = {
 	id = 91307

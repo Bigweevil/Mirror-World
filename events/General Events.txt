@@ -378,7 +378,7 @@ country_event = {
 
 #Spain
 country_event = {
-	id = 600010
+	id = 600026 # [MW fix] was duplicate id 600010
 	allow_multiple_instances = yes
 	trigger = {
 	ai = no

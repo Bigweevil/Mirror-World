@@ -1130,7 +1130,7 @@ country_event = {
 }
 
 country_event = {
-	id = 999056
+	id = 999057 # [MW fix] was duplicate id 999056
 	title = "Tech activation"
 	desc = "Naval Schools Reformed"
 	picture = "Unite"

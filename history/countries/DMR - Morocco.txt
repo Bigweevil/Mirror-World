@@ -1,4 +1,4 @@
-capital = 4717
+capital = 4750
 primary_culture = alternate_maghrebi
 culture = alternate_berber
 religion = placeholder

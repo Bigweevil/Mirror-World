@@ -89,13 +89,20 @@ political_decisions = {
 		}
 		effect = {
 			set_country_flag = westward_colonization
-			1983 = { secede_province = BTV}
-			1983 = { secede_province = BTV}
-			1983 = { secede_province = BTV}
-			1983 = { secede_province = BTV}
-			1983 = { secede_province = BTV}
-			1983 = { secede_province = BTV}
-			1983 = { secede_province = BTV}
+			# [MW fix] removed: effect on sea province 1983
+
+			# [MW fix] removed: effect on sea province 1983
+
+			# [MW fix] removed: effect on sea province 1983
+
+			# [MW fix] removed: effect on sea province 1983
+
+			# [MW fix] removed: effect on sea province 1983
+
+			# [MW fix] removed: effect on sea province 1983
+
+			# [MW fix] removed: effect on sea province 1983
+
 			3050 = { secede_province = BTV}
 			3051 = { secede_province = BTV}
 			GER_2084 = {life_rating = 15} 

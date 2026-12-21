@@ -1,4 +1,4 @@
-capital = 4040
+capital = 4035
 primary_culture = alternate_north_italian
 religion = placeholder
 government = absolute_monarchy

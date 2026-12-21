@@ -1,0 +1,2 @@
+# [MW fix] Intentionally empty. Overrides the vanilla Heart of Darkness ElectionEvents.txt,
+# whose event IDs all collide with "ElectionEvents DoD.txt" in this mod.
