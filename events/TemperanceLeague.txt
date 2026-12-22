@@ -1,0 +1,2 @@
+# [MW fix] Intentionally empty. Overrides the vanilla Heart of Darkness TemperanceLeague.txt,
+# whose event IDs all collide with "TemperanceLeague DoD.txt" in this mod.

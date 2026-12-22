@@ -1,0 +1,2 @@
+# [MW fix] Intentionally empty. Overrides the vanilla Heart of Darkness CBGeneration.txt,
+# whose event IDs all collide with "CBGeneration DoD.txt" in this mod.

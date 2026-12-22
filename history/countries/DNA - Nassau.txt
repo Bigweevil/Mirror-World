@@ -1,4 +1,4 @@
-capital = 3867
+capital = 3862
 primary_culture = rheinish
 religion = placeholder
 government = absolute_monarchy

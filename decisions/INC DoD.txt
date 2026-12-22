@@ -11,10 +11,10 @@ political_decisions = {
 		}
 		effect = {
 			prestige = 20
-			capital = 1344
-			1344 = {
-				life_rating = 5
-			}
+			# [MW fix] removed: capital -> sea province 1344
+
+			# [MW fix] removed: effect on sea province 1344
+
 		}
 		ai_will_do = {
 			factor = 1

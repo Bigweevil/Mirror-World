@@ -187,10 +187,8 @@ political_decisions = {
 			CHI_1082 = {
 				add_core = RUS
 			}
-			1344 = {
-				add_core = RUS
-				remove_core = CHI
-			}
+			# [MW fix] removed: effect on sea province 1344
+
 			set_country_flag = peking_convention			
 			CHI = {
 				country_event = { id=80000 days=0 }
@@ -218,24 +216,16 @@ political_decisions = {
 		}
 		
 		effect = {
-			3185 = {
-				change_province_name = "Blagoveshchensk"
-			}
-			3185 = {
-				change_province_name = "Nikolayevsk-na-amure"
-			}
-			3185 = {
-				change_province_name = "Khabarovsk"
-			}
-			2811 = {
-				change_province_name = "Pashkovo"
-			}
-			3185 = {
-				change_province_name = "Vladivostok"
-				state_scope = {
-					change_region_name = "Primorye"
-				}
-			}
+			# [MW fix] removed: effect on sea province 3185
+
+			# [MW fix] removed: effect on sea province 3185
+
+			# [MW fix] removed: effect on sea province 3185
+
+			# [MW fix] removed: effect on sea province 2811
+
+			# [MW fix] removed: effect on sea province 3185
+
 			prestige = 5
 			set_global_flag = russian_vladivostok
 		}

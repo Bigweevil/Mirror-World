@@ -1,4 +1,4 @@
-capital = 2622
+capital = 4599
 primary_culture = alternate_nanfaren
 culture = alternate_beifaren
 religion = placeholder

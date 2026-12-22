@@ -70,12 +70,8 @@ political_decisions = {
 		}
 		
 		effect = {
-			1887 = {
-				change_province_name = "Montevideu"
-				state_scope = {
-					change_region_name = "Cisplatina"
-				}
-			}
+			# [MW fix] removed: effect on sea province 1887
+
 			prestige = 5
 			set_global_flag = brazil_has_renamed_cisplatina
 		}
@@ -101,12 +97,8 @@ political_decisions = {
 		}
 		
 		effect = {
-			1887 = {
-				change_province_name = "Montevideo"
-				state_scope = {
-					change_region_name = "Uruguay"
-				}
-			}
+			# [MW fix] removed: effect on sea province 1887
+
 			prestige = 5
 			BRZ = { prestige = -10 }
 			clr_global_flag = brazil_has_renamed_cisplatina
@@ -149,21 +141,16 @@ political_decisions = {
 		
 		effect = {
 			set_country_flag = rio_grande_del_sur_is_ours
-			1960 = { 
-				add_core = THIS
-			}
-			1960 = { 
-				add_core = THIS
-			}
-			1960 = { 
-				add_core = THIS
-			}
-			3185 = { 
-				add_core = THIS
-			}
-			3185 = { 
-				add_core = THIS
-			}
+			# [MW fix] removed: effect on sea province 1960
+
+			# [MW fix] removed: effect on sea province 1960
+
+			# [MW fix] removed: effect on sea province 1960
+
+			# [MW fix] removed: effect on sea province 3185
+
+			# [MW fix] removed: effect on sea province 3185
+
 		}
 
 		ai_will_do = {
@@ -225,13 +212,8 @@ political_decisions = {
 		}
 		
 		effect = {
-			3187 = {
-				life_rating = 10
-				add_province_modifier = {
-					name = gateway_to_harbor
-					duration = -1
-				}
-			}
+			# [MW fix] removed: effect on sea province 3187
+
 			prestige = 5
 			set_country_flag = valpariasoharbor_built
 		}
@@ -251,9 +233,8 @@ political_decisions = {
 		
 		effect = {
 			prestige = 3
-			3187 = {
-				secede_province = THIS
-			}
+			# [MW fix] removed: effect on sea province 3187
+
 		}
 	}
 #Ecuador

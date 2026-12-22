@@ -1,0 +1,2 @@
+# [MW fix] Intentionally empty. Overrides the vanilla Heart of Darkness UpperHouse.txt,
+# whose event IDs all collide with "UpperHouse DoD.txt" in this mod.

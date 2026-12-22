@@ -1,4 +1,4 @@
-capital = 3846
+capital = 3858
 primary_culture = alternate_north_german
 religion = placeholder
 government = democracy

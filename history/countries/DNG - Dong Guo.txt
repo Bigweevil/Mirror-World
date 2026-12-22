@@ -1,4 +1,4 @@
-capital = 2468
+capital = 3381
 primary_culture = qingqiuan
 religion = placeholder
 government = democracy

@@ -1,4 +1,4 @@
-capital = 4260
+capital = 4351
 primary_culture = alternate_tatar
 religion = placeholder
 government = absolute_monarchy

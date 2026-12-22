@@ -193,7 +193,8 @@ political_decisions = {
 	FRT = { all_core = { remove_core = DSR } }
 	FRT = { all_core = { remove_core = DLO } }
 	FRT = { all_core = { remove_core = DAR } }
-	FRT = { all_core = { remove_core = GEN } }
+	FRT = { all_core = { # [MW fix] removed: remove_core -> undefined tag GEN
+ } }
 	FRT = { all_core = { remove_core = DTU } }
 	FRT = { all_core = { remove_core = DPA } }
 	FRT = { all_core = { remove_core = DSI } }

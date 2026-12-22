@@ -1,0 +1,2 @@
+# [MW fix] Intentionally empty. Overrides the vanilla Heart of Darkness WorldFairs.txt,
+# whose event IDs all collide with "WorldFairs DoD.txt" in this mod.

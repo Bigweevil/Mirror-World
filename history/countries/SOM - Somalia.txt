@@ -1,4 +1,4 @@
-capital = 4871
+capital = 4887
 primary_culture = alternate_afro_asiatic 
 religion = placeholder
 government = absolute_monarchy

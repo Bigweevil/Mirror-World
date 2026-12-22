@@ -222,14 +222,8 @@ political_decisions = {
 			1654 = {
 				change_province_name = "Iwo Jima"
 			}
-			3185 = {
-				add_core = THIS
-				life_rating = 15
-				change_province_name = "Minami Torishima"
-				state_scope = {
-					change_region_name = "Ogasawara"
-				}
-			}
+			# [MW fix] removed: effect on sea province 3185
+
 			set_country_flag = bonin_administration
 		}	
 	}

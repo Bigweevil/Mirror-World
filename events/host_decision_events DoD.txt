@@ -1085,13 +1085,8 @@ country_event = {
 			}
 			THIS = { change_tag_no_core_switch = DOI }
 		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = PAN
-			}
-			THIS = { change_tag_no_core_switch = PAN }
-		}
+		# [MW fix] removed: random_country gated on undefined tag PAN
+
 		random_country = {
 			limit = {
 				tag = FROM
@@ -1232,13 +1227,8 @@ country_event = {
 			}
 			THIS = { change_tag_no_core_switch = DWB }
 		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = PHI
-			}
-			THIS = { change_tag_no_core_switch = PHI }
-		}
+		# [MW fix] removed: random_country gated on undefined tag PHI
+
 		random_country = {
 			limit = {
 				tag = FROM
@@ -1519,13 +1509,8 @@ country_event = {
 			}
 			THIS = { change_tag_no_core_switch = DVN }
 		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = SAC
-			}
-			THIS = { change_tag_no_core_switch = SAC }
-		}
+		# [MW fix] removed: random_country gated on undefined tag SAC
+
 		random_country = {
 			limit = {
 				tag = FROM
@@ -4553,26 +4538,10 @@ country_event = {
 				change_tag_no_core_switch = DOI
 			}
 		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = PAN
-				NOT = { has_global_flag = host_flag_tagmove }
-			}
-			THIS = { change_tag_no_core_switch = PAN }
-		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = PAN
-				has_global_flag = host_flag_tagmove
-			}
-			FROM = { set_country_flag = host_nation }
-			THIS = {
-				clr_country_flag = host_nation
-				change_tag_no_core_switch = PAN
-			}
-		}
+		# [MW fix] removed: random_country gated on undefined tag PAN
+
+		# [MW fix] removed: random_country gated on undefined tag PAN
+
 		random_country = {
 			limit = {
 				tag = FROM
@@ -4973,26 +4942,10 @@ country_event = {
 				change_tag_no_core_switch = DWB
 			}
 		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = PHI
-				NOT = { has_global_flag = host_flag_tagmove }
-			}
-			THIS = { change_tag_no_core_switch = PHI }
-		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = PHI
-				has_global_flag = host_flag_tagmove
-			}
-			FROM = { set_country_flag = host_nation }
-			THIS = {
-				clr_country_flag = host_nation
-				change_tag_no_core_switch = PHI
-			}
-		}
+		# [MW fix] removed: random_country gated on undefined tag PHI
+
+		# [MW fix] removed: random_country gated on undefined tag PHI
+
 		random_country = {
 			limit = {
 				tag = FROM
@@ -5793,26 +5746,10 @@ country_event = {
 				change_tag_no_core_switch = DVN
 			}
 		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = SAC
-				NOT = { has_global_flag = host_flag_tagmove }
-			}
-			THIS = { change_tag_no_core_switch = SAC }
-		}
-		random_country = {
-			limit = {
-				tag = FROM
-				tag = SAC
-				has_global_flag = host_flag_tagmove
-			}
-			FROM = { set_country_flag = host_nation }
-			THIS = {
-				clr_country_flag = host_nation
-				change_tag_no_core_switch = SAC
-			}
-		}
+		# [MW fix] removed: random_country gated on undefined tag SAC
+
+		# [MW fix] removed: random_country gated on undefined tag SAC
+
 		random_country = {
 			limit = {
 				tag = FROM

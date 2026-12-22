@@ -285,12 +285,12 @@
 4201 = {
 	
 	clergymen = {
-		culture = druze
+		culture = alternate_mashriqi
 		religion = placeholder
 		size = 75
 	}
 	artisans = {
-		culture = druze
+		culture = alternate_mashriqi
 		religion = placeholder
 		size = 1000
 	}
